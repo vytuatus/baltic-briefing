@@ -636,5 +636,60 @@
   "conflict": "Rusijos pusėje neįprasto judėjimo nepranešta; Suomijos 13 sienos kirtimų šiais metais rodo mažą spaudimą šiaurinėje sienos dalyje.",
   "verdict": "Unconfirmed",
   "verdict_note": "Atsargumo scenarijus, o ne užfiksuota tendencija."
+ },
+ {
+  "key": "2026-11-29|forced-relocation",
+  "date": "2026-11-29",
+  "order": 1,
+  "claim": "ES migracijos paktas verčia Baltijos šalis priimti migrantus iš kitų ES šalių",
+  "claimed_by": "Populistiniai politikai ir socialinių tinklų įrašai Baltijos šalyse; šiandien naujai neišplito",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Pagal paktą kiekviena valstybė renkasi tarp perkėlimo, mokėjimų ar kitos paramos; 2027 m. Lietuva planuoja mokėti, o Baltijos šalys priskirtos valstybėms, kurioms gresia spaudimas.",
+  "verdict": "False",
+  "verdict_note": "Pakto tekstas suteikia valstybėms pasirinkimą."
+ },
+ {
+  "key": "2026-11-29|latvia-pressure-over",
+  "date": "2026-11-29",
+  "order": 2,
+  "claim": "Baltarusijos spaudimas Latvijos pasieniui baigėsi",
+  "claimed_by": "Išvados iš keturių dienų be bandymų",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Nuo lapkričio 27 d. duomenų nepaskelbta; Latvijos ir Lietuvos 2026 m. sumos viršija 2025 m., o Lenkija pratęsė buferinę zoną, nurodydama tebesitęsiantį spaudimą.",
+  "verdict": "Unsupported",
+  "verdict_note": "Trumpas atoslūgis vienoje nevienodoje serijoje."
+ },
+ {
+  "key": "2026-11-29|cyprus-problem-cases",
+  "date": "2026-11-29",
+  "order": 3,
+  "claim": "Kipras atsiuntė Lietuvai ypač probleminių perkėlimo atvejų sąrašą",
+  "claimed_by": "Lietuvos socialdemokratų Seimo narys, cituojamas LRT",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Lietuvos priėmimo agentūros vadovas perkėlimą pavadino suvaldomu; jokių teiginio įrodymų nepateikta.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Naujos informacijos nėra."
+ },
+ {
+  "key": "2026-11-29|estonia-migration-push",
+  "date": "2026-11-29",
+  "order": 4,
+  "claim": "Uždarius kelių pasienio punktus, Rusija gali stumti migrantus prie Estijos sienos",
+  "claimed_by": "Estijos vidaus reikalų ministerija, kaip galimą scenarijų",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Neįprasto judėjimo Rusijos pusėje nepranešta; „Propastop“ nustatė, kad praėjusią savaitę migracijos Rusijos žiniasklaidoje apie Estiją nebuvo.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Planavimo scenarijus, o ne užfiksuotas įvykis; uždarymas įsigalioja gruodžio 1 d."
+ },
+ {
+  "key": "2026-11-29|echr-cleared-lithuania",
+  "date": "2026-11-29",
+  "order": 5,
+  "claim": "Žmogaus teisių teismas išteisino Lietuvą dėl apgręžimo",
+  "claimed_by": "Kai kurios internetinės antraštės ir agregatoriai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Lapkričio 24 d. sprendimuose teigiama, kad grąžinimas į Baltarusiją pats savaime nėra neteisėtas, tačiau visose trijose bylose nustatyti pažeidimai, įskaitant kompensaciją keturiems sulaikytiems žmonėms Lietuvoje.",
+  "verdict": "Misleading",
+  "verdict_note": "Nutylimi teismo nustatyti pažeidimai."
  }
 ]

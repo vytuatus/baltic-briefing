@@ -4288,5 +4288,148 @@
   "trend": "Unchanged",
   "note": "No reports of equipment trains moving toward Baltic borders.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-11-29|troops",
+  "date": "2026-11-29",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Troop movements toward Baltic borders",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No new reports of Russian forces moving toward the Baltic states, Poland or Finland.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-11-29|kaliningrad",
+  "date": "2026-11-29",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Kaliningrad activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new military activity reported. The WSJ (25 November) describes Russia reinforcing the region with drones, radar and electronic warfare to protect shipping. The German-led exercise in Lithuania runs to 3 December; no announcement was found on whether Lithuanian troops will keep helping border guards on the Kaliningrad border after November.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-11-29|belarus",
+  "date": "2026-11-29",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Belarus activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new public reporting on Russian forces or the Oreshnik units in Belarus. ISW's 28 November assessment could not be retrieved; its previous edition reported nothing significant.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-11-29|exercises",
+  "date": "2026-11-29",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Announced exercises",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No major Russian or Belarusian exercise near Baltic borders announced. NATO's Grand Eagle 26 drills in Lithuania continue until 3 December.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-11-29|gps",
+  "date": "2026-11-29",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS jamming and spoofing",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new interference episode in the Baltic region first reported. The 21–23 November interference around Stockholm, Tallinn and Helsinki remains officially unattributed.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-11-29|airspace",
+  "date": "2026-11-29",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Airspace violations and drones",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new violation. A Reuters report on 28 November confirms the Latvian army's account: an unidentified drone briefly entered Latvian airspace early on 27 November, NATO jets and an interceptor drone were scrambled, and the same morning the Leningrad region governor reported more than 40 drones downed in a Ukrainian attack.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-11-29|sabotage",
+  "date": "2026-11-29",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotage incidents",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new Russia-linked sabotage case first reported. Reuters' 28 November report on the IISS study adds that saboteurs increasingly use timed or remote-detonated devices and that attacks on military-industrial and transport targets made up over half of incidents.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-11-29|border",
+  "date": "2026-11-29",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Border pressure from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new provocation at Baltic, Polish or Finnish borders. Estonia closes its road crossings with Russia on 1 December; Latvia's decision is expected this week, and Lithuania says it sees no need to close.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-11-29|rhetoric",
+  "date": "2026-11-29",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Official Russian rhetoric",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new senior Russian statement found since yesterday. The WSJ reported on 25 November, citing unnamed officials, that Moscow warned NATO in writing in September that it was ready to use nuclear weapons pre-emptively to protect Baltic shipping; a former head of Putin's administration said a blockade could not be stopped by conventional means. Kremlin spokesman Dmitry Peskov said he expects the Baltic states to restrain Kyiv.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-11-29|mobilization",
+  "date": "2026-11-29",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilization and reservist call-ups",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No Russian mobilization decree and no reporting on reservist call-ups aimed at the Baltic direction. On the NATO side, the UK has written to about 100,000 members of its Strategic Reserve, while ministers say most will never be recalled.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-11-29|hospitals",
+  "date": "2026-11-29",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Field hospitals and hospital beds",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new information. The September report of 16,000–20,000 extra military beds near the Baltic states remains a single, anonymous-source claim. No field hospitals reported near Baltic borders.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-11-29|blood",
+  "date": "2026-11-29",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Blood supplies",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No public reporting of blood supplies moved toward Baltic borders. Absence of reporting is not proof of absence: this sign usually surfaces late, through Western officials.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-11-29|rail",
+  "date": "2026-11-29",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Rail transport toward the Baltic direction",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No reports of equipment trains moving toward Baltic borders.",
+  "evidence": "Analysis"
  }
 ]

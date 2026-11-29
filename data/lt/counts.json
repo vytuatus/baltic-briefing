@@ -1198,5 +1198,45 @@
   "metric": "Official Russian threats",
   "value": 0,
   "note": "Aiškių nėra; ESBO pasiuntinio pareiškimai apie branduolinį karą buvo įspėjimai ir kaltinimai, o ne grėsmė konkrečiai valstybei."
+ },
+ {
+  "key": "2026-11-29|airspace",
+  "date": "2026-11-29",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "Naujų nėra; lapkričio 28 d. „Reuters“ pranešimas susijęs su jau lapkričio 27 d. įskaičiuotu Latvijos dronu."
+ },
+ {
+  "key": "2026-11-29|sabotage",
+  "date": "2026-11-29",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "Nėra; IISS tyrime analizuojami praeities incidentai."
+ },
+ {
+  "key": "2026-11-29|jamming",
+  "date": "2026-11-29",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "Naujų Baltijos regione nėra."
+ },
+ {
+  "key": "2026-11-29|border",
+  "date": "2026-11-29",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "Nėra; nauja provokacija Baltijos šalių, Lenkijos ar Suomijos pasienyje su Rusija ar Baltarusija nepranešta."
+ },
+ {
+  "key": "2026-11-29|threats",
+  "date": "2026-11-29",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 0,
+  "note": "Naujų nėra; WSJ pranešimas apie rugsėjo rašytinį įspėjimą pirmą kartą paskelbtas lapkričio 25 d., o naujos aiškios aukšto rango pareigūno grėsmės nerasta."
  }
 ]

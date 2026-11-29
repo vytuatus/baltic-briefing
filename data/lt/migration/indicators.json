@@ -1318,5 +1318,115 @@
   "trend": "Unchanged",
   "note": "Naujo klaidinančio teiginio apie migraciją nerasta. Lietuvos vidaus diskusijoje dėl mokėjimo vietoj perkėlimo nuskambėjo nepatikrintas teiginys, kad Kipras atsiuntė probleminius atvejus.",
   "evidence": "Analizė"
+ },
+ {
+  "key": "2026-11-29|belarus-crossings",
+  "date": "2026-11-29",
+  "order": 1,
+  "group": "Belarus and Russia",
+  "indicator": "Bandymai kirsti sieną iš Baltarusijos",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Nuo lapkričio 27 d. Latvijos pranešimo apie keturias dienas be bandymų naujų dienos duomenų nėra. Lietuva pranešė, kad lapkričio 24–25 d. bandymų nebuvo, o šiais metais sustabdyti 1 976 žmonės – daugiau nei maždaug 1 650 per visus 2025 m.; Latvijos suma, apie 13 035, viršija 12 046 per 2025 m. Skaičiuojami bandymai, o ne žmonės, o duomenys skelbiami nevienodai.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-11-29|smuggling",
+  "date": "2026-11-29",
+  "order": 2,
+  "group": "Belarus and Russia",
+  "indicator": "Kontrabandininkų tinklai ir organizuotas sienos kirtimas",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Apie naują organizuotą sienos kirtimą, tunelį ar kontrabandos bylą nepranešta. Latvijos 179 baudžiamieji procesai šiais metais ir lapkričio 23 d. praneštas įtariamos organizatorės sulaikymas Lenkijoje tebėra naujausi duomenys.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-11-29|russia-border",
+  "date": "2026-11-29",
+  "order": 3,
+  "group": "Belarus and Russia",
+  "indicator": "Siena su Rusija: Estija, Latvija, Suomija",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Gruodžio 1 d. Estija uždaro kelių pasienio punktus; Latvijos sprendimo tikimasi šią savaitę. Suomijos pasieniečiai šiais metais suskaičiavo 13 neteisėtų sienos kirtimų iš Rusijos, daugelį – prie Ilomantsio, o Suomija pasienio punktus palieka uždarytus. Neįprasto migrantų judėjimo Rusijos pusėje nepranešta.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-11-29|eu-solidarity",
+  "date": "2026-11-29",
+  "order": 4,
+  "group": "EU and Schengen",
+  "indicator": "ES solidarumo ir perkėlimo sprendimai",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Taryba dar nepriėmė 2027 m. solidarumo fondo; tai tikimasi padaryti iki metų pabaigos. Komisija Estiją, Latviją ir Lietuvą priskiria valstybėms, kurioms „gresia“ migracijos spaudimas; niekas neįpareigoja Baltijos šalies priimti perkeliamų žmonių, o Lietuva planuoja vietoj to sumokėti iki 4 mln. eurų.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-11-29|transfers",
+  "date": "2026-11-29",
+  "order": 5,
+  "group": "EU and Schengen",
+  "indicator": "Perdavimai atgal į Baltijos šalis",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Nepranešta, kad kitos ES šalys planuotų siųsti migrantus į Baltijos šalis. Iš 58 žmonių, kuriuos Lietuva savanoriškai sutiko priimti iš Kipro, 28 jau atvyko, o kita grupė laukiama gruodį. Teisėtas grąžinimas tarp ES valstybių pagal atsakomybės taisykles tęsiasi.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-11-29|schengen-checks",
+  "date": "2026-11-29",
+  "order": 6,
+  "group": "EU and Schengen",
+  "indicator": "Patikros Šengeno erdvės viduje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Lenkijos patikros pasienyje su Lietuva ir Vokietija tęsiasi iki 2027 m. kovo 30 d. Naujo sprendimo dėl patikrų tarp Estijos ir Latvijos nėra.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-11-29|onward-routes",
+  "date": "2026-11-29",
+  "order": 7,
+  "group": "EU and Schengen",
+  "indicator": "Tranzito maršrutai per Baltijos šalis",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Apie naują atvejį nepranešta. Iš Baltarusijos į Latviją patekę žmonės ir toliau randami keliaujantys Estijos, Suomijos ir Vakarų Europos link.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-11-29|asylum-capacity",
+  "date": "2026-11-29",
+  "order": 8,
+  "group": "Domestic",
+  "indicator": "Prieglobsčio prašymai ir priėmimo pajėgumai",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Pajėgumų problemų nepranešta.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-11-29|law-rights",
+  "date": "2026-11-29",
+  "order": 9,
+  "group": "Domestic",
+  "indicator": "Apgręžimo įstatymas, teismai ir teisės",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujo sprendimo nėra. Vyriausybės ir žmogaus teisių organizacijos lapkričio 24 d. žmogaus teisių teismo sprendimus dėl Lietuvos, Latvijos ir Lenkijos toliau aiškina skirtingai.",
+  "evidence": "Vaizdai ar dokumentai"
+ },
+ {
+  "key": "2026-11-29|narratives",
+  "date": "2026-11-29",
+  "order": 10,
+  "group": "Information",
+  "indicator": "Dezinformacija ir retorika apie migraciją",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujo klaidinančio teiginio apie migraciją nerasta. „Propastop“ nustatė, kad lapkričio 20–26 d. migracija nebuvo Rusijos žiniasklaidos apie Estiją tema – dėmesys teko sienos uždarymui.",
+  "evidence": "Analizė"
  }
 ]

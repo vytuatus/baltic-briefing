@@ -518,5 +518,45 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "„Bytes Europe“, remdamasis „Delfi“.",
   "analysis": "Tai saugumo, o ne migracijos priemonė, tačiau nevienodi sprendimai gali perkelti keliautojus ir bet kokį spaudimą palei Baltijos šalių sieną su Rusija."
+ },
+ {
+  "key": "2026-11-29|border-figures-gap",
+  "date": "2026-11-29",
+  "order": 1,
+  "title": "Savaitgalį naujų pasienio duomenų nėra; 2026 m. sumos jau viršija 2025 m.",
+  "summary": "Lapkričio 27 d. Latvijos valstybės sienos apsaugos tarnyba paskutinį kartą pranešė apie keturias dienas be bandymų kirsti sieną iš Baltarusijos; šių metų suma – apie 13 035 sustabdyti bandymai, palyginti su 12 046 per visus 2025 m. Lietuvos pasieniečiai pranešė, kad lapkričio 24–25 d. bandymų nebuvo, šiais metais sustabdyti 1 976 žmonės, palyginti su maždaug 1 650 per 2025 m., o nuo krizės pradžios 2021 m. – apie 26 500. Šeštadienį duomenų nepaskelbta.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Latvijos ir Lietuvos pasieniečių pranešimai, perduoti LETA ir ELTA.",
+  "analysis": "Atoslūgis paskelbtuose duomenyse tikras, bet trumpas, o abiejų šalių metų sumos didesnės nei pernai. Ankstesnės 2026 m. pauzės baigdavosi naujais pikais."
+ },
+ {
+  "key": "2026-11-29|solidarity-pool-pending",
+  "date": "2026-11-29",
+  "order": 2,
+  "title": "ES 2027 m. solidarumo fondas vis dar laukia Tarybos",
+  "summary": "Tikimasi, kad Taryba iki metų pabaigos priims pirmąjį metinį solidarumo fondą pagal migracijos paktą: mažiausiai 30 000 perkėlimų arba 600 mln. eurų įnašų, o orientacinė suma už kiekvieną neperkeltą žmogų – 20 000 eurų. Lapkričio 6 d. vertinime Komisija Kiprą, Graikiją, Italiją ir Ispaniją įvardijo kaip patiriančias migracijos spaudimą, o Estiją, Latviją, Lietuvą ir Suomiją įtraukė tarp 15 valstybių, kurioms jis gresia.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Europos Komisijos vertinimas, apibendrintas migracijos aiškinamuosiuose straipsniuose; atitinka ankstesnius LRT pranešimus apie Lietuvos planus.",
+  "analysis": "Priskyrimas valstybėms, kurioms „gresia“ spaudimas, vėliau galėtų padėti Baltijos šalims prašyti paramos, o ne padidinti jų įsipareigojimus. Kiekviena valstybė renkasi tarp perkėlimo, mokėjimo ar kitos paramos, todėl paktas neverčia Baltijos šalių priimti migrantų."
+ },
+ {
+  "key": "2026-11-29|estonia-closure-migration",
+  "date": "2026-11-29",
+  "order": 3,
+  "title": "Estijos siena su Rusija užsidaro pirmadienį; migracija kol kas nėra Maskvos žinios dalis",
+  "summary": "Gruodžio 1 d. Estija uždaro kelių pasienio punktus su Rusija. Jos vidaus reikalų ministerija sakė, kad uždarius pasienio punktus Rusija galėtų stumti migrantus prie sienos – tai galimas scenarijus, o ne prognozė. „Propastop“ lapkričio 20–26 d. Rusijos žiniasklaidos apžvalga parodė, kad uždarymas buvo pagrindinė tema apie Estiją, tačiau migracija tema nebuvo.",
+  "evidence": "Analizė",
+  "corroboration": "Estijos vyriausybės pareiškimai; „Propastop“ stebėsena.",
+  "analysis": "Suomijos 2023 m. patirtis rodo, kad rizika reali, tačiau dabar jos ženklų nėra. Pirmosios dienos po uždarymo – laikotarpis, kurį verta stebėti."
+ },
+ {
+  "key": "2026-11-29|finland-crossings",
+  "date": "2026-11-29",
+  "order": 4,
+  "title": "Suomija: šiais metais – 13 neteisėtų sienos kirtimų iš Rusijos",
+  "summary": "„Yle“ duomenimis, kuriuos apibendrino naujienų agregatorius, Suomijos pasieniečiai nuo 2026 m. pradžios užfiksavo 13 neteisėtų sienos kirtimų iš Rusijos, daugelį – Šiaurės Karelijos Ilomantsio apylinkėse, o visi sulaikytieji nesipriešino. Suomija, kurios pasienio punktai su Rusija uždaryti nuo 2023 m., pratęsė pasienio saugumo įstatymą ir dalyje 1 340 km sienos stato tvorą.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Pasieniečių pareiškimai, kuriuos „Yle“ paskelbė per agregatorių; pateiktas paskirstymas pagal vietoves nesutampa su bendra suma, todėl detalės neaiškios.",
+  "analysis": "Skaičiai maži, daugiausia pavieniai asmenys, o ne organizuotos grupės, tačiau tai aktualu Baltijos šalims svarstant sekti Suomijos pavyzdžiu ir uždaryti pasienio punktus."
  }
 ]

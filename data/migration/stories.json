@@ -518,5 +518,45 @@
   "evidence": "Official statement",
   "corroboration": "Bytes Europe citing Delfi.",
   "analysis": "A security measure rather than a migration one, but uneven decisions could shift travellers, and any pressure, along the Baltic border with Russia."
+ },
+ {
+  "key": "2026-11-29|border-figures-gap",
+  "date": "2026-11-29",
+  "order": 1,
+  "title": "No new border figures over the weekend; 2026 totals already above 2025",
+  "summary": "Latvia's State Border Guard last reported, on 27 November, four days without attempts to cross from Belarus, bringing this year's total to about 13,035 prevented attempts, compared with 12,046 in all of 2025. Lithuania's border guard reported no attempts on 24–25 November and said it has stopped 1,976 people this year, against about 1,650 in 2025, and about 26,500 since the crisis began in 2021. No figures were published on Saturday.",
+  "evidence": "Official statement",
+  "corroboration": "Latvian and Lithuanian border guard statements carried by LETA and ELTA.",
+  "analysis": "The lull is real in the published data but short, and both totals for the year are higher than last year. Earlier pauses in 2026 were followed by new peaks."
+ },
+ {
+  "key": "2026-11-29|solidarity-pool-pending",
+  "date": "2026-11-29",
+  "order": 2,
+  "title": "EU's 2027 solidarity pool still awaits the Council",
+  "summary": "The Council is expected to adopt the first annual solidarity pool under the Migration Pact by the end of the year, with at least 30,000 relocations or €600 million in contributions, and €20,000 as the reference amount per person not relocated. In its 6 November assessment the Commission named Cyprus, Greece, Italy and Spain as under migratory pressure and listed Estonia, Latvia, Lithuania and Finland among 15 states at risk.",
+  "evidence": "Official statement",
+  "corroboration": "European Commission assessment, summarised by migration explainers; consistent with earlier LRT reporting on Lithuania's plans.",
+  "analysis": "Being 'at risk' could later help the Baltic states ask for support rather than add to their obligations. Each state chooses between relocation, payment or other support, so the Pact does not force the Baltic states to take migrants."
+ },
+ {
+  "key": "2026-11-29|estonia-closure-migration",
+  "date": "2026-11-29",
+  "order": 3,
+  "title": "Estonia's Russia border closes on Monday; migration so far not part of Moscow's messaging",
+  "summary": "Estonia closes its road crossings with Russia on 1 December. Its interior ministry has said Russia could push migrants toward the border once the crossings close, as a contingency rather than a forecast. Propastop's review of Russian media from 20 to 26 November found the closure was the top topic about Estonia, but migration was not a theme.",
+  "evidence": "Analysis",
+  "corroboration": "Estonian government statements; Propastop monitoring.",
+  "analysis": "Finland's experience in 2023 shows the risk is real, but there is no current sign of it. The first days after the closure are the period to watch."
+ },
+ {
+  "key": "2026-11-29|finland-crossings",
+  "date": "2026-11-29",
+  "order": 4,
+  "title": "Finland: 13 illegal crossings from Russia this year",
+  "summary": "Finland's border guard has recorded 13 illegal crossings from Russia since the start of 2026, many in the Ilomantsi area of North Karelia, and all those caught were detained without resistance, according to Yle as summarised by a news aggregator. Finland, whose crossings with Russia have been closed since 2023, has extended its border security law and is building fencing on part of the 1,340 km border.",
+  "evidence": "Official statement",
+  "corroboration": "Border guard remarks reported by Yle via an aggregator; the area breakdown given does not add up to the total, so the detail is uncertain.",
+  "analysis": "Small numbers, mostly individuals rather than organised groups, but relevant as the Baltic states consider following Finland in closing crossings."
  }
 ]

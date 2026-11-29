@@ -1848,5 +1848,55 @@
   "evidence": "Official statement",
   "corroboration": "LRT/BNS.",
   "analysis": "A long-term planning signal consistent with the baseline's view that the threat is about Russia's rebuilt capacity over years, not an imminent attack."
+ },
+ {
+  "key": "2026-11-29|wsj-nuclear-warning",
+  "date": "2026-11-29",
+  "order": 1,
+  "title": "WSJ: Russia warned NATO of nuclear readiness over Baltic shipping; Nordic leaders sought calm",
+  "summary": "The Wall Street Journal reported on 25 November that Russia told NATO in writing in September it was ready to strike pre-emptively, including with nuclear weapons, to defend its Baltic interests, even without an attack on Russian territory. It says Finland's President Alexander Stubb and Norway's Prime Minister Jonas Gahr Støre opened a back channel to Putin through a Kremlin-linked businessman, and that Stubb told Putin in their 27 October call that there was no intention to blockade the Baltic in peacetime. The report also says Pentagon officials suggested Baltic defence ministers soften their rhetoric. More than half of Russia's seaborne oil exports pass through the Baltic.",
+  "evidence": "Anonymous sources",
+  "corroboration": "Relayed by Hromadske, Defence24 and others, all from the one WSJ report, so this is one source. The 27 October calls and remarks by a former head of Putin's administration are on the record; the letter's wording, the go-between and the Pentagon request are not. A Russian warning to NATO was already reported in September.",
+  "analysis": "Credible reporting from a quality outlet, but the most alarming detail rests on unnamed officials and has not been confirmed by NATO or the governments involved. It describes pressure over shipping and sanctions enforcement, not preparation for an attack on the Baltic states, and the Nordic outreach suggests both sides are trying to avoid a clash at sea."
+ },
+ {
+  "key": "2026-11-29|latvia-drone-reuters",
+  "date": "2026-11-29",
+  "order": 2,
+  "title": "Reuters confirms Latvian account of the 27 November drone",
+  "summary": "Reuters reported on 28 November that, according to Latvia's armed forces, an unidentified drone briefly violated Latvian airspace early on 27 November. NATO jets and a Latvian interceptor drone were scrambled; an air alert for Ludza municipality was issued and lifted, and a lower alert for Balvi was reversed. The same morning the governor of Russia's Leningrad region said more than 40 drones had been downed during a Ukrainian attack.",
+  "evidence": "Official statement",
+  "corroboration": "Latvian armed forces statement, reported by Reuters and earlier by Euronews and LSM.",
+  "analysis": "The origin of the drone is still unknown. The timing, during a large Ukrainian attack on the neighbouring Russian region, means it could have strayed from that attack; it should not be presented as a Russian probe unless Latvia says so."
+ },
+ {
+  "key": "2026-11-29|propastop-estonia",
+  "date": "2026-11-29",
+  "order": 3,
+  "title": "Propastop: Russian media coverage of Estonia up 27% in a week",
+  "summary": "The Estonian monitor Propastop counted 1,619 Russian media items about Estonia from 20 to 26 November, up from 1,275 the week before. The main topic was Estonia's decision to close its road crossings with Russia from 1 December. The narrative that Estonia threatens Russia almost doubled, including accusations that Estonia was complicit in the drone attack on the cargo ship Sparta II in the Gulf of Finland, and Latvia's criticism of the closure was used to argue the Baltic states are divided.",
+  "evidence": "Analysis",
+  "corroboration": "Propastop's own monitoring database; consistent with Estonia's defence minister denying on 26 November that Ukraine uses Estonian airspace.",
+  "analysis": "A useful measure of Russian information pressure on Estonia ahead of the border closure. Counting media items shows volume, not effect on audiences."
+ },
+ {
+  "key": "2026-11-29|recycled-tanker",
+  "date": "2026-11-29",
+  "order": 4,
+  "title": "Old German tanker seizure recirculates with a new date",
+  "summary": "An aggregator page dated 28 November presents Germany's seizure of the shadow-fleet tanker Eventin off Rügen as fresh news. The page reuses a March 2025 live blog, and the seizure of the Eventin, which drifted off the German coast with about 100,000 tonnes of oil, dates from early 2025.",
+  "evidence": "Imagery or documents",
+  "corroboration": "The page's own embedded content is dated March 2025; no current official or major media report of a new German seizure was found.",
+  "analysis": "Not a new escalation. Recycled stories like this inflate the sense of a fast-moving naval confrontation and should be checked against the original date."
+ },
+ {
+  "key": "2026-11-29|estonia-closure-eve",
+  "date": "2026-11-29",
+  "order": 5,
+  "title": "Estonia's road crossings with Russia close on 1 December",
+  "summary": "Estonia closes all its road crossings with Russia on Monday, citing hybrid threats after an arson plot that it blames on Russian military intelligence. Meduza has reported on the drivers and passengers who depend on the Narva route. Latvia is expected to decide on its own crossings this week, while Lithuania says it sees no need to close.",
+  "evidence": "Official statement",
+  "corroboration": "Estonian government decision reported by ERR and international media.",
+  "analysis": "The closure removes one of the last land routes between the EU and Russia. Divergent Baltic choices are being exploited by Russian media as a sign of disunity, but they reflect different traffic and security judgements, not a split on the threat."
  }
 ]

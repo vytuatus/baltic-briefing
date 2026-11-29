@@ -636,5 +636,60 @@
   "conflict": "No unusual movement has been reported on the Russian side; Finland's 13 crossings this year show low pressure on the Nordic part of the border.",
   "verdict": "Unconfirmed",
   "verdict_note": "A precautionary scenario, not an observed trend."
+ },
+ {
+  "key": "2026-11-29|forced-relocation",
+  "date": "2026-11-29",
+  "order": 1,
+  "claim": "The EU Migration Pact forces the Baltic states to accept migrants from other EU countries",
+  "claimed_by": "Populist politicians and social media posts in the Baltic states; not newly spread today",
+  "evidence": "Unverified claim",
+  "conflict": "Under the Pact each state chooses between relocation, payments or other support; Lithuania plans to pay in 2027 and the Baltic states are listed as at risk of pressure.",
+  "verdict": "False",
+  "verdict_note": "The Pact's text gives states a choice."
+ },
+ {
+  "key": "2026-11-29|latvia-pressure-over",
+  "date": "2026-11-29",
+  "order": 2,
+  "claim": "Pressure from Belarus on Latvia's border has ended",
+  "claimed_by": "Inferences from four days without attempts",
+  "evidence": "Unverified claim",
+  "conflict": "No figures have been published since 27 November; Latvia's and Lithuania's 2026 totals are above 2025, and Poland renewed its buffer zone citing continuing pressure.",
+  "verdict": "Unsupported",
+  "verdict_note": "A short lull in one uneven series."
+ },
+ {
+  "key": "2026-11-29|cyprus-problem-cases",
+  "date": "2026-11-29",
+  "order": 3,
+  "claim": "Cyprus sent Lithuania a list of particularly problematic cases for relocation",
+  "claimed_by": "A Lithuanian Social Democrat MP, quoted by LRT",
+  "evidence": "Unverified claim",
+  "conflict": "The head of Lithuania's reception agency called the relocations manageable; no evidence of the claim has been presented.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "No new information."
+ },
+ {
+  "key": "2026-11-29|estonia-migration-push",
+  "date": "2026-11-29",
+  "order": 4,
+  "claim": "Russia may push migrants toward Estonia's border once the road crossings close",
+  "claimed_by": "Estonian interior ministry, as a contingency",
+  "evidence": "Official statement",
+  "conflict": "No unusual movement reported on the Russian side; Propastop found migration absent from last week's Russian coverage of Estonia.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A planning scenario, not an observed event; the closure takes effect on 1 December."
+ },
+ {
+  "key": "2026-11-29|echr-cleared-lithuania",
+  "date": "2026-11-29",
+  "order": 5,
+  "claim": "The human rights court cleared Lithuania over its pushbacks",
+  "claimed_by": "Some online headlines and aggregators",
+  "evidence": "Unverified claim",
+  "conflict": "The 24 November judgments said returns to Belarus were not unlawful in themselves but found violations in all three cases, including compensation for four detained people in Lithuania.",
+  "verdict": "Misleading",
+  "verdict_note": "Leaves out the violations the court found."
  }
 ]

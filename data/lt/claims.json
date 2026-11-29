@@ -2055,5 +2055,82 @@
   "conflict": "Latvijos ginkluotosios pajėgos droną vis dar vadina neatpažintu; Rusija tuo pačiu metu pranešė apie Ukrainos dronų ataką prieš gretimą Leningrado sritį.",
   "verdict": "Unconfirmed",
   "verdict_note": "Kilmė vis dar nenustatyta."
+ },
+ {
+  "key": "2026-11-29|c1",
+  "date": "2026-11-29",
+  "order": 1,
+  "claim": "Rugsėjį Rusija raštu įspėjo NATO esanti pasirengusi prevenciškai smogti branduoliniu ginklu, kad apsaugotų savo interesus Baltijoje",
+  "claimed_by": "„The Wall Street Journal“, remdamasis neįvardytais Vakarų pareigūnais",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Kremlius WSJ neatsakė, o NATO laiško formuluotės nepaskelbė ir nepatvirtino.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Apie Rusijos įspėjimą pranešta rugsėjį, tačiau jo branduolinis turinys remiasi anoniminiais šaltiniais."
+ },
+ {
+  "key": "2026-11-29|c2",
+  "date": "2026-11-29",
+  "order": 2,
+  "claim": "Suomija ir Norvegija naudojo su Kremliumi susijusį verslininką kaip užkulisinį kanalą su Putinu, o Stubbas pažadėjo, kad taikos metu Baltija nebus blokuojama",
+  "claimed_by": "„The Wall Street Journal“, remdamasis dalyvavusiais asmenimis",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Spalio 27 d. pokalbiai užfiksuoti viešai, tačiau Suomija ir Norvegija tarpininko ir formuluotės nepatvirtino.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Tikėtina, bet nepatvirtinta, išskyrus tai, kad pokalbiai įvyko."
+ },
+ {
+  "key": "2026-11-29|c3",
+  "date": "2026-11-29",
+  "order": 3,
+  "claim": "Pentagono pareigūnai prašė Baltijos šalių gynybos ministrų sušvelninti retoriką Rusijos atžvilgiu",
+  "claimed_by": "„The Wall Street Journal“, remdamasis neįvardytais pareigūnais",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Nė viena Baltijos šalies vyriausybė ar JAV pareigūnas to oficialiai nepatvirtino.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Vienas anoniminiais šaltiniais grįstas pranešimas."
+ },
+ {
+  "key": "2026-11-29|c4",
+  "date": "2026-11-29",
+  "order": 4,
+  "claim": "Šią savaitę Vokietija Baltijoje sulaikė Rusijos šešėlinio laivyno tanklaivį",
+  "claimed_by": "Agregatoriaus puslapis, pažymėtas lapkričio 28 d. data, ir dalijimaisi socialiniuose tinkluose",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "„Eventin“ sulaikymas įvyko 2025 m. pradžioje; puslapyje panaudotas 2025 m. kovo tiesioginių naujienų įrašas.",
+  "verdict": "Misleading",
+  "verdict_note": "Tikras, bet senas įvykis, pateiktas kaip naujas."
+ },
+ {
+  "key": "2026-11-29|c5",
+  "date": "2026-11-29",
+  "order": 5,
+  "claim": "Estija bendrininkavo dronų atakoje prieš krovininį laivą „Sparta II“ Suomijos įlankoje",
+  "claimed_by": "Rusijos valstybinė žiniasklaida, kaip užfiksavo „Propastop“",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Lapkričio 26 d. Estijos gynybos ministras paneigė, kad Ukraina naudoja Estijos oro erdvę atakoms prieš Rusiją; jokių Estijos dalyvavimo įrodymų nepateikta.",
+  "verdict": "Unsupported",
+  "verdict_note": "Estijos dalyvavimo įrodymų nepateikta."
+ },
+ {
+  "key": "2026-11-29|c6",
+  "date": "2026-11-29",
+  "order": 6,
+  "claim": "Sąjungininkų pratybose prie Karaliaučiaus repetuojamas srities užėmimas",
+  "claimed_by": "Rusijos pasiuntinys ESBO Dmitrijus Polianskis; Rusijos valstybinė žiniasklaida",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Lietuva Vokietijos vadovaujamas pratybas apibūdina kaip parengties mokymus; NATO nepaskelbė jokio su Karaliaučiumi susijusio plano.",
+  "verdict": "Unsupported",
+  "verdict_note": "Vis dar cirkuliuoja; įrodymų nepateikta."
+ },
+ {
+  "key": "2026-11-29|c7",
+  "date": "2026-11-29",
+  "order": 7,
+  "claim": "Lapkričio 27 d. į Latvijos oro erdvę įskridęs dronas buvo Rusijos įsiveržimas",
+  "claimed_by": "Ankstyvos interpretacijos internete; ne Latvijos pareigūnai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Lapkričio 28 d. „Reuters“ duomenimis, Latvijos ginkluotosios pajėgos droną vis dar vadina neatpažintu; jis įskrido per Ukrainos dronų ataką prieš gretimą Leningrado sritį.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Kilmė vis dar nenustatyta."
  }
 ]

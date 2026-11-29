@@ -2055,5 +2055,82 @@
   "conflict": "Latvia's armed forces still call it unidentified; Russia reported a Ukrainian drone attack on the neighbouring Leningrad region at the same time.",
   "verdict": "Unconfirmed",
   "verdict_note": "Origin still not established."
+ },
+ {
+  "key": "2026-11-29|c1",
+  "date": "2026-11-29",
+  "order": 1,
+  "claim": "Russia warned NATO in writing in September that it was ready to strike pre-emptively with nuclear weapons to protect its Baltic interests",
+  "claimed_by": "The Wall Street Journal, citing unnamed Western officials",
+  "evidence": "Anonymous sources",
+  "conflict": "The Kremlin did not respond to the WSJ, and NATO has not published or confirmed the letter's wording.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A Russian warning was reported in September, but its nuclear content rests on anonymous sources."
+ },
+ {
+  "key": "2026-11-29|c2",
+  "date": "2026-11-29",
+  "order": 2,
+  "claim": "Finland and Norway used a Kremlin-linked businessman as a back channel to Putin, and Stubb promised no peacetime blockade of the Baltic",
+  "claimed_by": "The Wall Street Journal, citing people present",
+  "evidence": "Anonymous sources",
+  "conflict": "The 27 October calls are on the record, but Finland and Norway have not confirmed the go-between or the wording.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Plausible but unconfirmed beyond the fact that the calls took place."
+ },
+ {
+  "key": "2026-11-29|c3",
+  "date": "2026-11-29",
+  "order": 3,
+  "claim": "Pentagon officials asked Baltic defence ministers to soften their rhetoric toward Russia",
+  "claimed_by": "The Wall Street Journal, citing unnamed officials",
+  "evidence": "Anonymous sources",
+  "conflict": "No Baltic government or US official has confirmed it on the record.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Single anonymous-source report."
+ },
+ {
+  "key": "2026-11-29|c4",
+  "date": "2026-11-29",
+  "order": 4,
+  "claim": "Germany seized a Russian shadow-fleet tanker in the Baltic this week",
+  "claimed_by": "An aggregator page dated 28 November and social media shares",
+  "evidence": "Unverified claim",
+  "conflict": "The seizure of the Eventin dates from early 2025; the page reuses a March 2025 live blog.",
+  "verdict": "Misleading",
+  "verdict_note": "A real but old event presented as new."
+ },
+ {
+  "key": "2026-11-29|c5",
+  "date": "2026-11-29",
+  "order": 5,
+  "claim": "Estonia is complicit in the drone attack on the cargo ship Sparta II in the Gulf of Finland",
+  "claimed_by": "Russian state media, as tracked by Propastop",
+  "evidence": "Unverified claim",
+  "conflict": "Estonia's defence minister denied on 26 November that Ukraine uses Estonian airspace to attack Russia; no evidence of Estonian involvement has been presented.",
+  "verdict": "Unsupported",
+  "verdict_note": "No evidence offered for Estonian involvement."
+ },
+ {
+  "key": "2026-11-29|c6",
+  "date": "2026-11-29",
+  "order": 6,
+  "claim": "Allied drills near Kaliningrad rehearse seizing the region",
+  "claimed_by": "Russia's OSCE envoy Dmitry Polyansky; Russian state media",
+  "evidence": "Unverified claim",
+  "conflict": "Lithuania describes the German-led exercise as readiness training; NATO has announced no plan concerning Kaliningrad.",
+  "verdict": "Unsupported",
+  "verdict_note": "Still circulating; no evidence offered."
+ },
+ {
+  "key": "2026-11-29|c7",
+  "date": "2026-11-29",
+  "order": 7,
+  "claim": "The drone that entered Latvian airspace on 27 November was a Russian incursion",
+  "claimed_by": "Early online framing; not Latvian officials",
+  "evidence": "Unverified claim",
+  "conflict": "Latvia's armed forces, as reported by Reuters on 28 November, still call the drone unidentified; it came during a Ukrainian drone attack on the neighbouring Leningrad region.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Origin still not established."
  }
 ]

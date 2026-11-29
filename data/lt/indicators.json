@@ -4288,5 +4288,148 @@
   "trend": "Unchanged",
   "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link.",
   "evidence": "Analizė"
+ },
+ {
+  "key": "2026-11-29|troops",
+  "date": "2026-11-29",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Karių judėjimas Baltijos šalių pasienio link",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Nauja informacija apie Rusijos pajėgų judėjimą Baltijos šalių, Lenkijos ar Suomijos link negauta.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-11-29|kaliningrad",
+  "date": "2026-11-29",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Veikla Karaliaučiaus srityje",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Apie naują karinę veiklą nepranešta. WSJ (lapkričio 25 d.) aprašo, kaip Rusija stiprina sritį dronais, radarais ir elektroninės kovos priemonėmis laivybai apsaugoti. Vokietijos vadovaujamos pratybos Lietuvoje tęsiasi iki gruodžio 3 d.; pranešimo, ar Lietuvos kariai po lapkričio toliau padės pasieniečiams prie Karaliaučiaus sienos, nerasta.",
+  "evidence": "Anoniminiai šaltiniai"
+ },
+ {
+  "key": "2026-11-29|belarus",
+  "date": "2026-11-29",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Veikla Baltarusijoje",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujų viešų pranešimų apie Rusijos pajėgas ar „Orešnik“ dalinius Baltarusijoje nėra. ISW lapkričio 28 d. vertinimo gauti nepavyko; ankstesniame nieko reikšmingo nepastebėta.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-11-29|exercises",
+  "date": "2026-11-29",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Paskelbtos pratybos",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Nepaskelbta jokių didelių Rusijos ar Baltarusijos pratybų prie Baltijos šalių sienų. NATO pratybos „Grand Eagle 26“ Lietuvoje tęsiasi iki gruodžio 3 d.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-11-29|gps",
+  "date": "2026-11-29",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS trikdymas ir klastojimas",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Apie naują trikdžių epizodą Baltijos regione nepranešta. Lapkričio 21–23 d. trikdžiai aplink Stokholmą, Taliną ir Helsinkį oficialiai lieka nepriskirti.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-11-29|airspace",
+  "date": "2026-11-29",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Oro erdvės pažeidimai ir dronai",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Naujo pažeidimo nėra. Lapkričio 28 d. „Reuters“ pranešimas patvirtina Latvijos kariuomenės pasakojimą: lapkričio 27 d. ankstų rytą neatpažintas dronas trumpam įskrido į Latvijos oro erdvę, pakelti NATO naikintuvai ir perėmimo dronas, o tą patį rytą Leningrado srities gubernatorius pranešė apie daugiau nei 40 numuštų dronų per Ukrainos ataką.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-11-29|sabotage",
+  "date": "2026-11-29",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotažo incidentai",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Apie naują su Rusija siejamą sabotažo atvejį nepranešta. Lapkričio 28 d. „Reuters“ pranešimas apie IISS tyrimą priduria, kad sabotuotojai vis dažniau naudoja laikrodinius ar nuotoliniu būdu detonuojamus įtaisus ir kad atakos prieš karinės pramonės ir transporto objektus sudarė daugiau nei pusę incidentų.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-11-29|border",
+  "date": "2026-11-29",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Spaudimas Baltarusijos pasienyje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Baltijos šalių, Lenkijos ar Suomijos pasienyje naujų provokacijų nebuvo. Gruodžio 1 d. Estija uždaro kelių pasienio punktus su Rusija; Latvijos sprendimo tikimasi šią savaitę, o Lietuva sako nematanti reikalo uždaryti.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-11-29|rhetoric",
+  "date": "2026-11-29",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Oficiali Rusijos retorika",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Nuo vakar naujo aukšto rango Rusijos pareiškimo nerasta. Lapkričio 25 d. WSJ, remdamasis neįvardytais pareigūnais, pranešė, kad rugsėjį Maskva raštu įspėjo NATO esanti pasirengusi prevenciškai panaudoti branduolinį ginklą laivybai Baltijoje apsaugoti; buvęs Putino administracijos vadovas sakė, kad blokados nebūtų galima sustabdyti įprastomis priemonėmis. Kremliaus atstovas Dmitrijus Peskovas sakė tikintis, kad Baltijos šalys sutramdys Kyjivą.",
+  "evidence": "Anoniminiai šaltiniai"
+ },
+ {
+  "key": "2026-11-29|mobilization",
+  "date": "2026-11-29",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilizacija ir rezervistų šaukimas",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nėra Rusijos mobilizacijos dekreto ir pranešimų apie rezervistų šaukimą Baltijos kryptimi. NATO pusėje JK parašė maždaug 100 000 savo strateginio rezervo narių, o ministrai sako, kad dauguma jų niekada nebus pašaukti.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-11-29|hospitals",
+  "date": "2026-11-29",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Lauko ligoninės ir lovos ligoninėse",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujos informacijos nėra. Rugsėjo pranešimas apie 16 000–20 000 papildomų karinių lovų prie Baltijos šalių lieka vienintelis, anoniminiais šaltiniais grįstas teiginys. Lauko ligoninių prie Baltijos šalių sienų nepranešta.",
+  "evidence": "Anoniminiai šaltiniai"
+ },
+ {
+  "key": "2026-11-29|blood",
+  "date": "2026-11-29",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Kraujo atsargos",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Viešų pranešimų apie kraujo atsargų gabenimą Baltijos šalių pasienio link nėra. Pranešimų nebuvimas nėra įrodymas, kad to nevyksta: šis ženklas paprastai išryškėja vėlai, per Vakarų pareigūnus.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-11-29|rail",
+  "date": "2026-11-29",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Technikos gabenimas geležinkeliu Baltijos kryptimi",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link.",
+  "evidence": "Analizė"
  }
 ]

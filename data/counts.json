@@ -1198,5 +1198,45 @@
   "metric": "Official Russian threats",
   "value": 0,
   "note": "None explicit; the OSCE envoy's nuclear-war remarks were warnings and accusations, not a threat against a named state."
+ },
+ {
+  "key": "2026-11-29|airspace",
+  "date": "2026-11-29",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "None new; Reuters' 28 November report concerns the Latvian drone already counted on 27 November."
+ },
+ {
+  "key": "2026-11-29|sabotage",
+  "date": "2026-11-29",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "None; the IISS study analyses past incidents."
+ },
+ {
+  "key": "2026-11-29|jamming",
+  "date": "2026-11-29",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "None new in the Baltic region."
+ },
+ {
+  "key": "2026-11-29|border",
+  "date": "2026-11-29",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "None; no new provocation at Baltic, Polish or Finnish borders with Russia or Belarus."
+ },
+ {
+  "key": "2026-11-29|threats",
+  "date": "2026-11-29",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 0,
+  "note": "None new; the WSJ report on a September written warning was first published on 25 November, and no new explicit threat by a senior official was found."
  }
 ]
