@@ -518,5 +518,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None new rated Misleading, Unsupported or False."
+ },
+ {
+  "key": "2026-11-30|organised",
+  "date": "2026-11-30",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "None; no new escorted group, smuggling vehicle, tunnel or damage to border equipment first reported."
+ },
+ {
+  "key": "2026-11-30|measures",
+  "date": "2026-11-30",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "None new; Estonia's road closure takes effect today but was announced and counted earlier."
+ },
+ {
+  "key": "2026-11-30|eu",
+  "date": "2026-11-30",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None; the 2027 solidarity pool still awaits the Council."
+ },
+ {
+  "key": "2026-11-30|transfers",
+  "date": "2026-11-30",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "None newly reported; Lithuania's relocations from Cyprus were agreed earlier."
+ },
+ {
+  "key": "2026-11-30|claims",
+  "date": "2026-11-30",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None new rated Misleading, Unsupported or False."
  }
 ]

@@ -1238,5 +1238,45 @@
   "metric": "Official Russian threats",
   "value": 0,
   "note": "None new; the WSJ report on a September written warning was first published on 25 November, and no new explicit threat by a senior official was found."
+ },
+ {
+  "key": "2026-11-30|airspace",
+  "date": "2026-11-30",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "None new in Baltic, Polish or Finnish airspace."
+ },
+ {
+  "key": "2026-11-30|sabotage",
+  "date": "2026-11-30",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "None new; the Estonian arson plot behind the border closure was counted earlier."
+ },
+ {
+  "key": "2026-11-30|jamming",
+  "date": "2026-11-30",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "None new in the Baltic region; reports on the 21–22 November Swedish episode concern an event already covered."
+ },
+ {
+  "key": "2026-11-30|border",
+  "date": "2026-11-30",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "None; the Estonian closure is a planned government measure, not a provocation."
+ },
+ {
+  "key": "2026-11-30|threats",
+  "date": "2026-11-30",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 0,
+  "note": "None new; Moscow's description of the closure as a hostile act repeats earlier statements and is not an explicit threat."
  }
 ]

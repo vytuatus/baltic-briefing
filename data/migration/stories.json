@@ -558,5 +558,45 @@
   "evidence": "Official statement",
   "corroboration": "Border guard remarks reported by Yle via an aggregator; the area breakdown given does not add up to the total, so the detail is uncertain.",
   "analysis": "Small numbers, mostly individuals rather than organised groups, but relevant as the Baltic states consider following Finland in closing crossings."
+ },
+ {
+  "key": "2026-11-30|estonia-closure-migration",
+  "date": "2026-11-30",
+  "order": 1,
+  "title": "Estonia's Russia border closes tonight; no sign of a migrant push",
+  "summary": "Estonia closes its four road crossings with Russia on the evening of 30 November for an indefinite period, to be reviewed after six months. An official of the Police and Border Guard Board told CBC that Russia has in the past bused migrants to the border and encouraged them to rush the crossing station, and that Russian patrols have moved river buoys, without giving dates or figures. No current gathering of migrants on the Russian side has been reported, and Russian messaging about the closure has focused on other themes.",
+  "evidence": "Official statement",
+  "corroboration": "Estonian Police and Border Guard Board notice; AFP and CBC reporting. The busing remark is an official's account, not independently documented in the report.",
+  "analysis": "Finland's experience in 2023 shows the risk is real, but today it is a contingency, not an observed event. The first days and weeks after the closure are the period to watch."
+ },
+ {
+  "key": "2026-11-30|border-figures-gap",
+  "date": "2026-11-30",
+  "order": 2,
+  "title": "Still no new Belarus border figures; 2026 totals above 2025",
+  "summary": "No new daily figures have been published since Latvia's State Border Guard reported four days without crossing attempts on 27 November; its latest English news item is dated 26 November. Latvia's total for the year is about 13,035 prevented attempts, against 12,046 in all of 2025, and Lithuania's border guard has stopped 1,976 people this year, against about 1,650 in 2025. Earlier in November Latvia recorded dozens of attempts on single days, such as 41 on 15 November.",
+  "evidence": "Official statement",
+  "corroboration": "Latvian and Lithuanian border guard figures carried by LETA, Diena and Reform.news.",
+  "analysis": "The lull is short and the series uneven. Earlier pauses in 2026 were followed by new peaks, so the absence of figures says little about the trend."
+ },
+ {
+  "key": "2026-11-30|lithuania-relocation-pay",
+  "date": "2026-11-30",
+  "order": 3,
+  "title": "Lithuania takes in people from Cyprus but plans to pay, not relocate, in 2027",
+  "summary": "Lithuania has received 28 of the 58 asylum seekers it agreed to take from Cyprus this year, including 22 last week, and expects another group in December. Its migrant reception centre is about half full. For 2027 the government plans to accept no relocations and pay about €4 million into the EU solidarity pool instead; seven states have chosen to pay, the Netherlands planning the largest sum. Lithuanian politicians are divided over the relocations.",
+  "evidence": "Official statement",
+  "corroboration": "BNN report citing Lithuania's interior ministry and reception agency; consistent with earlier LRT reporting.",
+  "analysis": "This is voluntary solidarity Lithuania agreed to, not migrants pushed onto it. The Pact lets each state choose between relocation, payment or other support, and Lithuania is using that choice."
+ },
+ {
+  "key": "2026-11-30|latvia-terehova-diversion",
+  "date": "2026-11-30",
+  "order": 4,
+  "title": "Estonian closure may divert traffic to Latvia's Russian crossings",
+  "summary": "Latvia's Terehova crossing handles about 100 lorries and 20 cars a day, and its electronic queue is booked weeks ahead. The head of the checkpoint sees no problem yet but expects longer waits as freight bound for Estonia looks for other routes. Latvia's tax service reports regular sanctions breaches at the border.",
+  "evidence": "Official statement",
+  "corroboration": "LSM report quoting Latvian border and customs officials.",
+  "analysis": "Relevant mainly for border workload and for Latvia's own pending decision on its crossings; no link to migration has been reported."
  }
 ]

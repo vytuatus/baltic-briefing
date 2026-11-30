@@ -1238,5 +1238,45 @@
   "metric": "Official Russian threats",
   "value": 0,
   "note": "Naujų nėra; WSJ pranešimas apie rugsėjo rašytinį įspėjimą pirmą kartą paskelbtas lapkričio 25 d., o naujos aiškios aukšto rango pareigūno grėsmės nerasta."
+ },
+ {
+  "key": "2026-11-30|airspace",
+  "date": "2026-11-30",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "Naujų Baltijos šalių, Lenkijos ar Suomijos oro erdvėje nėra."
+ },
+ {
+  "key": "2026-11-30|sabotage",
+  "date": "2026-11-30",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "Naujų nėra; Estijos padegimo planas, dėl kurio uždaroma siena, įskaičiuotas anksčiau."
+ },
+ {
+  "key": "2026-11-30|jamming",
+  "date": "2026-11-30",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "Naujų Baltijos regione nėra; pranešimai apie lapkričio 21–22 d. Švedijos epizodą susiję su jau aptartu įvykiu."
+ },
+ {
+  "key": "2026-11-30|border",
+  "date": "2026-11-30",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "Nėra; Estijos uždarymas yra planuota vyriausybės priemonė, o ne provokacija."
+ },
+ {
+  "key": "2026-11-30|threats",
+  "date": "2026-11-30",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 0,
+  "note": "Naujų nėra; Maskvos uždarymo apibūdinimas kaip priešiško veiksmo kartoja ankstesnius pareiškimus ir nėra aiški grėsmė."
  }
 ]

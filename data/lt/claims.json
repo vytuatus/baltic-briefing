@@ -2132,5 +2132,60 @@
   "conflict": "Lapkričio 28 d. „Reuters“ duomenimis, Latvijos ginkluotosios pajėgos droną vis dar vadina neatpažintu; jis įskrido per Ukrainos dronų ataką prieš gretimą Leningrado sritį.",
   "verdict": "Unconfirmed",
   "verdict_note": "Kilmė vis dar nenustatyta."
+ },
+ {
+  "key": "2026-11-30|c1",
+  "date": "2026-11-30",
+  "order": 1,
+  "claim": "Vokietija privačiai įspėjo Ukrainą, kad nauji išpuoliai prieš Rusijos laivus Baltijoje gali kelti pavojų Vokietijos paramai",
+  "claimed_by": "„Der Spiegel“, remdamasis savo šaltiniais",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Vokietijos užsienio reikalų ministras patvirtino tik bendrą norą vengti eskalacijos; Ukrainos prezidentas karinį krovinį gabenančius Rusijos laivus vadina teisėtais taikiniais.",
+  "verdict": "Likely",
+  "verdict_note": "Vieši Vokietijos pareiškimai atitinka esmę; sąsaja su Vokietijos parama remiasi neįvardytais šaltiniais."
+ },
+ {
+  "key": "2026-11-30|c2",
+  "date": "2026-11-30",
+  "order": 2,
+  "claim": "Ukraina naudoja Baltijos šalių oro erdvę atakoms prieš Rusiją",
+  "claimed_by": "Rusijos pareigūnai ir valstybinė žiniasklaida",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "„Debunk.org“ šiais metais suskaičiavo 1 565 tai kartojančias publikacijas; Baltijos šalių vyriausybės tai neigia, o jokių įrodymų nepateikta.",
+  "verdict": "Unsupported",
+  "verdict_note": "Plačiai kartojama, bet niekada nepagrįsta įrodymais."
+ },
+ {
+  "key": "2026-11-30|c3",
+  "date": "2026-11-30",
+  "order": 3,
+  "claim": "Estijos sienos uždarymas yra priešiškas veiksmas ir nauja geležinė uždanga, nukreipta prieš Rusiją ir rusakalbius",
+  "claimed_by": "Rusijos užsienio reikalų ministerija ir jos atstovė Marija Zacharova",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Estija sako, kad uždarymas yra atsakas į sabotažo planą, kurį ji priskiria Rusijos karinei žvalgybai; Narvos gyventojai jam prieštarauja dėl ekonominių, o ne etninių priežasčių.",
+  "verdict": "Unsupported",
+  "verdict_note": "Nėra įrodymų, kad priemonė nukreipta būtent prieš rusakalbius."
+ },
+ {
+  "key": "2026-11-30|c4",
+  "date": "2026-11-30",
+  "order": 4,
+  "claim": "Baltarusija pradėjo tikrinti milicijos dalinius prie Lietuvos sienos ir masiškai dalija jiems šautuvus",
+  "claimed_by": "„UA.News“, remdamasis preliminaria informacija",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Jokio Lietuvos, Baltarusijos ar kito nepriklausomo patvirtinimo; tame pačiame pranešime teigiama, kad Rusijos karių Baltarusijoje nepadaugėjo.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Vieno šaltinio pranešimas."
+ },
+ {
+  "key": "2026-11-30|c5",
+  "date": "2026-11-30",
+  "order": 5,
+  "claim": "Rusijos pareigūnai rengia pagrindą būsimai agresijai prieš Baltijos šalis pateisinti",
+  "claimed_by": "ISW, lapkričio 28 d. vertinimas",
+  "evidence": "Analizė",
+  "conflict": "Rusija neigia ketinanti pulti; Lietuvos 2026 m. vertinime teigiama, kad ilgesniu laikotarpiu puolimas įmanomas, bet neišvengiamas.",
+  "verdict": "Likely",
+  "verdict_note": "Informacinė kampanija gerai dokumentuota; ar ji rodo sprendimą pulti, nenustatyta."
  }
 ]

@@ -4431,5 +4431,148 @@
   "trend": "Unchanged",
   "note": "No reports of equipment trains moving toward Baltic borders.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-11-30|troops",
+  "date": "2026-11-30",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Troop movements toward Baltic borders",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of Russian forces moving toward the Baltic states, Poland or Finland. Yle's satellite images (23 November) show Russia rebuilding the Kamenka garrison about 60 km from Finland, where a division of a planned 11,000 troops is being formed; its soldiers are currently fighting in Ukraine.",
+  "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-11-30|kaliningrad",
+  "date": "2026-11-30",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Kaliningrad activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new military activity reported. The German-led exercise in Lithuania runs to 3 December.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-11-30|belarus",
+  "date": "2026-11-30",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Belarus activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "A Ukrainian outlet reported on 28 November that Belarus began inspecting 'people's militia' units near the Lithuanian border and issuing them rifles; no other source has confirmed it. The same report says no increase in Russian troops in Belarus has been recorded.",
+  "evidence": "Unverified claim"
+ },
+ {
+  "key": "2026-11-30|exercises",
+  "date": "2026-11-30",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Announced exercises",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No major Russian or Belarusian exercise near Baltic borders announced. NATO's Grand Eagle 26 drills in Lithuania continue until 3 December.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-11-30|gps",
+  "date": "2026-11-30",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS jamming and spoofing",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new interference episode in the Baltic region first reported. The 21–22 November interference near Stockholm Arlanda, which affected flights from Kaunas, Riga and Helsinki, remains officially unattributed; experts point to a ship in the Baltic Sea.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-11-30|airspace",
+  "date": "2026-11-30",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Airspace violations and drones",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new violation. The drone that briefly entered Latvia on 27 November is still unidentified.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-11-30|sabotage",
+  "date": "2026-11-30",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotage incidents",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new Russia-linked sabotage case first reported. Estonia's road border closure is its response to the 14 November arson attempt on a drone maker near Tallinn, which it blames on Russian military intelligence.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-11-30|border",
+  "date": "2026-11-30",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Border pressure from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new provocation at Baltic, Polish or Finnish borders. Estonia's four road crossings with Russia close on the evening of 30 November; only a freight rail link stays open. Latvia expects some lorry traffic to divert to its crossings.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-11-30|rhetoric",
+  "date": "2026-11-30",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Official Russian rhetoric",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new explicit threat by a senior Russian official found. Russia's foreign ministry has called Estonia's closure a hostile act and a new Iron Curtain; ISW's 28 November assessment says Russian officials keep claiming a military threat from the Baltic states, which it reads as preparing justifications for future aggression.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-11-30|mobilization",
+  "date": "2026-11-30",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilization and reservist call-ups",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No Russian mobilization decree and no reporting on reservist call-ups aimed at the Baltic direction.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-11-30|hospitals",
+  "date": "2026-11-30",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Field hospitals and hospital beds",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new information. The September report of 16,000–20,000 extra military beds near the Baltic states remains a single, anonymous-source claim. No field hospitals reported near Baltic borders.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-11-30|blood",
+  "date": "2026-11-30",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Blood supplies",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No public reporting of blood supplies moved toward Baltic borders. Absence of reporting is not proof of absence: this sign usually surfaces late, through Western officials.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-11-30|rail",
+  "date": "2026-11-30",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Rail transport toward the Baltic direction",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No reports of equipment trains moving toward Baltic borders.",
+  "evidence": "Analysis"
  }
 ]

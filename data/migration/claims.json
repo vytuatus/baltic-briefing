@@ -691,5 +691,49 @@
   "conflict": "The 24 November judgments said returns to Belarus were not unlawful in themselves but found violations in all three cases, including compensation for four detained people in Lithuania.",
   "verdict": "Misleading",
   "verdict_note": "Leaves out the violations the court found."
+ },
+ {
+  "key": "2026-11-30|forced-relocation",
+  "date": "2026-11-30",
+  "order": 1,
+  "claim": "The EU Migration Pact forces the Baltic states to accept migrants from other EU countries",
+  "claimed_by": "Populist politicians and social media posts in the Baltic states; not newly spread today",
+  "evidence": "Unverified claim",
+  "conflict": "Under the Pact each state chooses between relocation, payments or other support; Lithuania plans to pay in 2027 and its intake from Cyprus is voluntary.",
+  "verdict": "False",
+  "verdict_note": "The Pact's text gives states a choice."
+ },
+ {
+  "key": "2026-11-30|latvia-pressure-over",
+  "date": "2026-11-30",
+  "order": 2,
+  "claim": "Pressure from Belarus on Latvia's border has ended",
+  "claimed_by": "Inferences from four days without attempts",
+  "evidence": "Unverified claim",
+  "conflict": "No figures have been published since 27 November; Latvia's and Lithuania's 2026 totals are above 2025, and Poland renewed its buffer zone citing continuing pressure.",
+  "verdict": "Unsupported",
+  "verdict_note": "A short lull in one uneven series."
+ },
+ {
+  "key": "2026-11-30|estonia-migration-push",
+  "date": "2026-11-30",
+  "order": 3,
+  "claim": "Russia may push migrants toward Estonia's border once the road crossings close",
+  "claimed_by": "Estonian interior ministry, as a contingency; an Estonian border official citing past busing of migrants",
+  "evidence": "Official statement",
+  "conflict": "No unusual movement reported on the Russian side; the official gave no dates or figures for past busing.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A planning scenario, not an observed event; the closure takes effect tonight."
+ },
+ {
+  "key": "2026-11-30|echr-cleared-lithuania",
+  "date": "2026-11-30",
+  "order": 4,
+  "claim": "The human rights court cleared Lithuania over its pushbacks",
+  "claimed_by": "Some online headlines and aggregators",
+  "evidence": "Unverified claim",
+  "conflict": "The 24 November judgments said returns to Belarus were not unlawful in themselves in the context of instrumentalisation, but found violations in all three cases, including compensation for four detained people in Lithuania.",
+  "verdict": "Misleading",
+  "verdict_note": "Leaves out the violations the court found."
  }
 ]

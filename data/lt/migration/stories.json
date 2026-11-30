@@ -558,5 +558,45 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "Pasieniečių pareiškimai, kuriuos „Yle“ paskelbė per agregatorių; pateiktas paskirstymas pagal vietoves nesutampa su bendra suma, todėl detalės neaiškios.",
   "analysis": "Skaičiai maži, daugiausia pavieniai asmenys, o ne organizuotos grupės, tačiau tai aktualu Baltijos šalims svarstant sekti Suomijos pavyzdžiu ir uždaryti pasienio punktus."
+ },
+ {
+  "key": "2026-11-30|estonia-closure-migration",
+  "date": "2026-11-30",
+  "order": 1,
+  "title": "Estijos siena su Rusija užsidaro šįvakar; migrantų stūmimo ženklų nėra",
+  "summary": "Lapkričio 30 d. vakarą Estija neribotam laikui, su peržiūra po šešių mėnesių, uždaro keturis kelių pasienio punktus su Rusija. Policijos ir pasienio apsaugos valdybos pareigūnas CBC sakė, kad Rusija anksčiau autobusais veždavo migrantus prie sienos ir skatino juos veržtis į pasienio punktą, o Rusijos patruliai perkeldavo upės plūdurus, tačiau datų ar skaičių nenurodė. Apie dabartinį migrantų telkimąsi Rusijos pusėje nepranešta, o Rusijos žinia apie uždarymą sutelkta į kitas temas.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Estijos policijos ir pasienio apsaugos valdybos pranešimas; AFP ir CBC pranešimai. Pastaba apie migrantų vežimą autobusais yra pareigūno pasakojimas, pranešime nepatvirtintas nepriklausomai.",
+  "analysis": "Suomijos 2023 m. patirtis rodo, kad rizika reali, tačiau šiandien tai galimas scenarijus, o ne užfiksuotas įvykis. Pirmosios dienos ir savaitės po uždarymo – laikotarpis, kurį verta stebėti."
+ },
+ {
+  "key": "2026-11-30|border-figures-gap",
+  "date": "2026-11-30",
+  "order": 2,
+  "title": "Vis dar nėra naujų Baltarusijos pasienio duomenų; 2026 m. sumos viršija 2025 m.",
+  "summary": "Nuo tada, kai lapkričio 27 d. Latvijos valstybės sienos apsaugos tarnyba pranešė apie keturias dienas be bandymų kirsti sieną, naujų dienos duomenų nepaskelbta; naujausias jos naujienų įrašas anglų kalba – lapkričio 26 d. Latvijos metų suma – apie 13 035 sustabdyti bandymai, palyginti su 12 046 per visus 2025 m., o Lietuvos pasieniečiai šiais metais sustabdė 1 976 žmones, palyginti su maždaug 1 650 per 2025 m. Lapkričio pradžioje Latvija per vieną dieną fiksuodavo dešimtis bandymų, pavyzdžiui, lapkričio 15 d. – 41.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Latvijos ir Lietuvos pasieniečių duomenys, perduoti LETA, „Diena“ ir „Reform.news“.",
+  "analysis": "Atoslūgis trumpas, o duomenų serija nevienoda. Ankstesnės 2026 m. pauzės baigdavosi naujais pikais, todėl duomenų nebuvimas mažai ką pasako apie tendenciją."
+ },
+ {
+  "key": "2026-11-30|lithuania-relocation-pay",
+  "date": "2026-11-30",
+  "order": 3,
+  "title": "Lietuva priima žmones iš Kipro, bet 2027 m. planuoja mokėti, o ne perkelti",
+  "summary": "Lietuva priėmė 28 iš 58 prieglobsčio prašytojų, kuriuos šiais metais sutiko priimti iš Kipro, įskaitant 22 praėjusią savaitę, o kitos grupės laukia gruodį. Jos migrantų priėmimo centras užpildytas maždaug perpus. 2027 m. vyriausybė planuoja nepriimti perkeliamų žmonių ir vietoj to sumokėti apie 4 mln. eurų į ES solidarumo fondą; mokėti pasirinko septynios valstybės, didžiausią sumą planuoja Nyderlandai. Lietuvos politikų nuomonės dėl perkėlimų išsiskiria.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "BNN pranešimas, remiantis Lietuvos vidaus reikalų ministerija ir priėmimo agentūra; atitinka ankstesnius LRT pranešimus.",
+  "analysis": "Tai savanoriškas solidarumas, dėl kurio Lietuva susitarė, o ne į ją nustumti migrantai. Paktas leidžia kiekvienai valstybei rinktis tarp perkėlimo, mokėjimo ar kitos paramos, ir Lietuva šiuo pasirinkimu naudojasi."
+ },
+ {
+  "key": "2026-11-30|latvia-terehova-diversion",
+  "date": "2026-11-30",
+  "order": 4,
+  "title": "Estijos uždarymas gali nukreipti eismą į Latvijos pasienio punktus su Rusija",
+  "summary": "Latvijos Terehovos pasienio punktas per dieną aptarnauja apie 100 sunkvežimių ir 20 automobilių, o jo elektroninė eilė užpildyta kelioms savaitėms į priekį. Pasienio punkto vadovas kol kas problemų nemato, tačiau tikisi ilgesnio laukimo, nes į Estiją vežami kroviniai ieškos kitų maršrutų. Latvijos mokesčių tarnyba praneša apie reguliarius sankcijų pažeidimus pasienyje.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "LSM pranešimas, cituojantis Latvijos pasienio ir muitinės pareigūnus.",
+  "analysis": "Aktualu daugiausia dėl pasienio darbo krūvio ir dar nepriimto Latvijos sprendimo dėl jos pasienio punktų; jokio ryšio su migracija nepranešta."
  }
 ]

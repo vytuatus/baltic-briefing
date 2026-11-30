@@ -2132,5 +2132,60 @@
   "conflict": "Latvia's armed forces, as reported by Reuters on 28 November, still call the drone unidentified; it came during a Ukrainian drone attack on the neighbouring Leningrad region.",
   "verdict": "Unconfirmed",
   "verdict_note": "Origin still not established."
+ },
+ {
+  "key": "2026-11-30|c1",
+  "date": "2026-11-30",
+  "order": 1,
+  "claim": "Germany privately warned Ukraine that more attacks on Russian ships in the Baltic could put German support at risk",
+  "claimed_by": "Der Spiegel, citing its own sources",
+  "evidence": "Anonymous sources",
+  "conflict": "Germany's foreign minister confirmed only a general wish to avoid escalation; Ukraine's president calls Russian ships carrying military cargo legitimate targets.",
+  "verdict": "Likely",
+  "verdict_note": "Public German statements match the gist; the link to German support rests on unnamed sources."
+ },
+ {
+  "key": "2026-11-30|c2",
+  "date": "2026-11-30",
+  "order": 2,
+  "claim": "Ukraine uses Baltic airspace to attack Russia",
+  "claimed_by": "Russian officials and state media",
+  "evidence": "Unverified claim",
+  "conflict": "Debunk.org counts 1,565 publications repeating it this year; Baltic governments deny it, and no evidence has been presented.",
+  "verdict": "Unsupported",
+  "verdict_note": "Repeated widely, never backed by evidence."
+ },
+ {
+  "key": "2026-11-30|c3",
+  "date": "2026-11-30",
+  "order": 3,
+  "claim": "Estonia's border closure is a hostile act and a new Iron Curtain aimed at Russia and Russian speakers",
+  "claimed_by": "Russian foreign ministry and its spokeswoman Maria Zakharova",
+  "evidence": "Official statement",
+  "conflict": "Estonia says the closure answers a sabotage plot it blames on Russian military intelligence; Narva residents oppose it for economic, not ethnic, reasons.",
+  "verdict": "Unsupported",
+  "verdict_note": "No evidence the measure targets Russian speakers as such."
+ },
+ {
+  "key": "2026-11-30|c4",
+  "date": "2026-11-30",
+  "order": 4,
+  "claim": "Belarus has begun inspecting militia units near the Lithuanian border and is issuing them rifles en masse",
+  "claimed_by": "UA.News, citing preliminary information",
+  "evidence": "Unverified claim",
+  "conflict": "No Lithuanian, Belarusian or other independent confirmation; the same report finds no increase in Russian troops in Belarus.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Single-source report."
+ },
+ {
+  "key": "2026-11-30|c5",
+  "date": "2026-11-30",
+  "order": 5,
+  "claim": "Russian officials are building a case to justify future aggression against the Baltic states",
+  "claimed_by": "ISW, 28 November assessment",
+  "evidence": "Analysis",
+  "conflict": "Russia denies any intention to attack; Lithuania's 2026 assessment says an attack is possible in the longer term but not inevitable.",
+  "verdict": "Likely",
+  "verdict_note": "The narrative campaign is well documented; whether it signals a decision to attack is not established."
  }
 ]

@@ -1898,5 +1898,55 @@
   "evidence": "Official statement",
   "corroboration": "Estonian government decision reported by ERR and international media.",
   "analysis": "The closure removes one of the last land routes between the EU and Russia. Divergent Baltic choices are being exploited by Russian media as a sign of disunity, but they reflect different traffic and security judgements, not a split on the threat."
+ },
+ {
+  "key": "2026-11-30|estonia-closure-today",
+  "date": "2026-11-30",
+  "order": 1,
+  "title": "Estonia closes its road border with Russia tonight",
+  "summary": "Estonia shuts all four road crossings with Russia (Narva, Koidula, Luhamaa and Saatse) on the evening of 30 November; from 1 December no people or vehicles may cross, and only a freight rail link remains. The Police and Border Guard Board says the closure is indefinite and will be reviewed after six months. The government cites the 14 November arson attempt on a drone maker near Tallinn, which it blames on Russian military intelligence. Russia's foreign ministry calls the move hostile and a new Iron Curtain. Crossings had already fallen to about 760,000 this year, from over four million before 2022, and Narva's council and many residents oppose the closure for economic reasons.",
+  "evidence": "Official statement",
+  "corroboration": "Estonian Police and Border Guard Board notice; AFP and CBC reporting with on-record remarks by Prime Minister Kristen Michal and Interior Minister Igor Taro. AFP's 'at least six months' and the board's 'indefinite, reviewed after six months' describe the same decision differently.",
+  "analysis": "A significant step that removes one of the last road links between the EU and Russia, but a defensive, administrative one. Russia's reaction so far is rhetorical. Latvia, which called the closure a mistake, may see more lorry traffic at its own crossings."
+ },
+ {
+  "key": "2026-11-30|germany-warns-ukraine-shipping",
+  "date": "2026-11-30",
+  "order": 2,
+  "title": "Der Spiegel: Germany warned Ukraine over strikes on Russian Baltic shipping",
+  "summary": "According to Der Spiegel, citing its own sources, Germany's Defence Minister Boris Pistorius privately warned his Ukrainian counterpart that further attacks on Russian shipping in the Baltic could put German support at risk. The trigger was the 21 November drone strike that disabled the Russian cargo ship Sparta II in the Gulf of Finland. Foreign Minister Johann Wadephul said publicly on 26 November that escalation must be avoided. Finland's Prime Minister Petteri Orpo said the war was spreading into Finland's neighbourhood but that Ukraine has the right to defend itself, while President Zelensky has called Russian-flagged ships carrying military cargo legitimate targets.",
+  "evidence": "Anonymous sources",
+  "corroboration": "One Der Spiegel report, relayed by Maritime Executive; the private warning is not confirmed on the record, but Wadephul's and Orpo's public remarks are.",
+  "analysis": "This is a real split in emphasis between Ukraine and some NATO allies over the Baltic Sea, not a split on supporting Ukraine. It also undercuts the Russian claim that the Baltic states and their allies are steering Ukraine's strikes at sea."
+ },
+ {
+  "key": "2026-11-30|anti-baltic-narratives",
+  "date": "2026-11-30",
+  "order": 3,
+  "title": "Debunk.org and ISW: Russia keeps portraying the Baltic states as a threat",
+  "summary": "A Debunk.org study, reported on 29 November, counted 6,308 pro-Kremlin Russian-language publications from January to October 2026 portraying the Baltic states as a threat to Russia, reaching an estimated 2.58 billion contacts. The most common claim, in 1,565 items, is that Ukraine uses Baltic airspace to attack Russia. ISW's 28 November assessment says Russian officials continue to build informational conditions to justify possible future aggression against the Baltic states.",
+  "evidence": "Analysis",
+  "corroboration": "Debunk.org's own monitoring, reported by Ukraine's UNN and earlier by LRT; ISW analysis reprinted by Kyiv Post. The two are independent and point the same way, as does Propastop's weekly monitoring of coverage of Estonia.",
+  "analysis": "Well-documented information pressure. Counting publications shows volume and reach, not how many people believe the claims, and preparing justifications is not the same as preparing an attack."
+ },
+ {
+  "key": "2026-11-30|belarus-militia-inspection",
+  "date": "2026-11-30",
+  "order": 4,
+  "title": "Unconfirmed: Belarus inspects militia units near the Lithuanian border",
+  "summary": "The Ukrainian outlet UA.News reported on 28 November, citing preliminary information, that inspections of Belarusian 'people's militia' units near the Lithuanian border had begun on Lukashenko's orders and that members were being issued assault rifles in large numbers. The same report says no increase in Russian troops in Belarus has been recorded.",
+  "evidence": "Unverified claim",
+  "corroboration": "Single Ukrainian outlet; no Lithuanian, Belarusian or other independent confirmation found. A widely shared Reuters item about Lukashenko inspecting forces near Lithuania dates from March 2024 and is not new.",
+  "analysis": "Worth watching but not evidence of a new threat. Belarus has staged similar readiness checks near the border before, and the Lithuanian baseline sees Belarus mainly as a platform for Russian signalling."
+ },
+ {
+  "key": "2026-11-30|kamenka-garrison",
+  "date": "2026-11-30",
+  "order": 5,
+  "title": "Yle images: Russia rebuilds a garrison 60 km from Finland (catch-up)",
+  "summary": "Satellite images published by Finland's Yle on 23 November, reported by Militarnyi, show Russia demolishing old barracks and hangars and building new ones at the Kamenka garrison near Vyborg, about 60 km from the Finnish border. A brigade of about 4,400 has been based there; a division with a planned strength of 11,000 is now being formed, and its soldiers are currently fighting in Ukraine.",
+  "evidence": "Imagery or documents",
+  "corroboration": "Yle's satellite imagery (Planet Labs), relayed by Militarnyi and other Ukrainian outlets; no Finnish official comment found.",
+  "analysis": "Consistent with the Lithuanian baseline and with Western warnings that Russia is rebuilding forces along NATO's north-eastern flank for the longer term. Infrastructure is not troops: the units meant for it are still in Ukraine."
  }
 ]
