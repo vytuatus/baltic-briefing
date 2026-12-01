@@ -558,5 +558,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "Naujų, įvertintų kaip klaidinantys, nepagrįsti ar melagingi, nėra."
+ },
+ {
+  "key": "2026-12-01|organised",
+  "date": "2026-12-01",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "Nėra; apie naują lydimą grupę, kontrabandininkų transporto priemonę, tunelį ar pasienio įrangos sugadinimą nepranešta."
+ },
+ {
+  "key": "2026-12-01|measures",
+  "date": "2026-12-01",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "Naujų nėra; Estijos kelių uždarymas įsigaliojo, bet apie jį paskelbta ir jis įskaičiuotas anksčiau."
+ },
+ {
+  "key": "2026-12-01|eu",
+  "date": "2026-12-01",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "Nėra; Tarybos sprendimas dėl 2027 m. solidarumo fondo numatytas gruodžio 3 d."
+ },
+ {
+  "key": "2026-12-01|transfers",
+  "date": "2026-12-01",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "Naujai nepranešta."
+ },
+ {
+  "key": "2026-12-01|claims",
+  "date": "2026-12-01",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "Naujų, įvertintų kaip klaidinantys, nepagrįsti ar melagingi, nėra."
  }
 ]

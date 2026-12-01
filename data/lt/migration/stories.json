@@ -598,5 +598,45 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "LSM pranešimas, cituojantis Latvijos pasienio ir muitinės pareigūnus.",
   "analysis": "Aktualu daugiausia dėl pasienio darbo krūvio ir dar nepriimto Latvijos sprendimo dėl jos pasienio punktų; jokio ryšio su migracija nepranešta."
+ },
+ {
+  "key": "2026-12-01|estonia-closed-no-push",
+  "date": "2026-12-01",
+  "order": 1,
+  "title": "Estijos siena su Rusija uždaryta; migrantų stūmimo ženklų nėra",
+  "summary": "Lapkričio 30 d. vakarą, po paskutinių maždaug 200 sienos kirtimų, užsidarė keturi Estijos kelių pasienio punktai su Rusija. AFP žurnalistai Narvoje ir Ivangorode matė, kaip vartai užsidarė abiejose pusėse; apie migrantų telkimąsi Rusijos pusėje nepranešta. Keliautojai tarp Estijos ir Rusijos dabar turi vykti per Latvijos pasienio punktus arba skristi per trečiąsias šalis.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Estijos policijos ir pasienio apsaugos valdyba, AFP, „Reuters“ ir „Meduza“.",
+  "analysis": "Ankstesnis Rusijos migrantų vežimas autobusais prie Suomijos ir Estijos sienų rodo, kad bandymas įmanomas, tačiau dabar niekas to nerodo. Latvijos pasienio punktuose eismas padidės, todėl būtent juos verta stebėti."
+ },
+ {
+  "key": "2026-12-01|solidarity-pool-vote",
+  "date": "2026-12-01",
+  "order": 2,
+  "title": "Gruodžio 3 d. ES ministrai turėtų nuspręsti dėl 2027 m. solidarumo fondo",
+  "summary": "BNS duomenimis, ES Taryba 2027 m. solidarumo fondą turėtų priimti gruodžio 3 d. Komisija Kiprą, Graikiją, Italiją ir Ispaniją įvardijo kaip patiriančias migracijos spaudimą; Estija, Latvija, Lietuva ir Lenkija – tarp 15 valstybių, kurioms jis „gresia“, o Estija ir Lenkija gali prašyti sumažinti savo įnašus. Lapkričio 25 d. Lietuvos vyriausybė nusprendė 2027 m. mokėti, o ne perkelti žmones; suma bus nustatyta po Tarybos sprendimo.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "„Baltic Times“ (BNS) ir „VisaVerge“, remiantis lapkričio mėn. Komisijos pasiūlymu.",
+  "analysis": "Tai pagrindinis ES sprendimas, susijęs su šios apžvalgos klausimu. Pagal paktą valstybės renkasi perkėlimą, mokėjimą ar kitą paramą, todėl nesitikima, kad sprendimas siųs migrantus į Baltijos šalis prieš jų valią; joms svarbūs įnašų dydžiai ir galimi sumažinimai."
+ },
+ {
+  "key": "2026-12-01|latvia-estonia-instrumentalisation",
+  "date": "2026-12-01",
+  "order": 3,
+  "title": "Latvija ir Estija aptaria ES priemones prieš politinį migracijos naudojimą",
+  "summary": "Lapkričio 30 d. Taline susitikę Latvijos ir Estijos užsienio reikalų ministrai aptarė ES ir regionines priemones prieš migracijos naudojimą politiniam spaudimui. Estija jau keliomis pamainomis siuntė pasieniečius padėti saugoti Latvijos sieną su Baltarusija.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Latvijos užsienio reikalų ministerijos pranešimas, kurį paskelbė LSM.",
+  "analysis": "Rodo, kad Baltijos šalys Baltarusijos organizuojamą sienos kirtimą laiko bendra saugumo problema, atskira nuo įprastų ES prieglobsčio taisyklių."
+ },
+ {
+  "key": "2026-12-01|figures-gap",
+  "date": "2026-12-01",
+  "order": 4,
+  "title": "Vis dar nėra naujų Baltarusijos pasienio duomenų; 2026 m. sumos viršija 2025 m.",
+  "summary": "Nei Latvija, nei Lietuva nepaskelbė naujų dienos duomenų nuo lapkričio 27 d. Lietuvos 2026 m. suma (1 976 sustabdyti bandymai) ir Latvijos (apie 13 035) tebeviršija jų 2025 m. sumas.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Naujausi Latvijos ir Lietuvos pasieniečių duomenys, kuriuos paskelbė LSM, LRT ir „reform.news“.",
+  "analysis": "Duomenų skelbimo pauzė nėra įrodymas, kad spaudimas baigėsi; skaičiuojami bandymai, o ne žmonės."
  }
 ]

@@ -598,5 +598,45 @@
   "evidence": "Official statement",
   "corroboration": "LSM report quoting Latvian border and customs officials.",
   "analysis": "Relevant mainly for border workload and for Latvia's own pending decision on its crossings; no link to migration has been reported."
+ },
+ {
+  "key": "2026-12-01|estonia-closed-no-push",
+  "date": "2026-12-01",
+  "order": 1,
+  "title": "Estonia's Russia border is closed; no sign of a migrant push",
+  "summary": "Estonia's four road crossings with Russia closed on the evening of 30 November after about 200 last crossings. Reporters from AFP at Narva and Ivangorod saw the gates shut on both sides; no gathering of migrants on the Russian side has been reported. Travellers between Estonia and Russia must now go through Latvia's crossings or fly via third countries.",
+  "evidence": "Official statement",
+  "corroboration": "Estonian Police and Border Guard Board, AFP, Reuters and Meduza.",
+  "analysis": "Past Russian busing of migrants to Finland's and Estonia's borders makes a test possible, but nothing indicates one now. Latvia's crossings will carry more traffic and are the place to watch."
+ },
+ {
+  "key": "2026-12-01|solidarity-pool-vote",
+  "date": "2026-12-01",
+  "order": 2,
+  "title": "EU ministers due to settle the 2027 solidarity pool on 3 December",
+  "summary": "According to BNS, the EU Council is scheduled to adopt the 2027 solidarity pool on 3 December. The Commission named Cyprus, Greece, Italy and Spain as under migratory pressure; Estonia, Latvia, Lithuania and Poland are among 15 states 'at risk', and Estonia and Poland may ask for deductions from their contributions. Lithuania's government decided on 25 November to pay instead of relocating people in 2027; the amount will be set after the Council decision.",
+  "evidence": "Official statement",
+  "corroboration": "Baltic Times (BNS) and VisaVerge, based on the Commission's November proposal.",
+  "analysis": "This is the key EU decision for the user's concern. Under the Pact, states choose relocation, payment or other support, so the decision is not expected to send migrants to the Baltic states against their will; what matters for them is the size of contributions and any deductions."
+ },
+ {
+  "key": "2026-12-01|latvia-estonia-instrumentalisation",
+  "date": "2026-12-01",
+  "order": 3,
+  "title": "Latvia and Estonia discuss EU measures against the political use of migration",
+  "summary": "Meeting in Tallinn on 30 November, Latvia's and Estonia's foreign ministers discussed EU and regional measures against the use of migration as political pressure. Estonia has sent several rotations of border guards to help guard Latvia's border with Belarus.",
+  "evidence": "Official statement",
+  "corroboration": "Latvian foreign ministry release, reported by LSM.",
+  "analysis": "Shows the Baltic states treat Belarusian-organised crossings as a shared security problem, separate from ordinary EU asylum rules."
+ },
+ {
+  "key": "2026-12-01|figures-gap",
+  "date": "2026-12-01",
+  "order": 4,
+  "title": "Still no new Belarus border figures; 2026 totals above 2025",
+  "summary": "Neither Latvia nor Lithuania has published new daily figures since 27 November. Lithuania's total for 2026 (1,976 prevented attempts) and Latvia's (about 13,035) remain above their 2025 totals.",
+  "evidence": "Official statement",
+  "corroboration": "Latest figures from the Latvian and Lithuanian border guards, as reported by LSM, LRT and reform.news.",
+  "analysis": "A pause in publication is not proof that pressure has ended; the figures count attempts, not people."
  }
 ]

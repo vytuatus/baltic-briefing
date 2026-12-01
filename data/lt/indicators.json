@@ -4574,5 +4574,148 @@
   "trend": "Unchanged",
   "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link.",
   "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-01|troops",
+  "date": "2026-12-01",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Karių judėjimas Baltijos šalių pasienio link",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Pranešimų apie Rusijos pajėgų judėjimą Baltijos šalių, Lenkijos ar Suomijos link nėra. „Yle“ palydovo vaizdai (lapkričio 23 d.) rodo, kad Rusija atstato Kamenkos garnizoną maždaug už 60 km nuo Suomijos, kur formuojama divizija, turėsianti 11 000 karių; jos kariai šiuo metu kovoja Ukrainoje.",
+  "evidence": "Vaizdai ar dokumentai"
+ },
+ {
+  "key": "2026-12-01|kaliningrad",
+  "date": "2026-12-01",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Veikla Karaliaučiaus srityje",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Apie naują karinę veiklą nepranešta. Dabar Šiauliuose dislokuotas NATO AWACS orlaivis atsiųstas dėl Rusijos raketų įsiveržimo į Lenkiją, o ne dėl Karaliaučiaus. Vokietijos vadovaujamos pratybos Lietuvoje tęsiasi iki gruodžio 3 d.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-01|belarus",
+  "date": "2026-12-01",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Veikla Baltarusijoje",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Lapkričio 28 d. Baltarusijos regioninės policijos ir provyriausybiniai kanalai pranešė, kad Varanavos ir Ašmenos rajonuose prie Lietuvos tikrinama savanorių „liaudies milicijos“ dalinių parengtis ir jiems dalijami šautuvai; tai perdavė „Militarnyi“ ir UNITED24. Tai patvirtina vietines pratybas, o ne reguliariųjų Baltarusijos ar Rusijos pajėgų telkimą; ISW lapkričio 30 d. vertinime nieko reikšmingo Baltarusijoje nepastebi.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-01|exercises",
+  "date": "2026-12-01",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Paskelbtos pratybos",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Nepaskelbta jokių didelių Rusijos ar Baltarusijos pratybų prie Baltijos šalių sienų; Baltarusijos milicijos patikrinimai yra vietinės pratybos (žr. „Veikla Baltarusijoje“). Vokietijos vadovaujamos NATO pratybos Lietuvoje baigiasi gruodžio 3 d.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-01|gps",
+  "date": "2026-12-01",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS trikdymas ir klastojimas",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Apie naują trikdžių epizodą Baltijos regione nepranešta. Lapkričio 21–22 d. trikdžiai prie Stokholmo Arlandos oro uosto, palietę skrydžius iš Kauno, Rygos ir Helsinkio, oficialiai lieka nepriskirti; ekspertai nurodo į laivą Baltijos jūroje.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-01|airspace",
+  "date": "2026-12-01",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Oro erdvės pažeidimai ir dronai",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Naujo pažeidimo nėra nuo lapkričio 27 d., kai į Latviją trumpam įskrido dronas, kuris vis dar neatpažintas. Po Rusijos raketų įsiveržimo į Lenkiją vienas NATO AWACS orlaivis perkeltas į Šiaulius.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-01|sabotage",
+  "date": "2026-12-01",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotažo incidentai",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Apie naują su Rusija siejamą sabotažo atvejį nepranešta. Estijos kelių sienos uždarymas yra atsakas į lapkričio 14 d. padegimo bandymą dronų gamintojo įmonėje netoli Talino, kurį ji priskiria Rusijos karinei žvalgybai.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-01|border",
+  "date": "2026-12-01",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Spaudimas Baltarusijos pasienyje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Lapkričio 30 d. 19 val. neribotam laikui, su peržiūra po šešių mėnesių, užsidarė keturi Estijos kelių pasienio punktai (Narvos, Koidulos, Luhamaa, Saatse); krovinių gabenimas geležinkeliu tęsiasi, o premjeras sako, kad gali būti uždarytas ir geležinkelis. Pskovo gubernatorius tvirtina, kad prieš uždarymą autobusas su 62 keleiviais naktį įstrigo tarp Koidulos pasienio punktų; Estija į šį pasakojimą viešai neatsakė. Provokacijų nepranešta.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-01|rhetoric",
+  "date": "2026-12-01",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Oficiali Rusijos retorika",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Naujos aiškios aukšto rango Rusijos pareigūno grėsmės nėra. Lapkričio 30 d. Kremliaus atstovas Dmitrijus Peskovas sakė, kad Estijos uždarymas tęsia nedraugišką politiką ir privers kentėti žmones abiejose pusėse, o Maskva neturi kanalo tai aptarti. ISW lapkričio 30 d. vertinime teigiama, kad Maskva naudoja savo „tėvynainių užsienyje“ politiką priešiškumui Baltijos šalims pateisinti.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-01|mobilization",
+  "date": "2026-12-01",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilizacija ir rezervistų šaukimas",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nėra Rusijos mobilizacijos dekreto ir pranešimų apie rezervistų šaukimą Baltijos kryptimi.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-01|hospitals",
+  "date": "2026-12-01",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Lauko ligoninės ir lovos ligoninėse",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujos informacijos nėra. Rugsėjo pranešimas apie 16 000–20 000 papildomų karinių lovų prie Baltijos šalių lieka vienintelis, anoniminiais šaltiniais grįstas teiginys. Lauko ligoninių prie Baltijos šalių sienų nepranešta.",
+  "evidence": "Anoniminiai šaltiniai"
+ },
+ {
+  "key": "2026-12-01|blood",
+  "date": "2026-12-01",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Kraujo atsargos",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Viešų pranešimų apie kraujo atsargų gabenimą Baltijos šalių pasienio link nėra. Pranešimų nebuvimas nėra įrodymas, kad to nevyksta: šis ženklas paprastai išryškėja vėlai, per Vakarų pareigūnus.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-01|rail",
+  "date": "2026-12-01",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Technikos gabenimas geležinkeliu Baltijos kryptimi",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link.",
+  "evidence": "Analizė"
  }
 ]

@@ -558,5 +558,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None new rated Misleading, Unsupported or False."
+ },
+ {
+  "key": "2026-12-01|organised",
+  "date": "2026-12-01",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "None; no new escorted group, smuggling vehicle, tunnel or damage to border equipment first reported."
+ },
+ {
+  "key": "2026-12-01|measures",
+  "date": "2026-12-01",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "None new; Estonia's road closure took effect but was announced and counted earlier."
+ },
+ {
+  "key": "2026-12-01|eu",
+  "date": "2026-12-01",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None; the 2027 solidarity pool is scheduled for a Council decision on 3 December."
+ },
+ {
+  "key": "2026-12-01|transfers",
+  "date": "2026-12-01",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "None newly reported."
+ },
+ {
+  "key": "2026-12-01|claims",
+  "date": "2026-12-01",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None new rated Misleading, Unsupported or False."
  }
 ]

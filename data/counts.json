@@ -1278,5 +1278,45 @@
   "metric": "Official Russian threats",
   "value": 0,
   "note": "None new; Moscow's description of the closure as a hostile act repeats earlier statements and is not an explicit threat."
+ },
+ {
+  "key": "2026-12-01|airspace",
+  "date": "2026-12-01",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "None new in Baltic, Polish or Finnish airspace."
+ },
+ {
+  "key": "2026-12-01|sabotage",
+  "date": "2026-12-01",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "None new; the Estonian arson plots behind the border closure were counted earlier."
+ },
+ {
+  "key": "2026-12-01|jamming",
+  "date": "2026-12-01",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "None new in the Baltic region."
+ },
+ {
+  "key": "2026-12-01|border",
+  "date": "2026-12-01",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "None; the Estonian closure is a planned government measure, and the Pskov governor's account of a stranded bus is an unverified accusation, not a provocation."
+ },
+ {
+  "key": "2026-12-01|threats",
+  "date": "2026-12-01",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 0,
+  "note": "None; Peskov's 30 November comments criticise the closure but contain no explicit threat."
  }
 ]

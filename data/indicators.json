@@ -4574,5 +4574,148 @@
   "trend": "Unchanged",
   "note": "No reports of equipment trains moving toward Baltic borders.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-01|troops",
+  "date": "2026-12-01",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Troop movements toward Baltic borders",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of Russian forces moving toward the Baltic states, Poland or Finland. Yle's satellite images (23 November) show Russia rebuilding the Kamenka garrison about 60 km from Finland, where a division of a planned 11,000 troops is being formed; its soldiers are currently fighting in Ukraine.",
+  "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-01|kaliningrad",
+  "date": "2026-12-01",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Kaliningrad activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new military activity reported. The NATO AWACS aircraft now based at Šiauliai in Lithuania was sent because of the Russian missile incursion into Poland, not because of Kaliningrad. The German-led exercise in Lithuania runs to 3 December.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-01|belarus",
+  "date": "2026-12-01",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Belarus activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Belarusian regional police and pro-government channels reported on 28 November that 'people's militia' volunteer units in the Voronovo and Oshmyany districts near Lithuania are being checked for readiness and issued rifles; Militarnyi and UNITED24 relayed this. It confirms local drills, not a build-up of regular Belarusian or Russian forces; ISW's 30 November assessment reports nothing significant in Belarus.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-01|exercises",
+  "date": "2026-12-01",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Announced exercises",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No major Russian or Belarusian exercise near Baltic borders announced; the Belarusian militia checks are local drills (see Belarus activity). NATO's German-led drills in Lithuania end on 3 December.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-01|gps",
+  "date": "2026-12-01",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS jamming and spoofing",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new interference episode in the Baltic region first reported. The 21–22 November interference near Stockholm Arlanda, which affected flights from Kaunas, Riga and Helsinki, remains officially unattributed; experts point to a ship in the Baltic Sea.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-01|airspace",
+  "date": "2026-12-01",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Airspace violations and drones",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new violation since the drone that briefly entered Latvia on 27 November, which is still unidentified. One NATO AWACS aircraft has been moved to Šiauliai after the Russian missile incursion into Poland.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-01|sabotage",
+  "date": "2026-12-01",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotage incidents",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new Russia-linked sabotage case first reported. Estonia's road border closure is its response to the 14 November arson attempt on a drone maker near Tallinn, which it blames on Russian military intelligence.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-01|border",
+  "date": "2026-12-01",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Border pressure from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Estonia's four road crossings (Narva, Koidula, Luhamaa, Saatse) closed at 19:00 on 30 November for an indefinite period, to be reviewed after six months; freight rail stays open and the prime minister says rail could also close. Pskov's governor says a bus with 62 passengers was stranded overnight between checkpoints at Koidula before the closure; Estonia has not publicly responded to that account. No provocation reported.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-01|rhetoric",
+  "date": "2026-12-01",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Official Russian rhetoric",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new explicit threat by a senior Russian official. Kremlin spokesman Dmitry Peskov said on 30 November that Estonia's closure continues an unfriendly policy and will make people on both sides suffer, and that Moscow has no channel to discuss it. ISW's 30 November assessment says Moscow uses its 'compatriots abroad' policy to justify hostility toward the Baltic states.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-01|mobilization",
+  "date": "2026-12-01",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilization and reservist call-ups",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No Russian mobilization decree and no reporting on reservist call-ups aimed at the Baltic direction.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-01|hospitals",
+  "date": "2026-12-01",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Field hospitals and hospital beds",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new information. The September report of 16,000–20,000 extra military beds near the Baltic states remains a single, anonymous-source claim. No field hospitals reported near Baltic borders.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-12-01|blood",
+  "date": "2026-12-01",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Blood supplies",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No public reporting of blood supplies moved toward Baltic borders. Absence of reporting is not proof of absence: this sign usually surfaces late, through Western officials.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-01|rail",
+  "date": "2026-12-01",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Rail transport toward the Baltic direction",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No reports of equipment trains moving toward Baltic borders.",
+  "evidence": "Analysis"
  }
 ]

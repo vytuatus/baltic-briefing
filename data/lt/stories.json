@@ -1948,5 +1948,55 @@
   "evidence": "Vaizdai ar dokumentai",
   "corroboration": "„Yle“ palydovo vaizdai („Planet Labs“), perduoti „Militarnyi“ ir kitų Ukrainos leidinių; Suomijos oficialaus komentaro nerasta.",
   "analysis": "Atitinka Lietuvos bazinę liniją ir Vakarų įspėjimus, kad Rusija ilgesniam laikotarpiui atkuria pajėgas palei šiaurės rytinį NATO flangą. Infrastruktūra – ne kariai: jai skirti daliniai vis dar Ukrainoje."
+ },
+ {
+  "key": "2026-12-01|estonia-border-closed",
+  "date": "2026-12-01",
+  "order": 1,
+  "title": "Estijos kelių siena su Rusija dabar uždaryta",
+  "summary": "Lapkričio 30 d. 19 val. vietos laiku Estija uždarė keturis kelių pasienio punktus su Rusija; Narvoje ir Ivangorode vartai užsidarė abiejose pusėse. Estijos pasieniečių vadovas sakė, kad per paskutines valandas sieną kirto apie 200 žmonių; anksčiau savaitę buvo susidariusios parą ir ilgiau trunkančios eilės. Uždarymas neribotas, peržiūrimas po šešių mėnesių; krovinių gabenimas geležinkeliu tęsiasi, o premjeras Kristenas Michalas sakė, kad, saugumo padėčiai negerėjant, gali būti uždarytas ir geležinkelis. Estija nurodo padegimo planus prieš gynybos įmones, kuriuos priskiria Rusijos karinei žvalgybai, taip pat povandeninės infrastruktūros pažeidimus ir Rusijos pasieniečių pašalintus plūdurus Narvos upėje.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Estijos policijos ir pasienio apsaugos valdyba, AFP žurnalistai Narvoje ir Ivangorode, „Reuters“ ir „Meduza“ sutaria dėl uždarymo. Jie skiriasi dėl pasienio punktų skaičiaus: Estijos tarnyba nurodo keturis kelių pasienio punktus, o „Reuters“ ir AFP rašo apie penkis, tikriausiai įskaičiuodami geležinkelio perėją.",
+  "analysis": "Tai politinė ir saugumo priemonė, o ne karinės eskalacijos ženklas. Pagrindinė jos kaina tenka šeimoms ir Narvos gyventojams, kuo jau naudojasi Rusijos žinia. Skaitytojams formuluotę „penki pasienio punktai“ derėtų laikyti skaičiavimo skirtumu, o ne prieštaravimu dėl to, kas uždaryta."
+ },
+ {
+  "key": "2026-12-01|moscow-response",
+  "date": "2026-12-01",
+  "order": 2,
+  "title": "Maskva atsako kritika, o ne atsakomosiomis priemonėmis",
+  "summary": "Kremliaus atstovas Dmitrijus Peskovas sakė, kad Maskva apgailestauja dėl Estijos sprendimo, pavadino jį nedraugiškos politikos dalimi ir sakė, kad nukentės žmonės abiejose pusėse, pridurdamas, kad Rusija neturi ryšių, per kuriuos galėtų tai aptarti. Rusijos Pskovo srities gubernatorius tvirtino, kad lapkričio 29 d. anksti Estijos pasieniečiai uždarė Koidulos pasienio punktą ir autobusas su 62 keleiviais, daugiausia Estijos piliečiais, naktį įstrigo tarp pasienio punktų.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Peskovo pareiškimus praneša „Reuters“ ir „The Moscow Times“. Pasakojimas apie autobusą kyla tik iš Rusijos gubernatoriaus, perduotas „Meduzos“; Estijos atsakymo nerasta.",
+  "analysis": "Kol kas Rusija atsako žodžiais, o ne represijomis. Gubernatoriaus pasakojime gali būti tikro vėlavimo, tačiau jis vienpusiškas ir atitinka platesnes, „Propastop“ dokumentuotas pastangas vaizduoti Estiją kaip kenkiančią paprastiems žmonėms."
+ },
+ {
+  "key": "2026-12-01|belarus-militia-confirmed",
+  "date": "2026-12-01",
+  "order": 3,
+  "title": "Baltarusijos milicijos pratybos prie Lietuvos atsektos iki oficialių Baltarusijos kanalų",
+  "summary": "Vakarykštis vieno šaltinio pranešimas, kad Baltarusija tikrina „liaudies milicijos“ dalinius prie Lietuvos sienos, dabar turi aiškesnę kilmę: lapkričio 28 d. Gardino srities policija ir provyriausybinis kanalas paskelbė apie parengties patikrinimus Varanavos ir Ašmenos rajonuose, kur savanoriams išduoti automatai AK-74, o jie mokomi taktinės medicinos ir karo padėties užduočių. Aukšto rango Baltarusijos saugumo tarybos pareigūnas lankėsi Ašmenoje ir miliciją apibūdino kaip karinio saugumo sistemos dalį.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Pranešė „Militarnyi“ ir „UNITED24 Media“, abu remdamiesi oficialiais Baltarusijos kanalais. Lietuva viešai nekomentavo.",
+  "analysis": "Pratybos greičiausiai tikros, tačiau jose dalyvauja vietiniai savanoriai, o ne reguliarieji kariai. Jos dera su ilgalaikėmis Minsko pastangomis kurti teritorinę gynybą ir siųsti signalą Lietuvai; ISW reikšmingos Baltarusijos karinės veiklos nefiksuoja."
+ },
+ {
+  "key": "2026-12-01|nato-ministers",
+  "date": "2026-12-01",
+  "order": 4,
+  "title": "NATO užsienio reikalų ministrai susitinka, sąjungininkėms permąstant karinių objektų apsaugą",
+  "summary": "Gruodžio 2 d. Briuselyje NATO užsienio reikalų ministrai susitinka aptarti Rusijos grėsmių, gynybos išlaidų ir paramos Ukrainai, po Rusijos raketų įsiveržimo į Lenkiją ir neseniai įvykusių sabotažo, dronų ir kibernetinių incidentų. Vienas NATO AWACS orlaivis jau perkeltas į Šiaulius. Atskirai „Newsweek“, kaip išvertė „Meduza“, praneša, kad NATO šalys svarsto, ar perkelti vadavietes, ligonines ir sandėlius po žeme; aukšto rango karininkas sakė, kad nė viena sąjungininkė dar neturi tokio pajėgumo dideliu mastu.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Susitikimo darbotvarkė – iš NATO atstovo per Ukrainos žiniasklaidą; apie AWACS perkėlimą paskelbė Lietuvos krašto apsaugos ministerija ir NATO oro vadavietė. Tyrimas apie požeminius objektus – vieno leidinio straipsnis, paremtas įvardytais karininkais.",
+  "analysis": "Tai ilgalaikio NATO pasirengimo, o ne artėjančio Rusijos žingsnio ženklai. Iš susitikimo galima tikėtis griežtų pareiškimų; juos verta vertinti pagal konkrečius sprendimus dėl rytinio flango oro gynybos."
+ },
+ {
+  "key": "2026-12-01|latvia-estonia-hybrid",
+  "date": "2026-12-01",
+  "order": 5,
+  "title": "Latvija ir Estija žada glaudžiau bendradarbiauti prieš Rusijos hibridines grėsmes",
+  "summary": "Lapkričio 30 d. naujasis Latvijos užsienio reikalų ministras pirmąjį vizitą užsienyje surengė į Taliną. Ministrai aptarė regiono saugumą, sankcijas ir paramą Ukrainai; Latvija išreiškė solidarumą dėl Rusijos atakų prieš Estijos gynybos objektus ir pagyrė bendrą darbą po to, kai Estijoje buvo sulaikyti Latvijos piliečiai, įtariami, kad Rusija juos pasamdė sabotažui.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Remiasi Latvijos užsienio reikalų ministerijos pranešimu, kurį paskelbė LSM.",
+  "analysis": "Baltijos šalių koordinavimo ženklas po to, kai Latvija anksčiau viešai abejojo Estijos uždarymu, o Rusijos žiniasklaida tuo naudojosi teigdama, kad Baltijos šalys susiskaldžiusios."
  }
 ]

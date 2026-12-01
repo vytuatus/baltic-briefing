@@ -2187,5 +2187,71 @@
   "conflict": "Russia denies any intention to attack; Lithuania's 2026 assessment says an attack is possible in the longer term but not inevitable.",
   "verdict": "Likely",
   "verdict_note": "The narrative campaign is well documented; whether it signals a decision to attack is not established."
+ },
+ {
+  "key": "2026-12-01|c1",
+  "date": "2026-12-01",
+  "order": 1,
+  "claim": "Estonia has closed five border crossing points with Russia",
+  "claimed_by": "Reuters and AFP reports, The Moscow Times",
+  "evidence": "Official statement",
+  "conflict": "Estonia's Police and Border Guard Board lists four road crossings (Narva, Koidula, Luhamaa, Saatse) and says nothing about rail; earlier editions of this briefing also said four.",
+  "verdict": "Contested",
+  "verdict_note": "Most likely a counting difference: four road crossings closed, while the rail crossing stays open for freight."
+ },
+ {
+  "key": "2026-12-01|c2",
+  "date": "2026-12-01",
+  "order": 2,
+  "claim": "Estonian border guards left a busload of mostly Estonian citizens stranded overnight between checkpoints before the closure",
+  "claimed_by": "Governor of Russia's Pskov region, relayed by Meduza",
+  "evidence": "Unverified claim",
+  "conflict": "No Estonian comment found; the closure officially began only on the evening of 30 November.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A one-sided official account; a delay may have happened, but the details are not verified."
+ },
+ {
+  "key": "2026-12-01|c3",
+  "date": "2026-12-01",
+  "order": 3,
+  "claim": "Belarus has begun inspecting militia units near the Lithuanian border and is issuing them rifles",
+  "claimed_by": "Belarusian regional police channels, relayed by Militarnyi, UNITED24 and UA.News",
+  "evidence": "Official statement",
+  "conflict": "Yesterday it rested on one Ukrainian outlet; now traced to Belarusian official channels. The scale is not known and Lithuania has not commented.",
+  "verdict": "Likely",
+  "verdict_note": "The drills are announced by Belarusian authorities; claims of mass arming go beyond what is shown."
+ },
+ {
+  "key": "2026-12-01|c4",
+  "date": "2026-12-01",
+  "order": 4,
+  "claim": "Estonia's border closure is simply a continuation of its unfriendly policy toward Russia, not a response to Russian actions",
+  "claimed_by": "Kremlin spokesman Dmitry Peskov; Russian foreign ministry",
+  "evidence": "Official statement",
+  "conflict": "Estonia cites arson plots against defence firms that its security service attributes to Russian military intelligence; Russia denies involvement.",
+  "verdict": "Disputed",
+  "verdict_note": "Estonia has set out specific incidents; Russia offers no evidence against them, though not all of Estonia's evidence is public."
+ },
+ {
+  "key": "2026-12-01|c5",
+  "date": "2026-12-01",
+  "order": 5,
+  "claim": "Russian officials are building a case to justify future aggression against the Baltic states",
+  "claimed_by": "ISW, 28 and 30 November assessments",
+  "evidence": "Analysis",
+  "conflict": "Russia denies any intention to attack; Lithuania's 2026 assessment says an attack is possible in the longer term but not inevitable.",
+  "verdict": "Likely",
+  "verdict_note": "The narrative campaign is well documented; whether it signals a decision to attack is not established."
+ },
+ {
+  "key": "2026-12-01|c6",
+  "date": "2026-12-01",
+  "order": 6,
+  "claim": "Estonia lets Ukraine use its airspace to attack Russia",
+  "claimed_by": "Russian foreign ministry, repeated in coverage of the closure",
+  "evidence": "Unverified claim",
+  "conflict": "Estonia denies it; no evidence has been published.",
+  "verdict": "Unsupported",
+  "verdict_note": "Repeated widely, never backed by evidence."
  }
 ]

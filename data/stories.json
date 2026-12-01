@@ -1948,5 +1948,55 @@
   "evidence": "Imagery or documents",
   "corroboration": "Yle's satellite imagery (Planet Labs), relayed by Militarnyi and other Ukrainian outlets; no Finnish official comment found.",
   "analysis": "Consistent with the Lithuanian baseline and with Western warnings that Russia is rebuilding forces along NATO's north-eastern flank for the longer term. Infrastructure is not troops: the units meant for it are still in Ukraine."
+ },
+ {
+  "key": "2026-12-01|estonia-border-closed",
+  "date": "2026-12-01",
+  "order": 1,
+  "title": "Estonia's road border with Russia is now closed",
+  "summary": "Estonia shut its four road crossings with Russia at 19:00 local time on 30 November, with gates closing on both sides at Narva and Ivangorod. Estonia's border chief said about 200 people crossed in the final hours; queues of a day or more had formed earlier in the week. The closure is indefinite and will be reviewed after six months; freight rail remains open, and Prime Minister Kristen Michal said rail could also be closed if the security situation does not improve. Estonia cites arson plots against defence companies that it attributes to Russian military intelligence, as well as damage to undersea infrastructure and the removal of buoys from the Narva River by Russian border guards.",
+  "evidence": "Official statement",
+  "corroboration": "Estonia's Police and Border Guard Board, AFP reporters at Narva and Ivangorod, Reuters and Meduza all agree on the closure. They differ on the number of crossings: the Estonian agency lists four road crossings, while Reuters and AFP write of five, probably counting the rail crossing.",
+  "analysis": "The step is a political and security measure, not a sign of military escalation. Its main costs fall on families and Narva residents, which Russian messaging is already exploiting. Readers should treat 'five crossings' as a counting difference, not a contradiction about what closed."
+ },
+ {
+  "key": "2026-12-01|moscow-response",
+  "date": "2026-12-01",
+  "order": 2,
+  "title": "Moscow responds with criticism, not countermeasures",
+  "summary": "Kremlin spokesman Dmitry Peskov said Moscow regretted Estonia's decision, called it part of an unfriendly policy and said people on both sides would suffer, adding that Russia had no contacts through which to discuss it. The governor of Russia's Pskov region claimed that Estonian border guards closed the Koidula crossing early on 29 November, leaving a bus with 62 passengers, mostly Estonian citizens, stranded overnight between checkpoints.",
+  "evidence": "Official statement",
+  "corroboration": "Peskov's remarks are reported by Reuters and The Moscow Times. The bus account comes only from the Russian governor, relayed by Meduza; no Estonian response was found.",
+  "analysis": "So far Russia has answered with words, not reprisals. The governor's story may contain a real delay, but it is one-sided and fits a wider effort, documented by Propastop, to portray Estonia as harming ordinary people."
+ },
+ {
+  "key": "2026-12-01|belarus-militia-confirmed",
+  "date": "2026-12-01",
+  "order": 3,
+  "title": "Belarus's militia drills near Lithuania traced to official Belarusian channels",
+  "summary": "Yesterday's single-source report that Belarus was inspecting 'people's militia' units near the Lithuanian border now has a clearer origin: Grodno regional police and a pro-government channel announced readiness checks in the Voronovo and Oshmyany districts on 28 November, with volunteers issued AK-74 rifles and trained in tactical medicine and martial-law tasks. A senior Belarusian Security Council official visited Oshmyany and described the militia as part of the military security system.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by Militarnyi and UNITED24 Media, both citing Belarusian official channels. Lithuania has not publicly commented.",
+  "analysis": "The drills are likely real, but they involve local volunteers rather than regular troops. They fit Minsk's long-running effort to build territorial defence and send a signal to Lithuania; ISW reports no significant Belarusian military activity."
+ },
+ {
+  "key": "2026-12-01|nato-ministers",
+  "date": "2026-12-01",
+  "order": 4,
+  "title": "NATO foreign ministers meet as allies rethink protection of military sites",
+  "summary": "NATO foreign ministers meet in Brussels on 2 December to discuss Russian threats, defence spending and support for Ukraine, after the Russian missile incursion into Poland and recent sabotage, drone and cyber incidents. One NATO AWACS aircraft has already been moved to Šiauliai in Lithuania. Separately, Newsweek, as translated by Meduza, reports that NATO countries are studying whether to move command posts, hospitals and depots underground; a senior officer said no ally yet has that capability at scale.",
+  "evidence": "Official statement",
+  "corroboration": "The meeting agenda comes from a NATO spokesperson via Ukrainian media; the AWACS move was announced by Lithuania's defence ministry and NATO's air command. The underground study is a single-outlet feature based on named officers.",
+  "analysis": "These are signs of long-term preparation by NATO, not of an imminent Russian move. Expect strong statements from the meeting; judge them by any concrete decisions on air defence for the eastern flank."
+ },
+ {
+  "key": "2026-12-01|latvia-estonia-hybrid",
+  "date": "2026-12-01",
+  "order": 5,
+  "title": "Latvia and Estonia pledge closer work against Russian hybrid threats",
+  "summary": "Latvia's new foreign minister made his first trip abroad to Tallinn on 30 November. The two ministers discussed regional security, sanctions and support for Ukraine; Latvia expressed solidarity over Russian attacks on Estonian defence sites and praised joint work after Latvian nationals were arrested in Estonia for allegedly being hired by Russia for sabotage.",
+  "evidence": "Official statement",
+  "corroboration": "Based on a Latvian foreign ministry release reported by LSM.",
+  "analysis": "A sign of Baltic coordination after Latvia's earlier public doubts about Estonia's closure, which Russian media had used to claim Baltic disunity."
  }
 ]

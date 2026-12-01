@@ -735,5 +735,38 @@
   "conflict": "Lapkričio 24 d. sprendimuose teigiama, kad grąžinimas į Baltarusiją, kai migrantai naudojami kaip įrankis, pats savaime nėra neteisėtas, tačiau visose trijose bylose nustatyti pažeidimai, įskaitant kompensaciją keturiems sulaikytiems žmonėms Lietuvoje.",
   "verdict": "Misleading",
   "verdict_note": "Nutylimi teismo nustatyti pažeidimai."
+ },
+ {
+  "key": "2026-12-01|forced-relocation",
+  "date": "2026-12-01",
+  "order": 1,
+  "claim": "ES migracijos paktas verčia Baltijos šalis priimti migrantus iš kitų ES šalių",
+  "claimed_by": "Pasikartojantis teiginys socialiniuose tinkluose ir rusakalbėje žiniasklaidoje",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Paktas leidžia kiekvienai valstybei rinktis perkėlimą, mokėjimą ar kitą paramą; Lietuva už 2027 m. pasirinko mokėti.",
+  "verdict": "False",
+  "verdict_note": "Pakto tekstas suteikia valstybėms pasirinkimą; gruodžio 3 d. Tarybos sprendimas nustato įnašus, o ne priverstinį priėmimą."
+ },
+ {
+  "key": "2026-12-01|estonia-migration-push",
+  "date": "2026-12-01",
+  "order": 2,
+  "claim": "Uždarius kelių pasienio punktus, Rusija gali stumti migrantus prie Estijos sienos",
+  "claimed_by": "Estijos pasienio pareigūnai ir komentatoriai, kaip planavimo scenarijų",
+  "evidence": "Analizė",
+  "conflict": "Uždarymas įsigaliojo lapkričio 30 d., ir apie migrantų telkimąsi Rusijos pusėje nepranešta.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Tikėtinas, ankstesniais įvykiais grįstas scenarijus, o ne užfiksuotas įvykis."
+ },
+ {
+  "key": "2026-12-01|latvia-pressure-over",
+  "date": "2026-12-01",
+  "order": 3,
+  "claim": "Baltarusijos spaudimas Latvijos pasieniui baigėsi",
+  "claimed_by": "Išvados iš Latvijos lapkričio pabaigos dienų be bandymų",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Naujų duomenų nuo lapkričio 27 d. nėra; 2026 m. sumos tebeviršija 2025 m.",
+  "verdict": "Unsupported",
+  "verdict_note": "Trumpas atoslūgis vienoje nevienodoje serijoje."
  }
 ]

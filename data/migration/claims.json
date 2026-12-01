@@ -735,5 +735,38 @@
   "conflict": "The 24 November judgments said returns to Belarus were not unlawful in themselves in the context of instrumentalisation, but found violations in all three cases, including compensation for four detained people in Lithuania.",
   "verdict": "Misleading",
   "verdict_note": "Leaves out the violations the court found."
+ },
+ {
+  "key": "2026-12-01|forced-relocation",
+  "date": "2026-12-01",
+  "order": 1,
+  "claim": "The EU Migration Pact forces the Baltic states to accept migrants from other EU countries",
+  "claimed_by": "Recurring claim on social media and in Russian-language outlets",
+  "evidence": "Unverified claim",
+  "conflict": "The Pact lets each state choose relocation, payment or other support; Lithuania has chosen to pay for 2027.",
+  "verdict": "False",
+  "verdict_note": "The Pact's text gives states a choice; the 3 December Council decision sets contributions, not forced intake."
+ },
+ {
+  "key": "2026-12-01|estonia-migration-push",
+  "date": "2026-12-01",
+  "order": 2,
+  "claim": "Russia may push migrants toward Estonia's border once the road crossings close",
+  "claimed_by": "Estonian border officials and commentators, as a planning scenario",
+  "evidence": "Analysis",
+  "conflict": "The closure took effect on 30 November with no reported gathering of migrants on the Russian side.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A plausible scenario based on past events, not an observed one."
+ },
+ {
+  "key": "2026-12-01|latvia-pressure-over",
+  "date": "2026-12-01",
+  "order": 3,
+  "claim": "Pressure from Belarus on Latvia's border has ended",
+  "claimed_by": "Inferred from Latvia's late-November days without attempts",
+  "evidence": "Official statement",
+  "conflict": "No new figures since 27 November; 2026 totals remain above 2025.",
+  "verdict": "Unsupported",
+  "verdict_note": "A short lull in one uneven series."
  }
 ]

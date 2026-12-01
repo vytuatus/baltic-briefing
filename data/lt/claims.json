@@ -2187,5 +2187,71 @@
   "conflict": "Rusija neigia ketinanti pulti; Lietuvos 2026 m. vertinime teigiama, kad ilgesniu laikotarpiu puolimas įmanomas, bet neišvengiamas.",
   "verdict": "Likely",
   "verdict_note": "Informacinė kampanija gerai dokumentuota; ar ji rodo sprendimą pulti, nenustatyta."
+ },
+ {
+  "key": "2026-12-01|c1",
+  "date": "2026-12-01",
+  "order": 1,
+  "claim": "Estija uždarė penkis pasienio punktus su Rusija",
+  "claimed_by": "„Reuters“ ir AFP pranešimai, „The Moscow Times“",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Estijos policijos ir pasienio apsaugos valdyba nurodo keturis kelių pasienio punktus (Narvos, Koidulos, Luhamaa, Saatse) ir nieko nesako apie geležinkelį; ankstesniuose šios apžvalgos leidimuose taip pat nurodyti keturi.",
+  "verdict": "Contested",
+  "verdict_note": "Greičiausiai skaičiavimo skirtumas: uždaryti keturi kelių pasienio punktai, o geležinkelio perėja lieka atvira kroviniams."
+ },
+ {
+  "key": "2026-12-01|c2",
+  "date": "2026-12-01",
+  "order": 2,
+  "claim": "Prieš uždarymą Estijos pasieniečiai paliko autobusą, kuriame daugiausia buvo Estijos piliečiai, naktį įstrigusį tarp pasienio punktų",
+  "claimed_by": "Rusijos Pskovo srities gubernatorius, perduota „Meduzos“",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Estijos komentaro nerasta; oficialiai uždarymas prasidėjo tik lapkričio 30 d. vakarą.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Vienpusiškas oficialus pasakojimas; vėlavimas galėjo būti, tačiau detalės nepatikrintos."
+ },
+ {
+  "key": "2026-12-01|c3",
+  "date": "2026-12-01",
+  "order": 3,
+  "claim": "Baltarusija pradėjo tikrinti milicijos dalinius prie Lietuvos sienos ir dalyti jiems šautuvus",
+  "claimed_by": "Baltarusijos regioninės policijos kanalai, perduoti „Militarnyi“, UNITED24 ir „UA.News“",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Vakar tai rėmėsi vienu Ukrainos leidiniu; dabar atsekta iki oficialių Baltarusijos kanalų. Mastas nežinomas, Lietuva nekomentavo.",
+  "verdict": "Likely",
+  "verdict_note": "Pratybas paskelbė Baltarusijos institucijos; teiginiai apie masinį ginklavimą viršija tai, kas parodyta."
+ },
+ {
+  "key": "2026-12-01|c4",
+  "date": "2026-12-01",
+  "order": 4,
+  "claim": "Estijos sienos uždarymas tėra jos nedraugiškos politikos Rusijai tęsinys, o ne atsakas į Rusijos veiksmus",
+  "claimed_by": "Kremliaus atstovas Dmitrijus Peskovas; Rusijos užsienio reikalų ministerija",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Estija nurodo padegimo planus prieš gynybos įmones, kuriuos jos saugumo tarnyba priskiria Rusijos karinei žvalgybai; Rusija neigia dalyvavusi.",
+  "verdict": "Disputed",
+  "verdict_note": "Estija nurodė konkrečius incidentus; Rusija nepateikia jiems prieštaraujančių įrodymų, nors ne visi Estijos įrodymai vieši."
+ },
+ {
+  "key": "2026-12-01|c5",
+  "date": "2026-12-01",
+  "order": 5,
+  "claim": "Rusijos pareigūnai rengia pagrindą būsimai agresijai prieš Baltijos šalis pateisinti",
+  "claimed_by": "ISW, lapkričio 28 ir 30 d. vertinimai",
+  "evidence": "Analizė",
+  "conflict": "Rusija neigia ketinanti pulti; Lietuvos 2026 m. vertinime teigiama, kad ilgesniu laikotarpiu puolimas įmanomas, bet neišvengiamas.",
+  "verdict": "Likely",
+  "verdict_note": "Informacinė kampanija gerai dokumentuota; ar ji rodo sprendimą pulti, nenustatyta."
+ },
+ {
+  "key": "2026-12-01|c6",
+  "date": "2026-12-01",
+  "order": 6,
+  "claim": "Estija leidžia Ukrainai naudoti savo oro erdvę atakoms prieš Rusiją",
+  "claimed_by": "Rusijos užsienio reikalų ministerija, kartojama nušviečiant uždarymą",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Estija tai neigia; jokių įrodymų nepaskelbta.",
+  "verdict": "Unsupported",
+  "verdict_note": "Plačiai kartojama, bet niekada nepagrįsta įrodymais."
  }
 ]
