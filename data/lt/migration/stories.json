@@ -638,5 +638,45 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "Naujausi Latvijos ir Lietuvos pasieniečių duomenys, kuriuos paskelbė LSM, LRT ir „reform.news“.",
   "analysis": "Duomenų skelbimo pauzė nėra įrodymas, kad spaudimas baigėsi; skaičiuojami bandymai, o ne žmonės."
+ },
+ {
+  "key": "2026-12-02|latvia-border-chief",
+  "date": "2026-12-02",
+  "order": 1,
+  "title": "Latvijos pasieniečių vadas: kirsti sieną gerokai sunkiau, bet padėtis lieka labai įtempta",
+  "summary": "Lapkričio 30 d. paskelbtame interviu Valstybės sienos apsaugos tarnybos vadovas Guntis Pujātas sakė, kad nuo rugpjūtį su kariuomenės ir policijos parama pradėtos operacijos „Vilkatis“ neteisėtai kirsti sieną iš Baltarusijos tapo gerokai sunkiau, o pažeidimų sumažėjo maždaug perpus. Mėnesio bandymų sumažėjo nuo 2 400 gegužę iki mažiau nei 1 000 spalį, tačiau šių metų suma viršijo 13 000. Jis sakė, kad šiais metais sulaikyti 121 vairuotojas ir organizatorius, daugiau nei 1 000 žmonių be leidimo paliko Muceniekų prieglobsčio centrą, o tarnybai reikia dar 145 pareigūnų.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Interviu lvportals.lv, apie kurį pranešė „S Ziņas“; skaičiai sutampa su anksčiau paskelbtomis pasieniečių sumomis.",
+  "analysis": "Sumažėjimas oficialiuose duomenyse tikras, tačiau priežastinis ryšys neįrodytas: įtakos turi ir sezoniškumas, ir pačios Baltarusijos pasirinkimai. Pasitraukimai iš Muceniekų rodo, kodėl kitos ES valstybės stebi tolesnį judėjimą iš Baltijos šalių."
+ },
+ {
+  "key": "2026-12-02|lithuania-belarus-migration-talks",
+  "date": "2026-12-02",
+  "order": 2,
+  "title": "Lietuva per pirmąjį nuo 2020 m. pokalbį su Baltarusija kėlė migracijos klausimą",
+  "summary": "Lietuvos premjeras sakė, kad lapkričio mėn. susitikime su Baltarusijos užsienio reikalų viceministru Vilnius kėlė migracijos kaip įrankio, pasienio incidentų ir oro erdvės pažeidimų klausimus ir kad nieko nesutarta. Prezidento patarėjas sakė, kad iš Baltarusijos toliau atkeliauja migrantai, balionai ir dronai. Užsienio reikalų ministras susitikimą apibūdino kaip techninį ir paminėjo pasienio incidentus bei Astravo atominę elektrinę.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "LRT/BNS ir „Naša Niva“; Minskas savo versijos nepateikė.",
+  "analysis": "Tiesioginis kontaktas teoriškai galėtų sumažinti organizuotą spaudimą, tačiau pokyčių vietoje kol kas nematyti. Skirtingi ministrų akcentai apsunkina pokalbių tikslo vertinimą."
+ },
+ {
+  "key": "2026-12-02|council-pool-agenda",
+  "date": "2026-12-02",
+  "order": 3,
+  "title": "Gruodžio 3 d. ES ministrai turi sutarti dėl 2027 m. solidarumo fondo ir nukrypimų",
+  "summary": "Teisingumo ir vidaus reikalų tarybos preliminarioje darbotvarkėje numatytas politinis susitarimas dėl dviejų migracijos ir prieglobsčio pakto įgyvendinimo sprendimų: 2027 m. metinio solidarumo fondo ir sprendimo, leidžiančio reikšmingą migracijos padėtį patiriančioms valstybėms narėms nukrypti nuo savo įnašų. Abu klausimai pažymėti kaip tokie, dėl kurių gali būti prašoma balsuoti. Ministrai taip pat aptars metinę prieglobsčio ir migracijos ataskaitą.",
+  "evidence": "Vaizdai ar dokumentai",
+  "corroboration": "Tarybos dokumentas CM 4999/1/26 REV 1; ankstesni BNS pranešimai apie gruodžio 3 d. sprendimą.",
+  "analysis": "Tai pagrindinė data šios apžvalgos klausimui. Sprendimai nustato, kiek prisideda kiekviena valstybė ir kas gali sumažinti savo dalį; jie neįpareigoja nė vienos Baltijos šalies priimti migrantų, nes kiekviena valstybė pati renkasi, kaip prisidėti."
+ },
+ {
+  "key": "2026-12-02|estonia-no-push-day-two",
+  "date": "2026-12-02",
+  "order": 4,
+  "title": "Uždaryta Estijos siena: migrantų stūmimo ženklų vis dar nėra",
+  "summary": "Pirmąją visą Estijos kelių sienos uždarymo dieną nei Estijos institucijos, nei žiniasklaida nepranešė apie migrantų judėjimą sienos link. Lietuvos užsienio reikalų ministras sakė, kad dėl to Lietuva vargu ar taps pagrindiniu tranzito maršrutu.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "LRT, „Defense News“ ir „Meduza“ praneša apie ramų uždarymą.",
+  "analysis": "Suomijos 2023 m. patirtis rodo, kad stūmimas gali prasidėti beveik be įspėjimo, todėl stebėjimas tęsiasi, tačiau kol kas tai scenarijus, o ne įvykis."
  }
 ]

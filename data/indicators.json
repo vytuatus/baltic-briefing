@@ -4717,5 +4717,148 @@
   "trend": "Unchanged",
   "note": "No reports of equipment trains moving toward Baltic borders.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-02|troops",
+  "date": "2026-12-02",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Troop movements toward Baltic borders",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of Russian forces moving toward the Baltic states, Poland or Finland. The latest imagery-based reporting (Yle, 23 November) concerns long-term rebuilding of the Kamenka garrison near Finland, whose soldiers are fighting in Ukraine.",
+  "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-02|kaliningrad",
+  "date": "2026-12-02",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Kaliningrad activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Polish jets intercepted a Russian Il-20 reconnaissance plane about 50 km north of Ustka over international waters on 1 December; it had its transponder off and no flight plan and turned back without entering Polish airspace. No other new activity reported. NATO's German-led drills in Lithuania end on 3 December.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-02|belarus",
+  "date": "2026-12-02",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Belarus activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new military activity reported. Lithuania confirmed a November meeting with Belarus's deputy foreign minister, its first bilateral contact since 2020, where it raised migration, airspace incidents and the Astravets nuclear plant. The local militia readiness checks near Lithuania reported on 28 November remain the latest military item.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-02|exercises",
+  "date": "2026-12-02",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Announced exercises",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No major Russian or Belarusian exercise near Baltic borders announced. NATO's German-led drills in Lithuania end on 3 December.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-02|gps",
+  "date": "2026-12-02",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS jamming and spoofing",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new interference episode in the Baltic region first reported. The 21–22 November interference near Stockholm, which affected flights from the Baltic capitals, remains officially unattributed.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-02|airspace",
+  "date": "2026-12-02",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Airspace violations and drones",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new violation reported. The Il-20 intercepted by Poland stayed in international airspace. Lithuania's presidential adviser said on 1 December that balloons and drones keep coming from Belarus, but named no new incident. Rutte said NATO may send more surveillance assets to Poland.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-02|sabotage",
+  "date": "2026-12-02",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotage incidents",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new Russia-linked sabotage case first reported. Rutte listed the Estonian arson attempt and the drone found near a German airport among recent Russian hostile acts; Moscow denies them.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-02|border",
+  "date": "2026-12-02",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Border pressure from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Estonia's road border with Russia is closed with no exceptions, the interior minister says; freight rail stays open. Meduza independently reports that a bus failed to clear Estonian control in time on the night of 28 November and its passengers spent the night between checkpoints. No incident since the closure. Lithuania's foreign minister says Lithuania is unlikely to become a main transit route.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-02|rhetoric",
+  "date": "2026-12-02",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Official Russian rhetoric",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new explicit threat by a senior Russian official. On 1 December Kremlin spokesman Peskov welcomed European leaders willing to talk to Moscow and said a future European security arrangement was discussed with US envoys. Earlier statements calling Estonia's closure provocative remain on record.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-02|mobilization",
+  "date": "2026-12-02",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilization and reservist call-ups",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No Russian mobilization decree and no reporting on reservist call-ups aimed at the Baltic direction.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-02|hospitals",
+  "date": "2026-12-02",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Field hospitals and hospital beds",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new information. The September report of 16,000–20,000 extra military beds near the Baltic states remains a single, anonymous-source claim. No field hospitals reported near Baltic borders.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-12-02|blood",
+  "date": "2026-12-02",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Blood supplies",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No public reporting of blood supplies moved toward Baltic borders. Absence of reporting is not proof of absence: this sign usually surfaces late, through Western officials.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-02|rail",
+  "date": "2026-12-02",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Rail transport toward the Baltic direction",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No reports of equipment trains moving toward Baltic borders.",
+  "evidence": "Analysis"
  }
 ]

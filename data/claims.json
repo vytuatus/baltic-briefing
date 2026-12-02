@@ -2253,5 +2253,60 @@
   "conflict": "Estonia denies it; no evidence has been published.",
   "verdict": "Unsupported",
   "verdict_note": "Repeated widely, never backed by evidence."
+ },
+ {
+  "key": "2026-12-02|c1",
+  "date": "2026-12-02",
+  "order": 1,
+  "claim": "Ukraine has information on new Russian plans to destabilise the Baltic states",
+  "claimed_by": "President Volodymyr Zelensky (30 November)",
+  "evidence": "Unverified claim",
+  "conflict": "No Baltic government or intelligence service has confirmed or commented; Zelensky gave no names, dates or details.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Plausible in general terms and consistent with Baltic services' warnings, but nothing specific can be checked."
+ },
+ {
+  "key": "2026-12-02|c2",
+  "date": "2026-12-02",
+  "order": 2,
+  "claim": "Lithuania's meeting with a Belarusian deputy foreign minister marks a shift in its Belarus policy",
+  "claimed_by": "Lithuanian opposition politicians; framing in some Belarusian outlets",
+  "evidence": "Official statement",
+  "conflict": "The government says it is not a warming and that sanctions stay. Its own accounts differ: the prime minister calls the meeting political, the foreign minister technical; a governing MP suggests US pressure, which the foreign minister denies.",
+  "verdict": "Disputed",
+  "verdict_note": "No agreements were reached and sanctions remain, so a policy shift is not shown; the mixed messages leave room for interpretation."
+ },
+ {
+  "key": "2026-12-02|c3",
+  "date": "2026-12-02",
+  "order": 3,
+  "claim": "Estonian border guards left a busload of mostly Estonian citizens stranded overnight between checkpoints before the closure",
+  "claimed_by": "Pskov regional governor; Russian state media",
+  "evidence": "Imagery or documents",
+  "conflict": "Meduza independently reports that a bus failed to clear Estonian border control in time on the night of 28 November and its passengers spent the night between checkpoints; it does not support the suggestion that this was deliberate.",
+  "verdict": "Likely",
+  "verdict_note": "The stranding itself now looks real; the Russian framing that Estonian guards deliberately abandoned passengers is not supported."
+ },
+ {
+  "key": "2026-12-02|c4",
+  "date": "2026-12-02",
+  "order": 4,
+  "claim": "Estonia has closed five border crossing points with Russia",
+  "claimed_by": "Reuters and AFP reports; Defense News",
+  "evidence": "Official statement",
+  "conflict": "Defense News counts two crossings in Narva and three in southern Estonia; Estonia's Police and Border Guard Board and LRT list four (Narva, Koidula, Luhamaa, Saatse).",
+  "verdict": "Contested",
+  "verdict_note": "A counting difference, most likely over whether Narva has one or two checkpoints; all sources agree every road crossing is shut and freight rail stays open."
+ },
+ {
+  "key": "2026-12-02|c5",
+  "date": "2026-12-02",
+  "order": 5,
+  "claim": "A Russian reconnaissance plane flew near Polish airspace with its transponder off",
+  "claimed_by": "Polish Defence Minister Władysław Kosiniak-Kamysz",
+  "evidence": "Official statement",
+  "conflict": "No Russian comment; no source says the plane entered Polish airspace.",
+  "verdict": "Confirmed",
+  "verdict_note": "Officially stated by Poland; the flight stayed over international waters and is not an airspace violation."
  }
 ]

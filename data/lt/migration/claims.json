@@ -768,5 +768,60 @@
   "conflict": "Naujų duomenų nuo lapkričio 27 d. nėra; 2026 m. sumos tebeviršija 2025 m.",
   "verdict": "Unsupported",
   "verdict_note": "Trumpas atoslūgis vienoje nevienodoje serijoje."
+ },
+ {
+  "key": "2026-12-02|forced-relocation",
+  "date": "2026-12-02",
+  "order": 1,
+  "claim": "ES migracijos paktas verčia Baltijos šalis priimti migrantus iš kitų ES šalių",
+  "claimed_by": "Socialinių tinklų įrašai ir kai kurie politikai",
+  "evidence": "Vaizdai ar dokumentai",
+  "conflict": "Tarybos gruodžio 3 d. darbotvarkė rodo, kad ministrai nustatys 2027 m. fondą ir leis nukrypimus; pagal paktą kiekviena valstybė renkasi perkėlimą, mokėjimą ar kitą paramą, o Lietuva pasirinko mokėti.",
+  "verdict": "False",
+  "verdict_note": "Pareigos priimti perkeliamus žmones nėra; valstybės gali vietoj to mokėti ar teikti kitą paramą."
+ },
+ {
+  "key": "2026-12-02|latvia-pressure-over",
+  "date": "2026-12-02",
+  "order": 2,
+  "claim": "Baltarusijos spaudimas Latvijos pasieniui baigėsi",
+  "claimed_by": "Kai kurie žiniasklaidos pastarųjų dienų be bandymų aiškinimai",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Latvijos pasieniečių vadas sako, kad kirsti sieną sunkiau, tačiau padėtis lieka labai įtempta; Lietuvos prezidento patarėjas sako, kad migrantai toliau bando kirsti sieną.",
+  "verdict": "Unsupported",
+  "verdict_note": "Mėnesio skaičiai mažesni, tačiau pareigūnai sako, kad spaudimas tęsiasi; ramios dienos ir anksčiau baigdavosi naujais pikais."
+ },
+ {
+  "key": "2026-12-02|vilkatis-halved",
+  "date": "2026-12-02",
+  "order": 3,
+  "claim": "Latvijos operacija „Vilkatis“ perpus sumažino pasienio pažeidimų",
+  "claimed_by": "Latvijos Valstybės sienos apsaugos tarnybos vadovas Guntis Pujātas",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Mėnesio duomenys nuo gegužės iki spalio iš tiesų mažėja, tačiau dalį sumažėjimo galėtų paaiškinti ir sezoniškumas, ir pačios Baltarusijos sprendimai; nepriklausomo vertinimo kol kas nėra.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Sumažėjimas matyti oficialiuose duomenyse; kiek jo lėmė operacija, neparodyta."
+ },
+ {
+  "key": "2026-12-02|lithuania-belarus-migration",
+  "date": "2026-12-02",
+  "order": 4,
+  "claim": "Per pirmąjį nuo 2020 m. pokalbį Lietuva kėlė Baltarusijai migracijos kaip įrankio klausimą",
+  "claimed_by": "Lietuvos premjeras Mindaugas Sinkevičius; prezidento patarėjas",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Užsienio reikalų ministro pasakojime minimas saugumas, pasienio incidentai ir Astravo elektrinė, bet ne tiesiogiai migracija; Minskas nekomentavo.",
+  "verdict": "Likely",
+  "verdict_note": "Taip teigia du aukšto rango pareigūnai; susitarimų nepasiekta."
+ },
+ {
+  "key": "2026-12-02|estonia-migration-push",
+  "date": "2026-12-02",
+  "order": 5,
+  "claim": "Uždarius kelių pasienio punktus, Rusija gali stumti migrantus prie Estijos sienos",
+  "claimed_by": "Komentatoriai ir dalis žiniasklaidos, remdamiesi Suomijos 2023 m. patirtimi",
+  "evidence": "Analizė",
+  "conflict": "Nuo uždarymo apie migrantų judėjimą Estijos sienos link nepranešta.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Stebėtinas scenarijus, o ne užfiksuotas įvykis."
  }
 ]

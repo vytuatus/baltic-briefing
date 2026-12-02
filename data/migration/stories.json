@@ -638,5 +638,45 @@
   "evidence": "Official statement",
   "corroboration": "Latest figures from the Latvian and Lithuanian border guards, as reported by LSM, LRT and reform.news.",
   "analysis": "A pause in publication is not proof that pressure has ended; the figures count attempts, not people."
+ },
+ {
+  "key": "2026-12-02|latvia-border-chief",
+  "date": "2026-12-02",
+  "order": 1,
+  "title": "Latvia's border chief: crossings much harder, but the situation stays very tense",
+  "summary": "In an interview published on 30 November, State Border Guard head Guntis Pujāts said illegal crossings from Belarus have become considerably harder since Operation Vilkatis began in August with army and police support, roughly halving offences. Monthly attempts fell from 2,400 in May to under 1,000 in October, but this year's total passed 13,000. He said 121 drivers and organisers were detained this year, more than 1,000 people left the Mucenieki asylum centre without permission, and the service needs 145 more officers.",
+  "evidence": "Official statement",
+  "corroboration": "Interview in lvportals.lv, reported by S Ziņas; figures match the border guard's earlier published totals.",
+  "analysis": "The fall is real in the official data, but cause and effect are not proven: seasonal patterns and Belarus's own choices also matter. The departures from Mucenieki show why other EU states watch onward movement from the Baltics."
+ },
+ {
+  "key": "2026-12-02|lithuania-belarus-migration-talks",
+  "date": "2026-12-02",
+  "order": 2,
+  "title": "Lithuania raised migration in first talks with Belarus since 2020",
+  "summary": "Lithuania's prime minister said Vilnius raised the instrumentalisation of migration, border incidents and airspace violations in a November meeting with Belarus's deputy foreign minister, and that nothing was agreed. The president's adviser said migrants, balloons and drones still come from Belarus. The foreign minister described the meeting as technical and mentioned border incidents and the Astravets nuclear plant.",
+  "evidence": "Official statement",
+  "corroboration": "LRT/BNS and Nasha Niva; Minsk has not given its account.",
+  "analysis": "Direct contact could in theory reduce organised pressure, but there is no sign yet of a change on the ground. The different emphasis in ministers' accounts makes the purpose of the talks hard to judge."
+ },
+ {
+  "key": "2026-12-02|council-pool-agenda",
+  "date": "2026-12-02",
+  "order": 3,
+  "title": "EU ministers to agree 2027 solidarity pool and derogations on 3 December",
+  "summary": "The Council's provisional agenda for the Justice and Home Affairs meeting lists political agreement on two implementing decisions under the Migration and Asylum Pact: the 2027 annual solidarity pool, and a decision letting member states facing a significant migratory situation derogate from their contributions. Both are marked as items where a vote may be requested. Ministers will also discuss the annual asylum and migration report.",
+  "evidence": "Imagery or documents",
+  "corroboration": "Council document CM 4999/1/26 REV 1; earlier BNS reporting on the 3 December decision.",
+  "analysis": "This is the key date for the user's concern. The decisions set how much each state contributes and who may reduce its share; they do not oblige any Baltic state to take migrants, because each state chooses how to contribute."
+ },
+ {
+  "key": "2026-12-02|estonia-no-push-day-two",
+  "date": "2026-12-02",
+  "order": 4,
+  "title": "Estonia's closed border: still no sign of a migrant push",
+  "summary": "On the first full day of Estonia's road border closure, no movement of migrants toward the border was reported by Estonian authorities or media. Lithuania's foreign minister said Lithuania is unlikely to become a main transit route as a result.",
+  "evidence": "Official statement",
+  "corroboration": "LRT, Defense News and Meduza report a quiet closure.",
+  "analysis": "The Finnish experience of 2023 shows a push can come with little warning, so watching continues, but for now it is a scenario, not an event."
  }
 ]

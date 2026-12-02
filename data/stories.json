@@ -1998,5 +1998,65 @@
   "evidence": "Official statement",
   "corroboration": "Based on a Latvian foreign ministry release reported by LSM.",
   "analysis": "A sign of Baltic coordination after Latvia's earlier public doubts about Estonia's closure, which Russian media had used to claim Baltic disunity."
+ },
+ {
+  "key": "2026-12-02|nato-ministers-brussels",
+  "date": "2026-12-02",
+  "order": 1,
+  "title": "NATO foreign ministers meet; Rutte warns Moscow, but no deal on shooting down missiles over Ukraine",
+  "summary": "NATO foreign ministers meet in Brussels on 2 December, with US Secretary of State Marco Rubio expected. On the eve of the meeting, Secretary General Mark Rutte said Russia's campaign of aggression against allies would fail and that Moscow could not beat NATO's unity or its forces. He also confirmed that allies have not agreed to Poland's request to intercept Russian missiles and drones while they are still over Ukraine, saying NATO can protect its own territory with existing tools and that more surveillance assets for Poland are being considered.",
+  "evidence": "Official statement",
+  "corroboration": "Rutte's remarks are reported by Time and Latin Times; a Bloomberg headline reports the same split over Poland's request. Time also reports Rubio's expected attendance.",
+  "analysis": "The tough language is aimed at deterrence and at reassuring the eastern flank, but the refusal to act over Ukraine shows the limits of allied appetite for escalation. For the Baltic states the practical outcome is more surveillance and air defence on NATO territory, not a change in posture toward Russia."
+ },
+ {
+  "key": "2026-12-02|lithuania-belarus-talks",
+  "date": "2026-12-02",
+  "order": 2,
+  "title": "Lithuania confirms first talks with a Belarusian official since 2020; ministers' accounts differ",
+  "summary": "Lithuania confirmed that its foreign ministry's political director met Belarus's deputy foreign minister in November, after the Belarusian outlet Zerkalo reported it. The president's adviser said migration, balloons and drones from Belarus were discussed and that the meeting does not mean warmer relations. Prime Minister Mindaugas Sinkevičius called the meeting political and said no agreements were reached; Foreign Minister Kęstutis Budrys called it technical, mentioned border incidents and the Astravets nuclear plant, and denied US pressure played a role. Opposition politicians criticised it as a policy shift; the government says EU sanctions stay.",
+  "evidence": "Official statement",
+  "corroboration": "LRT/BNS and Nasha Niva report the officials' statements. The agenda details come from Lithuanian officials only; Minsk has not given its account.",
+  "analysis": "The facts agree that a meeting happened and nothing was agreed; they disagree on its nature. A governing MP suggesting US pressure, which the foreign minister denies, adds to the uncertainty. Watch for Belarusian state media framing it as Lithuanian concessions."
+ },
+ {
+  "key": "2026-12-02|estonia-closure-day-one",
+  "date": "2026-12-02",
+  "order": 3,
+  "title": "Estonia's border closure in force; quiet first day, mixed Baltic reactions",
+  "summary": "Estonia's road crossings with Russia are now shut to pedestrians and vehicles, with the interior minister saying there will be no exceptions and no one can say how long the closure will last. Meduza reports only about 25 people waiting at Narva on the final morning after long queues earlier in the week, and confirms that a bus spent the night of 28 November between the two checkpoints after failing to clear Estonian control in time. LRT reports that Lithuania's prime minister called the closure logical while Latvia's prime minister called it a mistake; Lithuania's foreign minister expects Lithuania not to become a main transit route.",
+  "evidence": "Official statement",
+  "corroboration": "Defense News, Meduza and LRT agree the closure took effect without incident. The Latvian prime minister's remark comes from a single LRT summary without his reasoning.",
+  "analysis": "A visible split between Riga and Vilnius on the closure would be notable, but it rests on one brief line and should be checked before drawing conclusions. The Meduza account confirms that a bus was stranded but not the Russian claim that it was deliberate."
+ },
+ {
+  "key": "2026-12-02|zelensky-baltic-destabilisation",
+  "date": "2026-12-02",
+  "order": 4,
+  "title": "Zelensky says Ukraine has information on Russian plans to destabilise the Baltic states",
+  "summary": "On 30 November President Volodymyr Zelensky said Ukraine has information about further Russian attempts to expand destabilising activity, mentioning the Baltic states and Central Asia, and that Kyiv is ready to brief partners. He did not name countries, give dates or describe the plans. He also said Ukrainian intelligence had obtained internal Russian documents on war plans.",
+  "evidence": "Unverified claim",
+  "corroboration": "Reported by the Kyiv Independent and several aggregators, all relying on Zelensky's own statement. No Baltic government or intelligence service has commented.",
+  "analysis": "The claim fits what Baltic services already warn about, so it is plausible in general terms, but it adds no checkable detail. Kyiv also has an interest in keeping European attention on the Russian threat. Treat it as unconfirmed until a Baltic or allied service says more."
+ },
+ {
+  "key": "2026-12-02|poland-intercepts-il20",
+  "date": "2026-12-02",
+  "order": 5,
+  "title": "Polish jets intercept Russian Il-20 over the Baltic Sea",
+  "summary": "Polish fighter jets intercepted a Russian Il-20 reconnaissance aircraft about 50 km north of Ustka on 1 December, Defence Minister Władysław Kosiniak-Kamysz said. The plane had its transponder off and no flight plan, which he called a danger to civil aviation; it turned back toward Russia without entering Polish airspace.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by the Kyiv Independent from the Polish minister's statement; no Russian comment found.",
+  "analysis": "Such interceptions over the Baltic Sea are routine and are not airspace violations, so this is not counted as an incident. It does show continued Russian surveillance flights near NATO territory during a tense period with Poland."
+ },
+ {
+  "key": "2026-12-02|kremlin-european-security",
+  "date": "2026-12-02",
+  "order": 6,
+  "title": "Kremlin talks up dialogue with Europe while rejecting Estonia's accusations",
+  "summary": "Kremlin spokesman Dmitry Peskov said on 1 December that Moscow welcomes European leaders willing to engage with Russia, praising Italy's prime minister, and said a future European security arrangement was discussed during the recent visit of US envoys to Moscow. He made no threats. Russia continues to deny the sabotage accusations behind Estonia's closure.",
+  "evidence": "Official statement",
+  "corroboration": "TASS (Russian state media) report of the Kremlin briefing.",
+  "analysis": "The message aims to split European governments into those willing to talk and those, like Estonia, portrayed as hostile. It is consistent with the baseline's description of Moscow seeing a long confrontation with the West while using diplomacy to divide it."
  }
 ]

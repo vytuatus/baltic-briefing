@@ -2253,5 +2253,60 @@
   "conflict": "Estija tai neigia; jokių įrodymų nepaskelbta.",
   "verdict": "Unsupported",
   "verdict_note": "Plačiai kartojama, bet niekada nepagrįsta įrodymais."
+ },
+ {
+  "key": "2026-12-02|c1",
+  "date": "2026-12-02",
+  "order": 1,
+  "claim": "Ukraina turi informacijos apie naujus Rusijos planus destabilizuoti Baltijos šalis",
+  "claimed_by": "Prezidentas Volodymyras Zelenskis (lapkričio 30 d.)",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Nė viena Baltijos šalies vyriausybė ar žvalgybos tarnyba nepatvirtino ir nekomentavo; Zelenskis nepateikė pavardžių, datų ar detalių.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Bendrais bruožais tikėtina ir atitinka Baltijos šalių tarnybų įspėjimus, tačiau nieko konkretaus patikrinti negalima."
+ },
+ {
+  "key": "2026-12-02|c2",
+  "date": "2026-12-02",
+  "order": 2,
+  "claim": "Lietuvos susitikimas su Baltarusijos užsienio reikalų viceministru žymi jos politikos Baltarusijos atžvilgiu pokytį",
+  "claimed_by": "Lietuvos opozicijos politikai; kai kurių baltarusių leidinių pateikimas",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Vyriausybė sako, kad tai ne atšilimas ir kad sankcijos lieka. Jos pačios pasakojimai skiriasi: premjeras susitikimą vadina politiniu, užsienio reikalų ministras techniniu; valdančiosios daugumos Seimo narys užsimena apie JAV spaudimą, kurį užsienio reikalų ministras neigia.",
+  "verdict": "Disputed",
+  "verdict_note": "Susitarimų nepasiekta, o sankcijos lieka, todėl politikos pokytis neparodytas; prieštaringos žinios palieka erdvės interpretacijoms."
+ },
+ {
+  "key": "2026-12-02|c3",
+  "date": "2026-12-02",
+  "order": 3,
+  "claim": "Prieš uždarymą Estijos pasieniečiai paliko autobusą, kuriame daugiausia buvo Estijos piliečiai, naktį įstrigusį tarp pasienio punktų",
+  "claimed_by": "Pskovo srities gubernatorius; Rusijos valstybinė žiniasklaida",
+  "evidence": "Vaizdai ar dokumentai",
+  "conflict": "„Meduza“ nepriklausomai praneša, kad lapkričio 28 d. naktį autobusas nespėjo laiku pereiti Estijos pasienio kontrolės ir jo keleiviai nakvojo tarp pasienio punktų; tai nepatvirtina užuominos, kad tai padaryta tyčia.",
+  "verdict": "Likely",
+  "verdict_note": "Pats įstrigimas dabar atrodo tikras; Rusijos pateikimas, kad Estijos pasieniečiai tyčia paliko keleivius, nepagrįstas."
+ },
+ {
+  "key": "2026-12-02|c4",
+  "date": "2026-12-02",
+  "order": 4,
+  "claim": "Estija uždarė penkis pasienio punktus su Rusija",
+  "claimed_by": "„Reuters“ ir AFP pranešimai; „Defense News“",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "„Defense News“ skaičiuoja du pasienio punktus Narvoje ir tris pietų Estijoje; Estijos policijos ir pasienio apsaugos valdyba ir LRT nurodo keturis (Narvos, Koidulos, Luhamaa, Saatse).",
+  "verdict": "Contested",
+  "verdict_note": "Skaičiavimo skirtumas, greičiausiai dėl to, ar Narvoje yra vienas, ar du pasienio punktai; visi šaltiniai sutaria, kad uždaryti visi kelių pasienio punktai, o krovinių gabenimas geležinkeliu tęsiasi."
+ },
+ {
+  "key": "2026-12-02|c5",
+  "date": "2026-12-02",
+  "order": 5,
+  "claim": "Rusijos žvalgybinis lėktuvas skrido prie Lenkijos oro erdvės išjungtu atsakikliu",
+  "claimed_by": "Lenkijos gynybos ministras Władysławas Kosiniakas-Kamyszas",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Rusijos komentaro nėra; nė vienas šaltinis neteigia, kad lėktuvas įskrido į Lenkijos oro erdvę.",
+  "verdict": "Confirmed",
+  "verdict_note": "Oficialiai pareiškė Lenkija; skrydis vyko virš tarptautinių vandenų ir nėra oro erdvės pažeidimas."
  }
 ]

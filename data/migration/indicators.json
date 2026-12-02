@@ -1648,5 +1648,115 @@
   "trend": "Unchanged",
   "note": "No new misleading migration claim found. Russian messaging about Estonia's closure focuses on an 'Iron Curtain' and Russian speakers rather than migration.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-02|belarus-crossings",
+  "date": "2026-12-02",
+  "order": 1,
+  "group": "Belarus and Russia",
+  "indicator": "Crossing attempts from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Latvia's border guard chief says attempts fell from 2,400 in May to under 1,000 in October, with 13,035 recorded by 27 November against 12,046 in all of 2025. Lithuania's presidential adviser says migrants are still trying to cross. No new daily figures since 27 November. Attempts are counted, not people, and publication is uneven.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-02|smuggling",
+  "date": "2026-12-02",
+  "order": 2,
+  "group": "Belarus and Russia",
+  "indicator": "Smuggling networks and organised crossings",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new organised crossing, tunnel or smuggling case first reported. Latvia's border chief says 121 drivers and organisers were detained this year, about a third of them Latvian nationals, and fence damage is half of last year's level.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-02|russia-border",
+  "date": "2026-12-02",
+  "order": 3,
+  "group": "Belarus and Russia",
+  "indicator": "Russia border: Estonia, Latvia, Finland",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Estonia's road crossings stay closed with no exceptions; no movement of migrants toward the border was reported. Finland's border remains closed. Lithuania's foreign minister expects no major shift of traffic to Lithuania.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-02|eu-solidarity",
+  "date": "2026-12-02",
+  "order": 4,
+  "group": "EU and Schengen",
+  "indicator": "EU solidarity and relocation decisions",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "The Council agenda for 3 December lists political agreement on the 2027 solidarity pool and on derogations for states facing a significant migratory situation, with a vote possible. Estonia, Latvia and Lithuania are listed as 'at risk'; Lithuania has chosen to pay rather than relocate.",
+  "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-02|transfers",
+  "date": "2026-12-02",
+  "order": 5,
+  "group": "EU and Schengen",
+  "indicator": "Transfers back to the Baltic states",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of other EU countries planning to send migrants to the Baltic states. Lawful returns between EU states under the responsibility rules continue; Lithuania's voluntary intake from Cyprus has another group due in December.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-02|schengen-checks",
+  "date": "2026-12-02",
+  "order": 6,
+  "group": "EU and Schengen",
+  "indicator": "Border checks inside Schengen",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Poland's checks on its borders with Lithuania and Germany continue until 30 March 2027. No new decision on internal checks.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-02|onward-routes",
+  "date": "2026-12-02",
+  "order": 7,
+  "group": "EU and Schengen",
+  "indicator": "Onward routes through the Baltics",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Latvia's border chief says more than 1,000 people have left the Mucenieki asylum centre without permission this year, a sign of continued onward movement toward other EU states.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-02|asylum-capacity",
+  "date": "2026-12-02",
+  "order": 8,
+  "group": "Domestic",
+  "indicator": "Asylum claims and reception capacity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No capacity problem reported. Latvia's border guard says it needs 145 more officers to respond to alerts within 10–15 minutes.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-02|law-rights",
+  "date": "2026-12-02",
+  "order": 9,
+  "group": "Domestic",
+  "indicator": "Pushback law, courts and rights",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new ruling. Latvia's border chief calls for EU rule changes on removing asylum seekers and holding them in closed centres; Amnesty International continues to criticise the 24 November human rights judgments as weakening the ban on torture at borders.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-02|narratives",
+  "date": "2026-12-02",
+  "order": 10,
+  "group": "Information",
+  "indicator": "Migration disinformation and rhetoric",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new misleading migration claim found. Watch for Belarusian framing of the Lithuania–Belarus talks as Lithuanian concessions.",
+  "evidence": "Analysis"
  }
 ]

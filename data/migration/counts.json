@@ -598,5 +598,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None new rated Misleading, Unsupported or False."
+ },
+ {
+  "key": "2026-12-02|organised",
+  "date": "2026-12-02",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "None; no new escorted group, smuggling vehicle, tunnel or damage to border equipment first reported."
+ },
+ {
+  "key": "2026-12-02|measures",
+  "date": "2026-12-02",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "None new."
+ },
+ {
+  "key": "2026-12-02|eu",
+  "date": "2026-12-02",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None yet; the 2027 solidarity pool and derogation decisions are on the Council agenda for 3 December."
+ },
+ {
+  "key": "2026-12-02|transfers",
+  "date": "2026-12-02",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "None newly reported."
+ },
+ {
+  "key": "2026-12-02|claims",
+  "date": "2026-12-02",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None new rated Misleading, Unsupported or False."
  }
 ]

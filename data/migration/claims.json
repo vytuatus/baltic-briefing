@@ -768,5 +768,60 @@
   "conflict": "No new figures since 27 November; 2026 totals remain above 2025.",
   "verdict": "Unsupported",
   "verdict_note": "A short lull in one uneven series."
+ },
+ {
+  "key": "2026-12-02|forced-relocation",
+  "date": "2026-12-02",
+  "order": 1,
+  "claim": "The EU Migration Pact forces the Baltic states to accept migrants from other EU countries",
+  "claimed_by": "Social media posts and some politicians",
+  "evidence": "Imagery or documents",
+  "conflict": "The Council's 3 December agenda shows ministers will set the 2027 pool and allow derogations; under the Pact each state chooses relocation, payment or other support, and Lithuania has chosen to pay.",
+  "verdict": "False",
+  "verdict_note": "No obligation to accept relocated people exists; states can pay or give other support instead."
+ },
+ {
+  "key": "2026-12-02|latvia-pressure-over",
+  "date": "2026-12-02",
+  "order": 2,
+  "claim": "Pressure from Belarus on Latvia's border has ended",
+  "claimed_by": "Some media readings of recent days without crossing attempts",
+  "evidence": "Official statement",
+  "conflict": "Latvia's border chief says crossings are harder but the situation remains very tense; Lithuania's presidential adviser says migrants are still trying to cross.",
+  "verdict": "Unsupported",
+  "verdict_note": "Monthly numbers are lower, but officials say pressure continues; quiet days have been followed by new peaks before."
+ },
+ {
+  "key": "2026-12-02|vilkatis-halved",
+  "date": "2026-12-02",
+  "order": 3,
+  "claim": "Latvia's Operation Vilkatis has halved border offences",
+  "claimed_by": "Latvian State Border Guard head Guntis Pujāts",
+  "evidence": "Official statement",
+  "conflict": "Monthly figures do fall from May to October, but seasonal patterns and Belarus's own decisions could also explain part of the decline; no independent assessment yet.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "The decline is in official data; how much is due to the operation is not shown."
+ },
+ {
+  "key": "2026-12-02|lithuania-belarus-migration",
+  "date": "2026-12-02",
+  "order": 4,
+  "claim": "Lithuania raised migration instrumentalisation with Belarus in their first talks since 2020",
+  "claimed_by": "Lithuanian Prime Minister Mindaugas Sinkevičius; presidential adviser",
+  "evidence": "Official statement",
+  "conflict": "The foreign minister's account mentions security, border incidents and the Astravets plant but not migration explicitly; Minsk has not commented.",
+  "verdict": "Likely",
+  "verdict_note": "Two senior officials say so; no agreement was reached."
+ },
+ {
+  "key": "2026-12-02|estonia-migration-push",
+  "date": "2026-12-02",
+  "order": 5,
+  "claim": "Russia may push migrants toward Estonia's border once the road crossings close",
+  "claimed_by": "Commentators and some media, citing Finland's 2023 experience",
+  "evidence": "Analysis",
+  "conflict": "No movement of migrants toward the Estonian border has been reported since the closure.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A scenario to watch, not an observed event."
  }
 ]
