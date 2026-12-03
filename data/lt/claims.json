@@ -2308,5 +2308,71 @@
   "conflict": "Rusijos komentaro nėra; nė vienas šaltinis neteigia, kad lėktuvas įskrido į Lenkijos oro erdvę.",
   "verdict": "Confirmed",
   "verdict_note": "Oficialiai pareiškė Lenkija; skrydis vyko virš tarptautinių vandenų ir nėra oro erdvės pažeidimas."
+ },
+ {
+  "key": "2026-12-03|c1",
+  "date": "2026-12-03",
+  "order": 1,
+  "claim": "Rusija rengia provokacijas Lietuvos pasienyje su Karaliaučiaus sritimi",
+  "claimed_by": "Lietuvos prezidentas Gitanas Nausėda, remdamasis pasikartojančiais įspėjimais",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Įspėjimų detalės, datos ar šaltiniai neviešinti, o apie Rusijos karinį judėjimą prie sienos nepranešta; Maskva neigia turinti priešiškų planų.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Tikėtina, atsižvelgiant į ankstesnius incidentus ir Baltijos šalių žvalgybos įspėjimus, tačiau konkrečios rizikos pagal viešą informaciją patikrinti negalima."
+ },
+ {
+  "key": "2026-12-03|c2",
+  "date": "2026-12-03",
+  "order": 2,
+  "claim": "Lietuvos karių sustiprinimas rodo, kad NATO rengiasi kariniam susidūrimui su Rusija",
+  "claimed_by": "Rusijos užsienio reikalų viceministras Aleksandras Gruško",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Lietuva tai apibūdina kaip gynybinį dislokavimą savo teritorijoje prieš provokacijas; jokių puolamųjų pajėgų ar planų nepaskelbta.",
+  "verdict": "Unsupported",
+  "verdict_note": "Niekas paskelbtose priemonėse nerodo pasirengimo puolimui; teiginys kartoja nuolatinį Rusijos naratyvą."
+ },
+ {
+  "key": "2026-12-03|c3",
+  "date": "2026-12-03",
+  "order": 3,
+  "claim": "Latvija planuoja sustiprinti karius prie Karaliaučiaus srities",
+  "claimed_by": "„Gwara Media“ (gruodžio 2 d. pranešimas apie NATO susitikimą)",
+  "evidence": "Analizė",
+  "conflict": "Latvija nesiriboja su Karaliaučiaus sritimi; sustiprinimą paskelbė Lietuva, o Latvija nusprendė sugriežtinti patikras pasienyje su Rusija.",
+  "verdict": "False",
+  "verdict_note": "Akivaizdus Lietuvos ir Latvijos sprendimų supainiojimas kitaip tiksliame pranešime."
+ },
+ {
+  "key": "2026-12-03|c4",
+  "date": "2026-12-03",
+  "order": 4,
+  "claim": "Jungtinės Valstijos remia Lenkijos sprendimą numušti Rusijos raketas virš Ukrainos",
+  "claimed_by": "„Euromaidan Press“ antraštė; kai kurie socialinių tinklų įrašai",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Rubio sakė, kad apšaudoma šalis turi teisę numušti raketą ir kad Lenkijai reikėtų derinti veiksmus su Kyjivu; JAV pareigūnas sakė, kad turėtų sutikti visos 32 sąjungininkės, o Rutte sako, kad sutarimo nėra.",
+  "verdict": "Contested",
+  "verdict_note": "Rubio žodžiai buvo bendro pobūdžio; jokia oficiali JAV pozicija, pritarianti perėmimams virš Ukrainos, nepaskelbta."
+ },
+ {
+  "key": "2026-12-03|c5",
+  "date": "2026-12-03",
+  "order": 5,
+  "claim": "Lenkija siųstų karius ginti Baltijos šalių dar prieš įjungiant NATO 5 straipsnį",
+  "claimed_by": "„Onet“, remdamasis Lenkijos vyriausybės planais",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Gynybos ministras patvirtino, kad Lenkija padėtų nedelsdama ir prireikus veiktų viena, tačiau nesakė, kad pagalba apimtų karius.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Pažadas nedelsiant padėti pasakytas viešai; detalė apie karius – ne."
+ },
+ {
+  "key": "2026-12-03|c6",
+  "date": "2026-12-03",
+  "order": 6,
+  "claim": "Lapkričio pabaigos GPS trikdžius aplink Stokholmą sukėlė Rusija",
+  "claimed_by": "Danijos karinio jūrų laivyno analitikas DR laidoje; atvirųjų šaltinių analitikas, nurodantis į „tamsųjį“ laivą",
+  "evidence": "Analizė",
+  "conflict": "Švedijos transporto agentūra natūralios priežasties nerado, bet sako, kad šįkart įrodymų apie Rusijos atsakomybę neturi; Maskva neigia trukdanti oro eismui.",
+  "verdict": "Contested",
+  "verdict_note": "Atsižvelgiant į ankstesnius priskyrimus, Rusija yra labiausiai tikėtina įtariamoji, tačiau šis epizodas oficialiai nepriskirtas."
  }
 ]

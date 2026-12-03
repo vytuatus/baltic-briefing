@@ -4860,5 +4860,148 @@
   "trend": "Unchanged",
   "note": "No reports of equipment trains moving toward Baltic borders.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-03|troops",
+  "date": "2026-12-03",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Troop movements toward Baltic borders",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of Russian forces moving toward the Baltic states, Poland or Finland. Lithuania's decision to reinforce its Kaliningrad border was not linked to any reported Russian troop movement. The latest imagery-based reporting (Yle, 23 November) concerns long-term rebuilding of the Kamenka garrison near Finland.",
+  "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-03|kaliningrad",
+  "date": "2026-12-03",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Kaliningrad activity",
+  "status": "Watch",
+  "trend": "Rising",
+  "note": "Lithuania's president announced on 1 December that more troops will go to the Kaliningrad border at once, citing frequent warnings of possible provocations there; energy sites will get more protection and the air force more counter-drone capacity. No specific Russian activity was named. Russia's deputy foreign minister called the move part of NATO's preparation for confrontation.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-03|belarus",
+  "date": "2026-12-03",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Belarus activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new military activity reported. Lithuania's first talks with a Belarusian official since 2020, confirmed on 1 December, remain the latest development; no follow-up announced.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-03|exercises",
+  "date": "2026-12-03",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Announced exercises",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No major Russian or Belarusian exercise near Baltic borders announced. NATO's German-led drills in Lithuania end today.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-03|gps",
+  "date": "2026-12-03",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS jamming and spoofing",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "A Finnair flight to Kuopio had to climb again on approach on 30 November after briefly losing GPS; Finnair says its pilots report about 200 jamming cases a month, mostly without operational impact. A Danish naval analyst points mostly to Russia for the late-November interference near Stockholm, while Sweden's transport agency says it has no evidence of Russian responsibility this time.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-03|airspace",
+  "date": "2026-12-03",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Airspace violations and drones",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new violation reported. NATO ministers remained split on Poland's proposal to shoot down Russian missiles and drones over Ukraine before they reach allied territory; no decision was taken. Lithuania plans to strengthen its air force's counter-drone capacity.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-03|sabotage",
+  "date": "2026-12-03",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotage incidents",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Germany's federal prosecutor announced on 1 December charges against two people, a Ukrainian man and a woman with Romanian, Moldovan and Turkish citizenship, accused of spying for Russian intelligence on a businessman who supplies drones to Ukraine, allegedly to prepare a killing. They are in custody and not convicted. A substation fire in Brive, France, on 1 December has not been linked to Russia.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-03|border",
+  "date": "2026-12-03",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Border pressure from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Latvia's National Security Council decided on 2 December to tighten controls on the Russian border but not to close it, unlike Estonia; the interior ministry will propose specific steps. Lithuania is tightening control on its Kaliningrad border. Estonia's road crossings stay closed. No new border provocation reported.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-03|rhetoric",
+  "date": "2026-12-03",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Official Russian rhetoric",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new explicit threat by a senior Russian official. Deputy foreign minister Grushko said Lithuania's troop move fits NATO's preparation for a military confrontation with Russia. Russian state media framed the NATO ministers' meeting as producing no practical decisions.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-03|mobilization",
+  "date": "2026-12-03",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilization and reservist call-ups",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No Russian mobilization decree and no reporting on reservist call-ups aimed at the Baltic direction.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-03|hospitals",
+  "date": "2026-12-03",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Field hospitals and hospital beds",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new information. The September report of 16,000–20,000 extra military beds near the Baltic states remains a single, anonymous-source claim. No field hospitals reported near Baltic borders.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-12-03|blood",
+  "date": "2026-12-03",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Blood supplies",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No public reporting of blood supplies moved toward Baltic borders. Absence of reporting is not proof of absence: this sign usually surfaces late, through Western officials.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-03|rail",
+  "date": "2026-12-03",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Rail transport toward the Baltic direction",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No reports of equipment trains moving toward Baltic borders.",
+  "evidence": "Analysis"
  }
 ]

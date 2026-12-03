@@ -823,5 +823,60 @@
   "conflict": "No movement of migrants toward the Estonian border has been reported since the closure.",
   "verdict": "Unconfirmed",
   "verdict_note": "A scenario to watch, not an observed event."
+ },
+ {
+  "key": "2026-12-03|forced-relocation",
+  "date": "2026-12-03",
+  "order": 1,
+  "claim": "The EU Migration Pact forces the Baltic states to accept migrants from other EU countries",
+  "claimed_by": "Populist politicians and social media posts in the Baltic states; may resurface with today's Council decision",
+  "evidence": "Unverified claim",
+  "conflict": "Under the Pact each state chooses between relocation, payments or other support; Lithuania plans to pay in 2027 and Estonia may qualify for a deduction.",
+  "verdict": "False",
+  "verdict_note": "No obligation to accept relocated people exists."
+ },
+ {
+  "key": "2026-12-03|pool-30000",
+  "date": "2026-12-03",
+  "order": 2,
+  "claim": "The 2027 solidarity pool will relocate around 30,000 asylum seekers",
+  "claimed_by": "Agence Europe, citing the expected figure for the pool",
+  "evidence": "Analysis",
+  "conflict": "Last year's target was cut from 21,000 to about 8,900 and not met; reports suggest only about 1,300 people were actually to be relocated, all from Cyprus.",
+  "verdict": "Contested",
+  "verdict_note": "A planning figure, not a forecast of how many people will move; most states pay instead."
+ },
+ {
+  "key": "2026-12-03|estonia-deduction",
+  "date": "2026-12-03",
+  "order": 3,
+  "claim": "Estonia will be allowed to reduce its 2027 solidarity contribution",
+  "claimed_by": "Agence Europe; earlier Commission assessment",
+  "evidence": "Official statement",
+  "conflict": "Estonia is listed among six states facing a significant migratory situation that may seek deductions; the Council has not yet decided.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Possible, but awaits today's decision."
+ },
+ {
+  "key": "2026-12-03|latvia-pressure-over",
+  "date": "2026-12-03",
+  "order": 4,
+  "claim": "Pressure from Belarus on Latvia's border has ended",
+  "claimed_by": "Social media posts reading recent quiet days as the end of the crisis",
+  "evidence": "Unverified claim",
+  "conflict": "Monthly numbers are lower, but Latvia's border chief calls the situation very tense; the latest daily reports date from 27 November.",
+  "verdict": "Unsupported",
+  "verdict_note": "A gap in publication is not proof that attempts have stopped."
+ },
+ {
+  "key": "2026-12-03|estonia-migration-push",
+  "date": "2026-12-03",
+  "order": 5,
+  "claim": "Russia may push migrants toward Estonia's border once the road crossings close",
+  "claimed_by": "Commentators and some officials before the closure",
+  "evidence": "Analysis",
+  "conflict": "Three days into the closure, no movement of migrants toward the border has been reported.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A scenario to watch, not an observed event."
  }
 ]

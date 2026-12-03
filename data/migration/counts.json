@@ -638,5 +638,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None new rated Misleading, Unsupported or False."
+ },
+ {
+  "key": "2026-12-03|organised",
+  "date": "2026-12-03",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "None; no new escorted group, smuggling vehicle, tunnel or damage to border equipment first reported."
+ },
+ {
+  "key": "2026-12-03|measures",
+  "date": "2026-12-03",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 1,
+  "note": "Latvia's National Security Council decided on 2 December to tighten controls on the Latvian–Russian border; specific steps to follow."
+ },
+ {
+  "key": "2026-12-03|eu",
+  "date": "2026-12-03",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None yet; ministers are due to agree the 2027 solidarity pool and deductions today."
+ },
+ {
+  "key": "2026-12-03|transfers",
+  "date": "2026-12-03",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "None newly reported."
+ },
+ {
+  "key": "2026-12-03|claims",
+  "date": "2026-12-03",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None new rated Misleading, Unsupported or False."
  }
 ]

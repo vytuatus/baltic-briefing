@@ -823,5 +823,60 @@
   "conflict": "Nuo uždarymo apie migrantų judėjimą Estijos sienos link nepranešta.",
   "verdict": "Unconfirmed",
   "verdict_note": "Stebėtinas scenarijus, o ne užfiksuotas įvykis."
+ },
+ {
+  "key": "2026-12-03|forced-relocation",
+  "date": "2026-12-03",
+  "order": 1,
+  "claim": "ES migracijos paktas verčia Baltijos šalis priimti migrantus iš kitų ES šalių",
+  "claimed_by": "Populistiniai politikai ir socialinių tinklų įrašai Baltijos šalyse; gali vėl iškilti po šiandienos Tarybos sprendimo",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Pagal paktą kiekviena valstybė renkasi perkėlimą, mokėjimus ar kitą paramą; Lietuva 2027 m. planuoja mokėti, o Estija gali gauti sumažinimą.",
+  "verdict": "False",
+  "verdict_note": "Pareigos priimti perkeliamus žmones nėra."
+ },
+ {
+  "key": "2026-12-03|pool-30000",
+  "date": "2026-12-03",
+  "order": 2,
+  "claim": "2027 m. solidarumo fondas perkels apie 30 000 prieglobsčio prašytojų",
+  "claimed_by": "„Agence Europe“, nurodanti numatomą fondo skaičių",
+  "evidence": "Analizė",
+  "conflict": "Pernai tikslas buvo sumažintas nuo 21 000 iki maždaug 8 900 ir nepasiektas; pranešimai rodo, kad iš tikrųjų turėjo būti perkelta tik apie 1 300 žmonių, visi iš Kipro.",
+  "verdict": "Contested",
+  "verdict_note": "Tai planavimo skaičius, o ne prognozė, kiek žmonių bus perkelta; dauguma valstybių vietoj to moka."
+ },
+ {
+  "key": "2026-12-03|estonia-deduction",
+  "date": "2026-12-03",
+  "order": 3,
+  "claim": "Estijai bus leista sumažinti savo 2027 m. solidarumo įnašą",
+  "claimed_by": "„Agence Europe“; ankstesnis Komisijos vertinimas",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Estija nurodyta tarp šešių reikšmingą migracijos padėtį patiriančių valstybių, kurios gali prašyti sumažinimų; Taryba dar nenusprendė.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Įmanoma, bet laukiama šiandienos sprendimo."
+ },
+ {
+  "key": "2026-12-03|latvia-pressure-over",
+  "date": "2026-12-03",
+  "order": 4,
+  "claim": "Baltarusijos spaudimas Latvijos pasieniui baigėsi",
+  "claimed_by": "Socialinių tinklų įrašai, pastarąsias ramias dienas aiškinantys kaip krizės pabaigą",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Mėnesio skaičiai mažesni, tačiau Latvijos pasieniečių vadas padėtį vadina labai įtempta; naujausi dienos duomenys – lapkričio 27 d.",
+  "verdict": "Unsupported",
+  "verdict_note": "Skelbimo spraga nėra įrodymas, kad bandymai liovėsi."
+ },
+ {
+  "key": "2026-12-03|estonia-migration-push",
+  "date": "2026-12-03",
+  "order": 5,
+  "claim": "Uždarius kelių pasienio punktus, Rusija gali stumti migrantus prie Estijos sienos",
+  "claimed_by": "Komentatoriai ir kai kurie pareigūnai prieš uždarymą",
+  "evidence": "Analizė",
+  "conflict": "Praėjus trims uždarymo dienoms, apie migrantų judėjimą sienos link nepranešta.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Stebėtinas scenarijus, o ne užfiksuotas įvykis."
  }
 ]

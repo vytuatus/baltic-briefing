@@ -2308,5 +2308,71 @@
   "conflict": "No Russian comment; no source says the plane entered Polish airspace.",
   "verdict": "Confirmed",
   "verdict_note": "Officially stated by Poland; the flight stayed over international waters and is not an airspace violation."
+ },
+ {
+  "key": "2026-12-03|c1",
+  "date": "2026-12-03",
+  "order": 1,
+  "claim": "Russia is preparing provocations on Lithuania's border with Kaliningrad",
+  "claimed_by": "Lithuanian President Gitanas Nausėda, citing repeated warnings",
+  "evidence": "Official statement",
+  "conflict": "No details, dates or sources of the warnings were made public, and no Russian military movement near the border was reported; Moscow denies hostile plans.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Plausible given past incidents and Baltic intelligence warnings, but the specific risk cannot be checked from public information."
+ },
+ {
+  "key": "2026-12-03|c2",
+  "date": "2026-12-03",
+  "order": 2,
+  "claim": "Lithuania's troop reinforcement shows NATO preparing for military confrontation with Russia",
+  "claimed_by": "Russian deputy foreign minister Alexander Grushko",
+  "evidence": "Official statement",
+  "conflict": "Lithuania describes a defensive deployment on its own territory against provocations; no offensive forces or plans were announced.",
+  "verdict": "Unsupported",
+  "verdict_note": "Nothing in the announced measures points to preparation for an attack; the claim repeats a standing Russian narrative."
+ },
+ {
+  "key": "2026-12-03|c3",
+  "date": "2026-12-03",
+  "order": 3,
+  "claim": "Latvia plans to reinforce troops near Kaliningrad",
+  "claimed_by": "Gwara Media (2 December report on the NATO meeting)",
+  "evidence": "Analysis",
+  "conflict": "Latvia does not border Kaliningrad; it was Lithuania that announced the reinforcement, while Latvia decided to tighten checks on its Russian border.",
+  "verdict": "False",
+  "verdict_note": "An apparent mix-up of the Lithuanian and Latvian decisions in an otherwise accurate report."
+ },
+ {
+  "key": "2026-12-03|c4",
+  "date": "2026-12-03",
+  "order": 4,
+  "claim": "The United States backs Poland shooting down Russian missiles over Ukraine",
+  "claimed_by": "Euromaidan Press headline; some social media posts",
+  "evidence": "Official statement",
+  "conflict": "Rubio said a country fired upon has the right to shoot down a missile and that Poland would need to coordinate with Kyiv; a US official said all 32 allies would have to agree, and Rutte says there is no consensus.",
+  "verdict": "Contested",
+  "verdict_note": "Rubio's words were general; no formal US position in favour of interceptions over Ukraine has been stated."
+ },
+ {
+  "key": "2026-12-03|c5",
+  "date": "2026-12-03",
+  "order": 5,
+  "claim": "Poland would send troops to defend the Baltic states before NATO's Article 5 is invoked",
+  "claimed_by": "Onet, citing Polish government plans",
+  "evidence": "Anonymous sources",
+  "conflict": "The defence minister confirmed Poland would help immediately and act alone if needed, but did not say the help would include troops.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "The pledge of immediate support is on the record; the troop detail is not."
+ },
+ {
+  "key": "2026-12-03|c6",
+  "date": "2026-12-03",
+  "order": 6,
+  "claim": "Russia caused the late-November GPS interference around Stockholm",
+  "claimed_by": "A Danish naval analyst on DR; an open-source analyst pointing to a dark ship",
+  "evidence": "Analysis",
+  "conflict": "Sweden's transport agency found no natural cause but says it has no evidence Russia was responsible this time; Moscow denies interfering with air traffic.",
+  "verdict": "Contested",
+  "verdict_note": "Russia is the most likely suspect given past attributions, but this episode is not officially attributed."
  }
 ]

@@ -1358,5 +1358,45 @@
   "metric": "Official Russian threats",
   "value": 0,
   "note": "None; Peskov's 1 December remarks on European security contained no threat."
+ },
+ {
+  "key": "2026-12-03|airspace",
+  "date": "2026-12-03",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "None new first reported."
+ },
+ {
+  "key": "2026-12-03|sabotage",
+  "date": "2026-12-03",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 1,
+  "note": "German charges announced on 1 December against two people accused of spying for Russian intelligence on a drone supplier to Ukraine to prepare a killing."
+ },
+ {
+  "key": "2026-12-03|jamming",
+  "date": "2026-12-03",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 1,
+  "note": "A Finnair approach to Kuopio was disrupted by loss of GPS on 30 November, reported by Yle."
+ },
+ {
+  "key": "2026-12-03|border",
+  "date": "2026-12-03",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "None; Lithuania's and Latvia's new border measures are responses, not provocations."
+ },
+ {
+  "key": "2026-12-03|threats",
+  "date": "2026-12-03",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 0,
+  "note": "None; Grushko's comment on Lithuania's troop move contained no explicit threat."
  }
 ]

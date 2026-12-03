@@ -678,5 +678,45 @@
   "evidence": "Official statement",
   "corroboration": "LRT, Defense News and Meduza report a quiet closure.",
   "analysis": "The Finnish experience of 2023 shows a push can come with little warning, so watching continues, but for now it is a scenario, not an event."
+ },
+ {
+  "key": "2026-12-03|council-pool-today",
+  "date": "2026-12-03",
+  "order": 1,
+  "title": "EU ministers meet today on the 2027 solidarity pool",
+  "summary": "EU interior ministers meet in Brussels on 3 December, the last Justice and Home Affairs Council under the Irish presidency, aiming for political agreement on the 2027 solidarity pool: its size, each state's share based on GDP and population, and deductions for states facing a significant migratory situation. Agence Europe reports an expected figure of around 30,000 relocations and lists Austria, Bulgaria, Croatia, Estonia, Poland and the Czech Republic as possible beneficiaries of deductions. Ministers will also debate tighter visa rules for Russians, pushed by the Baltic and Nordic states and Poland.",
+  "evidence": "Official statement",
+  "corroboration": "Agence Europe, EUobserver and the Council agenda; the outcome is not yet known.",
+  "analysis": "The decision sets obligations for 2027, but under the Pact each state chooses relocation, payment or other support. For the Baltic states the key points are Estonia's possible deduction and Lithuania's choice to pay."
+ },
+ {
+  "key": "2026-12-03|pool-2026-record",
+  "date": "2026-12-03",
+  "order": 2,
+  "title": "Last year's pool: few relocations, and take-back deals instead",
+  "summary": "Reporting ahead of the meeting shows that last year the suggested target of 21,000 relocations was cut to about 8,900 and still not met, as most states chose other help, mainly money. Germany pledged 4,555 places but relocated no one, instead agreeing with Greece and Italy to take back asylum seekers who had first entered there. Euronews reported that just under 1,300 people would actually be relocated, all from Cyprus. Greece and Italy have resisted the take-backs, which the Dutch Refugee Council calls a sign of the system's fragility.",
+  "evidence": "Official statement",
+  "corroboration": "EUobserver, citing Euronews and diplomats.",
+  "analysis": "This is the lawful side of the user's concern: states can offset obligations by returning people under the responsibility rules. None of the reported deals involves the Baltic states."
+ },
+ {
+  "key": "2026-12-03|latvia-russia-border-controls",
+  "date": "2026-12-03",
+  "order": 3,
+  "title": "Latvia tightens Russian border controls instead of closing it",
+  "summary": "Latvia's National Security Council decided on 2 December to strengthen controls on the Latvian–Russian border rather than close it as Estonia did. The interior ministry, which had prepared several closure options, will propose concrete steps, and further restrictions are possible if risks grow.",
+  "evidence": "Official statement",
+  "corroboration": "The Moscow Times and Meduza.",
+  "analysis": "The decision is driven by security concerns about Russian sabotage, not by migrant numbers; no shift of migrants toward Latvia's Russian border has been reported."
+ },
+ {
+  "key": "2026-12-03|lithuania-kaliningrad-border",
+  "date": "2026-12-03",
+  "order": 4,
+  "title": "Lithuania reinforces its Kaliningrad border",
+  "summary": "Lithuania's president said on 1 December that border control on the Kaliningrad frontier will be strengthened at once and military units sent there, citing frequent warnings of Russian provocations. TASS, citing Delfi, reports that the interior ministry has a plan for barriers on parts of that border.",
+  "evidence": "Official statement",
+  "corroboration": "ERR, Kyiv Independent, Meduza and TASS from the same remarks.",
+  "analysis": "A security measure rather than a migration one, but it closes gaps that could also be used for organised crossings."
  }
 ]

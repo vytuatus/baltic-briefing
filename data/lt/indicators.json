@@ -4860,5 +4860,148 @@
   "trend": "Unchanged",
   "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link.",
   "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-03|troops",
+  "date": "2026-12-03",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Karių judėjimas Baltijos šalių pasienio link",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Pranešimų apie Rusijos pajėgų judėjimą Baltijos šalių, Lenkijos ar Suomijos link nėra. Lietuvos sprendimas sustiprinti sieną su Karaliaučiaus sritimi nebuvo susietas su jokiu praneštu Rusijos karių judėjimu. Naujausi vaizdais grįsti pranešimai („Yle“, lapkričio 23 d.) susiję su ilgalaikiu Kamenkos garnizono prie Suomijos atkūrimu.",
+  "evidence": "Vaizdai ar dokumentai"
+ },
+ {
+  "key": "2026-12-03|kaliningrad",
+  "date": "2026-12-03",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Veikla Karaliaučiaus srityje",
+  "status": "Watch",
+  "trend": "Rising",
+  "note": "Gruodžio 1 d. Lietuvos prezidentas paskelbė, kad prie sienos su Karaliaučiaus sritimi nedelsiant bus nusiųsta daugiau karių, remdamasis dažnais įspėjimais apie galimas provokacijas; bus sustiprinta energetikos objektų apsauga, o karinės oro pajėgos gaus daugiau priešdroninių pajėgumų. Konkreti Rusijos veikla neįvardyta. Rusijos užsienio reikalų viceministras šį žingsnį pavadino NATO pasirengimo konfrontacijai dalimi.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-03|belarus",
+  "date": "2026-12-03",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Veikla Baltarusijoje",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Apie naują karinę veiklą nepranešta. Gruodžio 1 d. patvirtintas pirmasis nuo 2020 m. Lietuvos pokalbis su Baltarusijos pareigūnu lieka naujausias įvykis; tolesnių žingsnių nepaskelbta.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-03|exercises",
+  "date": "2026-12-03",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Paskelbtos pratybos",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Nepaskelbta jokių didelių Rusijos ar Baltarusijos pratybų prie Baltijos šalių sienų. Vokietijos vadovaujamos NATO pratybos Lietuvoje baigiasi šiandien.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-03|gps",
+  "date": "2026-12-03",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS trikdymas ir klastojimas",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Lapkričio 30 d. „Finnair“ lėktuvas, skridęs į Kuopio, artėdamas trumpam prarado GPS signalą ir turėjo vėl kilti; „Finnair“ sako, kad jos pilotai praneša apie maždaug 200 trikdžių atvejų per mėnesį, dažniausiai be poveikio skrydžiams. Danijos karinio jūrų laivyno analitikas dėl lapkričio pabaigos trikdžių prie Stokholmo daugiausia kaltina Rusiją, o Švedijos transporto agentūra sako, kad šįkart įrodymų apie Rusijos atsakomybę neturi.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-03|airspace",
+  "date": "2026-12-03",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Oro erdvės pažeidimai ir dronai",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Apie naują pažeidimą nepranešta. NATO ministrai liko nesutarę dėl Lenkijos pasiūlymo numušti Rusijos raketas ir dronus virš Ukrainos, kol jie nepasiekė sąjungininkių teritorijos; sprendimas nepriimtas. Lietuva planuoja stiprinti karinių oro pajėgų priešdroninius pajėgumus.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-03|sabotage",
+  "date": "2026-12-03",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotažo incidentai",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Gruodžio 1 d. Vokietijos federalinis prokuroras paskelbė apie kaltinimus dviem asmenims – Ukrainos piliečiui ir Rumunijos, Moldovos bei Turkijos pilietybę turinčiai moteriai, – kaltinamiems šnipinėjus Rusijos žvalgybai verslininką, tiekiantį dronus Ukrainai, neva rengiantis nužudymui. Jie suimti ir nenuteisti. Gruodžio 1 d. kilęs pastotės gaisras Brive, Prancūzijoje, su Rusija nesietas.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-03|border",
+  "date": "2026-12-03",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Spaudimas Baltarusijos pasienyje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Gruodžio 2 d. Latvijos nacionalinė saugumo taryba nusprendė sugriežtinti kontrolę pasienyje su Rusija, bet, kitaip nei Estija, jo neuždaryti; vidaus reikalų ministerija pasiūlys konkrečius žingsnius. Lietuva griežtina kontrolę pasienyje su Karaliaučiaus sritimi. Estijos kelių pasienio punktai lieka uždaryti. Apie naują provokaciją pasienyje nepranešta.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-03|rhetoric",
+  "date": "2026-12-03",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Oficiali Rusijos retorika",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Naujos aiškios aukšto rango Rusijos pareigūno grėsmės nėra. Užsienio reikalų viceministras Gruško sakė, kad Lietuvos karių sustiprinimas atitinka NATO pasirengimą kariniam susidūrimui su Rusija. Rusijos valstybinė žiniasklaida NATO ministrų susitikimą pateikė kaip nedavusį jokių praktinių sprendimų.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-03|mobilization",
+  "date": "2026-12-03",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilizacija ir rezervistų šaukimas",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nėra Rusijos mobilizacijos dekreto ir pranešimų apie rezervistų šaukimą Baltijos kryptimi.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-03|hospitals",
+  "date": "2026-12-03",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Lauko ligoninės ir lovos ligoninėse",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujos informacijos nėra. Rugsėjo pranešimas apie 16 000–20 000 papildomų karinių lovų prie Baltijos šalių lieka vienintelis, anoniminiais šaltiniais grįstas teiginys. Lauko ligoninių prie Baltijos šalių sienų nepranešta.",
+  "evidence": "Anoniminiai šaltiniai"
+ },
+ {
+  "key": "2026-12-03|blood",
+  "date": "2026-12-03",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Kraujo atsargos",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Viešų pranešimų apie kraujo atsargų gabenimą Baltijos šalių pasienio link nėra. Pranešimų nebuvimas nėra įrodymas, kad to nevyksta: šis ženklas paprastai išryškėja vėlai, per Vakarų pareigūnus.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-03|rail",
+  "date": "2026-12-03",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Technikos gabenimas geležinkeliu Baltijos kryptimi",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link.",
+  "evidence": "Analizė"
  }
 ]

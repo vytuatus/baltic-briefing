@@ -638,5 +638,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "Naujų, įvertintų kaip klaidinantys, nepagrįsti ar melagingi, nėra."
+ },
+ {
+  "key": "2026-12-03|organised",
+  "date": "2026-12-03",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "Nėra; apie naują lydimą grupę, kontrabandininkų transporto priemonę, tunelį ar pasienio įrangos sugadinimą naujai nepranešta."
+ },
+ {
+  "key": "2026-12-03|measures",
+  "date": "2026-12-03",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 1,
+  "note": "Gruodžio 2 d. Latvijos nacionalinė saugumo taryba nusprendė sugriežtinti kontrolę Latvijos ir Rusijos pasienyje; konkretūs žingsniai bus paskelbti vėliau."
+ },
+ {
+  "key": "2026-12-03|eu",
+  "date": "2026-12-03",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "Kol kas nėra; ministrai šiandien turi sutarti dėl 2027 m. solidarumo fondo ir sumažinimų."
+ },
+ {
+  "key": "2026-12-03|transfers",
+  "date": "2026-12-03",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "Naujai nepranešta."
+ },
+ {
+  "key": "2026-12-03|claims",
+  "date": "2026-12-03",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "Naujų, įvertintų kaip klaidinantys, nepagrįsti ar melagingi, nėra."
  }
 ]

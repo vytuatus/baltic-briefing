@@ -2058,5 +2058,65 @@
   "evidence": "Official statement",
   "corroboration": "TASS (Russian state media) report of the Kremlin briefing.",
   "analysis": "The message aims to split European governments into those willing to talk and those, like Estonia, portrayed as hostile. It is consistent with the baseline's description of Moscow seeing a long confrontation with the West while using diplomacy to divide it."
+ },
+ {
+  "key": "2026-12-03|lithuania-kaliningrad-troops",
+  "date": "2026-12-03",
+  "order": 1,
+  "title": "Lithuania reinforces its Kaliningrad border, citing warnings of Russian provocations",
+  "summary": "Speaking at a Baltic presidents' security debate in Tallinn on 1 December, broadcast by ERR, Lithuanian President Gitanas Nausėda said Lithuania will immediately strengthen border control and send the necessary military units to the border with Russia's Kaliningrad region. He said Russia keeps testing Lithuania with provocations and hybrid threats meant to spread fear, and that warnings of possible provocations on that border are frequent. Protection of energy infrastructure will be stepped up and the air force will get more counter-drone capacity. He gave no troop numbers and did not describe the provocations.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by ERR, Meduza, Kyiv Independent, United24 and TASS, all from the same remarks; TASS adds, citing Delfi, that the interior ministry has drawn up a plan for barriers on parts of the border.",
+  "analysis": "A defensive move on Lithuania's own territory, similar to the October deployment after incidents on Latvia's border with Belarus. It shows Vilnius takes the risk of staged incidents seriously, but no public evidence of a specific Russian plan was given."
+ },
+ {
+  "key": "2026-12-03|grushko-nato-confrontation",
+  "date": "2026-12-03",
+  "order": 2,
+  "title": "Moscow calls Lithuania's move part of NATO's preparation for confrontation",
+  "summary": "Russia's deputy foreign minister Alexander Grushko said the troop reinforcement fits NATO's effort to strengthen its eastern flank and prepare for a military confrontation with Russia, according to reports citing The Moscow Times. He made no explicit threat. Russian state media framed the NATO foreign ministers' meeting as ending with no practical decisions and Western measures as militarisation aimed at Russia.",
+  "evidence": "Official statement",
+  "corroboration": "United24 citing The Moscow Times; TASS headlines; no direct transcript found.",
+  "analysis": "The framing turns a defensive border measure into evidence of NATO aggression, a pattern Baltic monitors have documented for months. It is consistent with the baseline's description of Moscow using information pressure alongside hybrid action."
+ },
+ {
+  "key": "2026-12-03|nato-ministers-outcome",
+  "date": "2026-12-03",
+  "order": 3,
+  "title": "NATO ministers end meeting split on shooting down Russian missiles over Ukraine",
+  "summary": "NATO foreign ministers met in Brussels on 2 December. US Secretary of State Marco Rubio warned that the war could spread to other countries, citing missiles and drones crossing into NATO territory. Allies did not agree to Poland's request to intercept Russian missiles over Ukraine: Sweden called it legally complicated, Finland stressed international law, Lithuania said it was natural to consider. Rubio said a country fired upon has the right to shoot down a missile and that Poland would need to coordinate with Kyiv; Secretary General Mark Rutte said there is no consensus.",
+  "evidence": "Official statement",
+  "corroboration": "Al Jazeera, Euromaidan Press, Gwara Media and TASS; consistent on the lack of a decision.",
+  "analysis": "No new collective measure. Coverage differs on how far Washington backs the Polish idea; the on-record remarks are general and do not amount to US endorsement of interceptions over Ukraine."
+ },
+ {
+  "key": "2026-12-03|latvia-border-controls",
+  "date": "2026-12-03",
+  "order": 4,
+  "title": "Latvia will tighten Russian border controls but keep crossings open",
+  "summary": "Latvia's National Security Council decided on 2 December to strengthen controls on the Latvian–Russian border instead of closing it, as Estonia did on 1 December. The interior ministry is to propose specific steps in the coming days, and further restrictions are possible if risks grow. Latvia will coordinate with NATO and EU allies.",
+  "evidence": "Official statement",
+  "corroboration": "The Moscow Times, Meduza and Reuters-based reports agree.",
+  "analysis": "The Baltic states are responding differently to the same threat: Estonia closed its road crossings, Latvia tightens checks, Lithuania keeps crossings open but reinforces its Kaliningrad border. Russian media have used these differences to portray the Baltics as divided."
+ },
+ {
+  "key": "2026-12-03|poland-before-article5",
+  "date": "2026-12-03",
+  "order": 5,
+  "title": "Poland says it would help an attacked Baltic state immediately",
+  "summary": "Polish Defence Minister Władysław Kosiniak-Kamysz said on 1 December that if Lithuania, Latvia, Estonia, Finland or other neighbours were attacked by Russia or its allies, Poland would help immediately and would act on its own if wider NATO support did not come. He did not say what form the help would take. Onet had reported that Warsaw would be ready to send troops before NATO's Article 5 is formally triggered. Lithuania's prime minister welcomed the pledge.",
+  "evidence": "Official statement",
+  "corroboration": "Euronews; the troop detail rests on Onet's report, not on the minister's public remarks.",
+  "analysis": "A political signal of deterrence along the eastern flank rather than a new military fact. It fits the baseline's view that a Russian attack is not inevitable but cannot be ruled out in the longer term."
+ },
+ {
+  "key": "2026-12-03|germany-drone-supplier-charges",
+  "date": "2026-12-03",
+  "order": 6,
+  "title": "Germany charges two over alleged Russian plot against a drone supplier to Ukraine",
+  "summary": "Germany's federal prosecutor announced on 1 December that two people, a Ukrainian man and a woman with Romanian, Moldovan and Turkish citizenship, have been charged with espionage. Prosecutors say that on orders from a Russian intelligence service they researched and filmed the company premises and home of a businessman who supplies drones to Ukraine, as preparation for a possible killing. Both have been in custody since March; a Munich court has yet to decide on a trial.",
+  "evidence": "Official statement",
+  "corroboration": "DroneXL and several outlets report the prosecutor's statement; the target is not named.",
+  "analysis": "Adds to the pattern of Russia-linked plots against European firms that help Ukraine, the same pattern behind Estonia's border closure. The charge is espionage, not attempted murder, and the suspects are presumed innocent."
  }
 ]

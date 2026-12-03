@@ -678,5 +678,45 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "LRT, „Defense News“ ir „Meduza“ praneša apie ramų uždarymą.",
   "analysis": "Suomijos 2023 m. patirtis rodo, kad stūmimas gali prasidėti beveik be įspėjimo, todėl stebėjimas tęsiasi, tačiau kol kas tai scenarijus, o ne įvykis."
+ },
+ {
+  "key": "2026-12-03|council-pool-today",
+  "date": "2026-12-03",
+  "order": 1,
+  "title": "ES ministrai šiandien susitinka dėl 2027 m. solidarumo fondo",
+  "summary": "Gruodžio 3 d. Briuselyje susitinka ES vidaus reikalų ministrai – tai paskutinė Teisingumo ir vidaus reikalų taryba pirmininkaujant Airijai. Jie siekia politinio susitarimo dėl 2027 m. solidarumo fondo: jo dydžio, kiekvienos valstybės dalies pagal BVP ir gyventojų skaičių ir sumažinimų reikšmingą migracijos padėtį patiriančioms valstybėms. „Agence Europe“ praneša apie numatomą maždaug 30 000 perkėlimų skaičių ir nurodo Austriją, Bulgariją, Kroatiją, Estiją, Lenkiją ir Čekiją kaip galimas sumažinimų gavėjas. Ministrai taip pat aptars griežtesnes vizų taisykles rusams, už kurias pasisako Baltijos ir Šiaurės šalys bei Lenkija.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "„Agence Europe“, „EUobserver“ ir Tarybos darbotvarkė; rezultatas dar nežinomas.",
+  "analysis": "Sprendimas nustato 2027 m. įsipareigojimus, tačiau pagal paktą kiekviena valstybė renkasi perkėlimą, mokėjimą ar kitą paramą. Baltijos šalims svarbiausi dalykai – galimas Estijos įnašo sumažinimas ir Lietuvos pasirinkimas mokėti."
+ },
+ {
+  "key": "2026-12-03|pool-2026-record",
+  "date": "2026-12-03",
+  "order": 2,
+  "title": "Praėjusių metų fondas: nedaug perkėlimų ir vietoj jų susitarimai dėl grąžinimo",
+  "summary": "Prieš susitikimą paskelbti pranešimai rodo, kad pernai siūlytas 21 000 perkėlimų tikslas buvo sumažintas iki maždaug 8 900 ir vis tiek nepasiektas, nes dauguma valstybių pasirinko kitokią pagalbą, daugiausia pinigus. Vokietija įsipareigojo priimti 4 555 žmones, bet neperkėlė nė vieno, o vietoj to susitarė su Graikija ir Italija, kad jos priims atgal prieglobsčio prašytojus, pirmiausia atvykusius ten. „Euronews“ pranešė, kad iš tikrųjų būtų perkelta kiek mažiau nei 1 300 žmonių, visi iš Kipro. Graikija ir Italija priešinasi grąžinimams; Nyderlandų pabėgėlių taryba tai vadina sistemos trapumo ženklu.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "„EUobserver“, cituojantis „Euronews“ ir diplomatus.",
+  "analysis": "Tai teisėtoji šios apžvalgos klausimo pusė: valstybės gali kompensuoti įsipareigojimus grąžindamos žmones pagal atsakomybės taisykles. Nė vienas iš praneštų susitarimų nesusijęs su Baltijos šalimis."
+ },
+ {
+  "key": "2026-12-03|latvia-russia-border-controls",
+  "date": "2026-12-03",
+  "order": 3,
+  "title": "Latvija griežtina kontrolę pasienyje su Rusija, užuot jį uždariusi",
+  "summary": "Gruodžio 2 d. Latvijos nacionalinė saugumo taryba nusprendė sustiprinti kontrolę Latvijos ir Rusijos pasienyje, o ne jį uždaryti, kaip padarė Estija. Vidaus reikalų ministerija, parengusi kelias uždarymo galimybes, pasiūlys konkrečius žingsnius, o rizikai didėjant galimi papildomi apribojimai.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "„The Moscow Times“ ir „Meduza“.",
+  "analysis": "Sprendimą lemia saugumo susirūpinimas dėl Rusijos sabotažo, o ne migrantų skaičius; apie migrantų persikėlimą prie Latvijos sienos su Rusija nepranešta."
+ },
+ {
+  "key": "2026-12-03|lithuania-kaliningrad-border",
+  "date": "2026-12-03",
+  "order": 4,
+  "title": "Lietuva stiprina sieną su Karaliaučiaus sritimi",
+  "summary": "Gruodžio 1 d. Lietuvos prezidentas sakė, kad sienos su Karaliaučiaus sritimi kontrolė bus nedelsiant sustiprinta ir ten bus nusiųsti kariniai vienetai, remdamasis dažnais įspėjimais apie Rusijos provokacijas. TASS, remdamasi „Delfi“, praneša, kad Vidaus reikalų ministerija turi užtvarų kai kuriose tos sienos dalyse planą.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "ERR, „Kyiv Independent“, „Meduza“ ir TASS, remdamiesi tais pačiais žodžiais.",
+  "analysis": "Tai saugumo, o ne migracijos priemonė, tačiau ji uždaro spragas, kuriomis būtų galima pasinaudoti ir organizuotam sienos kirtimui."
  }
 ]
