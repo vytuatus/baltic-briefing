@@ -5623,5 +5623,167 @@
   "perspective": "Baltic",
   "title": "National Threat Assessment 2026",
   "url": "https://www.vsd.lt/en/reports/national-threat-assessment-2026/"
+ },
+ {
+  "key": "2026-12-04|l1",
+  "date": "2026-12-04",
+  "topic": "Teiginys apie Karaliaučiaus srities blokadą",
+  "outlet": "Meduza",
+  "perspective": "Russian independent",
+  "title": "Meduza traces a fake Macron-Burnham transcript about blockading Kaliningrad to Kremlin-linked consultants",
+  "url": "https://meduza.io/en/feature/2026/12/03/meduza-traces-a-fake-macron-burnham-transcript-about-blockading-kaliningrad-to-kremlin-linked-consultants-a-source-says-it-was-meant-to-sideline-europe-in-ukraine-peace-talks"
+ },
+ {
+  "key": "2026-12-04|l2",
+  "date": "2026-12-04",
+  "topic": "Teiginys apie Karaliaučiaus srities blokadą",
+  "outlet": "The Moscow Times",
+  "perspective": "Russian independent",
+  "title": "Moscow Accuses Europe of Possible Plan to 'Annex' Kaliningrad",
+  "url": "https://www.themoscowtimes.com/2026/12/03/moscow-accuses-europe-of-possible-plan-to-annex-kaliningrad-a812441"
+ },
+ {
+  "key": "2026-12-04|l3",
+  "date": "2026-12-04",
+  "topic": "Teiginys apie Karaliaučiaus srities blokadą",
+  "outlet": "Mediazona",
+  "perspective": "Russian independent",
+  "title": "From a 'well-wisher'. Russia summons French and British ambassadors over Macron–Burnham 'call transcript'",
+  "url": "https://en.zona.media/article/2026/12/03/well-wisher"
+ },
+ {
+  "key": "2026-12-04|l4",
+  "date": "2026-12-04",
+  "topic": "Teiginys apie Karaliaučiaus srities blokadą",
+  "outlet": "European Pravda",
+  "perspective": "Ukrainian",
+  "title": "Russia claims Europe is attempting a blockade and possible annexation of Kaliningrad Oblast",
+  "url": "https://www.eurointegration.com.ua/eng/news/2026/12/3/7251323/"
+ },
+ {
+  "key": "2026-12-04|l5",
+  "date": "2026-12-04",
+  "topic": "Teiginys apie Karaliaučiaus srities blokadą",
+  "outlet": "Ukrinform",
+  "perspective": "Ukrainian",
+  "title": "Russia accuses France, UK of preparing 'blockade and annexation' of Kaliningrad region",
+  "url": "https://www.ukrinform.net/rubric-polytics/4191465-russia-accuses-france-uk-of-preparing-blockade-and-annexation-of-kaliningrad-region.html"
+ },
+ {
+  "key": "2026-12-04|l6",
+  "date": "2026-12-04",
+  "topic": "Rusijos branduolinė retorika",
+  "outlet": "Euromaidan Press",
+  "perspective": "Ukrainian",
+  "title": "Russia accuses Britain and France of planning nuclear war. Its evidence is transcript that London calls fake",
+  "url": "https://euromaidanpress.com/2026/12/03/russia-accuses-britain-and-france-of-planning-nuclear-war-its-evidence-is-transcript-that-london-calls-fake/"
+ },
+ {
+  "key": "2026-12-04|l7",
+  "date": "2026-12-04",
+  "topic": "Rusijos branduolinė retorika",
+  "outlet": "Kyiv Post",
+  "perspective": "Ukrainian",
+  "title": "Russian Media Spread Fake Macron-Burnham Leak on Kaliningrad",
+  "url": "https://www.kyivpost.com/post/91954"
+ },
+ {
+  "key": "2026-12-04|l8",
+  "date": "2026-12-04",
+  "topic": "ES vizos rusams",
+  "outlet": "Euronews",
+  "perspective": "US and international",
+  "title": "EU countries agree to curb visas for Russian tourists 'to the minimum'",
+  "url": "https://www.euronews.com/2026/12/03/eu-countries-agree-to-curb-visas-for-russian-tourists-to-the-minimum"
+ },
+ {
+  "key": "2026-12-04|l9",
+  "date": "2026-12-04",
+  "topic": "ES vizos rusams",
+  "outlet": "UNIAN",
+  "perspective": "Ukrainian",
+  "title": "The EU is preparing new visa restrictions for Russians: Who will be subject to stricter controls?",
+  "url": "https://www.unian.info/en/politics/the-eu-is-preparing-new-visa-restrictions-for-russians-who-w-5012"
+ },
+ {
+  "key": "2026-12-04|l10",
+  "date": "2026-12-04",
+  "topic": "Sabotažas",
+  "outlet": "Euromaidan Press",
+  "perspective": "Ukrainian",
+  "title": "Estonian drone maker for Ukraine is targeted for second time in month",
+  "url": "https://euromaidanpress.com/2026/12/03/estonian-drone-maker-for-ukraine-is-targeted-for-second-time-in-month-guard-stops-intruder-day-before-estonia-shuts-its-border-with-russia/"
+ },
+ {
+  "key": "2026-12-04|l11",
+  "date": "2026-12-04",
+  "topic": "Dronai ir elektroninė kova",
+  "outlet": "DroneXL",
+  "perspective": "US and international",
+  "title": "Congress To Hear Baltic Drone Threat As Estonia Logs 39 Stray Drones",
+  "url": "https://dronexl.co/2026/12/03/helsinki-commission-baltic-drones-electronic-warfare-briefing-estonia/"
+ },
+ {
+  "key": "2026-12-04|l12",
+  "date": "2026-12-04",
+  "topic": "GPS trikdžiai",
+  "outlet": "Windward",
+  "perspective": "OSINT and trackers",
+  "title": "Windward GPS Jamming Intelligence Report: December 2026",
+  "url": "https://windward.ai/knowledge-base/gps-jamming-monthly-intelligence-report-december-2026/"
+ },
+ {
+  "key": "2026-12-04|l13",
+  "date": "2026-12-04",
+  "topic": "GPS trikdžiai",
+  "outlet": "GeoGarage blog",
+  "perspective": "OSINT and trackers",
+  "title": "Finnish measurement system detects GPS interference in real time",
+  "url": "https://blog.geogarage.com/2026/12/finnish-measurement-system-detects-gps.html"
+ },
+ {
+  "key": "2026-12-04|l14",
+  "date": "2026-12-04",
+  "topic": "Veikla Baltarusijoje",
+  "outlet": "Defence24",
+  "perspective": "Central Europe",
+  "title": "Belarus is practising a 'general mobilisation' 150 km from Poland",
+  "url": "https://defence24.com/defence-policy/belarus-is-practising-a-general-mobilisation-150-km-from-poland-footage-shows-civilians-with-weapons"
+ },
+ {
+  "key": "2026-12-04|l15",
+  "date": "2026-12-04",
+  "topic": "Lietuvos gynyba",
+  "outlet": "LRT",
+  "perspective": "Baltic",
+  "title": "Lithuania faces growing doubts over 2030 military division target",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3133199/lithuania-faces-growing-doubts-over-2030-military-division-target"
+ },
+ {
+  "key": "2026-12-04|l16",
+  "date": "2026-12-04",
+  "topic": "Rusijos naratyvai",
+  "outlet": "Repsense",
+  "perspective": "OSINT and trackers",
+  "title": "How a Kaliningrad Air-Raid Alert Turned Into an Information Operation Against Lithuania and NATO",
+  "url": "https://repsense.io/newsroom/how-a-kaliningrad-air-raid-alert-turned-into-an-information-operation-against-lithuania-and-nato"
+ },
+ {
+  "key": "2026-12-04|l17",
+  "date": "2026-12-04",
+  "topic": "Rusijos ketinimai",
+  "outlet": "Kyiv Independent",
+  "perspective": "Ukrainian",
+  "title": "Ukraine has intelligence on Russian destabilization plans in Baltic states, Central Asia, Zelensky says",
+  "url": "https://kyivindependent.com/ukraine-has-intelligence-on-russian-destabilization-plans-in-baltic-states-central-asia-zelensky-says/"
+ },
+ {
+  "key": "2026-12-04|l18",
+  "date": "2026-12-04",
+  "topic": "Lietuvos grėsmių nacionaliniam saugumui vertinimas (bazinė linija)",
+  "outlet": "VSD / AOTD",
+  "perspective": "Baltic",
+  "title": "National Threat Assessment 2026",
+  "url": "https://www.vsd.lt/en/reports/national-threat-assessment-2026/"
  }
 ]

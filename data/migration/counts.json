@@ -678,5 +678,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None new rated Misleading, Unsupported or False."
+ },
+ {
+  "key": "2026-12-04|organised",
+  "date": "2026-12-04",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "None; no new escorted group, smuggling vehicle, tunnel or damage to border equipment first reported."
+ },
+ {
+  "key": "2026-12-04|measures",
+  "date": "2026-12-04",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "None; the EU's visa guidelines for Russians are not a border closure, regime extension or internal check."
+ },
+ {
+  "key": "2026-12-04|eu",
+  "date": "2026-12-04",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 1,
+  "note": "The 3 December Council political agreement on the 2027 solidarity pool and deductions, including Estonia's full exemption and Latvia's and Lithuania's shares."
+ },
+ {
+  "key": "2026-12-04|transfers",
+  "date": "2026-12-04",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "None newly reported."
+ },
+ {
+  "key": "2026-12-04|claims",
+  "date": "2026-12-04",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 2,
+  "note": "The quoted claim that Latvia will be required to take in migrants, and headlines presenting 30,000 relocations as what will happen in 2027."
  }
 ]

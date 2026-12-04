@@ -878,5 +878,60 @@
   "conflict": "Three days into the closure, no movement of migrants toward the border has been reported.",
   "verdict": "Unconfirmed",
   "verdict_note": "A scenario to watch, not an observed event."
+ },
+ {
+  "key": "2026-12-04|forced-relocation",
+  "date": "2026-12-04",
+  "order": 1,
+  "claim": "The EU Migration Pact forces the Baltic states to accept migrants from other EU countries",
+  "claimed_by": "Populist politicians and social media posts in the Baltic states; may spread with the 3 December decision",
+  "evidence": "Unverified claim",
+  "conflict": "The agreed pool lets each state choose relocation, payment or other support; Estonia is exempt and Lithuania pays.",
+  "verdict": "False",
+  "verdict_note": "No obligation to accept relocated people exists."
+ },
+ {
+  "key": "2026-12-04|latvia-required",
+  "date": "2026-12-04",
+  "order": 2,
+  "claim": "Latvia will be required to take in migrants in 2027",
+  "claimed_by": "Latvia's interior minister, as quoted by EU Perspectives",
+  "evidence": "Official statement",
+  "conflict": "Latvia was not exempted, but under the Pact it can meet its share by payment or alternative support; no relocations have been assigned to it.",
+  "verdict": "Misleading",
+  "verdict_note": "Latvia must contribute in some form, but not specifically by accepting people; the quoted wording may be shorthand."
+ },
+ {
+  "key": "2026-12-04|pool-30000",
+  "date": "2026-12-04",
+  "order": 3,
+  "claim": "The 2027 pool will relocate 30,000 asylum seekers",
+  "claimed_by": "Some headlines on the 3 December agreement",
+  "evidence": "Analysis",
+  "conflict": "30,000 is a reference figure; pledges total about 10,700 relocations, and only about 1,300 people were actually relocated this year.",
+  "verdict": "Misleading",
+  "verdict_note": "A benchmark, not a forecast of how many people will move."
+ },
+ {
+  "key": "2026-12-04|estonia-deduction",
+  "date": "2026-12-04",
+  "order": 4,
+  "claim": "Estonia will be allowed to reduce its 2027 solidarity contribution",
+  "claimed_by": "Agence Europe; Commission assessment",
+  "evidence": "Official statement",
+  "conflict": "Ministers agreed a full deduction for Estonia; formal adoption is due later in December.",
+  "verdict": "Confirmed",
+  "verdict_note": "Estonia owes no contribution in 2027 once the decision is adopted."
+ },
+ {
+  "key": "2026-12-04|estonia-migration-push",
+  "date": "2026-12-04",
+  "order": 5,
+  "claim": "Russia may push migrants toward Estonia's border once the road crossings close",
+  "claimed_by": "Commentators and some officials before the closure",
+  "evidence": "Analysis",
+  "conflict": "Four days into the closure, no movement of migrants toward the border has been reported.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A scenario to watch, not an observed event."
  }
 ]

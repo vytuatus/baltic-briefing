@@ -878,5 +878,60 @@
   "conflict": "Praėjus trims uždarymo dienoms, apie migrantų judėjimą sienos link nepranešta.",
   "verdict": "Unconfirmed",
   "verdict_note": "Stebėtinas scenarijus, o ne užfiksuotas įvykis."
+ },
+ {
+  "key": "2026-12-04|forced-relocation",
+  "date": "2026-12-04",
+  "order": 1,
+  "claim": "ES migracijos paktas verčia Baltijos šalis priimti migrantus iš kitų ES šalių",
+  "claimed_by": "Populistiniai politikai ir socialinių tinklų įrašai Baltijos šalyse; gali plisti po gruodžio 3 d. sprendimo",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Sutartas fondas leidžia kiekvienai valstybei rinktis perkėlimą, mokėjimą ar kitą paramą; Estija atleista, o Lietuva moka.",
+  "verdict": "False",
+  "verdict_note": "Pareigos priimti perkeliamus žmones nėra."
+ },
+ {
+  "key": "2026-12-04|latvia-required",
+  "date": "2026-12-04",
+  "order": 2,
+  "claim": "Latvija 2027 m. bus įpareigota priimti migrantų",
+  "claimed_by": "Latvijos vidaus reikalų ministras, kaip jį cituoja „EU Perspectives“",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Latvija neatleista, tačiau pagal paktą savo dalį gali įvykdyti mokėdama ar teikdama alternatyvią paramą; jai nepaskirta jokių perkėlimų.",
+  "verdict": "Misleading",
+  "verdict_note": "Latvija turi kaip nors prisidėti, bet ne būtinai priimdama žmones; cituota formuluotė gali būti supaprastinimas."
+ },
+ {
+  "key": "2026-12-04|pool-30000",
+  "date": "2026-12-04",
+  "order": 3,
+  "claim": "2027 m. fondas perkels 30 000 prieglobsčio prašytojų",
+  "claimed_by": "Kai kurios antraštės apie gruodžio 3 d. susitarimą",
+  "evidence": "Analizė",
+  "conflict": "30 000 yra orientacinis skaičius; įsipareigojimai siekia apie 10 700 perkėlimų, o šiais metais iš tikrųjų perkelta tik apie 1 300 žmonių.",
+  "verdict": "Misleading",
+  "verdict_note": "Tai orientyras, o ne prognozė, kiek žmonių bus perkelta."
+ },
+ {
+  "key": "2026-12-04|estonia-deduction",
+  "date": "2026-12-04",
+  "order": 4,
+  "claim": "Estijai bus leista sumažinti savo 2027 m. solidarumo įnašą",
+  "claimed_by": "„Agence Europe“; Komisijos vertinimas",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Ministrai sutarė dėl visiško Estijos įnašo sumažinimo; oficialiai sprendimą numatoma priimti vėliau gruodį.",
+  "verdict": "Confirmed",
+  "verdict_note": "Priėmus sprendimą, Estija 2027 m. neturės prisidėti."
+ },
+ {
+  "key": "2026-12-04|estonia-migration-push",
+  "date": "2026-12-04",
+  "order": 5,
+  "claim": "Uždarius kelių pasienio punktus, Rusija gali stumti migrantus prie Estijos sienos",
+  "claimed_by": "Komentatoriai ir kai kurie pareigūnai prieš uždarymą",
+  "evidence": "Analizė",
+  "conflict": "Praėjus keturioms uždarymo dienoms, apie migrantų judėjimą sienos link nepranešta.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Stebėtinas scenarijus, o ne užfiksuotas įvykis."
  }
 ]

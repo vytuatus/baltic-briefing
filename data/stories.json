@@ -2118,5 +2118,55 @@
   "evidence": "Official statement",
   "corroboration": "DroneXL and several outlets report the prosecutor's statement; the target is not named.",
   "analysis": "Adds to the pattern of Russia-linked plots against European firms that help Ukraine, the same pattern behind Estonia's border closure. The charge is espionage, not attempted murder, and the suspects are presumed innocent."
+ },
+ {
+  "key": "2026-12-04|kaliningrad-blockade-claim",
+  "date": "2026-12-04",
+  "order": 1,
+  "title": "Moscow accuses Britain and France of planning a Kaliningrad blockade",
+  "summary": "On 3 December Russia's Defence Ministry claimed that European leaders, led by Britain and France with British intelligence overseeing, plan to isolate Kaliningrad by early 2027 with Ukrainian aerial and naval drones, and possibly annex it, to force Russian concessions on Ukraine. It said Russia would act with all available forces and means to protect Baltic shipping and its territory. The foreign ministry summoned the British and French ambassadors, and Deputy Prime Minister Tatyana Golikova said the region has enough supplies for a siege.",
+  "evidence": "Official statement",
+  "corroboration": "Reported from the ministry's statement by The Moscow Times, European Pravda, Ukrinform and Mediazona; no Western government or independent source supports the existence of such a plan.",
+  "analysis": "The claim rests entirely on a disputed document (next story). A Kaliningrad 'blockade' narrative has been used against Lithuania since 2022, when EU sanctions on transit were framed that way, and could serve to justify pressure on the transit corridor. No Russian military move accompanied the statement."
+ },
+ {
+  "key": "2026-12-04|fake-transcript",
+  "date": "2026-12-04",
+  "order": 2,
+  "title": "The call 'transcript' behind the claims bears the hallmarks of a fake",
+  "summary": "The purported record of an October call between French President Emmanuel Macron and British Prime Minister Andy Burnham, in which they supposedly discuss keeping Ukraine at war until 2029 and cutting Russia off from Kaliningrad and Crimea, was posted in Japanese by an anonymous Medium account with a single post, then promoted by pro-war Telegram channels and state media on 2 December. Downing Street and France's foreign ministry call it fabricated; France points to a 2008 date on the image. Meduza, citing two sources close to the Kremlin administration, says it was produced by the Social Design Agency, a sanctioned Kremlin-linked consultancy, to push Europe out of Ukraine peace talks.",
+  "evidence": "Analysis",
+  "corroboration": "Meduza, Mediazona and Kyiv Post agree on the trail of publication; the Social Design Agency link rests on Meduza's anonymous sources.",
+  "analysis": "That the document is fake is well supported; who made it is plausible but not proven. How quickly the Kremlin and ministries adopted it shows how an anonymous post can become an official Russian position within a day."
+ },
+ {
+  "key": "2026-12-04|medvedev-nuclear",
+  "date": "2026-12-04",
+  "order": 3,
+  "title": "Medvedev and Peskov escalate nuclear rhetoric",
+  "summary": "Security Council deputy chairman Dmitry Medvedev said it was not yet known whether the transcript was genuine, but argued that if Russia struck Britain, France and Germany first with nuclear weapons there would be no retaliation. Kremlin spokesman Dmitry Peskov said Moscow does not doubt the transcript and accused the two leaders of effectively preparing a nuclear war. Duma deputy Leonid Slutsky also hinted at nuclear weapons.",
+  "evidence": "Official statement",
+  "corroboration": "Euromaidan Press, Kyiv Post and Meduza, based on the officials' own posts and remarks.",
+  "analysis": "Nuclear hints are a pressure tool, exactly as Lithuania's threat assessment describes, and Medvedev has made similar remarks many times without follow-up. They count as explicit threats in today's tally, but they are not evidence of military preparation."
+ },
+ {
+  "key": "2026-12-04|eu-russian-visas",
+  "date": "2026-12-04",
+  "order": 4,
+  "title": "EU agrees to cut tourist visas for Russians to a minimum",
+  "summary": "EU interior ministers agreed in Brussels on 3 December a non-binding commitment to reduce tourist visas for Russians to a minimum, with closer scrutiny of applications, limits on non-biometric passports and Schengen-wide alerts on people seen as security threats; an entry ban for Russian soldiers is being negotiated in a sanctions package. Estonia's interior minister Igor Taro said Estonian services link Russian intelligence to more than ten physical attacks in Estonia in recent years.",
+  "evidence": "Official statement",
+  "corroboration": "Euronews and UNIAN; consistent.",
+  "analysis": "A response to the sabotage pattern behind Estonia's border closure. Implementation is national, and a RUSI study cited by Euronews notes that Russia increasingly uses non-Russian 'disposable agents', so visa curbs alone may do little against sabotage."
+ },
+ {
+  "key": "2026-12-04|threod-second-attempt",
+  "date": "2026-12-04",
+  "order": 5,
+  "title": "Second attempt in a month at an Estonian drone maker",
+  "summary": "ERR reported that early on 30 November someone tried to break a window at Threod Systems' plant in Viimsi near Tallinn; a guard stopped the attempt and nothing was damaged. On 14 November attackers tried to set fire to the same building, an attack Estonian counterintelligence attributes to Russian military intelligence. Estonia's security police say Russian involvement in the new attempt cannot yet be confirmed.",
+  "evidence": "Official statement",
+  "corroboration": "ERR via Euromaidan Press; no other independent account found.",
+  "analysis": "The repeat targeting fits the pattern of Russia-linked attacks on firms supplying Ukraine, but this case is not yet attributed and the perpetrator is unknown."
  }
 ]

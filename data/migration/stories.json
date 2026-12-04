@@ -718,5 +718,45 @@
   "evidence": "Official statement",
   "corroboration": "ERR, Kyiv Independent, Meduza and TASS from the same remarks.",
   "analysis": "A security measure rather than a migration one, but it closes gaps that could also be used for organised crossings."
+ },
+ {
+  "key": "2026-12-04|pool-2027-agreed",
+  "date": "2026-12-04",
+  "order": 1,
+  "title": "EU agrees the 2027 solidarity pool, with pledges far below the reference",
+  "summary": "EU interior ministers reached political agreement on 3 December on the 2027 pool: a reference of 30,000 relocations or €600 million, below the Commission's proposal of 35,000 or €700 million. After deductions, pledges total about 10,732 relocations, €139 million in payments and €18 million in other support. Germany, France, Malta, Bulgaria and Romania pledged relocations; all other contributors chose money. Greece, Spain, Italy and Cyprus can draw on the pool. The Council is due to adopt the decisions formally later in December.",
+  "evidence": "Official statement",
+  "corroboration": "Euronews (from the ministers' signed document), Agence Europe and EU Perspectives agree on the figures.",
+  "analysis": "The pool remains mainly a financial mechanism. This year only about 1,300 people were actually relocated against roughly 9,000 pledged, so real movements in 2027 are likely to stay well below the pledges."
+ },
+ {
+  "key": "2026-12-04|baltic-positions",
+  "date": "2026-12-04",
+  "order": 2,
+  "title": "Estonia exempt, Latvia not; Lithuania pays",
+  "summary": "Estonia is among five states granted a full deduction because of a significant migratory situation. Latvia, which asked the Commission to reassess its case, was not exempted; its interior minister Jānis Dombrava said about 13,000 crossing attempts were prevented this year and objected to the outcome. Latvia stays among 15 states at risk of migratory pressure, which gives it priority EU agency support, and the Commission has committed to changing its method for 2028. Lithuania's government decided in November to pay rather than accept people.",
+  "evidence": "Official statement",
+  "corroboration": "EU Perspectives and Agence Europe; Lithuania's choice reported by LRT.",
+  "analysis": "The three Baltic states face different obligations, but none is required to accept relocated people. Latvia said last year it would offer only alternative support; whether that will be accepted for 2027 is not yet clear."
+ },
+ {
+  "key": "2026-12-04|offsets-not-relocations",
+  "date": "2026-12-04",
+  "order": 3,
+  "title": "Offsets, not relocations, are the lawful route for shifting responsibility",
+  "summary": "Under the Pact a state can agree bilaterally to take responsibility for asylum seekers already on its territory instead of relocating people or paying. Germany met this year's commitment of 4,555 this way with Greece and Italy, without anyone being physically transferred. Italy's access to support depends on a review of its record under the responsibility rules early in 2027.",
+  "evidence": "Analysis",
+  "corroboration": "Agence Europe and Euronews.",
+  "analysis": "This is the lawful channel through which responsibility can move between EU states. Nothing reported links any such deal to Lithuania, Latvia or Estonia."
+ },
+ {
+  "key": "2026-12-04|eu-russian-visas",
+  "date": "2026-12-04",
+  "order": 4,
+  "title": "EU curbs visas for Russians",
+  "summary": "Ministers also agreed to cut tourist visas for Russians to a minimum and tighten screening, pushed by Estonia, which closed its road crossings with Russia on 1 December. An entry ban for Russian soldiers is being negotiated separately.",
+  "evidence": "Official statement",
+  "corroboration": "Euronews and UNIAN.",
+  "analysis": "A security measure rather than a migration one, but it narrows a legal route into the Schengen area that the Baltic states and Finland say is used for hostile activity."
  }
 ]

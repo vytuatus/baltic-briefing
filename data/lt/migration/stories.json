@@ -718,5 +718,45 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "ERR, „Kyiv Independent“, „Meduza“ ir TASS, remdamiesi tais pačiais žodžiais.",
   "analysis": "Tai saugumo, o ne migracijos priemonė, tačiau ji uždaro spragas, kuriomis būtų galima pasinaudoti ir organizuotam sienos kirtimui."
+ },
+ {
+  "key": "2026-12-04|pool-2027-agreed",
+  "date": "2026-12-04",
+  "order": 1,
+  "title": "ES sutarė dėl 2027 m. solidarumo fondo; įsipareigojimai gerokai mažesni už orientacinį dydį",
+  "summary": "Gruodžio 3 d. ES vidaus reikalų ministrai pasiekė politinį susitarimą dėl 2027 m. fondo: orientacinis dydis – 30 000 perkėlimų arba 600 mln. eurų, mažiau nei Komisijos siūlyti 35 000 arba 700 mln. eurų. Po sumažinimų įsipareigojimai siekia apie 10 732 perkėlimus, 139 mln. eurų mokėjimų ir 18 mln. eurų kitos paramos. Perkelti žmonių įsipareigojo Vokietija, Prancūzija, Malta, Bulgarija ir Rumunija; visos kitos prisidedančios valstybės pasirinko pinigus. Fondu gali naudotis Graikija, Ispanija, Italija ir Kipras. Taryba sprendimus oficialiai turėtų priimti vėliau gruodį.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "„Euronews“ (remdamasi ministrų pasirašytu dokumentu), „Agence Europe“ ir „EU Perspectives“ sutaria dėl skaičių.",
+  "analysis": "Fondas lieka daugiausia finansinis mechanizmas. Šiais metais iš tikrųjų perkelta tik apie 1 300 žmonių, nors įsipareigota maždaug 9 000, todėl tikrieji judėjimai 2027 m. greičiausiai liks gerokai mažesni už įsipareigojimus."
+ },
+ {
+  "key": "2026-12-04|baltic-positions",
+  "date": "2026-12-04",
+  "order": 2,
+  "title": "Estija atleista, Latvija – ne; Lietuva moka",
+  "summary": "Estija yra tarp penkių valstybių, kurioms dėl reikšmingos migracijos padėties suteiktas visiškas sumažinimas. Latvija, prašiusi Komisijos iš naujo įvertinti jos atvejį, neatleista; jos vidaus reikalų ministras Jānis Dombrava sakė, kad šiais metais sustabdyta apie 13 000 bandymų kirsti sieną, ir paprieštaravo tokiam rezultatui. Latvija lieka tarp 15 valstybių, kurioms gresia migracijos spaudimas, todėl gauna prioritetinę ES agentūrų paramą, o Komisija įsipareigojo 2028 m. pakeisti savo metodiką. Lietuvos Vyriausybė lapkritį nusprendė mokėti, o ne priimti žmones.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "„EU Perspectives“ ir „Agence Europe“; apie Lietuvos pasirinkimą pranešė LRT.",
+  "analysis": "Trijų Baltijos šalių įsipareigojimai skiriasi, tačiau nė viena neįpareigota priimti perkeliamų žmonių. Latvija pernai sakė, kad siūlys tik alternatyvią paramą; ar tai bus priimta 2027 m., kol kas neaišku."
+ },
+ {
+  "key": "2026-12-04|offsets-not-relocations",
+  "date": "2026-12-04",
+  "order": 3,
+  "title": "Teisėtas atsakomybės perkėlimo kelias – kompensavimas, o ne perkėlimai",
+  "summary": "Pagal paktą valstybė gali dvišaliu susitarimu prisiimti atsakomybę už jos teritorijoje jau esančius prieglobsčio prašytojus, užuot perkėlusi žmones ar mokėjusi. Vokietija šių metų 4 555 žmonių įsipareigojimą taip įvykdė su Graikija ir Italija, nė vieno žmogaus fiziškai neperkėlusi. Italijos galimybė gauti paramą priklauso nuo 2027 m. pradžioje atliksimos jos atsakomybės taisyklių vykdymo peržiūros.",
+  "evidence": "Analizė",
+  "corroboration": "„Agence Europe“ ir „Euronews“.",
+  "analysis": "Tai teisėtas kanalas, kuriuo atsakomybė gali pereiti tarp ES valstybių. Nieko pranešta, kas tokius susitarimus sietų su Lietuva, Latvija ar Estija."
+ },
+ {
+  "key": "2026-12-04|eu-russian-visas",
+  "date": "2026-12-04",
+  "order": 4,
+  "title": "ES riboja vizas rusams",
+  "summary": "Ministrai taip pat sutarė iki minimumo sumažinti turistinių vizų rusams išdavimą ir sugriežtinti patikrą; to siekė Estija, gruodžio 1 d. uždariusi kelių pasienio punktus su Rusija. Draudimas atvykti Rusijos kariams derinamas atskirai.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "„Euronews“ ir UNIAN.",
+  "analysis": "Tai saugumo, o ne migracijos priemonė, tačiau ji susiaurina teisėtą patekimo į Šengeno erdvę kelią, kuris, Baltijos šalių ir Suomijos teigimu, naudojamas priešiškai veiklai."
  }
 ]

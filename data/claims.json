@@ -2374,5 +2374,71 @@
   "conflict": "Sweden's transport agency found no natural cause but says it has no evidence Russia was responsible this time; Moscow denies interfering with air traffic.",
   "verdict": "Contested",
   "verdict_note": "Russia is the most likely suspect given past attributions, but this episode is not officially attributed."
+ },
+ {
+  "key": "2026-12-04|c1",
+  "date": "2026-12-04",
+  "order": 1,
+  "claim": "Britain and France plan to blockade and possibly annex Kaliningrad by early 2027",
+  "claimed_by": "Russia's Defence Ministry; Kremlin spokesman Dmitry Peskov",
+  "evidence": "Unverified claim",
+  "conflict": "The claim rests on a call transcript that London and Paris call fake; no Western government, intelligence service or independent source points to such a plan.",
+  "verdict": "Unsupported",
+  "verdict_note": "No evidence beyond a document that is very likely fabricated."
+ },
+ {
+  "key": "2026-12-04|c2",
+  "date": "2026-12-04",
+  "order": 2,
+  "claim": "The leaked Macron–Burnham call transcript is authentic",
+  "claimed_by": "Kremlin spokesman Dmitry Peskov; Russian state media and pro-war channels",
+  "evidence": "Unverified claim",
+  "conflict": "Downing Street and France's foreign ministry call it fake; it appeared on an anonymous one-post account, carries a 2008 date and has no audio. Medvedev himself said its authenticity was not known.",
+  "verdict": "False",
+  "verdict_note": "Independent Russian and Ukrainian media and both governments agree it is a fabrication."
+ },
+ {
+  "key": "2026-12-04|c3",
+  "date": "2026-12-04",
+  "order": 3,
+  "claim": "The fake transcript was produced by the Kremlin-linked Social Design Agency",
+  "claimed_by": "Meduza, citing two sources close to the Kremlin administration",
+  "evidence": "Anonymous sources",
+  "conflict": "No documentary evidence published; Agentstvo found that a Prigozhin-linked outlet covered the text before it appeared on Medium.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Plausible given the agency's record, but not independently verified."
+ },
+ {
+  "key": "2026-12-04|c4",
+  "date": "2026-12-04",
+  "order": 4,
+  "claim": "Kyiv agreed in November to plans to isolate Kaliningrad with Ukrainian drones",
+  "claimed_by": "Russia's Defence Ministry",
+  "evidence": "Unverified claim",
+  "conflict": "No evidence offered; Ukraine's presidential office responded dismissively.",
+  "verdict": "Unsupported",
+  "verdict_note": "Repeats the unverified transcript narrative."
+ },
+ {
+  "key": "2026-12-04|c5",
+  "date": "2026-12-04",
+  "order": 5,
+  "claim": "Russia is preparing provocations on Lithuania's border with Kaliningrad",
+  "claimed_by": "Lithuanian President Gitanas Nausėda, citing repeated warnings",
+  "evidence": "Official statement",
+  "conflict": "Still no public details. Moscow now casts Europe as the aggressor around Kaliningrad, which could provide cover for staged incidents but is not evidence of them.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Plausible, and the new Russian narrative raises the stakes, but the specific risk cannot be checked from public information."
+ },
+ {
+  "key": "2026-12-04|c6",
+  "date": "2026-12-04",
+  "order": 6,
+  "claim": "Russian intelligence was behind the 30 November attempt at Threod Systems",
+  "claimed_by": "Estonian prosecutors examining the hypothesis; media drawing a link to the 14 November attack",
+  "evidence": "Unverified claim",
+  "conflict": "Estonia's security police say Russian involvement cannot yet be confirmed; the earlier attack on the same site is attributed to Russian military intelligence.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A reasonable line of inquiry, not yet an established fact."
  }
 ]

@@ -2374,5 +2374,71 @@
   "conflict": "Švedijos transporto agentūra natūralios priežasties nerado, bet sako, kad šįkart įrodymų apie Rusijos atsakomybę neturi; Maskva neigia trukdanti oro eismui.",
   "verdict": "Contested",
   "verdict_note": "Atsižvelgiant į ankstesnius priskyrimus, Rusija yra labiausiai tikėtina įtariamoji, tačiau šis epizodas oficialiai nepriskirtas."
+ },
+ {
+  "key": "2026-12-04|c1",
+  "date": "2026-12-04",
+  "order": 1,
+  "claim": "Didžioji Britanija ir Prancūzija planuoja iki 2027 m. pradžios blokuoti ir galbūt aneksuoti Karaliaučiaus sritį",
+  "claimed_by": "Rusijos gynybos ministerija; Kremliaus atstovas Dmitrijus Peskovas",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Teiginys remiasi pokalbio stenograma, kurią Londonas ir Paryžius vadina netikra; jokia Vakarų vyriausybė, žvalgybos tarnyba ar nepriklausomas šaltinis tokio plano nenurodo.",
+  "verdict": "Unsupported",
+  "verdict_note": "Įrodymų nėra, išskyrus dokumentą, kuris labai tikėtinai suklastotas."
+ },
+ {
+  "key": "2026-12-04|c2",
+  "date": "2026-12-04",
+  "order": 2,
+  "claim": "Nutekinta Macrono ir Burnhamo pokalbio stenograma yra tikra",
+  "claimed_by": "Kremliaus atstovas Dmitrijus Peskovas; Rusijos valstybinė žiniasklaida ir karą remiantys kanalai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Dauningo gatvė ir Prancūzijos užsienio reikalų ministerija ją vadina netikra; ji pasirodė anoniminėje paskyroje su vienu įrašu, joje nurodyta 2008 m. data, o garso įrašo nėra. Pats Medvedevas sakė, kad jos autentiškumas nežinomas.",
+  "verdict": "False",
+  "verdict_note": "Nepriklausoma Rusijos ir Ukrainos žiniasklaida ir abiejų šalių vyriausybės sutaria, kad tai klastotė."
+ },
+ {
+  "key": "2026-12-04|c3",
+  "date": "2026-12-04",
+  "order": 3,
+  "claim": "Netikrą stenogramą parengė Kremliui artima „Social Design Agency“",
+  "claimed_by": "„Meduza“, remdamasi dviem Kremliaus administracijai artimais šaltiniais",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Dokumentinių įrodymų nepaskelbta; „Agentstvo“ nustatė, kad su Prigožinu siejamas leidinys apie tekstą rašė dar prieš jam pasirodant „Medium“.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Tikėtina, atsižvelgiant į agentūros praeitį, tačiau nepriklausomai nepatvirtinta."
+ },
+ {
+  "key": "2026-12-04|c4",
+  "date": "2026-12-04",
+  "order": 4,
+  "claim": "Kyjivas lapkritį pritarė planams izoliuoti Karaliaučiaus sritį Ukrainos dronais",
+  "claimed_by": "Rusijos gynybos ministerija",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Įrodymų nepateikta; Ukrainos prezidento biuras į tai reagavo atmestinai.",
+  "verdict": "Unsupported",
+  "verdict_note": "Kartoja nepatikrintą stenogramos naratyvą."
+ },
+ {
+  "key": "2026-12-04|c5",
+  "date": "2026-12-04",
+  "order": 5,
+  "claim": "Rusija rengia provokacijas Lietuvos pasienyje su Karaliaučiaus sritimi",
+  "claimed_by": "Lietuvos prezidentas Gitanas Nausėda, remdamasis pasikartojančiais įspėjimais",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Viešų detalių vis dar nėra. Maskva dabar Europą vaizduoja kaip agresorę Karaliaučiaus srities atžvilgiu – tai galėtų tapti priedanga surežisuotiems incidentams, bet nėra jų įrodymas.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Tikėtina, o naujas Rusijos naratyvas didina riziką, tačiau konkrečios rizikos pagal viešą informaciją patikrinti negalima."
+ },
+ {
+  "key": "2026-12-04|c6",
+  "date": "2026-12-04",
+  "order": 6,
+  "claim": "Už lapkričio 30 d. bandymo „Threod Systems“ gamykloje stovi Rusijos žvalgyba",
+  "claimed_by": "Šią versiją tiriantys Estijos prokurorai; žiniasklaida, siejanti tai su lapkričio 14 d. išpuoliu",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Estijos saugumo policija sako, kad Rusijos dalyvavimo kol kas patvirtinti negalima; ankstesnis išpuolis toje pačioje vietoje priskiriamas Rusijos karinei žvalgybai.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Pagrįsta tyrimo kryptis, bet dar ne nustatytas faktas."
  }
 ]

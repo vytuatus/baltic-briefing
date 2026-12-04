@@ -1398,5 +1398,45 @@
   "metric": "Official Russian threats",
   "value": 0,
   "note": "Nėra; Gruško komentare apie Lietuvos karių sustiprinimą aiškios grėsmės nebuvo."
+ },
+ {
+  "key": "2026-12-04|airspace",
+  "date": "2026-12-04",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "Naujai pranešta nėra."
+ },
+ {
+  "key": "2026-12-04|sabotage",
+  "date": "2026-12-04",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 1,
+  "note": "Lapkričio 30 d. bandymas įsilaužti į „Threod Systems“ dronų gamyklą prie Talino, apie kurį pranešė ERR; ryšys su Rusija tiriamas, bet nenustatytas."
+ },
+ {
+  "key": "2026-12-04|jamming",
+  "date": "2026-12-04",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "Apie naują incidentą nepranešta; „Windward“ lapkričio analizė ir Suomijos detektoriaus bandymas aprašo nuolatinius trikdžius, o ne naujus incidentus."
+ },
+ {
+  "key": "2026-12-04|border",
+  "date": "2026-12-04",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "Nėra."
+ },
+ {
+  "key": "2026-12-04|threats",
+  "date": "2026-12-04",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 2,
+  "note": "Gruodžio 3 d. Gynybos ministerijos pažadas dėl Karaliaučiaus srities veikti visomis turimomis pajėgomis ir priemonėmis ir Medvedevo pasisakymai apie pirmąjį Rusijos branduolinį smūgį Didžiajai Britanijai, Prancūzijai ir Vokietijai."
  }
 ]

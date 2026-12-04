@@ -1398,5 +1398,45 @@
   "metric": "Official Russian threats",
   "value": 0,
   "note": "None; Grushko's comment on Lithuania's troop move contained no explicit threat."
+ },
+ {
+  "key": "2026-12-04|airspace",
+  "date": "2026-12-04",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "None new first reported."
+ },
+ {
+  "key": "2026-12-04|sabotage",
+  "date": "2026-12-04",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 1,
+  "note": "The 30 November attempted break-in at the Threod Systems drone plant near Tallinn, reported by ERR; a Russian link is being investigated, not established."
+ },
+ {
+  "key": "2026-12-04|jamming",
+  "date": "2026-12-04",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "No new incident first reported; Windward's November analysis and a Finnish detector test describe ongoing interference, not new incidents."
+ },
+ {
+  "key": "2026-12-04|border",
+  "date": "2026-12-04",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "None."
+ },
+ {
+  "key": "2026-12-04|threats",
+  "date": "2026-12-04",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 2,
+  "note": "The Defence Ministry's 3 December pledge to act with all available forces and means over Kaliningrad, and Medvedev's remarks about a Russian first nuclear strike on Britain, France and Germany."
  }
 ]

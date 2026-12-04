@@ -5003,5 +5003,148 @@
   "trend": "Unchanged",
   "note": "No reports of equipment trains moving toward Baltic borders.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-04|troops",
+  "date": "2026-12-04",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Troop movements toward Baltic borders",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of Russian forces moving toward the Baltic states, Poland or Finland. The Defence Ministry's Kaliningrad statement named no deployment.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-04|kaliningrad",
+  "date": "2026-12-04",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Kaliningrad activity",
+  "status": "Watch",
+  "trend": "Rising",
+  "note": "Russia's Defence Ministry claimed on 3 December that Britain and France plan to isolate and possibly annex Kaliningrad by early 2027 using Ukrainian drones, and said Russia would act with all available forces and means to protect Baltic shipping. Deputy Prime Minister Tatyana Golikova said the region has supplies for a siege. No Russian military movement was reported; Lithuania continues to reinforce its side of the border.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-04|belarus",
+  "date": "2026-12-04",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Belarus activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new military activity reported. The militia readiness checks in districts bordering Lithuania (27 November) remain the latest development.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-04|exercises",
+  "date": "2026-12-04",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Announced exercises",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No major Russian or Belarusian exercise near Baltic borders announced.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-04|gps",
+  "date": "2026-12-04",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS jamming and spoofing",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new incident first reported since yesterday. Windward's November analysis finds the Baltic had the tightest interference clusters of the regions it tracks, driven by the St Petersburg area, consistent with NATO's attribution to Russia. Finnish researchers testing a detector near Lappeenranta recorded interference on all monitored Galileo bands.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-04|airspace",
+  "date": "2026-12-04",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Airspace violations and drones",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new violation reported. Estonia's defence minister says 39 stray Ukrainian drones entered Estonian airspace this year on 12 days, possibly diverted by Russian electronic warfare, though the cause cannot be proven. A US Helsinki Commission briefing on Baltic drone threats is set for 7 December.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-04|sabotage",
+  "date": "2026-12-04",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotage incidents",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "ERR reported that someone tried to break a window at the Threod Systems drone plant near Tallinn early on 30 November, two weeks after an arson attempt there that Estonia attributes to Russian military intelligence. A guard stopped it; Estonia's security police say Russian involvement cannot yet be confirmed and prosecutors are examining that hypothesis.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-04|border",
+  "date": "2026-12-04",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Border pressure from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new border provocation reported. Estonia's road crossings stay closed, Latvia is preparing tighter checks and Lithuania is reinforcing its Kaliningrad border. EU ministers agreed on 3 December to cut tourist visas for Russians to a minimum and tighten screening.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-04|rhetoric",
+  "date": "2026-12-04",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Official Russian rhetoric",
+  "status": "Elevated",
+  "trend": "Rising",
+  "note": "Russia's Defence Ministry pledged to use all forces and means over Kaliningrad. Medvedev, while conceding the transcript might be fake, said a Russian first nuclear strike on Britain, France and Germany would bring no retaliation. Peskov said Moscow does not doubt the transcript and accused the two leaders of preparing nuclear war. The foreign ministry summoned the British and French ambassadors.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-04|mobilization",
+  "date": "2026-12-04",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilization and reservist call-ups",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No Russian mobilization decree and no reporting on reservist call-ups aimed at the Baltic direction.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-04|hospitals",
+  "date": "2026-12-04",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Field hospitals and hospital beds",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new information. The September report of 16,000–20,000 extra military beds near the Baltic states remains a single, anonymous-source claim. No field hospitals reported near Baltic borders.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-12-04|blood",
+  "date": "2026-12-04",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Blood supplies",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No public reporting of blood supplies moved toward Baltic borders. Absence of reporting is not proof of absence: this sign usually surfaces late, through Western officials.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-04|rail",
+  "date": "2026-12-04",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Rail transport toward the Baltic direction",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No reports of equipment trains moving toward Baltic borders.",
+  "evidence": "Analysis"
  }
 ]

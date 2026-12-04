@@ -5003,5 +5003,148 @@
   "trend": "Unchanged",
   "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link.",
   "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-04|troops",
+  "date": "2026-12-04",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Karių judėjimas Baltijos šalių pasienio link",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Pranešimų apie Rusijos pajėgų judėjimą Baltijos šalių, Lenkijos ar Suomijos link nėra. Gynybos ministerijos pareiškime dėl Karaliaučiaus srities joks dislokavimas neįvardytas.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-04|kaliningrad",
+  "date": "2026-12-04",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Veikla Karaliaučiaus srityje",
+  "status": "Watch",
+  "trend": "Rising",
+  "note": "Gruodžio 3 d. Rusijos gynybos ministerija teigė, kad Didžioji Britanija ir Prancūzija iki 2027 m. pradžios planuoja Ukrainos dronais izoliuoti ir galbūt aneksuoti Karaliaučiaus sritį, ir pareiškė, kad Rusija veiks visomis turimomis pajėgomis ir priemonėmis, kad apsaugotų laivybą Baltijos jūroje. Vicepremjerė Tatjana Golikova sakė, kad srityje yra atsargų apgulčiai. Rusijos karinio judėjimo nepranešta; Lietuva toliau stiprina savo sienos pusę.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-04|belarus",
+  "date": "2026-12-04",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Veikla Baltarusijoje",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Apie naują karinę veiklą nepranešta. Lapkričio 27 d. vietinės milicijos parengties patikros prie Lietuvos besiribojančiuose rajonuose lieka naujausias įvykis.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-04|exercises",
+  "date": "2026-12-04",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Paskelbtos pratybos",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Nepaskelbta jokių didelių Rusijos ar Baltarusijos pratybų prie Baltijos šalių sienų.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-04|gps",
+  "date": "2026-12-04",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS trikdymas ir klastojimas",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Nuo vakar apie naują incidentą nepranešta. „Windward“ lapkričio analizė rodo, kad iš jos stebimų regionų Baltijos jūroje trikdžių sankaupos buvo tankiausios, daugiausia dėl Sankt Peterburgo apylinkių, ir tai atitinka NATO priskyrimą Rusijai. Suomijos tyrėjai, bandę detektorių prie Lapenrantos, užfiksavo trikdžius visose stebėtose „Galileo“ dažnių juostose.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-04|airspace",
+  "date": "2026-12-04",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Oro erdvės pažeidimai ir dronai",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Apie naują pažeidimą nepranešta. Estijos gynybos ministras sako, kad šiais metais per 12 dienų į Estijos oro erdvę įskrido 39 nuklydę Ukrainos dronai, galbūt nukreipti Rusijos elektroninės kovos priemonių, nors priežasties įrodyti negalima. JAV Helsinkio komisijos brifingas apie dronų grėsmes Baltijos šalims numatytas gruodžio 7 d.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-04|sabotage",
+  "date": "2026-12-04",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotažo incidentai",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "ERR pranešė, kad lapkričio 30 d. anksti ryte kažkas bandė išdaužti langą „Threod Systems“ dronų gamykloje prie Talino, praėjus dviem savaitėms po padegimo bandymo, kurį Estija priskiria Rusijos karinei žvalgybai. Apsauginis bandymą sustabdė; Estijos saugumo policija sako, kad Rusijos dalyvavimo kol kas patvirtinti negalima, o prokurorai šią versiją tiria.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-04|border",
+  "date": "2026-12-04",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Spaudimas Baltarusijos pasienyje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Apie naują provokaciją pasienyje nepranešta. Estijos kelių pasienio punktai lieka uždaryti, Latvija rengia griežtesnes patikras, o Lietuva stiprina sieną su Karaliaučiaus sritimi. Gruodžio 3 d. ES ministrai sutarė iki minimumo sumažinti turistinių vizų rusams išdavimą ir sugriežtinti patikrą.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-04|rhetoric",
+  "date": "2026-12-04",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Oficiali Rusijos retorika",
+  "status": "Elevated",
+  "trend": "Rising",
+  "note": "Rusijos gynybos ministerija pažadėjo dėl Karaliaučiaus srities panaudoti visas pajėgas ir priemones. Medvedevas, pripažindamas, kad stenograma gali būti netikra, sakė, kad pirmasis Rusijos branduolinis smūgis Didžiajai Britanijai, Prancūzijai ir Vokietijai nesulauktų atsako. Peskovas sakė, kad Maskva neabejoja stenograma, ir apkaltino abu lyderius rengiant branduolinį karą. Užsienio reikalų ministerija iškvietė Didžiosios Britanijos ir Prancūzijos ambasadorius.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-04|mobilization",
+  "date": "2026-12-04",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilizacija ir rezervistų šaukimas",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nėra Rusijos mobilizacijos dekreto ir pranešimų apie rezervistų šaukimą Baltijos kryptimi.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-04|hospitals",
+  "date": "2026-12-04",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Lauko ligoninės ir lovos ligoninėse",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujos informacijos nėra. Rugsėjo pranešimas apie 16 000–20 000 papildomų karinių lovų prie Baltijos šalių lieka vienintelis, anoniminiais šaltiniais grįstas teiginys. Lauko ligoninių prie Baltijos šalių sienų nepranešta.",
+  "evidence": "Anoniminiai šaltiniai"
+ },
+ {
+  "key": "2026-12-04|blood",
+  "date": "2026-12-04",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Kraujo atsargos",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Viešų pranešimų apie kraujo atsargų gabenimą Baltijos šalių pasienio link nėra. Pranešimų nebuvimas nėra įrodymas, kad to nevyksta: šis ženklas paprastai išryškėja vėlai, per Vakarų pareigūnus.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-04|rail",
+  "date": "2026-12-04",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Technikos gabenimas geležinkeliu Baltijos kryptimi",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link.",
+  "evidence": "Analizė"
  }
 ]

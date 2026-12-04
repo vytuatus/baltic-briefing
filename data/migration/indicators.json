@@ -1868,5 +1868,115 @@
   "trend": "Unchanged",
   "note": "No new misleading migration claim found. Today's Council decision may revive the false claim that the EU forces the Baltic states to take migrants; watch how the 30,000 figure is reported.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-04|belarus-crossings",
+  "date": "2026-12-04",
+  "order": 1,
+  "group": "Belarus and Russia",
+  "indicator": "Crossing attempts from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new daily figures found from Latvia, Lithuania or Poland since 27 November. Latvia's interior minister puts this year's prevented attempts at about 13,000, against 12,046 in all of 2025; Lithuania's total stood at 1,976. Attempts are counted, not people, and publication is uneven.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-04|smuggling",
+  "date": "2026-12-04",
+  "order": 2,
+  "group": "Belarus and Russia",
+  "indicator": "Smuggling networks and organised crossings",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new organised crossing, tunnel or smuggling case first reported.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-04|russia-border",
+  "date": "2026-12-04",
+  "order": 3,
+  "group": "Belarus and Russia",
+  "indicator": "Russia border: Estonia, Latvia, Finland",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Estonia's road crossings stay closed, Latvia is preparing tighter checks and Finland's border stays shut. No movement of migrants toward these borders reported. EU ministers agreed on 3 December to cut tourist visas for Russians to a minimum.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-04|eu-solidarity",
+  "date": "2026-12-04",
+  "order": 4,
+  "group": "EU and Schengen",
+  "indicator": "EU solidarity and relocation decisions",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Ministers reached political agreement on 3 December: a reference of 30,000 relocations or €600 million (the Commission had proposed 35,000), with pledges of about 10,732 relocations and €157 million after deductions. Austria, Croatia, Czechia, Estonia and Poland get full deductions; Latvia was not exempted and stays on the at-risk list; Lithuania plans to pay. Formal adoption is due later in December.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-04|transfers",
+  "date": "2026-12-04",
+  "order": 5,
+  "group": "EU and Schengen",
+  "indicator": "Transfers back to the Baltic states",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of other EU countries planning to send migrants to the Baltic states. Responsibility offsets, used this year by Germany with Greece and Italy, can replace relocations; none involving a Baltic state has been reported.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-04|schengen-checks",
+  "date": "2026-12-04",
+  "order": 6,
+  "group": "EU and Schengen",
+  "indicator": "Border checks inside Schengen",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Poland's checks on its borders with Lithuania and Germany continue until 30 March 2027. No new decision on internal checks.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-04|onward-routes",
+  "date": "2026-12-04",
+  "order": 7,
+  "group": "EU and Schengen",
+  "indicator": "Onward routes through the Baltics",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new data. Latvia's earlier report of more than 1,000 people leaving the Mucenieki asylum centre without permission this year remains the latest sign of onward movement.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-04|asylum-capacity",
+  "date": "2026-12-04",
+  "order": 8,
+  "group": "Domestic",
+  "indicator": "Asylum claims and reception capacity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No capacity problem reported in the Baltic states.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-04|law-rights",
+  "date": "2026-12-04",
+  "order": 9,
+  "group": "Domestic",
+  "indicator": "Pushback law, courts and rights",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new ruling. Rights groups' criticism of the 24 November European human rights court judgments on pushbacks continues.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-04|narratives",
+  "date": "2026-12-04",
+  "order": 10,
+  "group": "Information",
+  "indicator": "Migration disinformation and rhetoric",
+  "status": "Watch",
+  "trend": "Rising",
+  "note": "Some reporting of the pool decision presents 30,000 relocations as a done deal, and Latvia's interior minister was quoted saying the country will be required to take some migrants, although it can pay or give other support instead. Both may feed the false claim that the EU forces the Baltic states to take migrants.",
+  "evidence": "Analysis"
  }
 ]
