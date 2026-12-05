@@ -2440,5 +2440,71 @@
   "conflict": "Estijos saugumo policija sako, kad Rusijos dalyvavimo kol kas patvirtinti negalima; ankstesnis išpuolis toje pačioje vietoje priskiriamas Rusijos karinei žvalgybai.",
   "verdict": "Unconfirmed",
   "verdict_note": "Pagrįsta tyrimo kryptis, bet dar ne nustatytas faktas."
+ },
+ {
+  "key": "2026-12-05|c1",
+  "date": "2026-12-05",
+  "order": 1,
+  "claim": "Didžioji Britanija ir Prancūzija planuoja iki 2027 m. pradžios blokuoti ir galbūt aneksuoti Karaliaučiaus sritį",
+  "claimed_by": "Rusijos gynybos ministerija; Kremliaus atstovas Dmitrijus Peskovas; užsienio reikalų viceministras Aleksandras Gruško",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "JAV ambasadorius prie NATO, Lietuvos krizių valdymo centras ir krašto apsaugos ministras, Londonas ir Paryžius tai atmeta; Lietuvos žvalgyba nemato su tuo susijusių Rusijos karinių veiksmų.",
+  "verdict": "Unsupported",
+  "verdict_note": "Vis dar nėra įrodymų, išskyrus labai tikėtinai suklastotą dokumentą."
+ },
+ {
+  "key": "2026-12-05|c2",
+  "date": "2026-12-05",
+  "order": 2,
+  "claim": "Nutekinta Macrono ir Burnhamo pokalbio stenograma yra tikra",
+  "claimed_by": "Užsienio reikalų ministras Sergejus Lavrovas; Kremliaus atstovas Dmitrijus Peskovas",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Lavrovas įrodymų nepateikė. Londonas ir Paryžius ją vadina netikra; ji pasirodė anoniminėje paskyroje su vienu įrašu, joje nurodyta 2008 m. data, o dezinformacijos tyrėjai sako, kad japonišką tekstą rašė ne gimtakalbis.",
+  "verdict": "False",
+  "verdict_note": "Visi turimi požymiai rodo klastotę."
+ },
+ {
+  "key": "2026-12-05|c3",
+  "date": "2026-12-05",
+  "order": 3,
+  "claim": "Lietuva atitraukė karius nuo sienos su Karaliaučiaus sritimi dėl Rusijos spaudimo",
+  "claimed_by": "Rusijos valstybei palanki žiniasklaida, pavyzdžiui, EADaily",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Lietuva sako, kad misija buvo pratęsta tik iki lapkričio pabaigos ir baigta remiantis žvalgybos duomenimis, nematant jokių Rusijos karių judėjimų; ISW pažymi, kad toks įspūdis susidarė dėl laiko ir ankstesnių prezidento pasisakymų.",
+  "verdict": "Misleading",
+  "verdict_note": "Atitraukimas tikras, tačiau nurodytos priežastys ir numatyta pabaigos data prieštarauja „atsitraukimo“ pateikimui."
+ },
+ {
+  "key": "2026-12-05|c4",
+  "date": "2026-12-05",
+  "order": 4,
+  "claim": "Rusija rengia provokacijas Lietuvos pasienyje su Karaliaučiaus sritimi",
+  "claimed_by": "Lietuvos prezidentas Gitanas Nausėda (gruodžio 1 d.)",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Gruodžio 4 d. prezidentas sakė, kad konkretūs požymiai išnyko, o krašto apsaugos ministras sako, kad Rusijos judėjimų nėra; jokios detalės niekada nebuvo paskelbtos.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Įspėjimą sušvelnino pats jį paskelbęs asmuo; pagal viešą informaciją jo patikrinti negalima."
+ },
+ {
+  "key": "2026-12-05|c5",
+  "date": "2026-12-05",
+  "order": 5,
+  "claim": "Rusijos žvalgybos valdomas sabotažo tinklas veikė ir Baltijos šalyse",
+  "claimed_by": "Ukrainos saugumo tarnyba ir nacionalinė policija, vykdžiusios operaciją su Lenkijos teisėsauga",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Nė viena Lenkijos ar Baltijos šalies institucija nepateikė detalių apie veiklą ES; Ukrainos dalį patvirtina kratos ir paimta medžiaga.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Tikėtina, atsižvelgiant į internetu verbuojamų sabotažo vykdytojų modelį, tačiau Baltijos šalių dalis kol kas nedokumentuota."
+ },
+ {
+  "key": "2026-12-05|c6",
+  "date": "2026-12-05",
+  "order": 6,
+  "claim": "Rusija stato naujas bazes prie Suomijos ir Norvegijos, kuriose ilgainiui galėtų būti dešimtys tūkstančių karių",
+  "claimed_by": "„Reuters“, remdamasi palydoviniais vaizdais ir karo analitikais",
+  "evidence": "Vaizdai ar dokumentai",
+  "conflict": "Statybos matomos vaizduose; galutinis karių skaičius yra analitikų vertinimas, o dabartinės pajėgos lieka Ukrainoje. Rusijos gynybos ministerija nekomentavo.",
+  "verdict": "Likely",
+  "verdict_note": "Statybos patvirtintos; kiek karių bazės talpins ir kada, neaišku."
  }
 ]

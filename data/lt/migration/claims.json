@@ -933,5 +933,60 @@
   "conflict": "Praėjus keturioms uždarymo dienoms, apie migrantų judėjimą sienos link nepranešta.",
   "verdict": "Unconfirmed",
   "verdict_note": "Stebėtinas scenarijus, o ne užfiksuotas įvykis."
+ },
+ {
+  "key": "2026-12-05|forced-relocation",
+  "date": "2026-12-05",
+  "order": 1,
+  "claim": "ES migracijos paktas verčia Baltijos šalis priimti migrantus iš kitų ES šalių",
+  "claimed_by": "Populistiniai politikai ir socialinių tinklų įrašai Baltijos šalyse",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Fondas leidžia kiekvienai valstybei rinktis perkėlimą, mokėjimą ar kitą paramą; Estija atleista, Lietuva 2027 m. moka, o jos 2026 m. priėmimas iš Kipro buvo savanoriškas įsipareigojimas.",
+  "verdict": "False",
+  "verdict_note": "Pareigos priimti perkeliamus žmones nėra."
+ },
+ {
+  "key": "2026-12-05|lithuania-took-cyprus",
+  "date": "2026-12-05",
+  "order": 2,
+  "claim": "Lietuva priėmė iš Kipro perkeltų prieglobsčio prašytojų",
+  "claimed_by": "Kipro migracijos viceministerija",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Lietuva gegužę įsipareigojo priimti iki 58 žmonių ir birželį pasirašė susitarimą; faktiškai perkeltų žmonių skaičius nepaskelbtas.",
+  "verdict": "Confirmed",
+  "verdict_note": "Perkėlimai įvyko pagal savanorišką įsipareigojimą, skaičius kol kas neatskleistas."
+ },
+ {
+  "key": "2026-12-05|latvia-required",
+  "date": "2026-12-05",
+  "order": 3,
+  "claim": "Latvija 2027 m. bus įpareigota priimti migrantų",
+  "claimed_by": "Latvijos vidaus reikalų ministras, kaip jį cituoja „EU Perspectives“",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Latvija neatleista, tačiau savo dalį gali įvykdyti mokėdama ar teikdama alternatyvią paramą; jai nepaskirta jokių perkėlimų.",
+  "verdict": "Misleading",
+  "verdict_note": "Latvija turi kaip nors prisidėti, bet ne būtinai priimdama žmones."
+ },
+ {
+  "key": "2026-12-05|pushbacks-legal",
+  "date": "2026-12-05",
+  "order": 4,
+  "claim": "Europos teismas įteisino apgręžimą į Baltarusiją",
+  "claimed_by": "Kai kurie politikai ir komentatoriai po lapkričio 24 d. sprendimų",
+  "evidence": "Analizė",
+  "conflict": "Teismas nusprendė, kad grąžinimas į migraciją instrumentalizuojančią valstybę savaime nėra pažeidimas, tačiau nustatė pažeidimus ten, kur pažeidžiami asmenys nebuvo nustatyti ar buvo laikomi žeminančiomis sąlygomis.",
+  "verdict": "Misleading",
+  "verdict_note": "Sprendimai leidžia kai kuriuos grąžinimus, bet išlaiko individualias apsaugos priemones."
+ },
+ {
+  "key": "2026-12-05|estonia-migration-push",
+  "date": "2026-12-05",
+  "order": 5,
+  "claim": "Uždarius kelių pasienio punktus, Rusija gali stumti migrantus prie Estijos sienos",
+  "claimed_by": "Komentatoriai ir kai kurie pareigūnai prieš uždarymą",
+  "evidence": "Analizė",
+  "conflict": "Praėjus penkioms uždarymo dienoms, apie migrantų judėjimą sienos link nepranešta.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Stebėtinas scenarijus, o ne užfiksuotas įvykis."
  }
 ]

@@ -758,5 +758,45 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "„Euronews“ ir UNIAN.",
   "analysis": "Tai saugumo, o ne migracijos priemonė, tačiau ji susiaurina teisėtą patekimo į Šengeno erdvę kelią, kuris, Baltijos šalių ir Suomijos teigimu, naudojamas priešiškai veiklai."
+ },
+ {
+  "key": "2026-12-05|cyprus-relocations",
+  "date": "2026-12-05",
+  "order": 1,
+  "title": "Kipras patvirtina perkėlimus į Lietuvą pagal šių metų fondą",
+  "summary": "Kipro migracijos viceministerija „Cyprus Mail“ sakė, kad 715 į Kiprą atvykusių prieglobsčio prašytojų pagal ES solidarumo fondą iki šiol perkelti į Bulgariją, Prancūziją, Lietuvą, Maltą ir Rumuniją, o planuojami papildomi skrydžiai, kad jų skaičius pasiektų 1 283. Lietuva birželį pasirašė perkėlimo susitarimą su Kipru, gegužę įsipareigojusi priimti iki 58 žmonių; vėliau ji nusprendė 2027 m. mokėti, o ne priimti žmones.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "„Cyprus Mail“, remdamasis viceministerija; apie susitarimą su Lietuva pranešta birželį. Į Lietuvą išvykusių žmonių skaičius nenurodytas.",
+  "analysis": "Tai teisėtas, savanoriškas susitarimas, kurį pasirinko pati Lietuva, o ne kitos valstybės primestas perdavimas, ir jis baigiasi. Jo nereikėtų painioti su Baltarusijos ar Rusijos organizuojamu spaudimu."
+ },
+ {
+  "key": "2026-12-05|border-data-gap",
+  "date": "2026-12-05",
+  "order": 2,
+  "title": "Pasienio duomenys: savaitės spraga ir spaudimo persikėlimas iš Lenkijos į Latviją",
+  "summary": "Nuo lapkričio 27 d. neradome naujų pasieniečių tarnybų paskelbtų dienos duomenų. Metiniai skaičiai rodo, kur persikėlė spaudimas: Lenkijos pasieniečiai iki lapkričio pabaigos 2026 m. užfiksavo 482 bandymus, palyginti su maždaug 29 400 prieš metus, o Latvijos vidaus reikalų ministras šių metų sumą nurodo apie 13 000. Latvijos vidaus reikalų ministerija pasiūlė sustiprintą pasienio režimą pratęsti iki 2027 m. birželio 30 d.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Lenkijos duomenys per dpa; Latvijos duomenys iš Vidaus reikalų ministerijos per LETA ir „EU Perspectives“.",
+  "analysis": "Duomenų negalima lyginti diena po dienos, ir jie skaičiuoja bandymus, o ne žmones. Skelbimo spraga nieko nepasako apie tai, ar bandymai liovėsi."
+ },
+ {
+  "key": "2026-12-05|pushback-rulings-analysis",
+  "date": "2026-12-05",
+  "order": 3,
+  "title": "Teisininkai paaiškina, ko reikalauja Europos teismo sprendimai dėl apgręžimo",
+  "summary": "Bylose dalyvavusi „Doughty Street Chambers“ paskelbė lapkričio 24 d. Didžiosios kolegijos sprendimų analizę. Pirmuosiuose sprendimuose dėl „instrumentalizuotos“ migracijos teismas nusprendė, kad valstybės neprivalo vertinti prieglobsčio procedūrų Baltarusijoje ir kad grąžinimas ten savaime nėra pažeidimas, tačiau jos privalo nustatyti akivaizdžiai pažeidžiamus ar konkrečiai rizikai pavojingus asmenis ir negali laikyti žmonių žeminančiomis sąlygomis. Latvijai nustatytas Konvencijos pažeidimas dėl vaikų ir sąlygų pasienio zonoje 2021 m.; Lenkijai – dėl grąžinimo nepaisant teismo nutarties; Lietuvos byloje grąžinimai 11 balsų prieš 6 pripažinti teisėtais, tačiau sulaikymas – neteisėtu.",
+  "evidence": "Analizė",
+  "corroboration": "Sutampa su ankstesniais „InfoMigrants“ ir kitų pranešimais; konservatyvus Vengrijos leidinys teigė, kad sprendimai vis tiek riboja nacionalinį suverenitetą.",
+  "analysis": "Ir vyriausybės, ir žmogaus teisių organizacijos sprendimuose gali rasti paramos sau: apgręžimas nėra visiškai uždraustas, tačiau individualios apsaugos priemonės lieka. Tikėtina, kad kiekviena pusė cituos jai patinkančią pusę."
+ },
+ {
+  "key": "2026-12-05|norway-finland-borders",
+  "date": "2026-12-05",
+  "order": 4,
+  "title": "Šiaurės sienos: Suomijos uždaryta, Norvegijos atvira",
+  "summary": "Suomijos rytinė siena lieka uždaryta, o Norvegija šią savaitę pareiškė, kad sienos su Rusija neuždarys. „Yle“ apklausa parodė, kad daugiau nei 60 proc. suomių tikisi, jog per ateinantį dešimtmetį karinė padėtis prie Suomijos taps grėsmingesnė.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "„Yle“.",
+  "analysis": "Nuo Estijos sienos uždarymo gruodžio 1 d. apie migrantų judėjimą Šiaurės šalių ar Estijos sienų link nepranešta."
  }
 ]

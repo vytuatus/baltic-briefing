@@ -5146,5 +5146,148 @@
   "trend": "Unchanged",
   "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link.",
   "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-05|troops",
+  "date": "2026-12-05",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Karių judėjimas Baltijos šalių pasienio link",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Pranešimų apie Rusijos pajėgų judėjimą Baltijos šalių, Lenkijos ar Suomijos link nėra; Lietuvos krašto apsaugos ministras sako, kad žvalgybos duomenimis už Maskvos grasinimų nestovi jokie karių ar technikos judėjimai. „Reuters“ vaizdai rodo, kad prie Suomijos ir Norvegijos statomi nauji garnizonai ir sandėliai – tai susiję su būsimais pajėgumais, o ne dabartiniais judėjimais.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-05|kaliningrad",
+  "date": "2026-12-05",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Veikla Karaliaučiaus srityje",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Rusijos karinio judėjimo nepranešta. Maskva pakartojo kaltinimus dėl blokados: Lavrovas sakė manantis, kad stenograma tikra, o užsienio reikalų viceministras Aleksandras Gruško sakė, kad Rusija dėl Karaliaučiaus srities nusiuntė „žinutes“. Lietuva atšaukė papildomus karius iš pasienio, sakydama, kad jie bet kada gali sugrįžti.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-05|belarus",
+  "date": "2026-12-05",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Veikla Baltarusijoje",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "ISW nepraneša apie nieką reikšmingo dėl Rusijos karinės veiklos Baltarusijoje. Rusija ir Baltarusija ESBO paskelbė bendrą pareiškimą, kaltinantį NATO grėsme jų saugumui; jame nebuvo aiškios karinės grėsmės.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-05|exercises",
+  "date": "2026-12-05",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Paskelbtos pratybos",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Nepaskelbta jokių didelių Rusijos ar Baltarusijos pratybų prie Baltijos šalių sienų.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-05|gps",
+  "date": "2026-12-05",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS trikdymas ir klastojimas",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Nuo vakar apie naują incidentą nepranešta. „Windward“ lapkričio ataskaita ir ankstesni Šiaurės šalių pranešimai aprašo tebesitęsiančius stiprius trikdžius Suomijos įlankoje ir Rusijos Baltijos jūros prieigose.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-05|airspace",
+  "date": "2026-12-05",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Oro erdvės pažeidimai ir dronai",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Apie naują pažeidimą nepranešta. Gruodžio 1 d. Lenkijos naikintuvai virš tarptautinių Baltijos jūros vandenų palydėjo Rusijos žvalgybinį lėktuvą Il-20; pažeidimo nebuvo. Lietuvos krašto apsaugos ministras nori, kad Rusijos raketos ir dronai būtų sustabdyti dar nepasiekę NATO oro erdvės, po to, kai lapkričio 20 d. Lenkijoje nukrito trys Rusijos sparnuotosios raketos.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-05|sabotage",
+  "date": "2026-12-05",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotažo incidentai",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Ukrainos saugumo tarnyba ir policija, bendradarbiaudamos su Lenkijos teisėsaugos institucijomis, sako atskleidusios Rusijos žvalgybos valdomą tinklą, kuris internetu verbavo žmones sprogdinimams, padegimams ir apnuodijimams Ukrainoje ir ES, įskaitant Baltijos šalis; Ukrainoje atlikta 40 kratų. Nė viena Baltijos šalies institucija Baltijos šalių dalies kol kas nekomentavo.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-05|border",
+  "date": "2026-12-05",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Spaudimas Baltarusijos pasienyje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Apie naują provokaciją pasienyje nepranešta. Lietuva baigė papildomą karių patruliavimą pasienyje su Karaliaučiaus sritimi; Estijos kelių pasienio punktai su Rusija lieka uždaryti, o Latvija griežtina kontrolę, neuždarydama pasienio punktų.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-05|rhetoric",
+  "date": "2026-12-05",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Oficiali Rusijos retorika",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Lavrovas sakė turįs visą pagrindą manyti, kad stenograma tikra, ir suabejojo, ar verta derėtis su Didžiosios Britanijos ir Prancūzijos lyderiais; Peskovas Estijos įspėjimus dėl Suomijos įlankos pavadino rusofobija. Rusija ir Baltarusija bendrai apkaltino NATO grėsme jų saugumui. Naujos aiškios grėsmės NATO ar Baltijos šalims nerasta.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-05|mobilization",
+  "date": "2026-12-05",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilizacija ir rezervistų šaukimas",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nėra Rusijos mobilizacijos dekreto ir pranešimų apie rezervistų šaukimą Baltijos kryptimi.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-05|hospitals",
+  "date": "2026-12-05",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Lauko ligoninės ir lovos ligoninėse",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujos informacijos nėra. Rugsėjo pranešimas apie 16 000–20 000 papildomų karinių lovų prie Baltijos šalių lieka vienintelis, anoniminiais šaltiniais grįstas teiginys. Lauko ligoninių prie Baltijos šalių sienų nepranešta.",
+  "evidence": "Anoniminiai šaltiniai"
+ },
+ {
+  "key": "2026-12-05|blood",
+  "date": "2026-12-05",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Kraujo atsargos",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Viešų pranešimų apie kraujo atsargų gabenimą Baltijos šalių pasienio link nėra. Pranešimų nebuvimas nėra įrodymas, kad to nevyksta: šis ženklas paprastai išryškėja vėlai, per Vakarų pareigūnus.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-05|rail",
+  "date": "2026-12-05",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Technikos gabenimas geležinkeliu Baltijos kryptimi",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link. „Reuters“ vaizdai rodo prie Petrozavodsko išvalytą teritoriją, greičiausiai naujai geležinkelio kariuomenės brigadai – tai ilgalaikis pajėgumas, o ne dabartinis gabenimas.",
+  "evidence": "Vaizdai ar dokumentai"
  }
 ]

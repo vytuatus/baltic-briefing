@@ -2168,5 +2168,65 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "ERR per „Euromaidan Press“; kito nepriklausomo pranešimo nerasta.",
   "analysis": "Pakartotinis taikymasis atitinka su Rusija siejamų išpuolių prieš Ukrainai tiekiančias įmones modelį, tačiau šis atvejis kol kas niekam nepriskirtas, o vykdytojas nežinomas."
+ },
+ {
+  "key": "2026-12-05|lithuania-stands-down",
+  "date": "2026-12-05",
+  "order": 1,
+  "title": "Lietuva baigia papildomą karių patruliavimą pasienyje su Karaliaučiaus sritimi",
+  "summary": "Krašto apsaugos ministras Robertas Kaunas LRT sakė, kad maždaug 100 karių, nuo spalio 8 d. padėjusių pasieniečiams prie sienos su Karaliaučiaus sritimi, atšaukti, kai misija paskutinį kartą buvo pratęsta iki lapkričio pabaigos. Jis sakė, kad žvalgybos duomenimis už Maskvos grasinimų nestovi jokie Rusijos karių ar technikos judėjimai, kad Lietuvos grėsmių vertinimas nepasikeitė ir kad kariai bet kada gali sugrįžti. Nacionalinis krizių valdymo centras sakė, kad tiesioginė karinė grėsmė nepadidėjo, o Maskvos teiginius pavadino informaciniu ir psichologiniu spaudimu.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "LRT, BNS (per TV3), „Kyiv Post“ ir „Meduza“ sutaria dėl faktų. ISW pažymi, kad prezidentas Nausėda gruodžio 1 d. kalbėjo apie papildomų vienetų siuntimą, o gruodžio 4 d. sakė, kad konkretūs požymiai išnyko.",
+  "analysis": "Sprendimas remiasi žvalgybos duomenimis ir numatyta misijos pabaigos data, o ne Rusijos reikalavimu. Vis dėlto prieštaringos prezidento ir ministro žinios bei laikas – diena po Maskvos kaltinimų – suteikė Rusijos valstybinei žiniasklaidai progą tai pateikti kaip atsitraukimą. ISW teigia, kad dislokavimai neturėtų atrodyti kaip atsakas į Kremliaus naratyvus."
+ },
+ {
+  "key": "2026-12-05|blockade-claims-rejected",
+  "date": "2026-12-05",
+  "order": 2,
+  "title": "Sąjungininkės atmeta kaltinimus dėl Karaliaučiaus srities, o Maskva jų laikosi",
+  "summary": "JAV ambasadorius prie NATO Matthew Whitakeris LRT sakė, kad teiginiai apie blokadą yra visiška nesąmonė ir kad NATO yra gynybinis aljansas. Prancūzijos užsienio reikalų ministras dokumentą pavadino grubia propaganda ir sakė iškviesiantis Rusijos laikinąjį reikalų patikėtinį; Didžiosios Britanijos užsienio reikalų sekretorė jį pavadino juokinga nesąmone. Užsienio reikalų ministras Sergejus Lavrovas sakė, kad Maskva turi visą pagrindą manyti, jog stenograma tikra, nepateikdamas įrodymų, o užsienio reikalų viceministras Aleksandras Gruško sakė, kad Rusija dėl Karaliaučiaus srities nusiuntė „žinutes“, kurios buvo vertinamos rimtai.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "LRT, „Kyiv Post“ ir TASS perteikia pačių pareigūnų žodžius; DFRLab ir Rusijos faktų tikrintojas nustatė, kad japoniškas tekstas nenatūralus, o už jo stovinti paskyra anoniminė.",
+  "analysis": "Abiejų pusių versijos nesusikerta: Maskva nepateikia jokių įrodymų, išskyrus labai tikėtinai netikrą dokumentą, o sąjungininkės ir Lietuvos pareigūnai nurodo, kad Rusija jokių karinių veiksmų nesiėmė. Lavrovo teiginys, kad derybos su Londonu ir Paryžiumi beprasmės, rodo, kad pagrindinis tikslas – išstumti Europą iš derybų dėl Ukrainos."
+ },
+ {
+  "key": "2026-12-05|russia-belarus-osce",
+  "date": "2026-12-05",
+  "order": 3,
+  "title": "Rusija ir Baltarusija kaltina NATO grasinant joms",
+  "summary": "Po ESBO ministrų susitikimo Šveicarijoje gruodžio 4 d. Rusija ir Baltarusija paskelbė bendrą pareiškimą, kaltinantį NATO pajėgų ir objektų perkėlimu prie jų sienų, pratybų didinimu ir karinių ryšių kanalų įšaldymu, ir ragino susilaikyti karinio planavimo srityje.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Remdamiesi TASS pranešė „Kyiv Post“ ir kiti Ukrainos leidiniai; tekste nėra aiškios karinės grėsmės.",
+  "analysis": "Pažįstama linija, vaizduojanti NATO kaip agresorių. Kartu su Karaliaučiaus srities pasakojimu ji Vakarų gynybinius žingsnius pateikia kaip provokacijas, o tai atitinka Lietuvos grėsmių vertinime aprašytą informacinį spaudimą."
+ },
+ {
+  "key": "2026-12-05|proxy-break",
+  "date": "2026-12-05",
+  "order": 4,
+  "title": "Ukraina ir Lenkija sako išardžiusios Rusijos sabotažo tinklą",
+  "summary": "Ukrainos saugumo tarnyba ir nacionalinė policija kartu su Lenkijos teisėsaugos institucijomis paskelbė apie pirmąjį operacijos „Proxy Break“ etapą prieš tinklą, kurį, jų teigimu, Rusijos žvalgyba valdė Ukrainoje ir ES, įskaitant Baltijos šalis. Per „Telegram“, narkotikų forumus ir darbo skelbimus surasti verbuotiniai neva turėjo sprogdinti automobilius, padeginėti geležinkelio ir energetikos objektus bei nuodyti Ukrainos kariams skirtą maistą ar vaistus; nustatyti 42 įtariamieji, Ukrainoje atlikta 40 kratų.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Oficialūs Ukrainos pareiškimai, apie kuriuos pranešė Ukrainos žiniasklaida; nė viena Lenkijos ar Baltijos šalies institucija kol kas nepateikė detalių apie veiklą ES.",
+  "analysis": "Tai atitinka Europos tarnybų aprašytą internetu verbuojamų „vienkartinių agentų“ modelį. Baltijos šalių dimensija kol kas tik teigiama, bet nedokumentuota."
+ },
+ {
+  "key": "2026-12-05|bases-near-finland",
+  "date": "2026-12-05",
+  "order": 5,
+  "title": "Palydoviniai vaizdai rodo, kad Rusija plečia bazes prie Suomijos ir Norvegijos",
+  "summary": "„Reuters“ atlikta 2025 m. spalio ir 2026 m. spalio komercinių palydovinių vaizdų analizė užfiksavo statybas penkiose vietose nuo Leningrado srities iki Arkties: naują garnizoną prie Petrozavodsko, greičiausiai 44-ajam armijos korpusui, išvalytą teritoriją, tikėtina, geležinkelio kariuomenės brigadai, didesnį technikos sandėlį, naujus poligonus 69-ajai motorizuotųjų šaulių divizijai maždaug 60 km nuo Suomijos ir mokymo teritorijas maždaug 16 km nuo Norvegijos.",
+  "evidence": "Vaizdai ar dokumentai",
+  "corroboration": "Apie „Reuters“ išvadas pranešė „Newsweek“ ir „Militarnyi“; jos sutampa su ankstesniais „Yle“ ir „The New York Times“ vaizdų pranešimais. Analitikai pažymi, kad dabartinės pajėgos lieka Ukrainoje.",
+  "analysis": "Patikimas ilgalaikio atkūrimo NATO šiauriniame flange įrodymas, kaip tik toks, kokio tikisi Lietuvos grėsmių vertinimas. Jis nerodo, kad pajėgos atvyksta dabar, o tai, kiek karių bazės galės talpinti, yra analitikų vertinimai."
+ },
+ {
+  "key": "2026-12-05|gulf-of-finland-warning",
+  "date": "2026-12-05",
+  "order": 6,
+  "title": "Estija įspėja, kad karo atveju NATO galėtų uždaryti Suomijos įlanką",
+  "summary": "Estijos užsienio reikalų ministras Margusas Tsahkna ERR sakė, kad jei Rusija užpultų NATO ar ES narę, sąjungininkės gintųsi visomis priemonėmis, įskaitant Suomijos įlankos uždarymą Rusijos laivybai – ten už sąjungininkių vandenų lieka tik siauras koridorius. Jis sakė, kad Estija nesiekia eskalacijos, nepalaikytų blokados taikos metu ir šiuo metu nemato ženklų, kad Rusija norėtų tiesioginės eskalacijos. Peskovas šiuos žodžius pavadino rusofobija ir militarizmu.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "ERR per „Meduzą“ ir „Newsweek“; sutampa.",
+  "analysis": "Atgrasymo žinia, aiškiai apribota karo laiku. Rusijos žiniasklaida vis tiek gali ją panaudoti blokados naratyvui paremti, todėl verta stebėti, kaip ji cituojama."
  }
 ]

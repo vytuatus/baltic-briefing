@@ -758,5 +758,45 @@
   "evidence": "Official statement",
   "corroboration": "Euronews and UNIAN.",
   "analysis": "A security measure rather than a migration one, but it narrows a legal route into the Schengen area that the Baltic states and Finland say is used for hostile activity."
+ },
+ {
+  "key": "2026-12-05|cyprus-relocations",
+  "date": "2026-12-05",
+  "order": 1,
+  "title": "Cyprus confirms relocations to Lithuania under this year's pool",
+  "summary": "Cyprus's migration deputy ministry told the Cyprus Mail that 715 asylum seekers who arrived in Cyprus have so far been relocated to Bulgaria, France, Lithuania, Malta and Romania under the EU solidarity pool, with more flights planned to reach 1,283. Lithuania signed a relocation agreement with Cyprus in June after pledging in May to take up to 58 people; it has since decided to pay rather than take people in 2027.",
+  "evidence": "Official statement",
+  "corroboration": "Cyprus Mail, from the deputy ministry; the Lithuania deal was reported in June. The number who went to Lithuania was not given.",
+  "analysis": "This is a lawful, voluntary arrangement that Lithuania chose, not a transfer imposed by another state, and it is ending. It should not be confused with pressure organised by Belarus or Russia."
+ },
+ {
+  "key": "2026-12-05|border-data-gap",
+  "date": "2026-12-05",
+  "order": 2,
+  "title": "Border data: a week-long gap, and a shift from Poland to Latvia",
+  "summary": "No border guard has published new daily figures that we could find since 27 November. The annual numbers show where pressure has gone: Poland's border guard reported 482 attempts in 2026 by late November, against about 29,400 a year earlier, while Latvia's interior minister puts this year's total at about 13,000. Latvia's interior ministry has proposed extending its enhanced border regime to 30 June 2027.",
+  "evidence": "Official statement",
+  "corroboration": "Polish figures via dpa; Latvian figures from the interior ministry via LETA and EU Perspectives.",
+  "analysis": "The figures are not comparable day to day and count attempts rather than people. The gap in publication says nothing about whether attempts have stopped."
+ },
+ {
+  "key": "2026-12-05|pushback-rulings-analysis",
+  "date": "2026-12-05",
+  "order": 3,
+  "title": "Lawyers spell out what the European court's pushback rulings require",
+  "summary": "Doughty Street Chambers, which acted in the cases, published an analysis of the 24 November Grand Chamber judgments. In the first rulings on 'instrumentalised' migration, the court held that states need not assess asylum procedures in Belarus and that removal there is not in itself a violation, but that they must identify people with evident vulnerabilities or a specific risk and must not keep people in degrading conditions. Latvia was found to have violated the Convention over children and border-zone conditions in 2021; Poland over a return despite a court order; and in Lithuania's case the returns were upheld 11 to 6 but the detention found unlawful.",
+  "evidence": "Analysis",
+  "corroboration": "Consistent with earlier reporting by InfoMigrants and others; a conservative Hungarian outlet argued the rulings still limit national sovereignty.",
+  "analysis": "Both governments and rights groups can find support in the rulings: pushbacks are not banned outright, but individual safeguards remain. Expect each side to quote the half that suits it."
+ },
+ {
+  "key": "2026-12-05|norway-finland-borders",
+  "date": "2026-12-05",
+  "order": 4,
+  "title": "Northern borders: Finland shut, Norway open",
+  "summary": "Finland's eastern border stays closed and Norway said this week it will keep its border with Russia open. A Yle survey found that over 60 percent of Finns expect the military situation near Finland to grow more threatening over the next decade.",
+  "evidence": "Official statement",
+  "corroboration": "Yle.",
+  "analysis": "No migrant movement toward the Nordic or Estonian borders has been reported since Estonia's closure on 1 December."
  }
 ]

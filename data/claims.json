@@ -2440,5 +2440,71 @@
   "conflict": "Estonia's security police say Russian involvement cannot yet be confirmed; the earlier attack on the same site is attributed to Russian military intelligence.",
   "verdict": "Unconfirmed",
   "verdict_note": "A reasonable line of inquiry, not yet an established fact."
+ },
+ {
+  "key": "2026-12-05|c1",
+  "date": "2026-12-05",
+  "order": 1,
+  "claim": "Britain and France plan to blockade and possibly annex Kaliningrad by early 2027",
+  "claimed_by": "Russia's Defence Ministry; Kremlin spokesman Dmitry Peskov; Deputy Foreign Minister Alexander Grushko",
+  "evidence": "Unverified claim",
+  "conflict": "The US ambassador to NATO, Lithuania's crisis management centre and defence minister, London and Paris all reject it; Lithuanian intelligence sees no related Russian military moves.",
+  "verdict": "Unsupported",
+  "verdict_note": "Still no evidence beyond a document that is very likely fabricated."
+ },
+ {
+  "key": "2026-12-05|c2",
+  "date": "2026-12-05",
+  "order": 2,
+  "claim": "The leaked Macron–Burnham call transcript is authentic",
+  "claimed_by": "Foreign Minister Sergei Lavrov; Kremlin spokesman Dmitry Peskov",
+  "evidence": "Unverified claim",
+  "conflict": "Lavrov offered no evidence. London and Paris call it fake; it appeared on an anonymous one-post account, carries a 2008 date, and disinformation researchers say the Japanese text was not written by a native speaker.",
+  "verdict": "False",
+  "verdict_note": "Every available indicator points to a fabrication."
+ },
+ {
+  "key": "2026-12-05|c3",
+  "date": "2026-12-05",
+  "order": 3,
+  "claim": "Lithuania pulled its troops from the Kaliningrad border under Russian pressure",
+  "claimed_by": "Russian state-aligned media such as EADaily",
+  "evidence": "Unverified claim",
+  "conflict": "Lithuania says the mission had been extended only to the end of November and was ended on intelligence grounds, with no Russian troop movements seen; ISW notes the timing and the president's earlier remarks gave that impression.",
+  "verdict": "Misleading",
+  "verdict_note": "The withdrawal was real, but the stated reasons and the planned end date contradict the 'retreat' framing."
+ },
+ {
+  "key": "2026-12-05|c4",
+  "date": "2026-12-05",
+  "order": 4,
+  "claim": "Russia is preparing provocations on Lithuania's border with Kaliningrad",
+  "claimed_by": "Lithuanian President Gitanas Nausėda (1 December)",
+  "evidence": "Official statement",
+  "conflict": "On 4 December the president said the specific indications had disappeared, and the defence minister says there are no Russian movements; no details were ever published.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "The warning has been eased by the person who made it; it cannot be checked from public information."
+ },
+ {
+  "key": "2026-12-05|c5",
+  "date": "2026-12-05",
+  "order": 5,
+  "claim": "A Russian intelligence-run sabotage network also operated in the Baltic states",
+  "claimed_by": "Ukraine's security service and national police, in an operation with Polish law enforcement",
+  "evidence": "Official statement",
+  "conflict": "No Polish or Baltic authority has given details of activity in the EU; the Ukrainian part is backed by searches and seized materials.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Plausible given the pattern of online-recruited sabotage, but the Baltic element is not yet documented."
+ },
+ {
+  "key": "2026-12-05|c6",
+  "date": "2026-12-05",
+  "order": 6,
+  "claim": "Russia is building new bases near Finland and Norway that could eventually hold tens of thousands of troops",
+  "claimed_by": "Reuters, based on satellite imagery and military analysts",
+  "evidence": "Imagery or documents",
+  "conflict": "The construction is visible in imagery; the eventual troop numbers are analysts' estimates, and current forces remain in Ukraine. Russia's Defence Ministry did not comment.",
+  "verdict": "Likely",
+  "verdict_note": "The building work is confirmed; how many troops it will host, and when, is uncertain."
  }
 ]

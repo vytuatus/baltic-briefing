@@ -2168,5 +2168,65 @@
   "evidence": "Official statement",
   "corroboration": "ERR via Euromaidan Press; no other independent account found.",
   "analysis": "The repeat targeting fits the pattern of Russia-linked attacks on firms supplying Ukraine, but this case is not yet attributed and the perpetrator is unknown."
+ },
+ {
+  "key": "2026-12-05|lithuania-stands-down",
+  "date": "2026-12-05",
+  "order": 1,
+  "title": "Lithuania ends extra troop patrols on the Kaliningrad border",
+  "summary": "Defence Minister Robertas Kaunas told LRT that the roughly 100 soldiers who had helped border guards along the Kaliningrad border since 8 October have been withdrawn, after the mission was last extended to the end of November. He said intelligence shows no Russian troop or equipment movements behind Moscow's threats, that Lithuania's threat assessment has not changed and that troops can return at any time. The National Crisis Management Centre said the direct military threat has not grown and called Moscow's claims information and psychological pressure.",
+  "evidence": "Official statement",
+  "corroboration": "LRT, BNS (via TV3), Kyiv Post and Meduza agree on the facts. ISW notes that President Nausėda spoke on 1 December of sending additional units and on 4 December said the specific indications had disappeared.",
+  "analysis": "The decision rests on intelligence and the mission's planned end date, not on a Russian demand. Still, the mixed messages between president and minister, and the timing a day after Moscow's accusations, gave Russian state media an opening to present it as a retreat. ISW argues deployments should not appear to respond to Kremlin narratives."
+ },
+ {
+  "key": "2026-12-05|blockade-claims-rejected",
+  "date": "2026-12-05",
+  "order": 2,
+  "title": "Allies reject the Kaliningrad accusations as Moscow doubles down",
+  "summary": "US Ambassador to NATO Matthew Whitaker told LRT the blockade claims were absolute nonsense and that NATO is a defensive alliance. France's foreign minister called the document crude propaganda and said he would summon Russia's chargé d'affaires; Britain's foreign secretary called it ridiculous nonsense. Foreign Minister Sergei Lavrov said Moscow has every reason to believe the transcript is genuine, without offering evidence, and Deputy Foreign Minister Alexander Grushko said Russia had sent 'messages' over Kaliningrad that were taken seriously.",
+  "evidence": "Official statement",
+  "corroboration": "LRT, Kyiv Post and TASS report the officials' own words; DFRLab and a Russian fact-checker found the Japanese text unnatural and the account behind it anonymous.",
+  "analysis": "The two sides' versions do not meet: Moscow offers no evidence beyond a document that is very likely fake, while allies and Lithuanian officials point to the absence of any Russian military move. Lavrov's statement that talks with London and Paris are pointless suggests the main aim is to push Europe out of Ukraine negotiations."
+ },
+ {
+  "key": "2026-12-05|russia-belarus-osce",
+  "date": "2026-12-05",
+  "order": 3,
+  "title": "Russia and Belarus accuse NATO of threatening them",
+  "summary": "After the OSCE ministerial meeting in Switzerland on 4 December, Russia and Belarus issued a joint statement accusing NATO of moving forces and facilities toward their borders, increasing exercises and freezing military communication channels, and urging restraint in military planning.",
+  "evidence": "Official statement",
+  "corroboration": "Reported from TASS by Kyiv Post and other Ukrainian outlets; the text contains no explicit military threat.",
+  "analysis": "A familiar line that casts NATO as the aggressor. Together with the Kaliningrad story, it frames Western defensive steps as provocations, which is consistent with the information pressure described in Lithuania's threat assessment."
+ },
+ {
+  "key": "2026-12-05|proxy-break",
+  "date": "2026-12-05",
+  "order": 4,
+  "title": "Ukraine and Poland say they broke up a Russian sabotage network",
+  "summary": "Ukraine's security service and national police, with Polish law enforcement, announced the first stage of an operation called 'Proxy Break' against a network they say Russian intelligence ran in Ukraine and the EU, including the Baltic states. Recruits found through Telegram, drug forums and job ads were allegedly tasked with car bombs, arson against railways and energy sites, and poisoned food or medicine aimed at Ukrainian soldiers; 42 suspects were identified and 40 searches carried out in Ukraine.",
+  "evidence": "Official statement",
+  "corroboration": "Ukrainian official statements reported by Ukrainian media; no Polish or Baltic authority has yet given details about activity in the EU.",
+  "analysis": "It fits the pattern of 'disposable agents' recruited online that European services have described. The Baltic dimension is so far only asserted, not documented."
+ },
+ {
+  "key": "2026-12-05|bases-near-finland",
+  "date": "2026-12-05",
+  "order": 5,
+  "title": "Satellite images show Russia expanding bases near Finland and Norway",
+  "summary": "A Reuters analysis of commercial satellite images from October 2025 and October 2026 found construction at five sites from the Leningrad region to the Arctic: a new garrison near Petrozavodsk likely for the 44th Army Corps, cleared ground probably for a railway troops brigade, a larger equipment depot, new ranges for the 69th Motor Rifle Division about 60 km from Finland, and training areas about 16 km from Norway.",
+  "evidence": "Imagery or documents",
+  "corroboration": "Reuters findings reported by Newsweek and Militarnyi; consistent with earlier Yle and New York Times imagery reports. Analysts note current forces remain committed in Ukraine.",
+  "analysis": "Solid evidence of long-term rebuilding on NATO's northern flank, exactly as Lithuania's threat assessment expects. It does not show forces arriving now, and the numbers they could hold are analysts' estimates."
+ },
+ {
+  "key": "2026-12-05|gulf-of-finland-warning",
+  "date": "2026-12-05",
+  "order": 6,
+  "title": "Estonia warns NATO could close the Gulf of Finland in a war",
+  "summary": "Estonian Foreign Minister Margus Tsahkna told ERR that if Russia attacked a NATO or EU member, allies would use every means to defend themselves, including closing the Gulf of Finland to Russian shipping, where only a narrow corridor lies outside allied waters. He said Estonia does not seek escalation, would not support a peacetime blockade, and sees no current sign that Russia wants direct escalation. Peskov called the remarks Russophobia and militarism.",
+  "evidence": "Official statement",
+  "corroboration": "ERR via Meduza and Newsweek; consistent.",
+  "analysis": "A deterrence message, explicitly limited to wartime. Russian media may still use it to support the blockade narrative, so it is worth watching how it is quoted."
  }
 ]

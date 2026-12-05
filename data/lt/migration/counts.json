@@ -718,5 +718,45 @@
   "metric": "Misleading migration claims",
   "value": 2,
   "note": "Cituotas teiginys, kad Latvija bus įpareigota priimti migrantų, ir antraštės, 30 000 perkėlimų pateikiančios kaip tai, kas įvyks 2027 m."
+ },
+ {
+  "key": "2026-12-05|organised",
+  "date": "2026-12-05",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "Nėra; apie naują lydimą grupę, kontrabandininkų transporto priemonę, tunelį ar pasienio įrangos sugadinimą naujai nepranešta."
+ },
+ {
+  "key": "2026-12-05|measures",
+  "date": "2026-12-05",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "Naujų nėra; Latvijos pasiūlymas pratęsti sustiprintą pasienio su Baltarusija režimą iki 2027 m. birželio 30 d. dar laukia Vyriausybės sprendimo."
+ },
+ {
+  "key": "2026-12-05|eu",
+  "date": "2026-12-05",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "Naujų nėra; oficialiai 2027 m. fondą numatoma priimti vėliau gruodį."
+ },
+ {
+  "key": "2026-12-05|transfers",
+  "date": "2026-12-05",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "Naujai planuotų nėra; Kipras patvirtino perkėlimus į Lietuvą pagal gegužę sutartą savanorišką įsipareigojimą, kuris jau buvo įskaičiuotas."
+ },
+ {
+  "key": "2026-12-05|claims",
+  "date": "2026-12-05",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "Nuo vakar naujai pastebėtų ar plintančių nėra."
  }
 ]

@@ -933,5 +933,60 @@
   "conflict": "Four days into the closure, no movement of migrants toward the border has been reported.",
   "verdict": "Unconfirmed",
   "verdict_note": "A scenario to watch, not an observed event."
+ },
+ {
+  "key": "2026-12-05|forced-relocation",
+  "date": "2026-12-05",
+  "order": 1,
+  "claim": "The EU Migration Pact forces the Baltic states to accept migrants from other EU countries",
+  "claimed_by": "Populist politicians and social media posts in the Baltic states",
+  "evidence": "Unverified claim",
+  "conflict": "The pool lets each state choose relocation, payment or other support; Estonia is exempt, Lithuania pays in 2027, and its 2026 intake from Cyprus was a voluntary pledge.",
+  "verdict": "False",
+  "verdict_note": "No obligation to accept relocated people exists."
+ },
+ {
+  "key": "2026-12-05|lithuania-took-cyprus",
+  "date": "2026-12-05",
+  "order": 2,
+  "claim": "Lithuania has received asylum seekers relocated from Cyprus",
+  "claimed_by": "Cyprus's migration deputy ministry",
+  "evidence": "Official statement",
+  "conflict": "Lithuania pledged in May to take up to 58 people and signed an agreement in June; the number actually relocated has not been published.",
+  "verdict": "Confirmed",
+  "verdict_note": "Relocations took place under a voluntary pledge, in numbers not yet disclosed."
+ },
+ {
+  "key": "2026-12-05|latvia-required",
+  "date": "2026-12-05",
+  "order": 3,
+  "claim": "Latvia will be required to take in migrants in 2027",
+  "claimed_by": "Latvia's interior minister, as quoted by EU Perspectives",
+  "evidence": "Official statement",
+  "conflict": "Latvia was not exempted, but can meet its share by payment or alternative support; no relocations have been assigned to it.",
+  "verdict": "Misleading",
+  "verdict_note": "Latvia must contribute in some form, but not specifically by accepting people."
+ },
+ {
+  "key": "2026-12-05|pushbacks-legal",
+  "date": "2026-12-05",
+  "order": 4,
+  "claim": "The European court has made pushbacks to Belarus legal",
+  "claimed_by": "Some politicians and commentators after the 24 November rulings",
+  "evidence": "Analysis",
+  "conflict": "The court held that removal to an instrumentalising state is not in itself a violation, but found violations where vulnerable people were not identified or were held in degrading conditions.",
+  "verdict": "Misleading",
+  "verdict_note": "The rulings allow some returns but keep individual safeguards."
+ },
+ {
+  "key": "2026-12-05|estonia-migration-push",
+  "date": "2026-12-05",
+  "order": 5,
+  "claim": "Russia may push migrants toward Estonia's border once the road crossings close",
+  "claimed_by": "Commentators and some officials before the closure",
+  "evidence": "Analysis",
+  "conflict": "Five days into the closure, no movement of migrants toward the border has been reported.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A scenario to watch, not an observed event."
  }
 ]

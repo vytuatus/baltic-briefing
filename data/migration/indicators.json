@@ -1978,5 +1978,115 @@
   "trend": "Rising",
   "note": "Some reporting of the pool decision presents 30,000 relocations as a done deal, and Latvia's interior minister was quoted saying the country will be required to take some migrants, although it can pay or give other support instead. Both may feed the false claim that the EU forces the Baltic states to take migrants.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-05|belarus-crossings",
+  "date": "2026-12-05",
+  "order": 1,
+  "group": "Belarus and Russia",
+  "indicator": "Crossing attempts from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new daily figures found from Latvia, Lithuania or Poland since 27 November. Latvia puts this year's prevented attempts at about 13,000, above 2025's 12,046; Poland's border guard reported 482 attempts in 2026 by late November against about 29,400 a year earlier. Attempts are counted, not people, and publication is uneven.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-05|smuggling",
+  "date": "2026-12-05",
+  "order": 2,
+  "group": "Belarus and Russia",
+  "indicator": "Smuggling networks and organised crossings",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new organised crossing, tunnel or smuggling case first reported.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-05|russia-border",
+  "date": "2026-12-05",
+  "order": 3,
+  "group": "Belarus and Russia",
+  "indicator": "Russia border: Estonia, Latvia, Finland",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Estonia's land crossings stay closed, Latvia is tightening controls but keeping its crossings open, and Finland's border stays shut; Norway has said it will keep its border with Russia open. No movement of migrants toward these borders reported.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-05|eu-solidarity",
+  "date": "2026-12-05",
+  "order": 4,
+  "group": "EU and Schengen",
+  "indicator": "EU solidarity and relocation decisions",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new decision since the 3 December political agreement on the 2027 pool (reference 30,000 relocations or €600 million; pledges about 10,700 relocations). Cyprus says 715 people have been relocated so far under this year's pool, to Bulgaria, France, Lithuania, Malta and Romania. Formal adoption of the 2027 decisions is due later in December.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-05|transfers",
+  "date": "2026-12-05",
+  "order": 5,
+  "group": "EU and Schengen",
+  "indicator": "Transfers back to the Baltic states",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of other EU countries planning to send migrants to the Baltic states against their will. Relocations from Cyprus to Lithuania under its voluntary May pledge have taken place, according to Cyprus; Lithuania will pay instead of taking people in 2027.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-05|schengen-checks",
+  "date": "2026-12-05",
+  "order": 6,
+  "group": "EU and Schengen",
+  "indicator": "Border checks inside Schengen",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Poland's checks on its borders with Lithuania and Germany continue until 30 March 2027. No new decision on internal checks.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-05|onward-routes",
+  "date": "2026-12-05",
+  "order": 7,
+  "group": "EU and Schengen",
+  "indicator": "Onward routes through the Baltics",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new data. Latvia's earlier report of more than 1,000 people leaving the Mucenieki asylum centre without permission this year remains the latest sign of onward movement.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-05|asylum-capacity",
+  "date": "2026-12-05",
+  "order": 8,
+  "group": "Domestic",
+  "indicator": "Asylum claims and reception capacity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No capacity problem reported in the Baltic states.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-05|law-rights",
+  "date": "2026-12-05",
+  "order": 9,
+  "group": "Domestic",
+  "indicator": "Pushback law, courts and rights",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new ruling. Lawyers involved in the 24 November European human rights court cases published an analysis stressing that, even when migration is instrumentalised, states must identify vulnerable people and must not hold them in degrading conditions; the court found violations by Latvia and Poland, and in Lithuania's case found the returns lawful by 11 votes to 6 but the detention unlawful.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-05|narratives",
+  "date": "2026-12-05",
+  "order": 10,
+  "group": "Information",
+  "indicator": "Migration disinformation and rhetoric",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new misleading migration claim found since yesterday. The false idea that the EU forces the Baltic states to accept migrants remains in circulation after the 3 December decision.",
+  "evidence": "Analysis"
  }
 ]
