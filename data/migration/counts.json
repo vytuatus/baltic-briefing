@@ -758,5 +758,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None newly seen or spreading since yesterday."
+ },
+ {
+  "key": "2026-12-06|organised",
+  "date": "2026-12-06",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "None; no new escorted group, smuggling vehicle, tunnel or damage to border equipment first reported."
+ },
+ {
+  "key": "2026-12-06|measures",
+  "date": "2026-12-06",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "None new; Latvia's proposal to extend its enhanced Belarus border regime to 30 June 2027 still awaits a government decision."
+ },
+ {
+  "key": "2026-12-06|eu",
+  "date": "2026-12-06",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None new; formal adoption of the 2027 pool is due later in December."
+ },
+ {
+  "key": "2026-12-06|transfers",
+  "date": "2026-12-06",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "None newly reported or planned."
+ },
+ {
+  "key": "2026-12-06|claims",
+  "date": "2026-12-06",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None newly seen or spreading since yesterday."
  }
 ]

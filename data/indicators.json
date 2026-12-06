@@ -5289,5 +5289,148 @@
   "trend": "Unchanged",
   "note": "No reports of equipment trains moving toward Baltic borders. Reuters imagery shows ground cleared near Petrozavodsk, likely for a new railway troops brigade, a long-term capacity rather than current transport.",
   "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-06|troops",
+  "date": "2026-12-06",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Troop movements toward Baltic borders",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of Russian forces moving toward the Baltic states, Poland or Finland. Open-source images show new roads, cleared forest and renewed work at the former Smuravyevo airfield near Estonia's border, but they show construction, not troops.",
+  "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-06|kaliningrad",
+  "date": "2026-12-06",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Kaliningrad activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No Russian military movement reported. TASS, citing an unnamed air-traffic source, says a US surveillance plane flew near Kaliningrad over Poland and Lithuania for the second time this month, which is routine flying over allied territory. Moscow keeps repeating its blockade story.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-12-06|belarus",
+  "date": "2026-12-06",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Belarus activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nothing new since the late-November readiness checks of armed volunteer militia units in the Grodno region near Lithuania. ISW's latest update reports nothing significant on Russian forces in Belarus.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-06|exercises",
+  "date": "2026-12-06",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Announced exercises",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No major Russian or Belarusian exercise near Baltic borders announced.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-06|gps",
+  "date": "2026-12-06",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS jamming and spoofing",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new incident first reported since yesterday. Earlier reporting describes continuing heavy interference around the Gulf of Finland and the Russian Baltic approaches.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-06|airspace",
+  "date": "2026-12-06",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Airspace violations and drones",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new violation reported. Poland scrambled fighter jets and briefly closed Lublin and Rzeszów airports on 5 December during a large Russian strike on Ukraine, as a precaution; no aircraft or drone entered Polish airspace.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-06|sabotage",
+  "date": "2026-12-06",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotage incidents",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new sabotage case first reported. France, Estonia, Latvia and Lithuania signed a joint declaration naming sabotage, arson, cyberattacks and disinformation as Russian tactics, and Estonia's foreign minister cited the attempted attack on an Estonian drone maker.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-06|border",
+  "date": "2026-12-06",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Border pressure from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new provocation at the borders with Russia or Belarus. Lithuania turned back three people at the Belarus border on 4 December; Estonia's road crossings with Russia stay closed and Finland's border stays shut.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-06|rhetoric",
+  "date": "2026-12-06",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Official Russian rhetoric",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Kremlin spokesman Dmitry Peskov said on 5 December that, given the leaked call, multilateral talks with Europeans may be completely pointless, and Russian state media still frame Lithuania's border stand-down as a retreat. No new explicit threat against NATO or the Baltic states.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-06|mobilization",
+  "date": "2026-12-06",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilization and reservist call-ups",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No Russian mobilization decree and no reporting on reservist call-ups aimed at the Baltic direction.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-06|hospitals",
+  "date": "2026-12-06",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Field hospitals and hospital beds",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new information. The September report of 16,000–20,000 extra military beds near the Baltic states remains a single, anonymous-source claim. No field hospitals reported near Baltic borders.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-12-06|blood",
+  "date": "2026-12-06",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Blood supplies",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No public reporting of blood supplies moved toward Baltic borders. Absence of reporting is not proof of absence: this sign usually surfaces late, through Western officials.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-06|rail",
+  "date": "2026-12-06",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Rail transport toward the Baltic direction",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No reports of equipment trains moving toward Baltic borders. Reuters imagery published this week points to long-term rail and base building near Finland, not current troop transport.",
+  "evidence": "Imagery or documents"
  }
 ]

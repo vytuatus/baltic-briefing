@@ -758,5 +758,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "Nuo vakar naujai pastebėtų ar plintančių nėra."
+ },
+ {
+  "key": "2026-12-06|organised",
+  "date": "2026-12-06",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "Nėra; apie naują lydimą grupę, kontrabandininkų transporto priemonę, tunelį ar pasienio įrangos sugadinimą naujai nepranešta."
+ },
+ {
+  "key": "2026-12-06|measures",
+  "date": "2026-12-06",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "Naujų nėra; Latvijos pasiūlymas pratęsti sustiprintą pasienio su Baltarusija režimą iki 2027 m. birželio 30 d. tebelaukia Vyriausybės sprendimo."
+ },
+ {
+  "key": "2026-12-06|eu",
+  "date": "2026-12-06",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "Naujų nėra; oficialiai 2027 m. fondą numatoma priimti vėliau gruodį."
+ },
+ {
+  "key": "2026-12-06|transfers",
+  "date": "2026-12-06",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "Naujai pranešta ar planuota nėra."
+ },
+ {
+  "key": "2026-12-06|claims",
+  "date": "2026-12-06",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "Nuo vakar naujai pastebėtų ar plintančių nėra."
  }
 ]

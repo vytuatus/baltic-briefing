@@ -5289,5 +5289,148 @@
   "trend": "Unchanged",
   "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link. „Reuters“ vaizdai rodo prie Petrozavodsko išvalytą teritoriją, greičiausiai naujai geležinkelio kariuomenės brigadai – tai ilgalaikis pajėgumas, o ne dabartinis gabenimas.",
   "evidence": "Vaizdai ar dokumentai"
+ },
+ {
+  "key": "2026-12-06|troops",
+  "date": "2026-12-06",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Karių judėjimas Baltijos šalių pasienio link",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Pranešimų apie Rusijos pajėgų judėjimą Baltijos šalių, Lenkijos ar Suomijos link nėra. Atvirųjų šaltinių vaizdai rodo naujus kelius, iškirstą mišką ir atnaujintus darbus buvusiame Smuravjevo aerodrome prie Estijos sienos, tačiau jie rodo statybas, o ne karius.",
+  "evidence": "Vaizdai ar dokumentai"
+ },
+ {
+  "key": "2026-12-06|kaliningrad",
+  "date": "2026-12-06",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Veikla Karaliaučiaus srityje",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Rusijos karinio judėjimo nepranešta. TASS, remdamasi neįvardytu skrydžių valdymo šaltiniu, teigia, kad JAV žvalgybinis lėktuvas jau antrą kartą šį mėnesį skrido prie Karaliaučiaus srities virš Lenkijos ir Lietuvos – tai įprasti skrydžiai virš sąjungininkių teritorijos. Maskva toliau kartoja savo blokados pasakojimą.",
+  "evidence": "Anoniminiai šaltiniai"
+ },
+ {
+  "key": "2026-12-06|belarus",
+  "date": "2026-12-06",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Veikla Baltarusijoje",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nieko naujo po lapkričio pabaigos ginkluotų savanorių milicijos dalinių parengties patikrų Gardino srityje prie Lietuvos. Naujausioje ISW apžvalgoje apie Rusijos pajėgas Baltarusijoje nepranešama nieko reikšmingo.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-06|exercises",
+  "date": "2026-12-06",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Paskelbtos pratybos",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Nepaskelbta jokių didelių Rusijos ar Baltarusijos pratybų prie Baltijos šalių sienų.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-06|gps",
+  "date": "2026-12-06",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS trikdymas ir klastojimas",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Nuo vakar apie naują incidentą nepranešta. Ankstesni pranešimai aprašo tebesitęsiančius stiprius trikdžius Suomijos įlankoje ir Rusijos Baltijos jūros prieigose.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-06|airspace",
+  "date": "2026-12-06",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Oro erdvės pažeidimai ir dronai",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Apie naują pažeidimą nepranešta. Gruodžio 5 d., per didelę Rusijos ataką prieš Ukrainą, Lenkija atsargumo sumetimais pakėlė naikintuvus ir trumpam uždarė Liublino ir Žešuvo oro uostus; joks orlaivis ar dronas į Lenkijos oro erdvę neįskrido.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-06|sabotage",
+  "date": "2026-12-06",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotažo incidentai",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Apie naują sabotažo atvejį naujai nepranešta. Prancūzija, Estija, Latvija ir Lietuva pasirašė bendrą deklaraciją, kurioje sabotažas, padegimai, kibernetinės atakos ir dezinformacija įvardyti kaip Rusijos taktika, o Estijos užsienio reikalų ministras paminėjo bandymą užpulti Estijos dronų gamintoją.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-06|border",
+  "date": "2026-12-06",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Spaudimas Baltarusijos pasienyje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Naujos provokacijos pasienyje su Rusija ar Baltarusija nėra. Gruodžio 4 d. Lietuva prie Baltarusijos sienos apgręžė tris žmones; Estijos kelių pasienio punktai su Rusija lieka uždaryti, o Suomijos siena – uždaryta.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-06|rhetoric",
+  "date": "2026-12-06",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Oficiali Rusijos retorika",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Gruodžio 5 d. Kremliaus atstovas Dmitrijus Peskovas sakė, kad dėl nutekinto pokalbio daugiašalės derybos su europiečiais gali būti visiškai beprasmės, o Rusijos valstybinė žiniasklaida Lietuvos karių atšaukimą iš pasienio tebepateikia kaip atsitraukimą. Naujos aiškios grėsmės NATO ar Baltijos šalims nėra.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-06|mobilization",
+  "date": "2026-12-06",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilizacija ir rezervistų šaukimas",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nėra Rusijos mobilizacijos dekreto ir pranešimų apie rezervistų šaukimą Baltijos kryptimi.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-06|hospitals",
+  "date": "2026-12-06",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Lauko ligoninės ir lovos ligoninėse",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujos informacijos nėra. Rugsėjo pranešimas apie 16 000–20 000 papildomų karinių lovų prie Baltijos šalių lieka vienintelis, anoniminiais šaltiniais grįstas teiginys. Lauko ligoninių prie Baltijos šalių sienų nepranešta.",
+  "evidence": "Anoniminiai šaltiniai"
+ },
+ {
+  "key": "2026-12-06|blood",
+  "date": "2026-12-06",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Kraujo atsargos",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Viešų pranešimų apie kraujo atsargų gabenimą Baltijos šalių pasienio link nėra. Pranešimų nebuvimas nėra įrodymas, kad to nevyksta: šis ženklas paprastai išryškėja vėlai, per Vakarų pareigūnus.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-06|rail",
+  "date": "2026-12-06",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Technikos gabenimas geležinkeliu Baltijos kryptimi",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link. Šią savaitę paskelbti „Reuters“ vaizdai rodo ilgalaikį geležinkelių ir bazių statymą prie Suomijos, o ne dabartinį karių gabenimą.",
+  "evidence": "Vaizdai ar dokumentai"
  }
 ]

@@ -2506,5 +2506,71 @@
   "conflict": "Statybos matomos vaizduose; galutinis karių skaičius yra analitikų vertinimas, o dabartinės pajėgos lieka Ukrainoje. Rusijos gynybos ministerija nekomentavo.",
   "verdict": "Likely",
   "verdict_note": "Statybos patvirtintos; kiek karių bazės talpins ir kada, neaišku."
+ },
+ {
+  "key": "2026-12-06|c1",
+  "date": "2026-12-06",
+  "order": 1,
+  "claim": "Didžioji Britanija ir Prancūzija planuoja iki 2027 m. pradžios blokuoti ir galbūt aneksuoti Karaliaučiaus sritį",
+  "claimed_by": "Rusijos gynybos ministerija; Kremliaus atstovas Dmitrijus Peskovas; Rusijos valstybinė žiniasklaida",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Londonas, Paryžius, JAV ambasadorius prie NATO ir Lietuvos Vyriausybė tai atmeta; Lietuvos žvalgyba nemato su tuo susijusių karinių veiksmų.",
+  "verdict": "Unsupported",
+  "verdict_note": "Įrodymų nėra, išskyrus beveik neabejotinai suklastotą dokumentą."
+ },
+ {
+  "key": "2026-12-06|c2",
+  "date": "2026-12-06",
+  "order": 2,
+  "claim": "Nutekinta Macrono ir Burnhamo pokalbio stenograma yra tikra",
+  "claimed_by": "Kremliaus atstovas Dmitrijus Peskovas; užsienio reikalų ministras Sergejus Lavrovas; Rusijos valstybinė žiniasklaida",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Londonas ir Paryžius ją vadina klastote; „Alliance4Europe“ atsekė koordinuotą Rusijos tinklų vykdytą teksto be šaltinio ir garso įrašo platinimą.",
+  "verdict": "False",
+  "verdict_note": "Naujas tyrimas apie tai, kaip ji buvo pasėta ir išplatinta, sustiprina įrodymus, kad ji sufabrikuota."
+ },
+ {
+  "key": "2026-12-06|c3",
+  "date": "2026-12-06",
+  "order": 3,
+  "claim": "Lietuva atitraukė karius nuo sienos su Karaliaučiaus sritimi dėl Rusijos spaudimo",
+  "claimed_by": "Rusijos valstybinė žiniasklaida (RIA Novosti ir kt.)",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Lietuvos krašto apsaugos ministras sako, kad misija buvo pratęsta tik iki lapkričio pabaigos ir baigta remiantis žvalgybos duomenimis; ISW pažymi, kad laikas atrodė kaip reakcija į Kremliaus naratyvą.",
+  "verdict": "Misleading",
+  "verdict_note": "Laikas buvo nepatogus, tačiau oficialios priežastys paskelbtos viešai, o kariai bet kada gali sugrįžti."
+ },
+ {
+  "key": "2026-12-06|c4",
+  "date": "2026-12-06",
+  "order": 4,
+  "claim": "JAV žvalgybinis lėktuvas jau antrą kartą šį mėnesį skrido prie Karaliaučiaus srities",
+  "claimed_by": "TASS, remdamasi neįvardytu skrydžių valdymo šaltiniu",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Sąjungininkės nekomentavo; tokie skrydžiai virš Lenkijos ir Lietuvos yra teisėti ir įprasti.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Net jei tai tiesa, tai nėra priešiško pasirengimo ženklas, kaip užsimena TASS."
+ },
+ {
+  "key": "2026-12-06|c5",
+  "date": "2026-12-06",
+  "order": 5,
+  "claim": "Vokietijos federalinės policijos vadovas Maskvoje slapta susitiko su FSB generolu ir sutarė keistis informacija apie tanklaivius",
+  "claimed_by": "„Der Spiegel“, remdamasis neįvardytais šaltiniais",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Oficialaus Vokietijos vyriausybės patvirtinimo ar paneigimo nerasta.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Patikimas leidinys, tačiau šaltiniai neįvardyti; reikia laukti oficialaus komentaro."
+ },
+ {
+  "key": "2026-12-06|c6",
+  "date": "2026-12-06",
+  "order": 6,
+  "claim": "Nauji keliai ir išvalytos teritorijos prie Estijos sienos rodo, kad Rusija rengiasi pulti",
+  "claimed_by": "Kai kurie socialinių tinklų įrašai ir antraštės, besiremiantys atvirųjų šaltinių palydovinių vaizdų analize",
+  "evidence": "Vaizdai ar dokumentai",
+  "conflict": "Vaizdai rodo statybas; „Meduzos“ cituojami analitikai sako, kad jie negali parodyti ketinimų, o karių telkimo nematyti.",
+  "verdict": "Unsupported",
+  "verdict_note": "Statybos tikriausiai tikros; išvada apie puolimą nepagrįsta."
  }
 ]

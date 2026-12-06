@@ -2506,5 +2506,71 @@
   "conflict": "The construction is visible in imagery; the eventual troop numbers are analysts' estimates, and current forces remain in Ukraine. Russia's Defence Ministry did not comment.",
   "verdict": "Likely",
   "verdict_note": "The building work is confirmed; how many troops it will host, and when, is uncertain."
+ },
+ {
+  "key": "2026-12-06|c1",
+  "date": "2026-12-06",
+  "order": 1,
+  "claim": "Britain and France plan to blockade and possibly annex Kaliningrad by early 2027",
+  "claimed_by": "Russia's Defence Ministry; Kremlin spokesman Dmitry Peskov; Russian state media",
+  "evidence": "Unverified claim",
+  "conflict": "London, Paris, the US ambassador to NATO and Lithuania's government reject it; Lithuanian intelligence sees no related military moves.",
+  "verdict": "Unsupported",
+  "verdict_note": "No evidence beyond a document that is almost certainly forged."
+ },
+ {
+  "key": "2026-12-06|c2",
+  "date": "2026-12-06",
+  "order": 2,
+  "claim": "The leaked Macron–Burnham call transcript is authentic",
+  "claimed_by": "Kremlin spokesman Dmitry Peskov; Foreign Minister Sergei Lavrov; Russian state media",
+  "evidence": "Unverified claim",
+  "conflict": "London and Paris call it a forgery; Alliance4Europe traces a coordinated Russian push of an unsourced text with no audio.",
+  "verdict": "False",
+  "verdict_note": "New research on how it was seeded and amplified strengthens the case that it is fabricated."
+ },
+ {
+  "key": "2026-12-06|c3",
+  "date": "2026-12-06",
+  "order": 3,
+  "claim": "Lithuania pulled its troops from the Kaliningrad border under Russian pressure",
+  "claimed_by": "Russian state media (RIA Novosti and others)",
+  "evidence": "Unverified claim",
+  "conflict": "Lithuania's defence minister says the mission had been extended only to the end of November and ended on intelligence grounds; ISW notes the timing looked like a reaction to the Kremlin narrative.",
+  "verdict": "Misleading",
+  "verdict_note": "The timing was awkward, but the official reasons are on the record and troops can return at any time."
+ },
+ {
+  "key": "2026-12-06|c4",
+  "date": "2026-12-06",
+  "order": 4,
+  "claim": "A US surveillance plane flew near Kaliningrad for the second time this month",
+  "claimed_by": "TASS, citing an unnamed air-traffic source",
+  "evidence": "Anonymous sources",
+  "conflict": "No allied comment; such flights over Poland and Lithuania are lawful and routine.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Even if true, it is not a sign of hostile preparation, as TASS implies."
+ },
+ {
+  "key": "2026-12-06|c5",
+  "date": "2026-12-06",
+  "order": 5,
+  "claim": "Germany's federal police chief secretly met an FSB general in Moscow to agree on information exchange about tankers",
+  "claimed_by": "Der Spiegel, citing unnamed sources",
+  "evidence": "Anonymous sources",
+  "conflict": "No on-the-record confirmation or denial from the German government found.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Credible outlet, but sources are unnamed; wait for official comment."
+ },
+ {
+  "key": "2026-12-06|c6",
+  "date": "2026-12-06",
+  "order": 6,
+  "claim": "New roads and cleared sites near Estonia's border show Russia preparing to attack",
+  "claimed_by": "Some social media posts and headlines based on open-source satellite analysis",
+  "evidence": "Imagery or documents",
+  "conflict": "The images show construction; analysts quoted by Meduza say they cannot show intent, and no troop build-up is visible.",
+  "verdict": "Unsupported",
+  "verdict_note": "The building work is likely real; the conclusion about an attack is not supported."
  }
 ]

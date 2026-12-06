@@ -798,5 +798,45 @@
   "evidence": "Official statement",
   "corroboration": "Yle.",
   "analysis": "No migrant movement toward the Nordic or Estonian borders has been reported since Estonia's closure on 1 December."
+ },
+ {
+  "key": "2026-12-06|lithuania-figures",
+  "date": "2026-12-06",
+  "order": 1,
+  "title": "Lithuania: more attempts from Belarus this year than in all of 2025",
+  "summary": "Lithuania's State Border Guard Service turned back three people at unauthorised points on the Belarus border on 4 December, ELTA reports. About 1,980 attempts have been prevented this year, compared with about 1,650 in 2025, and nearly 26,600 since the crisis began in 2021.",
+  "evidence": "Official statement",
+  "corroboration": "Border guard figures reported by ELTA; consistent with Latvian data showing higher pressure than in 2025.",
+  "analysis": "Confirms the northward shift of pressure from Poland to Lithuania and Latvia. Daily figures are uneven and count prevented attempts, not people."
+ },
+ {
+  "key": "2026-12-06|france-baltic-instrumentalisation",
+  "date": "2026-12-06",
+  "order": 2,
+  "title": "France and the Baltic states name migration as a Russian hybrid tool",
+  "summary": "In a joint declaration issued during the French foreign minister's Baltic visit, France, Estonia, Latvia and Lithuania listed the use of migration as a political tool alongside cyberattacks, sabotage and airspace violations as part of hostile campaigns they attribute to Russia, and committed to expose and counter them together.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by APA and European Interest from the joint statement.",
+  "analysis": "Political recognition of instrumentalised migration as a security threat, as in Lithuania's threat assessment. It creates no new legal obligation or border measure."
+ },
+ {
+  "key": "2026-12-06|latvia-regime-pending",
+  "date": "2026-12-06",
+  "order": 3,
+  "title": "Latvia's border regime decision still pending",
+  "summary": "Latvia's interior ministry has proposed extending the enhanced security regime on the Belarus border, which covers several border municipalities, from the end of 2026 to 30 June 2027, citing continued pressure, damage to border infrastructure, tunnels and aggression toward border guards. The government must decide before the current regime expires on 31 December.",
+  "evidence": "Official statement",
+  "corroboration": "LETA via The Baltic Times.",
+  "analysis": "Extension is likely given the data, but it is not yet decided. It would be a domestic measure, unrelated to EU relocation."
+ },
+ {
+  "key": "2026-12-06|eu-pool-adoption",
+  "date": "2026-12-06",
+  "order": 4,
+  "title": "EU 2027 pool awaits formal adoption",
+  "summary": "After the 3 December political agreement, the Council is expected to adopt the 2027 solidarity decisions later in December. Six states, including Estonia, received deductions because of migratory pressure; Latvia is listed among states at risk and gets priority access to EU support. Lithuania plans to pay into the fund, an estimated €4 million, rather than take people.",
+  "evidence": "Official statement",
+  "corroboration": "Council of the EU, EU Perspectives, Brussels Times and LRT.",
+  "analysis": "Nothing in the agreed pool obliges a Baltic state to accept relocated people. The lawful, voluntary nature of these arrangements is distinct from the organised pressure from Belarus."
  }
 ]

@@ -2228,5 +2228,75 @@
   "evidence": "Official statement",
   "corroboration": "ERR via Meduza and Newsweek; consistent.",
   "analysis": "A deterrence message, explicitly limited to wartime. Russian media may still use it to support the blockade narrative, so it is worth watching how it is quoted."
+ },
+ {
+  "key": "2026-12-06|france-baltic-declaration",
+  "date": "2026-12-06",
+  "order": 1,
+  "title": "France and the Baltic states sign a declaration against Russian hybrid attacks",
+  "summary": "During French Foreign Minister Jean-Noël Barrot's three-day Baltic tour, France, Estonia, Latvia and Lithuania issued a joint declaration in Tallinn committing to identify, deter and expose hybrid activity, information manipulation and foreign interference, and to protect critical infrastructure. The text names Russia and lists diplomatic pressure, cyberattacks, sabotage, airspace violations, economic coercion and the use of migration as a political tool. Estonia's foreign minister Margus Tsahkna linked it to sabotage in Denmark and Germany and the attempted attack on an Estonian drone maker.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by European Interest and APA from the governments' joint statement; consistent with earlier French–Baltic commitments.",
+  "analysis": "A political signal of solidarity rather than a new capability. Its value is in coordination: shared attribution of hybrid attacks is what the Kremlin's information campaign tries to break up."
+ },
+ {
+  "key": "2026-12-06|shadow-fleet-paris",
+  "date": "2026-12-06",
+  "order": 2,
+  "title": "Forty countries agree in Paris to tighten pressure on Russia's shadow fleet",
+  "summary": "France and the UK hosted representatives of 40 countries, including EU foreign policy chief Kaja Kallas, on 4 December. They agreed on more sanctions, more boardings and inspections at sea, pressure on flag states and better information sharing. The Kyiv School of Economics estimates that about 2.6 million barrels a day left Russia's Baltic ports in October, with 44% carried by EU-blacklisted vessels. Russia has called such interceptions piracy and has escorted some tankers with warships.",
+  "evidence": "Official statement",
+  "corroboration": "Euronews from the conference; figures from KSE.",
+  "analysis": "More boardings in the Baltic Sea would raise the risk of tense encounters with Russian escorts, the kind of incident Lithuania's threat assessment warns about. It is a sanctions measure, not military escalation, but worth watching."
+ },
+ {
+  "key": "2026-12-06|germany-fsb-meeting",
+  "date": "2026-12-06",
+  "order": 3,
+  "title": "Report: Germany's police chief met an FSB general over Baltic tankers",
+  "summary": "Der Spiegel, citing unnamed sources, reports that Federal Police chief Dieter Romann travelled secretly to Moscow in March 2025, after Germany detained a tanker carrying Russian oil, and met a general of the FSB border service. The two sides reportedly agreed to exchange information quickly on actions against tankers to avoid clashes between German police and the Russian military. Spiegel says the chancellor's office, foreign and defence ministries favour boarding tankers, while the interior minister and Romann fear worse relations with Moscow; Germany's National Security Council is due to discuss it again in December.",
+  "evidence": "Anonymous sources",
+  "corroboration": "Spiegel's report was picked up by Ukrainian and Baltic outlets; no on-the-record German government confirmation found.",
+  "analysis": "If accurate, it shows a quiet de-escalation channel and a split in Berlin over how hard to push on the shadow fleet. It does not show any Russian plan against the Baltic states."
+ },
+ {
+  "key": "2026-12-06|kremlin-uses-forgery",
+  "date": "2026-12-06",
+  "order": 4,
+  "title": "Kremlin uses the forged transcript to question talks with Europe",
+  "summary": "Kremlin spokesman Dmitry Peskov said on 5 December that dialogue with Europeans is needed, but that given the leaked call, continuing talks in a multilateral format may be completely pointless; he added that no European had confirmed willingness to visit Moscow. London and Paris call the transcript a crude forgery. Russian state media also continue to present Lithuania's decision to end its extra border patrols as a step back after Russian warnings.",
+  "evidence": "Official statement",
+  "corroboration": "Reuters via Dawn and The Moscow Times; RIA Novosti for the Russian framing.",
+  "analysis": "This supports earlier reporting by Meduza that the forgery was meant to sideline Europe in Ukraine talks. The Kaliningrad 'blockade' story serves that diplomatic aim more than any military one."
+ },
+ {
+  "key": "2026-12-06|forgery-traced",
+  "date": "2026-12-06",
+  "order": 5,
+  "title": "Study traces how the Macron–Burnham forgery was seeded and spread",
+  "summary": "An Alliance4Europe study published on 5 December finds the text first appeared on anonymous publishing sites on 30 November and 1 December, was seeded through replies to British media and a few African accounts and sites, and was then pushed within about 30 minutes on 2 December by Russian Telegram channels, KP.RU, RT and the Pravda network. Accounts linked to the Russian Storm-1516 operation amplified it. About 1,810 posts linked it to the Baltic states or Lithuania. In tests, AI chatbots called the transcript fake but about a fifth of answers cited Kremlin-linked sources.",
+  "evidence": "Analysis",
+  "corroboration": "Consistent with the Kyiv Independent's fact-check and with Meduza's sources; the study does not independently confirm who commissioned it.",
+  "analysis": "Strong evidence of a coordinated Russian operation. The authors rightly warn that debunks resting on one small detail are fragile; the strongest evidence is the absence of any source or audio and the timing of the push."
+ },
+ {
+  "key": "2026-12-06|estonia-border-osint",
+  "date": "2026-12-06",
+  "order": 6,
+  "title": "Satellite images show Russian building work near Estonia's border",
+  "summary": "An open-source analyst using satellite imagery reports forest clearing, new roads in western Leningrad region, renewed activity at the former Smuravyevo airfield and engineering work along the Narva River. Meduza reviewed the findings and explained what such images can and cannot show. The claims have not been independently verified, and no troop build-up is visible.",
+  "evidence": "Imagery or documents",
+  "corroboration": "Covered by Meduza, Militarnyi and UNITED24; consistent with this week's Reuters imagery of base expansion near Finland and Norway.",
+  "analysis": "Fits the baseline's warning of steady long-term rebuilding along the border with NATO. Reading it as preparation for an imminent attack goes beyond what the images show."
+ },
+ {
+  "key": "2026-12-06|poland-scramble",
+  "date": "2026-12-06",
+  "order": 7,
+  "title": "Poland scrambles jets during a Russian strike on Ukraine",
+  "summary": "Poland's armed forces scrambled fighter jets on the morning of 5 December and briefly suspended traffic at Lublin and Rzeszów airports while Russia struck Ukraine with missiles and drones. No violation of Polish airspace was reported. Separately, TASS claims, citing an unnamed air-traffic source, that a US surveillance plane flew near Kaliningrad for the second time this month.",
+  "evidence": "Official statement",
+  "corroboration": "Polish operational command statements reported by LB.ua and others; the TASS claim is single-source.",
+  "analysis": "Routine precaution, but a reminder that Russian strikes near the border keep Poland's air defences on alert. TASS presents normal allied surveillance flights as a threat to Kaliningrad, in line with the wider narrative."
  }
 ]
