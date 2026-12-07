@@ -2572,5 +2572,71 @@
   "conflict": "The images show construction; analysts quoted by Meduza say they cannot show intent, and no troop build-up is visible.",
   "verdict": "Unsupported",
   "verdict_note": "The building work is likely real; the conclusion about an attack is not supported."
+ },
+ {
+  "key": "2026-12-07|c1",
+  "date": "2026-12-07",
+  "order": 1,
+  "claim": "Britain and France plan to blockade and possibly annex Kaliningrad by early 2027",
+  "claimed_by": "Russia's Defence Ministry; Kremlin spokesman Dmitry Peskov; Russian state media; Duma Speaker Vyacheslav Volodin",
+  "evidence": "Unverified claim",
+  "conflict": "France's foreign minister repeated on 6 December that Europe has no intention of blockading Kaliningrad; London, the US ambassador to NATO and Lithuania also reject it.",
+  "verdict": "Unsupported",
+  "verdict_note": "No evidence beyond a document that is almost certainly forged."
+ },
+ {
+  "key": "2026-12-07|c2",
+  "date": "2026-12-07",
+  "order": 2,
+  "claim": "The leaked Macron–Burnham call transcript is authentic",
+  "claimed_by": "Kremlin spokesman Dmitry Peskov; Foreign Minister Sergei Lavrov; Russian state media; now a planned Duma appeal",
+  "evidence": "Unverified claim",
+  "conflict": "London and Paris call it a forgery; Alliance4Europe traced a coordinated Russian push of an unsourced text with no audio.",
+  "verdict": "False",
+  "verdict_note": "No new evidence for authenticity; the Duma appeal adds publicity, not proof."
+ },
+ {
+  "key": "2026-12-07|c3",
+  "date": "2026-12-07",
+  "order": 3,
+  "claim": "A Russian Il-20 violated Polish airspace or was shot down by Poland",
+  "claimed_by": "Social media posts flagged by Polish disinformation monitors",
+  "evidence": "Unverified claim",
+  "conflict": "Poland's defence minister says the aircraft stayed in international airspace and flew back toward Russia after the interception.",
+  "verdict": "False",
+  "verdict_note": "The interceptions happened; the violation and shoot-down stories did not."
+ },
+ {
+  "key": "2026-12-07|c4",
+  "date": "2026-12-07",
+  "order": 4,
+  "claim": "Russia's late-November missile incursion into Poland was a deliberate signal to the West",
+  "claimed_by": "General Carsten Breuer, Germany's chief of defence",
+  "evidence": "Official statement",
+  "conflict": "Western allies had generally called such incursions accidental; Russia has not commented, and no new evidence of intent was published.",
+  "verdict": "Contested",
+  "verdict_note": "A credible senior view, but allies still disagree on intent."
+ },
+ {
+  "key": "2026-12-07|c5",
+  "date": "2026-12-07",
+  "order": 5,
+  "claim": "Moscow may be preparing a 'preemptive strike' in the Baltic region",
+  "claimed_by": "An analysis on the Ukrainian site Hvylya, citing an unnamed Financial Times report",
+  "evidence": "Analysis",
+  "conflict": "Lithuanian intelligence sees no related preparations; no troop build-up toward the Baltic states is reported.",
+  "verdict": "Unsupported",
+  "verdict_note": "Rests on the author's inference, not on observed military moves."
+ },
+ {
+  "key": "2026-12-07|c6",
+  "date": "2026-12-07",
+  "order": 6,
+  "claim": "Germany's federal police chief secretly met an FSB general in Moscow to agree on information exchange about tankers",
+  "claimed_by": "Der Spiegel, citing unnamed sources",
+  "evidence": "Anonymous sources",
+  "conflict": "Still no on-the-record German confirmation or denial; the Bundestag is briefed on the shadow fleet on 9 December.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Credible outlet, but sources are unnamed; wait for official comment."
  }
 ]

@@ -2298,5 +2298,65 @@
   "evidence": "Official statement",
   "corroboration": "Polish operational command statements reported by LB.ua and others; the TASS claim is single-source.",
   "analysis": "Routine precaution, but a reminder that Russian strikes near the border keep Poland's air defences on alert. TASS presents normal allied surveillance flights as a threat to Kaliningrad, in line with the wider narrative."
+ },
+ {
+  "key": "2026-12-07|poland-il20",
+  "date": "2026-12-07",
+  "order": 1,
+  "title": "Poland intercepts a Russian Il-20 for the fourth time in a week",
+  "summary": "Polish fighter jets from Malbork intercepted a Russian Il-20 reconnaissance aircraft about 20 km north-west of Ustka over the Baltic Sea on Sunday, 6 December. Defence Minister Władysław Kosiniak-Kamysz said it did not violate Polish airspace but posed a threat to other aircraft, and that it then flew toward Russia. Polish jets had intercepted Il-20s on 1, 2 and 4 December; on 4 December the plane flew with its transponder off and no flight plan. A Polish defence magazine counted 12 such interceptions this year by 1 December, against three a year before.",
+  "evidence": "Official statement",
+  "corroboration": "Minister's statement reported by Censor.net, TRT World and Aerotime; all rely on the same Polish statement, so this is one source.",
+  "analysis": "A clear pattern of probing near Polish and allied airspace, consistent with the baseline's warning of steady pressure below the threshold of war. It is not a violation of Polish airspace, and Polish monitors expect fake stories of a 'shoot-down' or a 'Polish provocation'."
+ },
+ {
+  "key": "2026-12-07|barrot-kaliningrad-visas",
+  "date": "2026-12-07",
+  "order": 2,
+  "title": "France denies any Kaliningrad blockade plan and cuts visas for Russians",
+  "summary": "Ending a Baltic tour at Medininkai on Lithuania's border with Belarus, French Foreign Minister Jean-Noël Barrot said on 6 December that Europe has no intention of blockading Kaliningrad and no territorial claims on any country. In Narva, Estonia, he announced that France will halve the number of tourist visas for Russians by 2027 compared with 2025, and that Russian diplomats based in France will need French approval to travel to other Schengen countries.",
+  "evidence": "Official statement",
+  "corroboration": "Euronews and The News International report the same statements; consistent with earlier French and British denials.",
+  "analysis": "A direct answer to the Kremlin's blockade narrative, paired with practical steps against espionage and sabotage risks. Russian outlets are likely to present the visa cuts as hostility and may twist the denial into 'proof' of a plan."
+ },
+ {
+  "key": "2026-12-07|duma-appeal",
+  "date": "2026-12-07",
+  "order": 3,
+  "title": "Russia's parliament plans an appeal to European parliaments over the forged transcript",
+  "summary": "Duma Speaker Vyacheslav Volodin said the Duma Council will discuss an appeal to the European Parliament and to the parliaments of France, the UK and Germany over the purported Macron–Burnham call, possibly at the plenary session on 8 December. Kremlin spokesman Dmitry Peskov has said Moscow has no doubt the transcript is authentic; London and Paris call it a forgery.",
+  "evidence": "Official statement",
+  "corroboration": "TASS, from the Duma; no Western reaction yet.",
+  "analysis": "Moves the forgery from state media into formal parliamentary diplomacy. It keeps the 'Europe wants Kaliningrad' story alive and supports Moscow's aim of keeping Europeans out of Ukraine talks, but carries no new military signal."
+ },
+ {
+  "key": "2026-12-07|germany-shadow-fleet",
+  "date": "2026-12-07",
+  "order": 4,
+  "title": "Germany under pressure over shadow-fleet boardings",
+  "summary": "Germany has boarded no shadow-fleet tanker in 2026, according to Der Spiegel; on 29 October police only turned the sanctioned tanker Cindy away from German waters. Interior Minister Alexander Dobrindt said the federal police had taken about 150 measures since 2025, including passage bans. Greenpeace counted 65 shadow-fleet tankers crossing Germany's 12-mile zone between 1 September and 2 December, and Sweden's coast guard says more EU-listed ships now sail south of Bornholm to avoid Swedish waters. The Bundestag's foreign affairs committee will be briefed on 9 December.",
+  "evidence": "Official statement",
+  "corroboration": "The New Backyard, drawing on Der Spiegel, the German interior ministry, Greenpeace and the Swedish coast guard.",
+  "analysis": "Shows the gap between allied pledges at last week's Paris conference and practice. Tougher boardings would raise the risk of tense encounters with Russian escorts, which Lithuania's threat assessment flags."
+ },
+ {
+  "key": "2026-12-07|breuer-signal",
+  "date": "2026-12-07",
+  "order": 5,
+  "title": "Germany's military chief: missile incursion into Poland was a deliberate signal",
+  "summary": "General Carsten Breuer, Germany's chief of defence, told ARD that the three Russian cruise missiles that entered Poland in late November appeared timed to a 'Coalition of the Willing' training exercise in Poland and were a clear signal to the West that must be answered. Western allies had generally described such incursions as accidental. Former Estonian NATO ambassador Jüri Luik told ERR that Poland should shoot down Russian missiles over Ukraine, though NATO has no consensus on it.",
+  "evidence": "Official statement",
+  "corroboration": "Reuters via Yahoo News for Breuer; Daily Baltic citing ERR for Luik.",
+  "analysis": "A senior allied officer now reads the incursion as intentional, which sharpens the debate on intercepting missiles before they reach NATO territory. No new evidence of intent was published, so the judgement remains contested."
+ },
+ {
+  "key": "2026-12-07|preemptive-strike-analysis",
+  "date": "2026-12-07",
+  "order": 6,
+  "title": "Analysis piece claims Moscow may prepare a 'preemptive strike' in the Baltic",
+  "summary": "A 6 December article on the Ukrainian site Hvylya by Polish analyst Marek Budzisz argues that the Baltic is near a tipping point and that Russia could use the Kaliningrad narrative as cover for a 'preemptive strike'. It cites official Russian statements, NATO exercises and an unnamed Financial Times report on Western intelligence concern; the central conclusion is the author's own inference.",
+  "evidence": "Analysis",
+  "corroboration": "No official or intelligence source has said this; Lithuanian intelligence says it sees no preparations linked to the blockade story.",
+  "analysis": "Useful as a reading of Moscow's rhetoric, but the strike scenario runs well ahead of the evidence and contradicts the baseline's low near-term conventional threat."
  }
 ]

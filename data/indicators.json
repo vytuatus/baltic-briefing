@@ -5432,5 +5432,148 @@
   "trend": "Unchanged",
   "note": "No reports of equipment trains moving toward Baltic borders. Reuters imagery published this week points to long-term rail and base building near Finland, not current troop transport.",
   "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-07|troops",
+  "date": "2026-12-07",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Troop movements toward Baltic borders",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of Russian forces moving toward the Baltic states, Poland or Finland. This week's satellite studies of roads, cleared forest and base expansion near Estonia, Finland and Norway show long-term construction, not troops.",
+  "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-07|kaliningrad",
+  "date": "2026-12-07",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Kaliningrad activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No Russian military movement reported. Moscow keeps repeating its 'blockade' story; France's foreign minister said on 6 December that Europe has no intention of blockading the exclave and no territorial claims anywhere in Europe.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-07|belarus",
+  "date": "2026-12-07",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Belarus activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nothing new reported since the late-November readiness checks of armed volunteer militia units in the Grodno region near Lithuania.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-07|exercises",
+  "date": "2026-12-07",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Announced exercises",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No major Russian or Belarusian exercise near Baltic borders announced.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-07|gps",
+  "date": "2026-12-07",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS jamming and spoofing",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new incident first reported since yesterday. Earlier reporting, including Windward's November analysis, describes dense, continuing interference centred on the St Petersburg area and the Gulf of Finland.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-07|airspace",
+  "date": "2026-12-07",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Airspace violations and drones",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Polish jets intercepted a Russian Il-20 reconnaissance plane about 20 km north-west of Ustka on 6 December, after similar interceptions on 1, 2 and 4 December. Poland's defence minister said it did not enter Polish airspace but endangered other aircraft. Germany's military chief called the late-November cruise-missile incursion into Poland a deliberate signal.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-07|sabotage",
+  "date": "2026-12-07",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotage incidents",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new sabotage case first reported. Two suspects in the arson at a Starlink ground station near Warsaw were transferred from Germany to Polish custody on 4 December; this is a step in an existing case that Polish leaders attribute to Russian intelligence.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-07|border",
+  "date": "2026-12-07",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Border pressure from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new provocation at the borders with Russia or Belarus reported. Estonia's road crossings with Russia stay closed and Finland's border stays shut.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-07|rhetoric",
+  "date": "2026-12-07",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Official Russian rhetoric",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Duma Speaker Vyacheslav Volodin said on 7 December that the Duma will discuss an appeal to the European Parliament and to national parliaments over the forged Macron–Burnham transcript, possibly on 8 December. No new explicit threat against NATO or the Baltic states.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-07|mobilization",
+  "date": "2026-12-07",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilization and reservist call-ups",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No Russian mobilization decree and no reporting on reservist call-ups aimed at the Baltic direction. A retired Estonian major general told ERR that Russia finds it ever harder to replace losses without mobilising.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-07|hospitals",
+  "date": "2026-12-07",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Field hospitals and hospital beds",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new information. The September report of 16,000–20,000 extra military beds near the Baltic states remains a single, anonymous-source claim. No field hospitals reported near Baltic borders.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-12-07|blood",
+  "date": "2026-12-07",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Blood supplies",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No public reporting of blood supplies moved toward Baltic borders. Absence of reporting is not proof of absence: this sign usually surfaces late, through Western officials.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-07|rail",
+  "date": "2026-12-07",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Rail transport toward the Baltic direction",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No reports of equipment trains moving toward Baltic borders. Recent imagery points to long-term rail and base building near Finland, not current troop transport.",
+  "evidence": "Imagery or documents"
  }
 ]

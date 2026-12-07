@@ -1043,5 +1043,60 @@
   "conflict": "Estonian police see no movement of migrants toward the border so far.",
   "verdict": "Unconfirmed",
   "verdict_note": "A plausible risk, but no evidence yet."
+ },
+ {
+  "key": "2026-12-07|forced-relocation",
+  "date": "2026-12-07",
+  "order": 1,
+  "claim": "The EU Migration Pact forces the Baltic states to accept migrants from other EU countries",
+  "claimed_by": "Populist politicians and social media posts in the Baltic states",
+  "evidence": "Unverified claim",
+  "conflict": "The pool lets each state choose relocation, payment or other support; Estonia is exempt and Lithuania pays in 2027.",
+  "verdict": "False",
+  "verdict_note": "No obligation to accept relocated people exists; no new spread found today."
+ },
+ {
+  "key": "2026-12-07|lithuania-took-cyprus",
+  "date": "2026-12-07",
+  "order": 2,
+  "claim": "Lithuania has received asylum seekers relocated from Cyprus",
+  "claimed_by": "Cyprus migration ministry; Lithuanian government",
+  "evidence": "Official statement",
+  "conflict": "No dispute; LRT reported 28 of the 58 pledged had arrived by late November.",
+  "verdict": "Confirmed",
+  "verdict_note": "Lawful and voluntary, under Lithuania's own pledge."
+ },
+ {
+  "key": "2026-12-07|latvia-required",
+  "date": "2026-12-07",
+  "order": 3,
+  "claim": "Latvia will be required to take in migrants in 2027",
+  "claimed_by": "Social media posts in Latvia",
+  "evidence": "Unverified claim",
+  "conflict": "Latvia is listed as at risk of migratory pressure and, like all states, can choose payment or other support.",
+  "verdict": "Misleading",
+  "verdict_note": "No forced relocation applies to Latvia."
+ },
+ {
+  "key": "2026-12-07|pushbacks-legal",
+  "date": "2026-12-07",
+  "order": 4,
+  "claim": "The European court has made pushbacks to Belarus legal",
+  "claimed_by": "Some politicians and commentators",
+  "evidence": "Unverified claim",
+  "conflict": "The November rulings accept states' right to protect borders against instrumentalised migration but still require identifying vulnerable people.",
+  "verdict": "Misleading",
+  "verdict_note": "The court did not give a blanket approval."
+ },
+ {
+  "key": "2026-12-07|estonia-migration-push",
+  "date": "2026-12-07",
+  "order": 5,
+  "claim": "Russia may push migrants toward Estonia's border once the road crossings close",
+  "claimed_by": "Commentators and some media",
+  "evidence": "Analysis",
+  "conflict": "A week after the closure, Estonian authorities report no movement of migrants toward the border.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A plausible risk, but no evidence yet."
  }
 ]

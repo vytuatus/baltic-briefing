@@ -1043,5 +1043,60 @@
   "conflict": "Estijos policija kol kas nemato migrantų judėjimo sienos link.",
   "verdict": "Unconfirmed",
   "verdict_note": "Tikėtina rizika, tačiau įrodymų kol kas nėra."
+ },
+ {
+  "key": "2026-12-07|forced-relocation",
+  "date": "2026-12-07",
+  "order": 1,
+  "claim": "ES migracijos paktas verčia Baltijos šalis priimti migrantus iš kitų ES šalių",
+  "claimed_by": "Populistiniai politikai ir socialinių tinklų įrašai Baltijos šalyse",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Fondas leidžia kiekvienai valstybei rinktis perkėlimą, mokėjimą ar kitą paramą; Estija atleista, o Lietuva 2027 m. moka.",
+  "verdict": "False",
+  "verdict_note": "Pareigos priimti perkeliamus žmones nėra; šiandien naujos sklaidos nerasta."
+ },
+ {
+  "key": "2026-12-07|lithuania-took-cyprus",
+  "date": "2026-12-07",
+  "order": 2,
+  "claim": "Lietuva priėmė iš Kipro perkeltų prieglobsčio prašytojų",
+  "claimed_by": "Kipro migracijos ministerija; Lietuvos Vyriausybė",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Ginčo nėra; LRT pranešė, kad iki lapkričio pabaigos atvyko 28 iš 58 pažadėtų.",
+  "verdict": "Confirmed",
+  "verdict_note": "Teisėta ir savanoriška, pagal pačios Lietuvos įsipareigojimą."
+ },
+ {
+  "key": "2026-12-07|latvia-required",
+  "date": "2026-12-07",
+  "order": 3,
+  "claim": "Latvija 2027 m. bus įpareigota priimti migrantų",
+  "claimed_by": "Socialinių tinklų įrašai Latvijoje",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Latvija įtraukta į valstybių, kurioms gresia migracijos spaudimas, sąrašą ir, kaip ir visos valstybės, gali rinktis mokėjimą ar kitą paramą.",
+  "verdict": "Misleading",
+  "verdict_note": "Latvijai priverstinis perkėlimas netaikomas."
+ },
+ {
+  "key": "2026-12-07|pushbacks-legal",
+  "date": "2026-12-07",
+  "order": 4,
+  "claim": "Europos teismas įteisino apgręžimą į Baltarusiją",
+  "claimed_by": "Kai kurie politikai ir komentatoriai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Lapkričio sprendimai pripažįsta valstybių teisę saugoti sienas nuo instrumentalizuotos migracijos, tačiau vis tiek reikalauja nustatyti pažeidžiamus asmenis.",
+  "verdict": "Misleading",
+  "verdict_note": "Teismas nedavė visuotinio pritarimo."
+ },
+ {
+  "key": "2026-12-07|estonia-migration-push",
+  "date": "2026-12-07",
+  "order": 5,
+  "claim": "Uždarius kelių pasienio punktus, Rusija gali stumti migrantus prie Estijos sienos",
+  "claimed_by": "Komentatoriai ir dalis žiniasklaidos",
+  "evidence": "Analizė",
+  "conflict": "Praėjus savaitei po uždarymo, Estijos institucijos nepraneša apie migrantų judėjimą sienos link.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Tikėtina rizika, tačiau įrodymų kol kas nėra."
  }
 ]

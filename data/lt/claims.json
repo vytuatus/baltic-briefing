@@ -2572,5 +2572,71 @@
   "conflict": "Vaizdai rodo statybas; „Meduzos“ cituojami analitikai sako, kad jie negali parodyti ketinimų, o karių telkimo nematyti.",
   "verdict": "Unsupported",
   "verdict_note": "Statybos tikriausiai tikros; išvada apie puolimą nepagrįsta."
+ },
+ {
+  "key": "2026-12-07|c1",
+  "date": "2026-12-07",
+  "order": 1,
+  "claim": "Didžioji Britanija ir Prancūzija planuoja iki 2027 m. pradžios blokuoti ir galbūt aneksuoti Karaliaučiaus sritį",
+  "claimed_by": "Rusijos gynybos ministerija; Kremliaus atstovas Dmitrijus Peskovas; Rusijos valstybinė žiniasklaida; Dūmos pirmininkas Viačeslavas Volodinas",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Gruodžio 6 d. Prancūzijos užsienio reikalų ministras pakartojo, kad Europa neketina blokuoti Karaliaučiaus srities; Londonas, JAV ambasadorius prie NATO ir Lietuva taip pat tai atmeta.",
+  "verdict": "Unsupported",
+  "verdict_note": "Įrodymų nėra, išskyrus beveik neabejotinai suklastotą dokumentą."
+ },
+ {
+  "key": "2026-12-07|c2",
+  "date": "2026-12-07",
+  "order": 2,
+  "claim": "Nutekinta Macrono ir Burnhamo pokalbio stenograma yra tikra",
+  "claimed_by": "Kremliaus atstovas Dmitrijus Peskovas; užsienio reikalų ministras Sergejus Lavrovas; Rusijos valstybinė žiniasklaida; dabar ir planuojamas Dūmos kreipimasis",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Londonas ir Paryžius ją vadina klastote; „Alliance4Europe“ atsekė koordinuotą Rusijos tinklų vykdytą teksto be šaltinio ir garso įrašo platinimą.",
+  "verdict": "False",
+  "verdict_note": "Naujų autentiškumo įrodymų nėra; Dūmos kreipimasis prideda viešumo, bet ne įrodymų."
+ },
+ {
+  "key": "2026-12-07|c3",
+  "date": "2026-12-07",
+  "order": 3,
+  "claim": "Rusijos Il-20 pažeidė Lenkijos oro erdvę arba buvo Lenkijos numuštas",
+  "claimed_by": "Socialinių tinklų įrašai, kuriuos pažymėjo Lenkijos dezinformacijos stebėtojai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Lenkijos gynybos ministras sako, kad lėktuvas liko tarptautinėje oro erdvėje ir po perėmimo nuskrido Rusijos link.",
+  "verdict": "False",
+  "verdict_note": "Perėmimai įvyko; pažeidimo ir numušimo istorijos – ne."
+ },
+ {
+  "key": "2026-12-07|c4",
+  "date": "2026-12-07",
+  "order": 4,
+  "claim": "Lapkričio pabaigos Rusijos raketų įskridimas į Lenkiją buvo sąmoningas signalas Vakarams",
+  "claimed_by": "Vokietijos kariuomenės vadas generolas Carstenas Breueris",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Vakarų sąjungininkės tokius įskridimus paprastai vadino atsitiktiniais; Rusija nekomentavo, o naujų ketinimo įrodymų nepaskelbta.",
+  "verdict": "Contested",
+  "verdict_note": "Patikima aukšto rango nuomonė, tačiau sąjungininkės vis dar nesutaria dėl ketinimo."
+ },
+ {
+  "key": "2026-12-07|c5",
+  "date": "2026-12-07",
+  "order": 5,
+  "claim": "Maskva gali rengti „prevencinį smūgį“ Baltijos regione",
+  "claimed_by": "Analizė Ukrainos svetainėje „Hvylia“, cituojanti neįvardytą „Financial Times“ pranešimą",
+  "evidence": "Analizė",
+  "conflict": "Lietuvos žvalgyba nemato su tuo susijusių pasirengimų; apie karių telkimą Baltijos šalių link nepranešta.",
+  "verdict": "Unsupported",
+  "verdict_note": "Remiasi autoriaus išvadomis, o ne stebimais kariniais veiksmais."
+ },
+ {
+  "key": "2026-12-07|c6",
+  "date": "2026-12-07",
+  "order": 6,
+  "claim": "Vokietijos federalinės policijos vadovas Maskvoje slapta susitiko su FSB generolu ir sutarė keistis informacija apie tanklaivius",
+  "claimed_by": "„Der Spiegel“, remdamasis neįvardytais šaltiniais",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Oficialaus Vokietijos patvirtinimo ar paneigimo vis dar nėra; Bundestagas apie šešėlinį laivyną bus informuotas gruodžio 9 d.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Patikimas leidinys, tačiau šaltiniai neįvardyti; reikia laukti oficialaus komentaro."
  }
 ]

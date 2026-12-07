@@ -2198,5 +2198,115 @@
   "trend": "Unchanged",
   "note": "No new misleading migration claim found since yesterday. France and the Baltic states listed the use of migration as a political tool among Russia's hybrid tactics in their joint declaration.",
   "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-07|belarus-crossings",
+  "date": "2026-12-07",
+  "order": 1,
+  "group": "Belarus and Russia",
+  "indicator": "Crossing attempts from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new daily figures found from Lithuania, Latvia or Poland since yesterday. Lithuania's last total was about 1,980 prevented attempts this year, against about 1,650 in all of 2025; Latvia's was about 13,000.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-07|smuggling",
+  "date": "2026-12-07",
+  "order": 2,
+  "group": "Belarus and Russia",
+  "indicator": "Smuggling networks and organised crossings",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new organised crossing, tunnel or smuggling case first reported.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-07|russia-border",
+  "date": "2026-12-07",
+  "order": 3,
+  "group": "Belarus and Russia",
+  "indicator": "Russia border: Estonia, Latvia, Finland",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Estonia's road crossings stay closed, Latvia keeps its crossings open with tighter controls and is debating whether to follow Estonia, and Finland's border stays shut. No movement of migrants toward these borders reported.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-07|eu-solidarity",
+  "date": "2026-12-07",
+  "order": 4,
+  "group": "EU and Schengen",
+  "indicator": "EU solidarity and relocation decisions",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new decision since the 3 December political agreement on the 2027 pool. Formal adoption by the Council is expected later in December; Estonia is exempt and Lithuania plans to pay rather than take people.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-07|transfers",
+  "date": "2026-12-07",
+  "order": 5,
+  "group": "EU and Schengen",
+  "indicator": "Transfers back to the Baltic states",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of other EU countries planning to send migrants to the Baltic states against their will. Lithuania's voluntary 2026 intake from Cyprus continues under its own pledge.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-07|schengen-checks",
+  "date": "2026-12-07",
+  "order": 6,
+  "group": "EU and Schengen",
+  "indicator": "Border checks inside Schengen",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Poland's checks on its borders with Lithuania and Germany continue until 30 March 2027. France's new rule requiring approval for Russian diplomats' travel to other Schengen states is a security measure, not an internal border check.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-07|onward-routes",
+  "date": "2026-12-07",
+  "order": 7,
+  "group": "EU and Schengen",
+  "indicator": "Onward routes through the Baltics",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new data. Latvia's earlier report of more than 1,000 people leaving the Mucenieki asylum centre without permission this year remains the latest sign of onward movement.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-07|asylum-capacity",
+  "date": "2026-12-07",
+  "order": 8,
+  "group": "Domestic",
+  "indicator": "Asylum claims and reception capacity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No capacity problem reported in the Baltic states.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-07|law-rights",
+  "date": "2026-12-07",
+  "order": 9,
+  "group": "Domestic",
+  "indicator": "Pushback law, courts and rights",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new ruling or law. Lithuania is debating letting conscripts do their service in the border guard; officials say the model is still being worked out.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-07|narratives",
+  "date": "2026-12-07",
+  "order": 10,
+  "group": "Information",
+  "indicator": "Migration disinformation and rhetoric",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new misleading migration claim found since yesterday. A Polish disinformation monitor found no new Russian migration narrative this weekend.",
+  "evidence": "Analysis"
  }
 ]
