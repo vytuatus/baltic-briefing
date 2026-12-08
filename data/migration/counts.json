@@ -838,5 +838,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None newly seen or spreading since yesterday."
+ },
+ {
+  "key": "2026-12-08|organised",
+  "date": "2026-12-08",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "None; no new escorted group, smuggling vehicle, tunnel or damage to border equipment first reported."
+ },
+ {
+  "key": "2026-12-08|measures",
+  "date": "2026-12-08",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "None adopted; Lithuania's Kaliningrad transit-route order is still an unsigned draft, and Latvia's regime extension still awaits a decision."
+ },
+ {
+  "key": "2026-12-08|eu",
+  "date": "2026-12-08",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None new; formal adoption of the 2027 pool is due later in December."
+ },
+ {
+  "key": "2026-12-08|transfers",
+  "date": "2026-12-08",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "None newly reported or planned."
+ },
+ {
+  "key": "2026-12-08|claims",
+  "date": "2026-12-08",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None newly seen or spreading since yesterday."
  }
 ]

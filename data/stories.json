@@ -2358,5 +2358,65 @@
   "evidence": "Analysis",
   "corroboration": "No official or intelligence source has said this; Lithuanian intelligence says it sees no preparations linked to the blockade story.",
   "analysis": "Useful as a reading of Moscow's rhetoric, but the strike scenario runs well ahead of the evidence and contradicts the baseline's low near-term conventional threat."
+ },
+ {
+  "key": "2026-12-08|duma-appeal-threat",
+  "date": "2026-12-08",
+  "order": 1,
+  "title": "Duma draft appeal warns Europe of 'nuclear catastrophe' over forged transcript",
+  "summary": "The State Duma's international affairs committee submitted a draft appeal to the European Parliament and to the parliaments of France, the UK, Germany and other European states over the purported Macron–Burnham call, which Paris and London say is fabricated. According to Russian state media, the draft says an attack on Russia would be the last in the attackers' history, warns that the full use of Russian forces could bring the world to the brink of nuclear catastrophe, and asks the French and British parliaments to investigate their leaders. A vote is scheduled for the plenary session on 8 December.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by Interfax, Vesti and TASS from the Russian side, and by the Ukrainian agency UNN. The quoted wording matches across Russian state-aligned and Ukrainian outlets.",
+  "analysis": "This turns a forged document into a formal parliamentary position. The threat is conditional (it refers to an attack on Russia) and comes from a draft, not a government decision, but it is explicit enough to count. It fits the baseline: Moscow uses nuclear hints as pressure."
+ },
+ {
+  "key": "2026-12-08|nato-withdrawal-demand",
+  "date": "2026-12-08",
+  "order": 2,
+  "title": "Russia demands NATO troop withdrawal from Central and Eastern Europe; NATO says no",
+  "summary": "Yulia Zhdanova, who heads Russia's delegation at the Vienna talks on military security and arms control, said on 6 December that the US and other NATO members should withdraw their troops from Central and Eastern Europe, citing the Soviet withdrawal of 1989–1990 as an example, and that this could start a 'new security architecture'. On 7 December NATO Secretary General Mark Rutte said the alliance's eastern posture will not be discussed in any Ukraine peace talks, and Romania's foreign minister called the demand unacceptable. Germany's defence minister Boris Pistorius earlier told the Wall Street Journal that the German brigade in Lithuania is not negotiable.",
+  "evidence": "Official statement",
+  "corroboration": "First reported by the Russian outlet Agentstvo and Russian state media, then by Kyiv Post and Al Jazeera; Rutte's remarks were made on the record to reporters in Brussels. Pistorius's remark is reported via a Just Security digest of the WSJ.",
+  "analysis": "The demand repeats Moscow's December 2021 ultimatum and suggests Russia wants European security, including the Baltic states, on the table in Ukraine talks. Allies are united in public against it; the open question is how far Washington engages, since US officials have reportedly signalled openness to discussing Europe's security architecture."
+ },
+ {
+  "key": "2026-12-08|us-envoys-transcript",
+  "date": "2026-12-08",
+  "order": 3,
+  "title": "Report: US envoys raised the forged transcript in talks with Europeans",
+  "summary": "The Kyiv Independent reported on 7 December, citing unnamed people familiar with the discussions, that US envoys Steve Witkoff and Jared Kushner raised the forged Macron–Burnham transcript at a 4 December meeting with European national security advisers, with Ukrainian officials joining online, and urged them to deny it publicly. One source said the envoys seemed not to believe the document. The White House did not comment. France and the UK had already called the call a crude fabrication on 4 December.",
+  "evidence": "Anonymous sources",
+  "corroboration": "One outlet with unnamed sources; others (Meduza, NV, TASS) only repeat the Kyiv Independent report. A separate StopFake analysis of the Japanese and English versions points to Russian authorship of the forgery.",
+  "analysis": "If accurate, it shows the forgery reaching the negotiating table and giving Moscow a pretext to keep Europe out of talks. Until confirmed by another outlet or an official, treat it as unconfirmed."
+ },
+ {
+  "key": "2026-12-08|budrys-false-flag",
+  "date": "2026-12-08",
+  "order": 4,
+  "title": "Lithuania sees no added Kaliningrad threat but warns of 'false flag' provocations",
+  "summary": "At a press conference with France's foreign minister in Vilnius on 6 December, Lithuanian Foreign Minister Kęstutis Budrys said Russia is preparing provocations, possibly including 'false flag' operations using other countries' military resources, but that Lithuania sees no additional direct threat to the Baltic states or NATO from Kaliningrad. He said Lithuania's territory and airspace are not used for attacks on Russia, and that Lithuania and Europe are ready to respond quickly to any provocation. France said about 150 Franco-German Brigade soldiers and French border guards will train in Lithuania in the coming weeks.",
+  "evidence": "Official statement",
+  "corroboration": "On-record remarks reported by LRT; the training plan is also reported by Militarnyi, citing BNS.",
+  "analysis": "This is the clearest Baltic official reading of the Kaliningrad story: high information risk, low military risk. It matches the 2026 threat assessment, which expects hybrid provocations rather than near-term military action."
+ },
+ {
+  "key": "2026-12-08|lithuania-transit-routes",
+  "date": "2026-12-08",
+  "order": 5,
+  "title": "Lithuania drafts fixed routes for Russian drivers in transit to Kaliningrad",
+  "summary": "Lithuanian Interior Minister Martynas Katelynas submitted a draft order, not yet signed, under which Russian drivers travelling between Belarus and Kaliningrad would have to enter at Šalčininkai or Medininkai, follow a set route via Paneriai, Prienai, Marijampolė and Vilkaviškis, and leave at Kybartai within 24 hours. Leaving the route or overstaying could lead to fines and expulsion. The ministry says the aim is faster transit and easier detection of violations; it cited 1,493 violations of the simplified transit rules in 2025, against 360 in 2024. Lithuania must inform Russia and the European Commission.",
+  "evidence": "Official statement",
+  "corroboration": "First reported by LRT; repeated by Meduza and Kyiv Post.",
+  "analysis": "The order regulates transit and does not stop it, which EU–Russia agreements would not allow. Moscow has called past transit restrictions a 'blockade', so it may be used in the current Kaliningrad narrative; no Russian reaction has been found yet."
+ },
+ {
+  "key": "2026-12-08|mi6-sabotage",
+  "date": "2026-12-08",
+  "order": 6,
+  "title": "MI6 chief: Russian sabotage in Europe is increasing",
+  "summary": "Speaking at the Doha Forum on 5 December, MI6 chief Blaise Metreweli said Russia is stepping up sabotage, assassination attempts, espionage and cyber attacks in Europe to push countries to drop support for Ukraine, and that Russian disinformation is growing, citing the fake Macron–Burnham transcript. She said Britain does not seek Russia's strategic defeat and that direct conflict can be avoided, and estimated Russian casualties at more than 1.6 million, including over 600,000 killed. Separately, Serbian prosecutors charged seven people with smuggling Russian-made explosives and drones into EU countries over about a year.",
+  "evidence": "Official statement",
+  "corroboration": "Speech reported by The Insider, Meduza and BBC (via Just Security). The Serbian case is reported by the Washington Post and LIGA; reports that German investigators are checking a link to an airport sabotage attempt are unconfirmed.",
+  "analysis": "MI6's warning fits the Lithuanian baseline on hostile services' sabotage and recruitment. The Serbian case should not be counted as Russian state sabotage until investigators say who directed it."
  }
 ]

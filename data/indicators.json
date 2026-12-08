@@ -5575,5 +5575,148 @@
   "trend": "Unchanged",
   "note": "No reports of equipment trains moving toward Baltic borders. Recent imagery points to long-term rail and base building near Finland, not current troop transport.",
   "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-08|troops",
+  "date": "2026-12-08",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Troop movements toward Baltic borders",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of Russian forces moving toward the Baltic states, Poland or Finland. Recent satellite studies near Finland and Estonia show long-term base building, not troops arriving.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-08|kaliningrad",
+  "date": "2026-12-08",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Kaliningrad activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No Russian military movement reported. Lithuania's foreign minister said on 6 December that Kaliningrad poses no additional direct threat to the Baltic states or NATO. Lithuania drafted an order setting two fixed routes and a 24-hour limit for Russian drivers in transit to and from Kaliningrad; it is not yet signed and no Russian reaction was found.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-08|belarus",
+  "date": "2026-12-08",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Belarus activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new Belarusian military activity near Lithuania reported. Poland's foreign ministry rejected a Russia–Belarus joint declaration blaming Europe's 'militarisation'. About 150 soldiers of the Franco-German Brigade will train with Lithuanian border guards near the Belarus border in the coming weeks.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-08|exercises",
+  "date": "2026-12-08",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Announced exercises",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No major Russian or Belarusian exercise near Baltic borders announced. The planned Franco-German training in Lithuania is an allied, defensive activity.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-08|gps",
+  "date": "2026-12-08",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS jamming and spoofing",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new incident first reported since yesterday. Earlier monitoring describes dense, continuing interference around the Gulf of Finland and Kaliningrad.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-08|airspace",
+  "date": "2026-12-08",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Airspace violations and drones",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new interception or violation reported since Poland's 6 December interception of a Russian Il-20, the fourth in a week, which stayed in international airspace.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-08|sabotage",
+  "date": "2026-12-08",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotage incidents",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "MI6 chief Blaise Metreweli said on 5 December that Russia is stepping up sabotage, assassination attempts and cyber attacks in Europe. Serbian prosecutors charged seven people with smuggling Russian-made explosives and drones into the EU; the link to Russian state services is not established, so it is not counted as a new Russia-linked case.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-08|border",
+  "date": "2026-12-08",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Border pressure from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new provocation at the borders with Russia or Belarus reported. Estonia's road crossings with Russia stay closed and Finland's border stays shut.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-08|rhetoric",
+  "date": "2026-12-08",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Official Russian rhetoric",
+  "status": "Elevated",
+  "trend": "Rising",
+  "note": "A Duma draft appeal to European parliaments, due for a vote on 8 December, warns that an attack on Russia would be the last in the attackers' history and could bring the world to the brink of nuclear catastrophe. Russia's arms-control envoy in Vienna demanded that US and NATO troops withdraw from Central and Eastern Europe, echoing Moscow's December 2021 demands.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-08|mobilization",
+  "date": "2026-12-08",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilization and reservist call-ups",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No Russian mobilization decree and no reporting on reservist call-ups aimed at the Baltic direction. NATO and MI6 published new estimates of very heavy Russian losses in Ukraine, which suggest continued pressure on Russian manpower.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-08|hospitals",
+  "date": "2026-12-08",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Field hospitals and hospital beds",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new information. The September report of 16,000–20,000 extra military beds near the Baltic states remains a single, anonymous-source claim. No field hospitals reported near Baltic borders.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-12-08|blood",
+  "date": "2026-12-08",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Blood supplies",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No public reporting of blood supplies moved toward Baltic borders. Absence of reporting is not proof of absence: this sign usually surfaces late, through Western officials.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-08|rail",
+  "date": "2026-12-08",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Rail transport toward the Baltic direction",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No reports of equipment trains moving toward Baltic borders. Recent imagery points to long-term rail and base building near Finland, not current troop transport.",
+  "evidence": "Imagery or documents"
  }
 ]

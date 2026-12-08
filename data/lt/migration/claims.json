@@ -1098,5 +1098,49 @@
   "conflict": "Praėjus savaitei po uždarymo, Estijos institucijos nepraneša apie migrantų judėjimą sienos link.",
   "verdict": "Unconfirmed",
   "verdict_note": "Tikėtina rizika, tačiau įrodymų kol kas nėra."
+ },
+ {
+  "key": "2026-12-08|forced-relocation",
+  "date": "2026-12-08",
+  "order": 1,
+  "claim": "ES migracijos paktas verčia Baltijos šalis priimti migrantus iš kitų ES šalių",
+  "claimed_by": "Socialinių tinklų įrašai ir kai kurie regiono politikai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "2027 m. fondas leidžia kiekvienai valstybei rinktis perkėlimą, mokėjimą ar kitą paramą; Estija atleista, o Lietuva pasirinko mokėti. Šiandien naujos sklaidos nerasta.",
+  "verdict": "False",
+  "verdict_note": "Pareigos priimti perkeliamus žmones nėra."
+ },
+ {
+  "key": "2026-12-08|lithuania-took-cyprus",
+  "date": "2026-12-08",
+  "order": 2,
+  "claim": "Lietuva priėmė iš Kipro perkeltų prieglobsčio prašytojų",
+  "claimed_by": "Kipro ir Lietuvos pareigūnai",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Neginčijama; tai savanoriškas susitarimas pagal pačios Lietuvos 2026 m. įsipareigojimą.",
+  "verdict": "Confirmed",
+  "verdict_note": "Teisėta ir savanoriška, pagal pačios Lietuvos įsipareigojimą."
+ },
+ {
+  "key": "2026-12-08|latvia-required",
+  "date": "2026-12-08",
+  "order": 3,
+  "claim": "Latvija 2027 m. bus įpareigota priimti migrantų",
+  "claimed_by": "Socialinių tinklų įrašai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Latvija įtraukta į valstybių, kurioms gresia spaudimas, sąrašą – tai gali lemti paramą ar sumažinimus, bet ne priverstinį priėmimą; ji gali rinktis mokėjimus ar kitą paramą.",
+  "verdict": "Misleading",
+  "verdict_note": "Latvijai priverstinis perkėlimas netaikomas."
+ },
+ {
+  "key": "2026-12-08|estonia-migration-push",
+  "date": "2026-12-08",
+  "order": 4,
+  "claim": "Uždarius kelių pasienio punktus, Rusija gali stumti migrantus prie Estijos sienos",
+  "claimed_by": "Estijos ir Baltijos šalių komentatoriai",
+  "evidence": "Analizė",
+  "conflict": "Nuo gruodžio 1 d. uždarymo apie migrantų judėjimą Estijos ar Latvijos sienų su Rusija link nepranešta.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Tikėtina rizika, tačiau įrodymų kol kas nėra."
  }
 ]

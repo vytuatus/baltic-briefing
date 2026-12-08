@@ -2638,5 +2638,71 @@
   "conflict": "Still no on-the-record German confirmation or denial; the Bundestag is briefed on the shadow fleet on 9 December.",
   "verdict": "Unconfirmed",
   "verdict_note": "Credible outlet, but sources are unnamed; wait for official comment."
+ },
+ {
+  "key": "2026-12-08|c1",
+  "date": "2026-12-08",
+  "order": 1,
+  "claim": "Britain and France plan to blockade and possibly annex Kaliningrad by early 2027",
+  "claimed_by": "Russian Defence Ministry, Kremlin, State Duma, Russian state media",
+  "evidence": "Unverified claim",
+  "conflict": "Lithuania's foreign minister said on 6 December that there is no additional direct threat around Kaliningrad and that Lithuanian territory is not used for attacks on Russia; France and the US ambassador to NATO have also rejected the claim. Lithuania's planned transit routes regulate, but do not stop, Russian transit.",
+  "verdict": "Unsupported",
+  "verdict_note": "No evidence beyond a document that is almost certainly forged."
+ },
+ {
+  "key": "2026-12-08|c2",
+  "date": "2026-12-08",
+  "order": 2,
+  "claim": "The leaked Macron–Burnham call transcript is authentic",
+  "claimed_by": "Kremlin spokesman Dmitry Peskov, State Duma deputies, Russian state media",
+  "evidence": "Unverified claim",
+  "conflict": "France and the UK called it a fabrication; a StopFake analysis found Russian-style errors and a laundering path through a deleted Medium post and an African outlet; the Duma is now basing a formal appeal on it.",
+  "verdict": "False",
+  "verdict_note": "Forged; new analysis strengthens the case for Russian origin."
+ },
+ {
+  "key": "2026-12-08|c7",
+  "date": "2026-12-08",
+  "order": 3,
+  "claim": "US envoys Witkoff and Kushner raised the forged transcript with European officials on 4 December",
+  "claimed_by": "The Kyiv Independent, citing unnamed people familiar with the talks",
+  "evidence": "Anonymous sources",
+  "conflict": "The White House has not commented; no second outlet has independent sourcing; TASS repeats the report as confirmation that the transcript worries Washington.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "One outlet, unnamed sources; wait for confirmation or denial."
+ },
+ {
+  "key": "2026-12-08|c8",
+  "date": "2026-12-08",
+  "order": 4,
+  "claim": "Russia wants NATO's posture in Central and Eastern Europe to be part of the Ukraine peace talks",
+  "claimed_by": "Russian arms-control envoy Yulia Zhdanova (Vienna); analysis by Al Jazeera",
+  "evidence": "Official statement",
+  "conflict": "Zhdanova's withdrawal demand is on record, but she spoke at the Vienna arms-control forum; Rutte said NATO's posture will not be on the table, while US officials have reportedly been open to discussing Europe's security architecture.",
+  "verdict": "Likely",
+  "verdict_note": "Demand is real; whether it enters the talks is still contested."
+ },
+ {
+  "key": "2026-12-08|c9",
+  "date": "2026-12-08",
+  "order": 5,
+  "claim": "NATO says about 700,000 Russian soldiers have died in Ukraine",
+  "claimed_by": "Headlines citing NATO Secretary General Mark Rutte (Bloomberg, Politico)",
+  "evidence": "Official statement",
+  "conflict": "Some reports describe 700,000 as deaths; others quote Rutte as counting dead and seriously wounded together. MI6 puts Russian killed at over 600,000 out of 1.6 million casualties. Russia publishes no figures, and neither NATO nor MI6 disclosed methods.",
+  "verdict": "Contested",
+  "verdict_note": "Western estimates differ on what the figure includes."
+ },
+ {
+  "key": "2026-12-08|c4",
+  "date": "2026-12-08",
+  "order": 6,
+  "claim": "Russia's late-November missile incursion into Poland was a deliberate signal to the West",
+  "claimed_by": "German chief of defence General Carsten Breuer",
+  "evidence": "Analysis",
+  "conflict": "No new information since yesterday; Poland and allies still differ on intent, and Russia has not acknowledged the incursion as deliberate.",
+  "verdict": "Contested",
+  "verdict_note": "A credible senior view, but allies still disagree on intent."
  }
 ]

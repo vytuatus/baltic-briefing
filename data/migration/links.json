@@ -1987,5 +1987,68 @@
   "perspective": "Baltic",
   "title": "National Threat Assessment 2026",
   "url": "https://www.vsd.lt/en/reports/national-threat-assessment-2026/"
+ },
+ {
+  "key": "2026-12-08|l1",
+  "date": "2026-12-08",
+  "topic": "Kaliningrad transit routes",
+  "outlet": "Kyiv Post",
+  "perspective": "Ukrainian",
+  "title": "2 Routes, 24 Hours: Lithuania Eyes Tighter Rules for Russian Drivers Heading to Kaliningrad",
+  "url": "https://www.kyivpost.com/post/92271"
+ },
+ {
+  "key": "2026-12-08|l2",
+  "date": "2026-12-08",
+  "topic": "Kaliningrad transit routes",
+  "outlet": "Meduza",
+  "perspective": "Russian independent",
+  "title": "Lithuania plans to restrict routes for Russians transiting to Kaliningrad Region",
+  "url": "https://meduza.io/en/news/2026/12/07/lithuania-plans-to-restrict-routes-for-russians-transiting-to-kaliningrad-region"
+ },
+ {
+  "key": "2026-12-08|l3",
+  "date": "2026-12-08",
+  "topic": "Allied support at the Belarus border",
+  "outlet": "Militarnyi",
+  "perspective": "Ukrainian",
+  "title": "Belarus Border Security: 150 Franco-German Brigade Soldiers to Train Alongside Lithuanian Border Guards",
+  "url": "https://militarnyi.com/en/news/franco-german-train-with-lithuanian-guards/"
+ },
+ {
+  "key": "2026-12-08|l4",
+  "date": "2026-12-08",
+  "topic": "Allied support at the Belarus border",
+  "outlet": "LRT",
+  "perspective": "Baltic",
+  "title": "Budrys: Rusija ruošiasi provokacijoms, bet Baltijos šalims tiesioginės grėsmės nėra",
+  "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3136083/budrys-rusija-ruosiasi-provokacijoms-bet-baltijos-salims-tiesiogines-gresmes-nera"
+ },
+ {
+  "key": "2026-12-08|l5",
+  "date": "2026-12-08",
+  "topic": "Latvian border figures",
+  "outlet": "State Border Guard of Latvia",
+  "perspective": "Baltic",
+  "title": "November 30, 2026 at the State border and within the country",
+  "url": "https://www.rs.gov.lv/en/article/november-30-2026-state-border-and-within-country"
+ },
+ {
+  "key": "2026-12-08|l6",
+  "date": "2026-12-08",
+  "topic": "Polish border figures and buffer zone",
+  "outlet": "Infosecurity24",
+  "perspective": "Central Europe",
+  "title": "Rząd przedłuża strefę buforową na granicy z Białorusią",
+  "url": "https://infosecurity24.pl/bezpieczenstwo-wewnetrzne/rzad-przedluza-strefe-buforowa-na-granicy-z-bialorusia"
+ },
+ {
+  "key": "2026-12-08|l7",
+  "date": "2026-12-08",
+  "topic": "Lithuanian national threat assessment (baseline)",
+  "outlet": "VSD / AOTD",
+  "perspective": "Baltic",
+  "title": "National Threat Assessment 2026",
+  "url": "https://www.vsd.lt/en/reports/national-threat-assessment-2026/"
  }
 ]

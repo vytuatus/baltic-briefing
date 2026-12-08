@@ -1558,5 +1558,45 @@
   "metric": "Official Russian threats",
   "value": 0,
   "note": "Naujų nėra: Volodino planuojamame kreipimesi į Europos parlamentus nėra aiškios grėsmės NATO ar Baltijos šalims."
+ },
+ {
+  "key": "2026-12-08|airspace",
+  "date": "2026-12-08",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "Naujų nėra: po gruodžio 6 d. Lenkijos atlikto Il-20 perėmimo, kuris neįskaičiuotas, nes lėktuvas liko tarptautinėje oro erdvėje, apie perėmimą ar pažeidimą nepranešta."
+ },
+ {
+  "key": "2026-12-08|sabotage",
+  "date": "2026-12-08",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "Naujų nėra: Serbijos kaltinimai dėl Rusijoje pagamintų sprogmenų ir dronų dar nesusieti su Rusijos valstybės tarnybomis, o MI6 įspėjimas yra vertinimas, o ne naujas atvejis."
+ },
+ {
+  "key": "2026-12-08|jamming",
+  "date": "2026-12-08",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "Apie naują incidentą nepranešta."
+ },
+ {
+  "key": "2026-12-08|border",
+  "date": "2026-12-08",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "Nėra."
+ },
+ {
+  "key": "2026-12-08|threats",
+  "date": "2026-12-08",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 1,
+  "note": "Gruodžio 7 d. paskelbtas Dūmos kreipimosi į Europos parlamentus projektas, įspėjantis, kad puolimas prieš Rusiją būtų paskutinis puolančiųjų istorijoje ir galėtų sukelti branduolinę katastrofą."
  }
 ]

@@ -2638,5 +2638,71 @@
   "conflict": "Oficialaus Vokietijos patvirtinimo ar paneigimo vis dar nėra; Bundestagas apie šešėlinį laivyną bus informuotas gruodžio 9 d.",
   "verdict": "Unconfirmed",
   "verdict_note": "Patikimas leidinys, tačiau šaltiniai neįvardyti; reikia laukti oficialaus komentaro."
+ },
+ {
+  "key": "2026-12-08|c1",
+  "date": "2026-12-08",
+  "order": 1,
+  "claim": "Didžioji Britanija ir Prancūzija planuoja iki 2027 m. pradžios blokuoti ir galbūt aneksuoti Karaliaučiaus sritį",
+  "claimed_by": "Rusijos gynybos ministerija, Kremlius, Valstybės Dūma, Rusijos valstybinė žiniasklaida",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Gruodžio 6 d. Lietuvos užsienio reikalų ministras sakė, kad papildomos tiesioginės grėsmės aplink Karaliaučiaus sritį nėra ir kad Lietuvos teritorija nenaudojama atakoms prieš Rusiją; Prancūzija ir JAV ambasadorius prie NATO taip pat atmetė teiginį. Lietuvos planuojami tranzito maršrutai reguliuoja, bet nesustabdo Rusijos tranzito.",
+  "verdict": "Unsupported",
+  "verdict_note": "Įrodymų nėra, išskyrus beveik neabejotinai suklastotą dokumentą."
+ },
+ {
+  "key": "2026-12-08|c2",
+  "date": "2026-12-08",
+  "order": 2,
+  "claim": "Nutekinta Macrono ir Burnhamo pokalbio stenograma yra tikra",
+  "claimed_by": "Kremliaus atstovas Dmitrijus Peskovas, Valstybės Dūmos deputatai, Rusijos valstybinė žiniasklaida",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Prancūzija ir Didžioji Britanija ją pavadino klastote; „StopFake“ analizė rado rusams būdingų klaidų ir „plovimo“ kelią per ištrintą „Medium“ įrašą ir Afrikos leidinį; Dūma dabar jais grindžia oficialų kreipimąsi.",
+  "verdict": "False",
+  "verdict_note": "Suklastota; nauja analizė sustiprina įrodymus apie rusišką kilmę."
+ },
+ {
+  "key": "2026-12-08|c7",
+  "date": "2026-12-08",
+  "order": 3,
+  "claim": "JAV pasiuntiniai Witkoffas ir Kushneris gruodžio 4 d. kėlė suklastotos stenogramos klausimą Europos pareigūnams",
+  "claimed_by": "„Kyiv Independent“, remdamasis neįvardytais su derybomis susipažinusiais asmenimis",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Baltieji rūmai nekomentavo; joks kitas leidinys neturi nepriklausomų šaltinių; TASS kartoja pranešimą kaip patvirtinimą, kad stenograma kelia nerimą Vašingtonui.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Vienas leidinys, neįvardyti šaltiniai; reikia laukti patvirtinimo ar paneigimo."
+ },
+ {
+  "key": "2026-12-08|c8",
+  "date": "2026-12-08",
+  "order": 4,
+  "claim": "Rusija nori, kad NATO laikysena Vidurio ir Rytų Europoje būtų įtraukta į Ukrainos taikos derybas",
+  "claimed_by": "Rusijos ginklų kontrolės pasiuntinė Julija Ždanova (Viena); „Al Jazeera“ analizė",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Ždanovos reikalavimas atitraukti pajėgas užfiksuotas oficialiai, tačiau ji kalbėjo Vienos ginklų kontrolės forume; Rutte sakė, kad NATO laikysena nebus svarstoma, o JAV pareigūnai, pranešama, buvo atviri diskusijai apie Europos saugumo architektūrą.",
+  "verdict": "Likely",
+  "verdict_note": "Reikalavimas tikras; ar jis pateks į derybas, vis dar ginčytina."
+ },
+ {
+  "key": "2026-12-08|c9",
+  "date": "2026-12-08",
+  "order": 5,
+  "claim": "NATO sako, kad Ukrainoje žuvo apie 700 000 Rusijos karių",
+  "claimed_by": "Antraštės, cituojančios NATO generalinį sekretorių Marką Rutte („Bloomberg“, „Politico“)",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Kai kurie pranešimai 700 000 apibūdina kaip žuvusius; kiti cituoja Rutte, skaičiuojantį žuvusius ir sunkiai sužeistus kartu. MI6 žuvusių rusų skaičių vertina daugiau nei 600 000 iš 1,6 mln. nuostolių. Rusija skaičių neskelbia, o nei NATO, nei MI6 neatskleidė metodų.",
+  "verdict": "Contested",
+  "verdict_note": "Vakarų vertinimai skiriasi dėl to, ką apima skaičius."
+ },
+ {
+  "key": "2026-12-08|c4",
+  "date": "2026-12-08",
+  "order": 6,
+  "claim": "Lapkričio pabaigos Rusijos raketų įskridimas į Lenkiją buvo sąmoningas signalas Vakarams",
+  "claimed_by": "Vokietijos kariuomenės vadas generolas Carstenas Breueris",
+  "evidence": "Analizė",
+  "conflict": "Nuo vakar naujos informacijos nėra; Lenkija ir sąjungininkės vis dar skirtingai vertina ketinimą, o Rusija nepripažino įskridimo kaip sąmoningo.",
+  "verdict": "Contested",
+  "verdict_note": "Patikima aukšto rango nuomonė, tačiau sąjungininkės vis dar nesutaria dėl ketinimo."
  }
 ]

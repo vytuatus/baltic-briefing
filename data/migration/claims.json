@@ -1098,5 +1098,49 @@
   "conflict": "A week after the closure, Estonian authorities report no movement of migrants toward the border.",
   "verdict": "Unconfirmed",
   "verdict_note": "A plausible risk, but no evidence yet."
+ },
+ {
+  "key": "2026-12-08|forced-relocation",
+  "date": "2026-12-08",
+  "order": 1,
+  "claim": "The EU Migration Pact forces the Baltic states to accept migrants from other EU countries",
+  "claimed_by": "Social media posts and some politicians in the region",
+  "evidence": "Unverified claim",
+  "conflict": "The 2027 pool lets each state choose relocation, payment or other support; Estonia is exempt and Lithuania has chosen to pay. No new spread found today.",
+  "verdict": "False",
+  "verdict_note": "No obligation to accept relocated people exists."
+ },
+ {
+  "key": "2026-12-08|lithuania-took-cyprus",
+  "date": "2026-12-08",
+  "order": 2,
+  "claim": "Lithuania has received asylum seekers relocated from Cyprus",
+  "claimed_by": "Cypriot and Lithuanian officials",
+  "evidence": "Official statement",
+  "conflict": "Not disputed; it is a voluntary agreement under Lithuania's own pledge for 2026.",
+  "verdict": "Confirmed",
+  "verdict_note": "Lawful and voluntary, under Lithuania's own pledge."
+ },
+ {
+  "key": "2026-12-08|latvia-required",
+  "date": "2026-12-08",
+  "order": 3,
+  "claim": "Latvia will be required to take in migrants in 2027",
+  "claimed_by": "Social media posts",
+  "evidence": "Unverified claim",
+  "conflict": "Latvia is listed among states at risk, which can lead to support or deductions, not forced intake; it can choose payments or other support.",
+  "verdict": "Misleading",
+  "verdict_note": "No forced relocation applies to Latvia."
+ },
+ {
+  "key": "2026-12-08|estonia-migration-push",
+  "date": "2026-12-08",
+  "order": 4,
+  "claim": "Russia may push migrants toward Estonia's border once the road crossings close",
+  "claimed_by": "Estonian and Baltic commentators",
+  "evidence": "Analysis",
+  "conflict": "No movement of migrants toward the Estonian or Latvian borders with Russia has been reported since the 1 December closure.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A plausible risk, but no evidence yet."
  }
 ]

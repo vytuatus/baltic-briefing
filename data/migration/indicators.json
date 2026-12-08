@@ -2308,5 +2308,115 @@
   "trend": "Unchanged",
   "note": "No new misleading migration claim found since yesterday. A Polish disinformation monitor found no new Russian migration narrative this weekend.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-08|belarus-crossings",
+  "date": "2026-12-08",
+  "order": 1,
+  "group": "Belarus and Russia",
+  "indicator": "Crossing attempts from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new daily figures found from Lithuania or Latvia since the weekend. Lithuania's last total was about 1,980 prevented attempts this year, against about 1,650 in all of 2025; Latvia's about 13,000. Poland recorded 482 attempts from 1 January to 24 November.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-08|smuggling",
+  "date": "2026-12-08",
+  "order": 2,
+  "group": "Belarus and Russia",
+  "indicator": "Smuggling networks and organised crossings",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new organised crossing, tunnel or smuggling case first reported.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-08|russia-border",
+  "date": "2026-12-08",
+  "order": 3,
+  "group": "Belarus and Russia",
+  "indicator": "Russia border: Estonia, Latvia, Finland",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Estonia's road crossings stay closed, Latvia keeps its crossings open with tighter controls, and Finland's border stays shut. Lithuania drafted an order limiting Russian transit drivers to two fixed routes to and from Kaliningrad within 24 hours. No movement of migrants toward these borders reported.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-08|eu-solidarity",
+  "date": "2026-12-08",
+  "order": 4,
+  "group": "EU and Schengen",
+  "indicator": "EU solidarity and relocation decisions",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new decision since the 3 December political agreement on the 2027 pool. Formal adoption by the Council is expected later in December; Estonia is exempt and Lithuania plans to pay rather than take people.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-08|transfers",
+  "date": "2026-12-08",
+  "order": 5,
+  "group": "EU and Schengen",
+  "indicator": "Transfers back to the Baltic states",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of other EU countries planning to send migrants to the Baltic states against their will. Lithuania's voluntary 2026 intake from Cyprus continues under its own pledge.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-08|schengen-checks",
+  "date": "2026-12-08",
+  "order": 6,
+  "group": "EU and Schengen",
+  "indicator": "Border checks inside Schengen",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Poland's checks on its borders with Lithuania and Germany continue until 30 March 2027; Germany's checks also continue. No new internal check announced.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-08|onward-routes",
+  "date": "2026-12-08",
+  "order": 7,
+  "group": "EU and Schengen",
+  "indicator": "Onward routes through the Baltics",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new data. Latvia's earlier report of more than 1,000 people leaving the Mucenieki asylum centre without permission this year remains the latest sign of onward movement.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-08|asylum-capacity",
+  "date": "2026-12-08",
+  "order": 8,
+  "group": "Domestic",
+  "indicator": "Asylum claims and reception capacity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No capacity problem reported in the Baltic states.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-08|law-rights",
+  "date": "2026-12-08",
+  "order": 9,
+  "group": "Domestic",
+  "indicator": "Pushback law, courts and rights",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new ruling or law. French border guards serving with Frontex and Franco-German Brigade soldiers will train with Lithuanian border guards; rights groups' concerns about pushbacks at the Belarus border remain open.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-08|narratives",
+  "date": "2026-12-08",
+  "order": 10,
+  "group": "Information",
+  "indicator": "Migration disinformation and rhetoric",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new misleading migration claim found since yesterday. Moscow's information effort is focused on the forged transcript and Kaliningrad rather than migration.",
+  "evidence": "Analysis"
  }
 ]

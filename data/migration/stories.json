@@ -878,5 +878,45 @@
   "evidence": "Official statement",
   "corroboration": "Brussels Times and InfoMigrants; no change since last week.",
   "analysis": "Nothing in the agreed pool obliges a Baltic state to accept relocated people. The lawful, voluntary nature of these arrangements is distinct from the organised pressure from Belarus."
+ },
+ {
+  "key": "2026-12-08|lithuania-transit-routes",
+  "date": "2026-12-08",
+  "order": 1,
+  "title": "Lithuania drafts fixed routes for Russian transit drivers",
+  "summary": "Lithuania's interior minister submitted a draft order, not yet signed, that would limit Russian drivers travelling between Belarus and Kaliningrad to entry at Šalčininkai or Medininkai, a set route through Lithuania and exit at Kybartai within 24 hours. Leaving the route or overstaying could lead to fines and expulsion. The ministry cites a fourfold rise in violations of the simplified transit rules in 2025.",
+  "evidence": "Official statement",
+  "corroboration": "First reported by LRT; repeated by Meduza and Kyiv Post.",
+  "analysis": "This is a security and transit measure, not a migration measure, and it does not close the border. It belongs to the same pattern as Estonia's closure and Latvia's tighter controls: the Baltic states hardening their eastern borders against hybrid activity."
+ },
+ {
+  "key": "2026-12-08|franco-german-border-training",
+  "date": "2026-12-08",
+  "order": 2,
+  "title": "French and German troops to train with Lithuanian border guards",
+  "summary": "France's foreign minister announced in Vilnius on 6 December that about 150 soldiers of the Franco-German Brigade, together with French border guards serving with Frontex, will train with Lithuanian border guards on the Belarus border within the next few weeks. He said the aim is to protect a border that is also Europe's.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by LRT and Militarnyi (citing BNS); exact dates and locations not published.",
+  "analysis": "This is practical EU and allied support for the Baltic external border, the opposite of shifting the burden onto it. It does not change pushback rules."
+ },
+ {
+  "key": "2026-12-08|figures-gap",
+  "date": "2026-12-08",
+  "order": 3,
+  "title": "No fresh border figures for a second day",
+  "summary": "Neither Lithuania's nor Latvia's border guard published new totals over the weekend; Latvia's latest daily report on its website covers 30 November. Poland's figures show 482 attempted crossings from 1 January to 24 November, compared with about 29,400 in the same period of 2025, while Poland extended its Belarus-border buffer zone to 27 February 2027.",
+  "evidence": "Official statement",
+  "corroboration": "Latvian State Border Guard website; Polish figures via Infosecurity24 citing the Border Guard.",
+  "analysis": "Gaps in publication are common at weekends and should not be read as a fall in pressure. The shift of the route from Poland to Lithuania and Latvia is well documented."
+ },
+ {
+  "key": "2026-12-08|eu-pool-adoption",
+  "date": "2026-12-08",
+  "order": 4,
+  "title": "EU 2027 pool still awaits formal adoption",
+  "summary": "After the 3 December political agreement, the Council is expected to adopt the 2027 solidarity decisions later in December. Estonia received a full deduction, Latvia is listed among states at risk, and Lithuania plans to pay into the fund rather than take people.",
+  "evidence": "Official statement",
+  "corroboration": "Council press release and EU-level reporting from earlier this week; no new development today.",
+  "analysis": "No obligation to receive migrants arises for the Baltic states; they can choose money or other support."
  }
 ]

@@ -6280,5 +6280,203 @@
   "perspective": "Baltic",
   "title": "National Threat Assessment 2026",
   "url": "https://www.vsd.lt/en/reports/national-threat-assessment-2026/"
+ },
+ {
+  "key": "2026-12-08|l1",
+  "date": "2026-12-08",
+  "topic": "Valstybės Dūmos kreipimasis ir branduolinis įspėjimas",
+  "outlet": "UNN",
+  "perspective": "Ukrainian",
+  "title": "Russia's State Duma threatened Europe with a nuclear catastrophe over a fake conversation between Macron and Burnham",
+  "url": "https://unn.ua/en/news/russias-state-duma-threatened-europe-with-a-nuclear-catastrophe-over-a-fake-conversation-between-macron-and-burnham"
+ },
+ {
+  "key": "2026-12-08|l2",
+  "date": "2026-12-08",
+  "topic": "Valstybės Dūmos kreipimasis ir branduolinis įspėjimas",
+  "outlet": "Vesti.ru",
+  "perspective": "Russian state-aligned",
+  "title": "Последнее в истории: в ГД предупредили о последствиях нападения Запада на РФ",
+  "url": "https://www.vesti.ru/ns/poslednee-v-istorii-v-gd-predupredili-o-posledstviyakh-napadeniya-zapada-na-rf"
+ },
+ {
+  "key": "2026-12-08|l3",
+  "date": "2026-12-08",
+  "topic": "Valstybės Dūmos kreipimasis ir branduolinis įspėjimas",
+  "outlet": "Interfax",
+  "perspective": "Russian state-aligned",
+  "title": "Госдума рассмотрит обращение к парламентам Европы из-за разговора Макрона и Бернема",
+  "url": "https://www.interfax.ru/russia/1133966"
+ },
+ {
+  "key": "2026-12-08|l4",
+  "date": "2026-12-08",
+  "topic": "Valstybės Dūmos kreipimasis ir branduolinis įspėjimas",
+  "outlet": "TASS",
+  "perspective": "Russian state-aligned",
+  "title": "State Duma committee submits draft appeal to Europe over Macron-Burnham transcript",
+  "url": "https://tass.com/politics/2230715"
+ },
+ {
+  "key": "2026-12-08|l5",
+  "date": "2026-12-08",
+  "topic": "Rusijos reikalavimas atitraukti NATO pajėgas",
+  "outlet": "Al Jazeera",
+  "perspective": "US and international",
+  "title": "Romania rejects Russia's demands for NATO troops to leave Eastern Europe",
+  "url": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture"
+ },
+ {
+  "key": "2026-12-08|l6",
+  "date": "2026-12-08",
+  "topic": "Rusijos reikalavimas atitraukti NATO pajėgas",
+  "outlet": "Kyiv Post",
+  "perspective": "Ukrainian",
+  "title": "Russia Demands Withdrawal of US, NATO Troops From Central and Eastern Europe",
+  "url": "https://www.kyivpost.com/post/92208"
+ },
+ {
+  "key": "2026-12-08|l7",
+  "date": "2026-12-08",
+  "topic": "Rusijos reikalavimas atitraukti NATO pajėgas",
+  "outlet": "PiQ (citing Reuters)",
+  "perspective": "US and international",
+  "title": "Rutte says NATO's eastern troop posture is off the table in Ukraine talks",
+  "url": "https://piqmarkets.com/story/rutte-says-nato-s-eastern-troop-posture-is-off-the-table-in-ukraine-talks"
+ },
+ {
+  "key": "2026-12-08|l8",
+  "date": "2026-12-08",
+  "topic": "Rusijos reikalavimas atitraukti NATO pajėgas",
+  "outlet": "Just Security",
+  "perspective": "US and international",
+  "title": "Early Edition: December 7, 2026",
+  "url": "https://www.justsecurity.org/167115/early-edition-december-7-2026/"
+ },
+ {
+  "key": "2026-12-08|l9",
+  "date": "2026-12-08",
+  "topic": "Suklastota stenograma ir JAV pasiuntiniai",
+  "outlet": "Kyiv Independent",
+  "perspective": "Ukrainian",
+  "title": "Exclusive: 'Everyone was in shock' — Trump envoys raised fake Macron-Burnham call in Ukraine peace talks",
+  "url": "https://kyivindependent.com/exclusive-everyone-was-in-shock-trump-envoys-raised-fake-macron-burnham-call-in-ukraine-peace-talks/"
+ },
+ {
+  "key": "2026-12-08|l10",
+  "date": "2026-12-08",
+  "topic": "Suklastota stenograma ir JAV pasiuntiniai",
+  "outlet": "TASS",
+  "perspective": "Russian state-aligned",
+  "title": "US negotiators raise Macron-Burnham transcript with European officials — media",
+  "url": "https://tass.com/world/2230979"
+ },
+ {
+  "key": "2026-12-08|l11",
+  "date": "2026-12-08",
+  "topic": "Suklastota stenograma ir JAV pasiuntiniai",
+  "outlet": "StopFake",
+  "perspective": "Ukrainian",
+  "title": "Japanese translation errors point to Russian origins of fake Burnham-Macron transcript",
+  "url": "https://www.stopfake.org/en/japanese-translation-errors-point-to-russian-origins-of-fake-burnham-macron-transcript/"
+ },
+ {
+  "key": "2026-12-08|l12",
+  "date": "2026-12-08",
+  "topic": "Derybos dėl Ukrainos ir sankcijos",
+  "outlet": "Meduza",
+  "perspective": "Russian independent",
+  "title": "Europe ready to discuss lifting sanctions on Russia — but only after a ceasefire",
+  "url": "https://meduza.io/en/news/2026/12/07/europe-ready-to-discuss-lifting-sanctions-on-russia-but-only-after-a-ceasefire"
+ },
+ {
+  "key": "2026-12-08|l13",
+  "date": "2026-12-08",
+  "topic": "Lietuvos požiūris į Karaliaučiaus sritį",
+  "outlet": "LRT",
+  "perspective": "Baltic",
+  "title": "Budrys: Rusija ruošiasi provokacijoms, bet Baltijos šalims tiesioginės grėsmės nėra",
+  "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3136083/budrys-rusija-ruosiasi-provokacijoms-bet-baltijos-salims-tiesiogines-gresmes-nera"
+ },
+ {
+  "key": "2026-12-08|l14",
+  "date": "2026-12-08",
+  "topic": "Prancūzijos ir Vokietijos mokymai Lietuvoje",
+  "outlet": "Militarnyi",
+  "perspective": "Ukrainian",
+  "title": "Belarus Border Security: 150 Franco-German Brigade Soldiers to Train Alongside Lithuanian Border Guards",
+  "url": "https://militarnyi.com/en/news/franco-german-train-with-lithuanian-guards/"
+ },
+ {
+  "key": "2026-12-08|l15",
+  "date": "2026-12-08",
+  "topic": "Tranzito į Karaliaučiaus sritį maršrutai",
+  "outlet": "Kyiv Post",
+  "perspective": "Ukrainian",
+  "title": "2 Routes, 24 Hours: Lithuania Eyes Tighter Rules for Russian Drivers Heading to Kaliningrad",
+  "url": "https://www.kyivpost.com/post/92271"
+ },
+ {
+  "key": "2026-12-08|l16",
+  "date": "2026-12-08",
+  "topic": "Tranzito į Karaliaučiaus sritį maršrutai",
+  "outlet": "Meduza",
+  "perspective": "Russian independent",
+  "title": "Lithuania plans to restrict routes for Russians transiting to Kaliningrad Region",
+  "url": "https://meduza.io/en/news/2026/12/07/lithuania-plans-to-restrict-routes-for-russians-transiting-to-kaliningrad-region"
+ },
+ {
+  "key": "2026-12-08|l17",
+  "date": "2026-12-08",
+  "topic": "Įspėjimai ir bylos dėl sabotažo",
+  "outlet": "The Insider",
+  "perspective": "Russian independent",
+  "title": "MI6 chief accuses Russia of using sabotage, assassination attempts, and cyberattacks to force Europe to abandon support for Ukraine",
+  "url": "https://theins.press/en/news/300358"
+ },
+ {
+  "key": "2026-12-08|l18",
+  "date": "2026-12-08",
+  "topic": "Įspėjimai ir bylos dėl sabotažo",
+  "outlet": "LIGA.net",
+  "perspective": "Ukrainian",
+  "title": "Seven people have been charged in Serbia with transporting weapons from Russia to the EU",
+  "url": "https://news.liga.net/en/world/news/seven-people-have-been-charged-in-serbia-with-transporting-weapons-from-russia-to-the-eu"
+ },
+ {
+  "key": "2026-12-08|l19",
+  "date": "2026-12-08",
+  "topic": "Rusijos ir Baltarusijos deklaracija",
+  "outlet": "LB.ua",
+  "perspective": "Central Europe",
+  "title": "Poland rebukes Russia-Belarus claims of Europe's militarisation",
+  "url": "https://en.lb.ua/news/2026/12/07/53364_polands_foreign_ministry_rebukes.html"
+ },
+ {
+  "key": "2026-12-08|l20",
+  "date": "2026-12-08",
+  "topic": "Rusijos nuostolių vertinimai",
+  "outlet": "World Today Journal (citing Politico)",
+  "perspective": "US and international",
+  "title": "NATO Now Calculates That Russia Loses Eight Soldiers for Every Ukrainian Killed, Rutte Told Politico",
+  "url": "https://world-today-journal.com/nato-now-calculates-that-russia-loses-eight-soldiers-for-every-ukrainian-killed-rutte-told-politico/"
+ },
+ {
+  "key": "2026-12-08|l21",
+  "date": "2026-12-08",
+  "topic": "Komentarų lygmens patikra",
+  "outlet": "Robert Lansing Institute",
+  "perspective": "Commentary",
+  "title": "Robert Lansing Institute (latest analyses)",
+  "url": "https://lansinginstitute.org/"
+ },
+ {
+  "key": "2026-12-08|l22",
+  "date": "2026-12-08",
+  "topic": "Lietuvos grėsmių nacionaliniam saugumui vertinimas (bazinė linija)",
+  "outlet": "VSD / AOTD",
+  "perspective": "Baltic",
+  "title": "National Threat Assessment 2026",
+  "url": "https://www.vsd.lt/en/reports/national-threat-assessment-2026/"
  }
 ]
