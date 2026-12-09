@@ -1142,5 +1142,49 @@
   "conflict": "Nuo gruodžio 1 d. uždarymo apie migrantų judėjimą Estijos ar Latvijos sienų su Rusija link nepranešta.",
   "verdict": "Unconfirmed",
   "verdict_note": "Tikėtina rizika, tačiau įrodymų kol kas nėra."
+ },
+ {
+  "key": "2026-12-09|forced-relocation",
+  "date": "2026-12-09",
+  "order": 1,
+  "claim": "ES migracijos paktas verčia Baltijos šalis priimti migrantus iš kitų ES šalių",
+  "claimed_by": "Socialinių tinklų įrašai ir kai kurie regiono politikai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "2027 m. fondas leidžia kiekvienai valstybei rinktis perkėlimą, mokėjimą ar kitą paramą; Estijai suteiktas visiškas sumažinimas, o Lietuva pasirinko mokėti. Šiandien naujos sklaidos nerasta.",
+  "verdict": "False",
+  "verdict_note": "Pareigos priimti perkeliamus žmones nėra."
+ },
+ {
+  "key": "2026-12-09|latvia-required",
+  "date": "2026-12-09",
+  "order": 2,
+  "claim": "Latvija 2027 m. bus įpareigota priimti migrantų",
+  "claimed_by": "Socialinių tinklų įrašai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Latvija įtraukta į valstybių, kurioms gresia spaudimas, sąrašą – tai gali lemti paramą ar sumažinimus, bet ne priverstinį priėmimą; ji gali rinktis mokėjimus ar kitą paramą.",
+  "verdict": "Misleading",
+  "verdict_note": "Latvijai priverstinis perkėlimas netaikomas."
+ },
+ {
+  "key": "2026-12-09|estonia-migration-push",
+  "date": "2026-12-09",
+  "order": 3,
+  "claim": "Uždarius kelių pasienio punktus, Rusija gali stumti migrantus prie Estijos sienos",
+  "claimed_by": "Estijos ir Baltijos šalių komentatoriai",
+  "evidence": "Analizė",
+  "conflict": "Nuo gruodžio 1 d. vis dar nepranešta apie migrantų judėjimą Estijos ar Latvijos sienų su Rusija link; vienintelis praneštas sienos kirtimas – pačios Estijos atliktas Rusijos piliečio deportavimas.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Tikėtina rizika, tačiau įrodymų kol kas nėra."
+ },
+ {
+  "key": "2026-12-09|transit-abuse",
+  "date": "2026-12-09",
+  "order": 4,
+  "claim": "Rusijos keliautojai vis dažniau pažeidžia Lietuvos supaprastinto tranzito į Karaliaučiaus sritį taisykles",
+  "claimed_by": "Lietuvos vidaus reikalų ministerija ir Valstybės sienos apsaugos tarnyba",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Pasieniečių duomenimis, pažeidimų padaugėjo nuo 360 2024 m. iki 1 493 2025 m.; Rusija naujo maršrutų plano nekomentavo.",
+  "verdict": "Confirmed",
+  "verdict_note": "Oficialūs, neginčijami duomenys; jie nesusiję su prieglobsčio prašytojais."
  }
 ]

@@ -2704,5 +2704,82 @@
   "conflict": "Nuo vakar naujos informacijos nėra; Lenkija ir sąjungininkės vis dar skirtingai vertina ketinimą, o Rusija nepripažino įskridimo kaip sąmoningo.",
   "verdict": "Contested",
   "verdict_note": "Patikima aukšto rango nuomonė, tačiau sąjungininkės vis dar nesutaria dėl ketinimo."
+ },
+ {
+  "key": "2026-12-09|c1",
+  "date": "2026-12-09",
+  "order": 1,
+  "claim": "Didžioji Britanija ir Prancūzija planuoja iki 2027 m. pradžios blokuoti ir galbūt aneksuoti Karaliaučiaus sritį",
+  "claimed_by": "Rusijos gynybos ministerija, Kremlius, Valstybės Dūma, Rusijos valstybinė žiniasklaida",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Gruodžio 6 d. Lietuvoje Prancūzijos užsienio reikalų ministras sakė, kad Europa neketina blokuoti Karaliaučiaus srities; Lietuva sako, kad papildomos grėsmės ten nėra, ir netgi atšaukė karius nuo tos sienos. Estijos „Propastop“ stebėjo, kaip šis naratyvas stumiamas Rusijos žiniasklaidoje.",
+  "verdict": "Unsupported",
+  "verdict_note": "Remiasi tik beveik neabejotinai suklastotu dokumentu."
+ },
+ {
+  "key": "2026-12-09|c2",
+  "date": "2026-12-09",
+  "order": 2,
+  "claim": "Nutekinta Macrono ir Burnhamo pokalbio stenograma yra tikra",
+  "claimed_by": "Kremliaus atstovas Dmitrijus Peskovas, Valstybės Dūma (kreipimasis priimtas gruodžio 8 d.), Rusijos valstybinė žiniasklaida",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Prancūzija ir Didžioji Britanija ją pavadino klastote; „Kyiv Independent“ ir „StopFake“ faktų patikrinimai ją atsekė iki anoniminio „Medium“ įrašo ir rado rusams būdingų klaidų. Dūma dabar oficialiai priėmė jais grindžiamą kreipimąsi.",
+  "verdict": "False",
+  "verdict_note": "Suklastota; oficialus Rusijos pritarimas įrodymų nekeičia."
+ },
+ {
+  "key": "2026-12-09|c7",
+  "date": "2026-12-09",
+  "order": 3,
+  "claim": "JAV pasiuntiniai Witkoffas ir Kushneris gruodžio 4 d. kėlė suklastotos stenogramos klausimą Europos pareigūnams",
+  "claimed_by": "„Kyiv Independent“, remdamasis neįvardytais su derybomis susipažinusiais asmenimis",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Naujos informacijos nėra: Baltieji rūmai nekomentavo, joks kitas leidinys neturi nepriklausomų šaltinių.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Vienas leidinys, neįvardyti šaltiniai; reikia laukti patvirtinimo ar paneigimo."
+ },
+ {
+  "key": "2026-12-09|c8",
+  "date": "2026-12-09",
+  "order": 4,
+  "claim": "Rusija nori, kad NATO laikysena Vidurio ir Rytų Europoje būtų įtraukta į Ukrainos taikos derybas",
+  "claimed_by": "Rusijos ginklų kontrolės pasiuntinė Julija Ždanova; Kremliaus atstovas Dmitrijus Peskovas",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Peskovas dabar tiesiogiai susiejo NATO karių buvimą su taikos perspektyvomis. NATO generalinis sekretorius Rutte sako, kad laikysena nėra derybų objektas; ar Vašingtonas ją svarstys, lieka neaišku.",
+  "verdict": "Confirmed",
+  "verdict_note": "Maskvos tikslas dabar išsakytas Kremliaus lygmeniu; NATO jį atmeta."
+ },
+ {
+  "key": "2026-12-09|c9",
+  "date": "2026-12-09",
+  "order": 5,
+  "claim": "NATO sako, kad Ukrainoje žuvo apie 700 000 Rusijos karių",
+  "claimed_by": "Antraštės, cituojančios NATO generalinį sekretorių Marką Rutte („Bloomberg“, „Politico“)",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Pranešimai skiriasi dėl to, ar skaičius apima tik žuvusiuosius, ar ir sunkiai sužeistuosius; MI6 žuvusiųjų skaičių vertina daugiau nei 600 000. Užsienio reikalų ministras Lavrovas sakė, kad Maskva tokių skaičių nepripažįsta, tačiau Rusija savų neskelbia.",
+  "verdict": "Contested",
+  "verdict_note": "Vakarų vertinimai skiriasi dėl to, ką apima skaičius."
+ },
+ {
+  "key": "2026-12-09|c10",
+  "date": "2026-12-09",
+  "order": 6,
+  "claim": "Rusija rengėsi skelbti mobilizaciją po Dūmos rinkimų",
+  "claimed_by": "Lietuvos vidaus reikalų ministras Martynas Katelynas, apibūdindamas informaciją, kuria remiantis rudenį buvo dislokuoti kariai prie Karaliaučiaus srities sienos",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Mobilizacijos dekretas nesekė; Rusija toliau remiasi sutartimis ir kasmetiniu rezervistų šaukimu. Ministras sakė, kad grėsmės lygis nepadidėjo.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Atsargumo sumetimais vertinta žvalgybos informacija, kurios įvykiai nepatvirtino."
+ },
+ {
+  "key": "2026-12-09|c11",
+  "date": "2026-12-09",
+  "order": 7,
+  "claim": "NATO palieka Lenkiją ir Baltijos šalis prieš Rusijos hibridines atakas daugiausia vienas",
+  "claimed_by": "„Wirtualna Polska“, remdamasi neįvardytais Lenkijos vyriausybės ir kariuomenės šaltiniais",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Lapkritį NATO patvirtino AWACS dislokavimą Lenkijoje ir sako, kad rimti hibridiniai išpuoliai gali lemti 5 straipsnio taikymą; NATO ar Vokietijos atsako į pranešimą nerasta.",
+  "verdict": "Contested",
+  "verdict_note": "Atspindi realią sąjungininkų diskusiją, tačiau pateikimas kyla iš vienos pusės."
  }
 ]

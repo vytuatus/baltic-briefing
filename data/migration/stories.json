@@ -918,5 +918,55 @@
   "evidence": "Official statement",
   "corroboration": "Council press release and EU-level reporting from earlier this week; no new development today.",
   "analysis": "No obligation to receive migrants arises for the Baltic states; they can choose money or other support."
+ },
+ {
+  "key": "2026-12-09|latvia-vehicle-scanning",
+  "date": "2026-12-09",
+  "order": 1,
+  "title": "Latvia to scan every vehicle entering from Russia",
+  "summary": "Latvia's government, acting on an interior ministry proposal after a National Security Council decision, set the aim of scanning all vehicles entering from Russia. Border crossing points can be suspended if scanning is not possible, and border guards and the State Security Service will question and profile more travellers. Grebņeva moves to the new procedure on 15 December.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by LSM; customs expects crossing times to rise by 20–30%.",
+  "analysis": "A security measure aimed at smuggling and hybrid threats rather than migrants. It tightens the Russia border without closing it, unlike Estonia."
+ },
+ {
+  "key": "2026-12-09|latvia-zero-days",
+  "date": "2026-12-09",
+  "order": 2,
+  "title": "Latvia reports no crossing attempts from Belarus for five days",
+  "summary": "Latvia's State Border Guard daily reports show no one stopped trying to cross from Belarus on each day from 3 to 7 December. The total for the year stays at 13,035, far above 2025.",
+  "evidence": "Official statement",
+  "corroboration": "Border guard's own daily reports; no independent count exists.",
+  "analysis": "A real lull, but a short one; cold weather and Belarusian tactics often cause pauses. It does not show the organised route has closed."
+ },
+ {
+  "key": "2026-12-09|lithuania-transit-approval",
+  "date": "2026-12-09",
+  "order": 3,
+  "title": "Lithuania's Kaliningrad transit routes still need top-level approval",
+  "summary": "Interior minister Martynas Katelynas said the plan for two fixed routes, with fines for leaving them and the 24-hour limit kept, needs approval from the president, prime minister and foreign minister; no start date is set. Some conservative MPs want a five-hour limit. Border guard figures show breaches of the transit rules rose from 360 in 2024 to 1,493 in 2025.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by LB.ua; earlier reports by Meduza and Kyiv Post.",
+  "analysis": "Aimed at Russian transit travellers, not asylum seekers. The rising number of breaches gives an official reason for the change."
+ },
+ {
+  "key": "2026-12-09|estonia-first-deportation",
+  "date": "2026-12-09",
+  "order": 4,
+  "title": "Estonia deports first Russian citizen since closing road crossings",
+  "summary": "Estonian police handed a Russian man to Russian border guards at Narva on 4 December after his release from prison; his residence permit had been revoked in 2023. It was the first such deportation since Estonia closed its road crossings on 1 December.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by ERR and The Moscow Times; a video of the handover was not verified by ERR.",
+  "analysis": "A lawful removal under Estonian law, unrelated to organised migration pressure. It shows that handovers are still possible despite the closure."
+ },
+ {
+  "key": "2026-12-09|eu-pool-adoption",
+  "date": "2026-12-09",
+  "order": 5,
+  "title": "EU 2027 pool still awaits formal adoption",
+  "summary": "The Council is expected to formally adopt the 2027 solidarity pool and deduction decisions later in December, once legal texts are ready in all languages. Six states, including Estonia, were granted deductions; Lithuania chose to pay.",
+  "evidence": "Official statement",
+  "corroboration": "Council press release and Brussels Times; no change since 3 December.",
+  "analysis": "Nothing in the agreed texts obliges any Baltic state to take relocated people."
  }
 ]

@@ -6478,5 +6478,158 @@
   "perspective": "Baltic",
   "title": "National Threat Assessment 2026",
   "url": "https://www.vsd.lt/en/reports/national-threat-assessment-2026/"
+ },
+ {
+  "key": "2026-12-09|l1",
+  "date": "2026-12-09",
+  "topic": "Valstybės Dūmos kreipimasis ir branduolinis įspėjimas",
+  "outlet": "Meduza",
+  "perspective": "Russian independent",
+  "title": "Russia's State Duma calls on European parliaments to investigate a fake transcript of Macron and British Prime Minister Andy Burnham plotting to blockade Kaliningrad",
+  "url": "https://meduza.io/en/news/2026/12/08/russia-s-state-duma-calls-on-european-parliaments-to-investigate-a-fake-transcript-of-macron-and-british-prime-minister-andy-burnham-plotting-to-blockade-kaliningrad"
+ },
+ {
+  "key": "2026-12-09|l2",
+  "date": "2026-12-09",
+  "topic": "Valstybės Dūmos kreipimasis ir branduolinis įspėjimas",
+  "outlet": "TASS",
+  "perspective": "Russian state-aligned",
+  "title": "State Duma warns Europe's parliaments about consequences of attack on Russia",
+  "url": "https://tass.com/politics/2231251"
+ },
+ {
+  "key": "2026-12-09|l3",
+  "date": "2026-12-09",
+  "topic": "Kremlius ir NATO laikysena rytuose",
+  "outlet": "APA",
+  "perspective": "US and international",
+  "title": "Kremlin: NATO's refusal to withdraw troops from eastern member states complicates peace prospects in Ukraine",
+  "url": "https://en.apa.az/cis-countries/kremlin-natos-refusal-to-withdraw-troops-from-eastern-member-states-complicates-peace-prospects-in-ukraine-540919"
+ },
+ {
+  "key": "2026-12-09|l4",
+  "date": "2026-12-09",
+  "topic": "Kremlius ir NATO laikysena rytuose",
+  "outlet": "The Defense Post",
+  "perspective": "US and international",
+  "title": "NATO Chief Says Eastern Flank Forces Off the Table in Ukraine Peace Talks",
+  "url": "https://thedefensepost.com/2026/12/08/nato-eastern-flank-ukraine-talks/"
+ },
+ {
+  "key": "2026-12-09|l5",
+  "date": "2026-12-09",
+  "topic": "Kremlius ir NATO laikysena rytuose",
+  "outlet": "ISW (Critical Threats)",
+  "perspective": "OSINT and trackers",
+  "title": "Russian Offensive Campaign Assessment, December 8, 2026",
+  "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-8-2026"
+ },
+ {
+  "key": "2026-12-09|l6",
+  "date": "2026-12-09",
+  "topic": "Dislokavimas prie Karaliaučiaus srities sienos",
+  "outlet": "LRT",
+  "perspective": "Baltic",
+  "title": "Lithuania ends military assistance to border guards along Kaliningrad frontier",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3138131/lithuania-ends-military-assistance-to-border-guards-along-kaliningrad-frontier"
+ },
+ {
+  "key": "2026-12-09|l7",
+  "date": "2026-12-09",
+  "topic": "Tranzito į Karaliaučiaus sritį maršrutai",
+  "outlet": "LB.ua",
+  "perspective": "Central Europe",
+  "title": "Lithuania considers mandatory transit routes for Russians to Kaliningrad",
+  "url": "https://en.lb.ua/news/2026/12/08/53470_lithuania_may_introduce.html"
+ },
+ {
+  "key": "2026-12-09|l8",
+  "date": "2026-12-09",
+  "topic": "Latvijos kontrolė pasienyje su Rusija",
+  "outlet": "LSM",
+  "perspective": "Baltic",
+  "title": "Latvia to check all vehicles entering from Russia",
+  "url": "https://eng.lsm.lv/article/economy/transport/09.12.2026-latvia-to-check-all-vehicles-entering-from-russia.a675325/"
+ },
+ {
+  "key": "2026-12-09|l9",
+  "date": "2026-12-09",
+  "topic": "NATO ir hibridinė gynyba",
+  "outlet": "Militarnyi (citing Wirtualna Polska)",
+  "perspective": "Ukrainian",
+  "title": "NATO Leaves Countering Russian Hybrid Threats to Poland and the Baltic States",
+  "url": "https://militarnyi.com/en/news/nato-countering-russian-hybrid-threats-poland-baltic-states/"
+ },
+ {
+  "key": "2026-12-09|l10",
+  "date": "2026-12-09",
+  "topic": "Suklastota stenograma ir faktų patikrinimai",
+  "outlet": "Kyiv Independent",
+  "perspective": "Ukrainian",
+  "title": "Fact check: Russia turns fake Macron-Burnham call into Kaliningrad war scare",
+  "url": "https://kyivindependent.com/fact-check-russia-turns-fake-macron-burnham-call-into-kaliningrad-war-scare/"
+ },
+ {
+  "key": "2026-12-09|l11",
+  "date": "2026-12-09",
+  "topic": "Suklastota stenograma ir faktų patikrinimai",
+  "outlet": "Kyiv Independent",
+  "perspective": "Ukrainian",
+  "title": "Exclusive: 'Everyone was in shock' — Trump envoys raised fake Macron-Burnham call in Ukraine peace talks",
+  "url": "https://kyivindependent.com/exclusive-everyone-was-in-shock-trump-envoys-raised-fake-macron-burnham-call-in-ukraine-peace-talks/"
+ },
+ {
+  "key": "2026-12-09|l12",
+  "date": "2026-12-09",
+  "topic": "Suklastota stenograma ir faktų patikrinimai",
+  "outlet": "Propastop",
+  "perspective": "Baltic",
+  "title": "Propaganda Week in Propamon, 27 November–3 December 2026",
+  "url": "https://www.propastop.org/en/2026/12/06/propaganda-week-in-propamon-27-november-3-december-2026/"
+ },
+ {
+  "key": "2026-12-09|l13",
+  "date": "2026-12-09",
+  "topic": "Karaliaučiaus srities blokados paneigimai ir šešėlinis laivynas",
+  "outlet": "Modern Diplomacy",
+  "perspective": "Commentary",
+  "title": "Europe Won the Flag War Against Russia's Shadow Fleet. Now It Is Running Out of Ships to Board",
+  "url": "https://moderndiplomacy.eu/2026/12/09/europe-won-the-flag-war-against-russias-shadow-fleet-now-it-is-running-out-of-ships-to-board"
+ },
+ {
+  "key": "2026-12-09|l14",
+  "date": "2026-12-09",
+  "topic": "Rusijos nuostolių vertinimai",
+  "outlet": "Meduza",
+  "perspective": "Russian independent",
+  "title": "Foreign Minister Sergey Lavrov says Moscow doesn't recognize figures putting Russian military deaths in the war at more than 700,000",
+  "url": "https://meduza.io/en/news/2026/12/07/foreign-minister-sergey-lavrov-says-moscow-doesn-t-recognize-figures-putting-russian-military-deaths-in-the-war-at-more-than-700-000"
+ },
+ {
+  "key": "2026-12-09|l15",
+  "date": "2026-12-09",
+  "topic": "Estijos siena su Rusija",
+  "outlet": "The Moscow Times",
+  "perspective": "Russian independent",
+  "title": "Estonia Deports First Russian Since Closing Border Earlier This Month",
+  "url": "https://www.themoscowtimes.com/2026/12/08/estonia-deports-first-russian-since-closing-border-earlier-this-month-a812472"
+ },
+ {
+  "key": "2026-12-09|l16",
+  "date": "2026-12-09",
+  "topic": "Komentarų lygmens patikra",
+  "outlet": "Robert Lansing Institute",
+  "perspective": "Commentary",
+  "title": "Robert Lansing Institute (latest analyses)",
+  "url": "https://lansinginstitute.org/"
+ },
+ {
+  "key": "2026-12-09|l17",
+  "date": "2026-12-09",
+  "topic": "Lietuvos grėsmių nacionaliniam saugumui vertinimas (bazinė linija)",
+  "outlet": "VSD / AOTD",
+  "perspective": "Baltic",
+  "title": "National Threat Assessment 2026",
+  "url": "https://www.vsd.lt/en/reports/national-threat-assessment-2026/"
  }
 ]

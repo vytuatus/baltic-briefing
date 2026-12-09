@@ -2704,5 +2704,82 @@
   "conflict": "No new information since yesterday; Poland and allies still differ on intent, and Russia has not acknowledged the incursion as deliberate.",
   "verdict": "Contested",
   "verdict_note": "A credible senior view, but allies still disagree on intent."
+ },
+ {
+  "key": "2026-12-09|c1",
+  "date": "2026-12-09",
+  "order": 1,
+  "claim": "Britain and France plan to blockade and possibly annex Kaliningrad by early 2027",
+  "claimed_by": "Russian Defence Ministry, Kremlin, State Duma, Russian state media",
+  "evidence": "Unverified claim",
+  "conflict": "France's foreign minister said in Lithuania on 6 December that Europe has no intention of blockading Kaliningrad; Lithuania says there is no additional threat there and has even withdrawn soldiers from that border. Estonia's Propastop tracked the narrative being pushed in Russian media.",
+  "verdict": "Unsupported",
+  "verdict_note": "Rests only on a document that is almost certainly forged."
+ },
+ {
+  "key": "2026-12-09|c2",
+  "date": "2026-12-09",
+  "order": 2,
+  "claim": "The leaked Macron–Burnham call transcript is authentic",
+  "claimed_by": "Kremlin spokesman Dmitry Peskov, State Duma (appeal adopted 8 December), Russian state media",
+  "evidence": "Unverified claim",
+  "conflict": "France and the UK called it a fabrication; Kyiv Independent and StopFake fact-checks traced it to an anonymous Medium post and found Russian-style errors. The Duma has now formally adopted an appeal based on it.",
+  "verdict": "False",
+  "verdict_note": "Forged; official Russian endorsement does not change the evidence."
+ },
+ {
+  "key": "2026-12-09|c7",
+  "date": "2026-12-09",
+  "order": 3,
+  "claim": "US envoys Witkoff and Kushner raised the forged transcript with European officials on 4 December",
+  "claimed_by": "The Kyiv Independent, citing unnamed people familiar with the talks",
+  "evidence": "Anonymous sources",
+  "conflict": "No new information: the White House has not commented and no second outlet has independent sourcing.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "One outlet, unnamed sources; wait for confirmation or denial."
+ },
+ {
+  "key": "2026-12-09|c8",
+  "date": "2026-12-09",
+  "order": 4,
+  "claim": "Russia wants NATO's posture in Central and Eastern Europe to be part of the Ukraine peace talks",
+  "claimed_by": "Russian arms-control envoy Yulia Zhdanova; Kremlin spokesman Dmitry Peskov",
+  "evidence": "Official statement",
+  "conflict": "Peskov has now tied NATO troop presence directly to peace prospects. NATO's Rutte says the posture is not negotiable; whether Washington will discuss it remains unclear.",
+  "verdict": "Confirmed",
+  "verdict_note": "Moscow's aim is now stated at Kremlin level; NATO rejects it."
+ },
+ {
+  "key": "2026-12-09|c9",
+  "date": "2026-12-09",
+  "order": 5,
+  "claim": "NATO says about 700,000 Russian soldiers have died in Ukraine",
+  "claimed_by": "Headlines citing NATO Secretary General Mark Rutte (Bloomberg, Politico)",
+  "evidence": "Official statement",
+  "conflict": "Reports differ on whether the figure counts only deaths or also the seriously wounded; MI6 puts deaths above 600,000. Foreign Minister Lavrov said Moscow does not recognise such figures, but Russia publishes none of its own.",
+  "verdict": "Contested",
+  "verdict_note": "Western estimates differ on what the figure includes."
+ },
+ {
+  "key": "2026-12-09|c10",
+  "date": "2026-12-09",
+  "order": 6,
+  "claim": "Russia was preparing a mobilisation after its Duma elections",
+  "claimed_by": "Lithuanian interior minister Martynas Katelynas, describing the information behind the autumn Kaliningrad border deployment",
+  "evidence": "Official statement",
+  "conflict": "No mobilisation decree followed; Russia continues to rely on contracts and annual reservist call-ups. The minister said the threat level did not rise.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A precautionary intelligence input that events did not bear out."
+ },
+ {
+  "key": "2026-12-09|c11",
+  "date": "2026-12-09",
+  "order": 7,
+  "claim": "NATO is leaving Poland and the Baltic states to counter Russian hybrid attacks largely on their own",
+  "claimed_by": "Wirtualna Polska, citing unnamed Polish government and military sources",
+  "evidence": "Anonymous sources",
+  "conflict": "NATO approved an AWACS deployment to Poland in November and says serious hybrid attacks can trigger Article 5; no response from NATO or Germany to the report was found.",
+  "verdict": "Contested",
+  "verdict_note": "Reflects a real allied debate, but the framing comes from one side."
  }
 ]

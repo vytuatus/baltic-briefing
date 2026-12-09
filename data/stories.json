@@ -2418,5 +2418,55 @@
   "evidence": "Official statement",
   "corroboration": "Speech reported by The Insider, Meduza and BBC (via Just Security). The Serbian case is reported by the Washington Post and LIGA; reports that German investigators are checking a link to an airport sabotage attempt are unconfirmed.",
   "analysis": "MI6's warning fits the Lithuanian baseline on hostile services' sabotage and recruitment. The Serbian case should not be counted as Russian state sabotage until investigators say who directed it."
+ },
+ {
+  "key": "2026-12-09|duma-appeal-adopted",
+  "date": "2026-12-09",
+  "order": 1,
+  "title": "Duma adopts appeal to European parliaments over forged transcript",
+  "summary": "Russia's State Duma adopted on 8 December the appeal drafted last week, asking the European Parliament and national parliaments to investigate the fake Macron–Burnham call. The text says the West is using peace talks to cover military preparations, warns that an attack on Russia would be the last in the attackers' history, and says a threat to Russia's territory could bring the world close to nuclear catastrophe.",
+  "evidence": "Official statement",
+  "corroboration": "Text reported by TASS; adoption confirmed by Meduza. Meduza notes that the most explicit nuclear threats come from state TV hosts rather than the appeal itself.",
+  "analysis": "This turns a forgery into an official parliamentary position. The nuclear language is conditional and aimed at European audiences; it adds to pressure but announces no decision. It was counted as a threat yesterday when the draft appeared, so it is not counted again."
+ },
+ {
+  "key": "2026-12-09|kremlin-nato-posture",
+  "date": "2026-12-09",
+  "order": 2,
+  "title": "Kremlin: NATO's refusal to leave the eastern flank hurts peace prospects",
+  "summary": "Kremlin spokesman Dmitry Peskov said on 8 December that NATO Secretary General Mark Rutte's refusal to withdraw allied troops from eastern member states 'significantly complicates' prospects for a settlement in Ukraine. Rutte had called the demand absolutely unacceptable and said NATO's posture is not up for negotiation.",
+  "evidence": "Official statement",
+  "corroboration": "Peskov reported by APA and analysed by ISW; Rutte's position reported by Reuters via The Defense Post.",
+  "analysis": "Moscow is now linking NATO's eastern posture to the Ukraine talks at Kremlin level, not just through a diplomat in Vienna. ISW sees this as a bid for a veto over NATO policy. For the Baltic states the important point is that NATO publicly rejects it."
+ },
+ {
+  "key": "2026-12-09|lithuania-kaliningrad-troops",
+  "date": "2026-12-09",
+  "order": 3,
+  "title": "Lithuania explains its autumn deployment on the Kaliningrad border",
+  "summary": "Lithuania's interior minister Martynas Katelynas said on 8 December that the roughly 100 soldiers who helped the State Border Guard Service patrol the Kaliningrad border from early October, withdrawn at the end of November as first reported on 5 December, were sent as a precaution based on information that Russia might mobilise after its Duma elections. He said the threat level had not risen and that troops could return if needed.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by LRT, citing BNS; consistent with the defence minister's account on 5 December.",
+  "analysis": "A useful reality check: a precaution was taken, the feared mobilisation did not happen, and the troops went home. It supports the baseline judgement that the near-term military threat is low, while showing that Lithuania keeps contingency plans ready."
+ },
+ {
+  "key": "2026-12-09|latvia-vehicle-scanning",
+  "date": "2026-12-09",
+  "order": 4,
+  "title": "Latvia to scan every vehicle entering from Russia",
+  "summary": "Latvia's government, on an interior ministry proposal following a National Security Council decision, will aim to scan all vehicles entering from Russia. Crossings can be suspended if scanning is not possible; Grebņeva switches to the new procedure on 15 December. Border guards and the State Security Service will also question and profile more travellers.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by LSM; customs officials expect crossing times to rise by 20–30%.",
+  "analysis": "A tightening of the Russia border without closing it, unlike Estonia's road-crossing closure. No specific new threat was cited, so it reflects general caution rather than a new incident."
+ },
+ {
+  "key": "2026-12-09|nato-hybrid-frontline",
+  "date": "2026-12-09",
+  "order": 5,
+  "title": "Polish report: NATO leaves hybrid defence to the frontline states",
+  "summary": "Wirtualna Polska, citing unnamed Polish government and military sources and reported by Militarnyi, says NATO headquarters told Poland and the Baltic states that countering Russian sabotage, provocations and airspace violations remains mainly a national task. The report also says Germany opposes a larger allied presence on the eastern flank; Poland's defence minister has asked NATO for more air and missile defence.",
+  "evidence": "Anonymous sources",
+  "corroboration": "Single Polish report relayed by a Ukrainian outlet; no comment from NATO or Germany found. NATO did approve an AWACS deployment to Poland on 23 November.",
+  "analysis": "Treat as one side of an allied debate, not a NATO decision. NATO's official line is that serious hybrid attacks could trigger Article 5 case by case. Worth watching because divisions among allies are exactly what Russian information operations try to widen."
  }
 ]

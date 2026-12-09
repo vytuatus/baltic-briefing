@@ -878,5 +878,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None newly seen or spreading since yesterday."
+ },
+ {
+  "key": "2026-12-09|organised",
+  "date": "2026-12-09",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "None; no new escorted group, smuggling vehicle, tunnel or damage to border equipment first reported."
+ },
+ {
+  "key": "2026-12-09|measures",
+  "date": "2026-12-09",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 1,
+  "note": "Latvia's decision to scan all vehicles entering from Russia, with power to suspend crossings where scanning fails."
+ },
+ {
+  "key": "2026-12-09|eu",
+  "date": "2026-12-09",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None new; formal adoption of the 2027 pool is due later in December."
+ },
+ {
+  "key": "2026-12-09|transfers",
+  "date": "2026-12-09",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "None newly reported or planned."
+ },
+ {
+  "key": "2026-12-09|claims",
+  "date": "2026-12-09",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None newly seen or spreading since yesterday."
  }
 ]

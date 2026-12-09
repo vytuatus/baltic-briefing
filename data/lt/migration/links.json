@@ -2050,5 +2050,77 @@
   "perspective": "Baltic",
   "title": "National Threat Assessment 2026",
   "url": "https://www.vsd.lt/en/reports/national-threat-assessment-2026/"
+ },
+ {
+  "key": "2026-12-09|l1",
+  "date": "2026-12-09",
+  "topic": "Latvijos pasienio duomenys",
+  "outlet": "State Border Guard of Latvia",
+  "perspective": "Baltic",
+  "title": "State Border Guard news (daily reports, 3–7 December 2026)",
+  "url": "https://www.rs.gov.lv/en/articles"
+ },
+ {
+  "key": "2026-12-09|l2",
+  "date": "2026-12-09",
+  "topic": "Latvijos kontrolė pasienyje su Rusija",
+  "outlet": "LSM",
+  "perspective": "Baltic",
+  "title": "Latvia to check all vehicles entering from Russia",
+  "url": "https://eng.lsm.lv/article/economy/transport/09.12.2026-latvia-to-check-all-vehicles-entering-from-russia.a675325/"
+ },
+ {
+  "key": "2026-12-09|l3",
+  "date": "2026-12-09",
+  "topic": "Tranzito į Karaliaučiaus sritį maršrutai",
+  "outlet": "LB.ua",
+  "perspective": "Central Europe",
+  "title": "Lithuania considers mandatory transit routes for Russians to Kaliningrad",
+  "url": "https://en.lb.ua/news/2026/12/08/53470_lithuania_may_introduce.html"
+ },
+ {
+  "key": "2026-12-09|l4",
+  "date": "2026-12-09",
+  "topic": "Estijos siena su Rusija",
+  "outlet": "The Moscow Times",
+  "perspective": "Russian independent",
+  "title": "Estonia Deports First Russian Since Closing Border Earlier This Month",
+  "url": "https://www.themoscowtimes.com/2026/12/08/estonia-deports-first-russian-since-closing-border-earlier-this-month-a812472"
+ },
+ {
+  "key": "2026-12-09|l5",
+  "date": "2026-12-09",
+  "topic": "ES 2027 m. solidarumo fondas",
+  "outlet": "Council of the EU",
+  "perspective": "EU institutions",
+  "title": "Pact on migration and asylum: Council agrees on solidarity contributions for 2027",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/03/pact-on-migration-and-asylum-council-agrees-on-solidarity-contributions-for-2027/"
+ },
+ {
+  "key": "2026-12-09|l6",
+  "date": "2026-12-09",
+  "topic": "ES 2027 m. solidarumo fondas",
+  "outlet": "The Brussels Times",
+  "perspective": "US and international",
+  "title": "EU to finalise migration solidarity pool as six nations seek exemptions",
+  "url": "https://www.brusselstimes.com/eu-affairs/2435101/eu-to-finalise-migration-solidarity-pool-as-six-nations-seek-exemptions"
+ },
+ {
+  "key": "2026-12-09|l7",
+  "date": "2026-12-09",
+  "topic": "Lietuvos pasirinkimas pagal fondą",
+  "outlet": "LRT",
+  "perspective": "Baltic",
+  "title": "Solidarity, social tensions and fines: Lithuania opts out of EU migrant relocation scheme",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3125373/solidarity-social-tensions-and-fines-lithuania-opts-out-of-eu-migrant-relocation-scheme"
+ },
+ {
+  "key": "2026-12-09|l8",
+  "date": "2026-12-09",
+  "topic": "Lietuvos grėsmių nacionaliniam saugumui vertinimas (bazinė linija)",
+  "outlet": "VSD / AOTD",
+  "perspective": "Baltic",
+  "title": "National Threat Assessment 2026",
+  "url": "https://www.vsd.lt/en/reports/national-threat-assessment-2026/"
  }
 ]

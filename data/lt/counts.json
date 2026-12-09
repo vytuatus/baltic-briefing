@@ -1598,5 +1598,45 @@
   "metric": "Official Russian threats",
   "value": 1,
   "note": "Gruodžio 7 d. paskelbtas Dūmos kreipimosi į Europos parlamentus projektas, įspėjantis, kad puolimas prieš Rusiją būtų paskutinis puolančiųjų istorijoje ir galėtų sukelti branduolinę katastrofą."
+ },
+ {
+  "key": "2026-12-09|airspace",
+  "date": "2026-12-09",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie pažeidimą ar drono įskridimą į Baltijos šalių, Lenkijos ar Suomijos oro erdvę naujai nepranešta."
+ },
+ {
+  "key": "2026-12-09|sabotage",
+  "date": "2026-12-09",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "Naujų nėra: apie su Rusija siejamą sabotažo incidentą, sulaikymą ar kaltinimą naujai nepranešta."
+ },
+ {
+  "key": "2026-12-09|jamming",
+  "date": "2026-12-09",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "Apie naują incidentą nepranešta."
+ },
+ {
+  "key": "2026-12-09|border",
+  "date": "2026-12-09",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "Nėra; Latvijos sprendimas skenuoti transporto priemones yra saugumo priemonė, o ne provokacija."
+ },
+ {
+  "key": "2026-12-09|threats",
+  "date": "2026-12-09",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 0,
+  "note": "Naujų nėra: gruodžio 8 d. Dūmos priimtas kreipimasis kartoja jau vakar įskaitytą įspėjimą, o Peskovo komentarai nebuvo aiški grėsmė."
  }
 ]

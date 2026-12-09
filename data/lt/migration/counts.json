@@ -878,5 +878,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "Nuo vakar naujai pastebėtų ar plintančių nėra."
+ },
+ {
+  "key": "2026-12-09|organised",
+  "date": "2026-12-09",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "Nėra; apie naują lydimą grupę, kontrabandininkų transporto priemonę, tunelį ar pasienio įrangos sugadinimą naujai nepranešta."
+ },
+ {
+  "key": "2026-12-09|measures",
+  "date": "2026-12-09",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 1,
+  "note": "Latvijos sprendimas skenuoti visas iš Rusijos įvažiuojančias transporto priemones, suteikiantis teisę sustabdyti pasienio punktų veiklą, kai skenuoti nepavyksta."
+ },
+ {
+  "key": "2026-12-09|eu",
+  "date": "2026-12-09",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "Naujų nėra; oficialiai 2027 m. fondą numatoma priimti vėliau gruodį."
+ },
+ {
+  "key": "2026-12-09|transfers",
+  "date": "2026-12-09",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "Naujai pranešta ar planuota nėra."
+ },
+ {
+  "key": "2026-12-09|claims",
+  "date": "2026-12-09",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "Nuo vakar naujai pastebėtų ar plintančių nėra."
  }
 ]

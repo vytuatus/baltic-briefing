@@ -2418,5 +2418,115 @@
   "trend": "Unchanged",
   "note": "Nuo vakar naujo klaidinančio teiginio apie migraciją nerasta. Maskvos informacinės pastangos sutelktos į suklastotą stenogramą ir Karaliaučiaus sritį, o ne į migraciją.",
   "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-09|belarus-crossings",
+  "date": "2026-12-09",
+  "order": 1,
+  "group": "Belarus and Russia",
+  "indicator": "Bandymai kirsti sieną iš Baltarusijos",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Latvijos valstybės sienos apsaugos tarnyba kiekvieną dieną nuo gruodžio 3 iki 7 d. pranešė apie nulį sustabdytų bandymų kirsti sieną iš Baltarusijos; šių metų suma – 13 035. Naujos Lietuvos sumos nerasta; naujausia – apie 1 980 šiais metais, palyginti su maždaug 1 650 per visus 2025 m. Lenkija nuo sausio 1 d. iki lapkričio 24 d. užfiksavo 482 bandymus.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-09|smuggling",
+  "date": "2026-12-09",
+  "order": 2,
+  "group": "Belarus and Russia",
+  "indicator": "Kontrabandininkų tinklai ir organizuotas sienos kirtimas",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Apie naują organizuotą sienos kirtimą, tunelį ar kontrabandos bylą naujai nepranešta.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-09|russia-border",
+  "date": "2026-12-09",
+  "order": 3,
+  "group": "Belarus and Russia",
+  "indicator": "Siena su Rusija: Estija, Latvija, Suomija",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Latvija skenuos visas iš Rusijos įvažiuojančias transporto priemones ir gali sustabdyti pasienio punktų veiklą ten, kur skenuoti neįmanoma; Grebņeva pereina prie naujos tvarkos gruodžio 15 d. Gruodžio 4 d. Estija per Narvą deportavo Rusijos pilietį – pirmą kartą nuo kelių pasienio punktų uždarymo. Suomijos siena lieka uždaryta. Apie migrantų judėjimą šių sienų link nepranešta.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-09|eu-solidarity",
+  "date": "2026-12-09",
+  "order": 4,
+  "group": "EU and Schengen",
+  "indicator": "ES solidarumo ir perkėlimo sprendimai",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Po gruodžio 3 d. politinio susitarimo dėl 2027 m. fondo naujo sprendimo nėra. Taryba oficialiai jį turėtų priimti vėliau gruodį; Estija yra tarp šešių valstybių, gavusių sumažinimus, o Lietuva planuoja mokėti, o ne priimti žmones.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-09|transfers",
+  "date": "2026-12-09",
+  "order": 5,
+  "group": "EU and Schengen",
+  "indicator": "Perdavimai atgal į Baltijos šalis",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Nepranešta, kad kitos ES šalys planuotų siųsti migrantus į Baltijos šalis prieš jų valią. Lietuvos savanoriškas 2026 m. priėmimas iš Kipro tęsiasi pagal jos pačios įsipareigojimą.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-09|schengen-checks",
+  "date": "2026-12-09",
+  "order": 6,
+  "group": "EU and Schengen",
+  "indicator": "Patikros Šengeno erdvės viduje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Lenkijos patikros pasienyje su Lietuva ir Vokietija tęsiasi iki 2027 m. kovo 30 d.; Vokietijos patikros taip pat tęsiasi. Naujų vidaus patikrų nepaskelbta.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-09|onward-routes",
+  "date": "2026-12-09",
+  "order": 7,
+  "group": "EU and Schengen",
+  "indicator": "Tranzito maršrutai per Baltijos šalis",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujų duomenų nėra. Ankstesnis Latvijos pranešimas, kad šiais metais daugiau nei 1 000 žmonių be leidimo paliko Muceniekų prieglobsčio centrą, lieka naujausias tolesnio judėjimo ženklas.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-09|asylum-capacity",
+  "date": "2026-12-09",
+  "order": 8,
+  "group": "Domestic",
+  "indicator": "Prieglobsčio prašymai ir priėmimo pajėgumai",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Baltijos šalyse pajėgumų problemų nepranešta.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-09|law-rights",
+  "date": "2026-12-09",
+  "order": 9,
+  "group": "Domestic",
+  "indicator": "Apgręžimo įstatymas, teismai ir teisės",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujo sprendimo ar įstatymo nėra. Lietuvos tranzito maršrutų planas numatytų baudas Rusijos vairuotojams, nukrypstantiems nuo nustatytų maršrutų; žmogaus teisių organizacijų susirūpinimas dėl apgręžimo prie Baltarusijos sienos lieka neišspręstas.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-09|narratives",
+  "date": "2026-12-09",
+  "order": 10,
+  "group": "Information",
+  "indicator": "Dezinformacija ir retorika apie migraciją",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nuo vakar naujo klaidinančio teiginio apie migraciją nerasta. Maskvos informacinės pastangos tebėra sutelktos į suklastotą stenogramą ir Karaliaučiaus sritį, o ne į migraciją.",
+  "evidence": "Analizė"
  }
 ]

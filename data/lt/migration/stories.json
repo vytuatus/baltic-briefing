@@ -918,5 +918,55 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "Tarybos pranešimas spaudai ir šios savaitės ES lygmens pranešimai; šiandien naujų pokyčių nėra.",
   "analysis": "Baltijos šalims neatsiranda jokios prievolės priimti migrantų; jos gali rinktis pinigus ar kitą paramą."
+ },
+ {
+  "key": "2026-12-09|latvia-vehicle-scanning",
+  "date": "2026-12-09",
+  "order": 1,
+  "title": "Latvija skenuos kiekvieną iš Rusijos įvažiuojančią transporto priemonę",
+  "summary": "Latvijos Vyriausybė, Vidaus reikalų ministerijos siūlymu po Nacionalinės saugumo tarybos sprendimo, nustatė tikslą skenuoti visas iš Rusijos įvažiuojančias transporto priemones. Jei skenuoti neįmanoma, pasienio punktų veikla gali būti sustabdyta, o pasieniečiai ir Valstybės saugumo tarnyba daugiau keliautojų apklaus ir profiliuos. Grebņeva pereina prie naujos tvarkos gruodžio 15 d.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Pranešė LSM; muitinė tikisi, kad pervažiavimo laikas pailgės 20–30 proc.",
+  "analysis": "Saugumo priemonė, nukreipta prieš kontrabandą ir hibridines grėsmes, o ne prieš migrantus. Ji griežtina sieną su Rusija jos neuždarydama, kitaip nei Estija."
+ },
+ {
+  "key": "2026-12-09|latvia-zero-days",
+  "date": "2026-12-09",
+  "order": 2,
+  "title": "Latvija penkias dienas nepranešė apie jokius bandymus kirsti sieną iš Baltarusijos",
+  "summary": "Latvijos valstybės sienos apsaugos tarnybos dienos ataskaitos rodo, kad kiekvieną dieną nuo gruodžio 3 iki 7 d. nebuvo sustabdyta nė vieno bandymo kirsti sieną iš Baltarusijos. Metų suma lieka 13 035 – gerokai daugiau nei 2025 m.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Pačių pasieniečių dienos ataskaitos; nepriklausomo skaičiavimo nėra.",
+  "analysis": "Tikras, bet trumpas atoslūgis; šaltas oras ir Baltarusijos taktika dažnai lemia pertraukas. Tai nerodo, kad organizuotas maršrutas užsidarė."
+ },
+ {
+  "key": "2026-12-09|lithuania-transit-approval",
+  "date": "2026-12-09",
+  "order": 3,
+  "title": "Lietuvos tranzito į Karaliaučiaus sritį maršrutams dar reikia aukščiausio lygio pritarimo",
+  "summary": "Vidaus reikalų ministras Martynas Katelynas sakė, kad dviejų fiksuotų maršrutų planui su baudomis už nukrypimą nuo jų ir išlaikoma 24 valandų riba reikia prezidento, premjero ir užsienio reikalų ministro pritarimo; pradžios data nenustatyta. Kai kurie konservatorių Seimo nariai nori penkių valandų ribos. Pasieniečių duomenimis, tranzito taisyklių pažeidimų padaugėjo nuo 360 2024 m. iki 1 493 2025 m.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Pranešė LB.ua; anksčiau pranešė „Meduza“ ir „Kyiv Post“.",
+  "analysis": "Nukreipta į Rusijos tranzito keliautojus, o ne į prieglobsčio prašytojus. Didėjantis pažeidimų skaičius yra oficiali pokyčio priežastis."
+ },
+ {
+  "key": "2026-12-09|estonia-first-deportation",
+  "date": "2026-12-09",
+  "order": 4,
+  "title": "Estija deportavo pirmąjį Rusijos pilietį po kelių pasienio punktų uždarymo",
+  "summary": "Gruodžio 4 d. Estijos policija Narvoje perdavė Rusijos pasieniečiams Rusijos vyrą po jo paleidimo iš kalėjimo; jo leidimas gyventi buvo panaikintas 2023 m. Tai buvo pirmas toks deportavimas po to, kai gruodžio 1 d. Estija uždarė kelių pasienio punktus.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Pranešė ERR ir „The Moscow Times“; perdavimo vaizdo įrašo ERR nepatikrino.",
+  "analysis": "Teisėtas išsiuntimas pagal Estijos teisę, nesusijęs su organizuotu migracijos spaudimu. Tai rodo, kad perdavimai vis dar įmanomi nepaisant uždarymo."
+ },
+ {
+  "key": "2026-12-09|eu-pool-adoption",
+  "date": "2026-12-09",
+  "order": 5,
+  "title": "ES 2027 m. fondas vis dar laukia oficialaus priėmimo",
+  "summary": "Taryba 2027 m. solidarumo fondo ir sumažinimų sprendimus turėtų oficialiai priimti vėliau gruodį, kai teisiniai tekstai bus parengti visomis kalbomis. Šešioms valstybėms, tarp jų Estijai, suteikti sumažinimai; Lietuva pasirinko mokėti.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Tarybos pranešimas spaudai ir „Brussels Times“; nuo gruodžio 3 d. pokyčių nėra.",
+  "analysis": "Niekas sutartuose tekstuose neįpareigoja jokios Baltijos šalies priimti perkeliamų žmonių."
  }
 ]
