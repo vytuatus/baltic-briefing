@@ -5861,5 +5861,148 @@
   "trend": "Unchanged",
   "note": "No reports of equipment trains moving toward Baltic borders. Recent imagery points to long-term rail and base building near Finland, not current troop transport.",
   "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-10|troops",
+  "date": "2026-12-10",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Troop movements toward Baltic borders",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of Russian forces moving toward the Baltic states, Poland or Finland. Lithuanian officials say the threat assessment for the region has not changed.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-10|kaliningrad",
+  "date": "2026-12-10",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Kaliningrad activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No Russian military movement reported. Lithuania's top presidential security adviser, Deividas Matulionis, said there is no conventional threat from Kaliningrad but that a false-flag provocation is considered a likely scenario. The Moscow Times reports daily life there largely unchanged despite Moscow's blockade claims.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-10|belarus",
+  "date": "2026-12-10",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Belarus activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new Belarusian military activity near Lithuania or Poland reported. Lithuania keeps a working channel with Minsk on detained citizens and border problems without changing its policy. The V4RDE study places five jamming transmitters in Belarus near the Lithuanian and Polish borders.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-10|exercises",
+  "date": "2026-12-10",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Announced exercises",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No major Russian or Belarusian exercise near Baltic borders announced.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-10|gps",
+  "date": "2026-12-10",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS jamming and spoofing",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new single incident first reported. V4RDE's 30-day study (7 November to 6 December) found the area over the Gulf of Finland, Kaliningrad and the Baltic states affected on every day, with degraded positioning on 82% of flight hours around Kaliningrad and the Gulf of Gdańsk.",
+  "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-10|airspace",
+  "date": "2026-12-10",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Airspace violations and drones",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new interception or violation reported. Rutte said it is still unclear whether the three Russian cruise missiles that fell in Poland on 20 November were aimed there deliberately; Poland's chief of the general staff warned allies in a letter, reported by Reuters, that NATO lacks enough air-defence systems.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-10|sabotage",
+  "date": "2026-12-10",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotage incidents",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new Russia-linked sabotage case first reported. Latvia's State Security Service asked prosecutors to charge a couple, both Latvian citizens, detained in June for collecting information on the defence sector and NATO forces for Russian military intelligence; this is a step in an existing espionage case.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-10|border",
+  "date": "2026-12-10",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Border pressure from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new provocation at the borders with Russia or Belarus reported. Estonia's road crossings stay closed, Finland's border stays shut, and Latvia's full vehicle scanning starts at Grebņeva on 15 December.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-10|rhetoric",
+  "date": "2026-12-10",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Official Russian rhetoric",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Kremlin spokesman Dmitry Peskov, asked about Lithuania's readiness to send units to the Kaliningrad border and Denmark's drone plans, said Europe is militarising and becoming a military bloc, which concerns Moscow and complicates future talks. No explicit new threat; the Duma appeal of 8 December remains the latest escalation.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-10|mobilization",
+  "date": "2026-12-10",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilization and reservist call-ups",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No Russian mobilization decree. Last year the annual decree calling up reservists for training was signed on 8 December; no decree for 2027 has been reported yet.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-10|hospitals",
+  "date": "2026-12-10",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Field hospitals and hospital beds",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new information. The September report of 16,000–20,000 extra military beds near the Baltic states remains a single, anonymous-source claim. No field hospitals reported near Baltic borders.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-12-10|blood",
+  "date": "2026-12-10",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Blood supplies",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No public reporting of blood supplies moved toward Baltic borders. Absence of reporting is not proof of absence: this sign usually surfaces late, through Western officials.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-10|rail",
+  "date": "2026-12-10",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Rail transport toward the Baltic direction",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No reports of equipment trains moving toward Baltic borders. Recent imagery points to long-term rail and base building near Finland, not current troop transport.",
+  "evidence": "Imagery or documents"
  }
 ]

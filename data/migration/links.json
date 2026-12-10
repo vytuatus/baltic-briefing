@@ -2122,5 +2122,122 @@
   "perspective": "Baltic",
   "title": "National Threat Assessment 2026",
   "url": "https://www.vsd.lt/en/reports/national-threat-assessment-2026/"
+ },
+ {
+  "key": "2026-12-10|l1",
+  "date": "2026-12-10",
+  "topic": "Lithuanian national threat assessment (baseline)",
+  "outlet": "VSD / AOTD",
+  "perspective": "Baltic",
+  "title": "National Threat Assessment 2026",
+  "url": "https://www.vsd.lt/en/reports/national-threat-assessment-2026/"
+ },
+ {
+  "key": "2026-12-10|l2",
+  "date": "2026-12-10",
+  "topic": "Lorry with 120 migrants",
+  "outlet": "LRT",
+  "perspective": "Baltic",
+  "title": "Lithuanian authorities stop 120 migrants packed into truck from Latvia",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3139276/lithuanian-authorities-stop-120-migrants-packed-into-truck-from-latvia"
+ },
+ {
+  "key": "2026-12-10|l3",
+  "date": "2026-12-10",
+  "topic": "Lorry with 120 migrants",
+  "outlet": "LSM",
+  "perspective": "Baltic",
+  "title": "Truck with 120 migrants transported from Latvia stopped in Lithuania",
+  "url": "https://eng.lsm.lv/article/society/crime/09.12.2026-truck-with-120-migrants-transported-from-latvia-stopped-in-lithuania.a675420/"
+ },
+ {
+  "key": "2026-12-10|l4",
+  "date": "2026-12-10",
+  "topic": "Onward movement through the Baltics",
+  "outlet": "Euronews",
+  "perspective": "US and international",
+  "title": "Lithuania intercepts truck carrying 120 migrants from Latvia further into Europe",
+  "url": "https://www.euronews.com/2026/12/09/lithuania-intercepts-truck-carrying-120-migrants-from-latvia-further-into-europe"
+ },
+ {
+  "key": "2026-12-10|l5",
+  "date": "2026-12-10",
+  "topic": "Political reactions in Lithuania and Latvia",
+  "outlet": "S Ziņas",
+  "perspective": "Baltic",
+  "title": "Nausėda resists tighter checks on Latvia border after 120 migrants found",
+  "url": "https://szinas.com/en/politika/nauseda-against-tighter-latvia-border-checks-after-120-migrants-held/"
+ },
+ {
+  "key": "2026-12-10|l6",
+  "date": "2026-12-10",
+  "topic": "Latvian border guard account",
+  "outlet": "Delfi.lv (via News Minimalist summary)",
+  "perspective": "Baltic",
+  "title": "Latvian border guards catch 120 asylum seekers before Lithuania crossing",
+  "url": "https://www.newsminimalist.com/articles/latvian-border-guards-catch-120-asylum-seekers-before-lithuania-crossing-2327e70a"
+ },
+ {
+  "key": "2026-12-10|l7",
+  "date": "2026-12-10",
+  "topic": "Lorry with 120 migrants",
+  "outlet": "InfoMigrants",
+  "perspective": "US and international",
+  "title": "Authorities intercept 120 migrants in truck along Latvia-Lithuania border",
+  "url": "https://www.infomigrants.net/en/post/75204/authorities-intercept-120-migrants-in-truck-along-latvialithuania-border"
+ },
+ {
+  "key": "2026-12-10|l8",
+  "date": "2026-12-10",
+  "topic": "Lorry with 120 migrants",
+  "outlet": "Reform.news",
+  "perspective": "Baltic",
+  "title": "Lithuania Detains Truck Carrying 120 Migrants",
+  "url": "https://reform.news/en/lithuania-detains-truck-carrying-120-migrants/"
+ },
+ {
+  "key": "2026-12-10|l9",
+  "date": "2026-12-10",
+  "topic": "EU solidarity pool",
+  "outlet": "Council of the EU",
+  "perspective": "EU institutions",
+  "title": "EU solidarity pool: how member states share responsibility for migration",
+  "url": "https://www.consilium.europa.eu/en/policies/eu-solidarity-pool-sharing-responsibility-for-migration/"
+ },
+ {
+  "key": "2026-12-10|l10",
+  "date": "2026-12-10",
+  "topic": "EU solidarity pool",
+  "outlet": "EU Perspectives",
+  "perspective": "US and international",
+  "title": "Ministers agree on 30,000 relocations for 2027. How many will happen?",
+  "url": "https://euperspectives.eu/2026/12/ministers-agree-on-30000-relocations-for-2027-how-many-will-happen/"
+ },
+ {
+  "key": "2026-12-10|l11",
+  "date": "2026-12-10",
+  "topic": "EU solidarity pool",
+  "outlet": "Pollar (citing TVP Info)",
+  "perspective": "Central Europe",
+  "title": "EU ministers agree 2027 migration solidarity pool with exemptions for Poland and Austria",
+  "url": "https://pollar.news/en/event/eu-pool-exempts-poland-austria"
+ },
+ {
+  "key": "2026-12-10|l12",
+  "date": "2026-12-10",
+  "topic": "Polish border figures",
+  "outlet": "InfoSecurity24",
+  "perspective": "Central Europe",
+  "title": "Rząd przedłuża strefę buforową na granicy z Białorusią",
+  "url": "https://infosecurity24.pl/bezpieczenstwo-wewnetrzne/rzad-przedluza-strefe-buforowa-na-granicy-z-bialorusia"
+ },
+ {
+  "key": "2026-12-10|l13",
+  "date": "2026-12-10",
+  "topic": "Latvia's Russia border controls",
+  "outlet": "LSM",
+  "perspective": "Baltic",
+  "title": "Latvia to check all vehicles entering from Russia",
+  "url": "https://eng.lsm.lv/article/economy/transport/09.12.2026-latvia-to-check-all-vehicles-entering-from-russia.a675325/"
  }
 ]

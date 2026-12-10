@@ -918,5 +918,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None newly seen or spreading since yesterday."
+ },
+ {
+  "key": "2026-12-10|organised",
+  "date": "2026-12-10",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 1,
+  "note": "One: the lorry stopped in Pasvalys district overnight on 8–9 December carrying 120 people from Latvian reception centres, driven by a Serbian citizen."
+ },
+ {
+  "key": "2026-12-10|measures",
+  "date": "2026-12-10",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "None new; Lithuania's president said he would prefer not to tighten checks on the Latvian border."
+ },
+ {
+  "key": "2026-12-10|eu",
+  "date": "2026-12-10",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None new; formal adoption of the 2027 pool is still due later in December."
+ },
+ {
+  "key": "2026-12-10|transfers",
+  "date": "2026-12-10",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 1,
+  "note": "One: Lithuania's planned handover of the 120 people to Latvia, a lawful return between neighbours, not a transfer by Western EU states."
+ },
+ {
+  "key": "2026-12-10|claims",
+  "date": "2026-12-10",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None newly seen or spreading since yesterday."
  }
 ]

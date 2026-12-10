@@ -2468,5 +2468,65 @@
   "evidence": "Anonymous sources",
   "corroboration": "Single Polish report relayed by a Ukrainian outlet; no comment from NATO or Germany found. NATO did approve an AWACS deployment to Poland on 23 November.",
   "analysis": "Treat as one side of an allied debate, not a NATO decision. NATO's official line is that serious hybrid attacks could trigger Article 5 case by case. Worth watching because divisions among allies are exactly what Russian information operations try to widen."
+ },
+ {
+  "key": "2026-12-10|house-hearing",
+  "date": "2026-12-10",
+  "order": 1,
+  "title": "US House hearing warns Russian threat to the Baltics will outlast the war",
+  "summary": "The House Foreign Affairs subcommittee on Europe held a hearing on 9 December on security challenges in the Baltic states, with experts from the Hudson Institute, FDD and CNAS. Its chairman, Keith Self, argued that a ceasefire in Ukraine would redirect rather than reduce the Russian threat, pointed to Estonia's border closure and sabotage attempts, and urged faster US arms deliveries and clearer signals on Article 5.",
+  "evidence": "Official statement",
+  "corroboration": "Chairman's remarks published by the committee; witnesses listed on the committee's site.",
+  "analysis": "A sign of US congressional attention, not a change in US policy. The long-term judgement matches Baltic and Finnish intelligence assessments; some examples cited are older incidents."
+ },
+ {
+  "key": "2026-12-10|rutte-missiles",
+  "date": "2026-12-10",
+  "order": 2,
+  "title": "Rutte: unclear whether Russian missiles were aimed at Poland",
+  "summary": "NATO's Secretary General told Reuters that it is still unclear whether the three Russian cruise missiles that fell in Poland on 20 November were directed there on purpose, but that NATO takes the incident very seriously. Reuters also reported a letter from Poland's chief of the general staff warning that NATO's top commander lacks the air-defence resources to carry out the alliance's plans. Poland's defence minister said Poland will not shoot down Russian missiles over Ukraine on its own.",
+  "evidence": "Official statement",
+  "corroboration": "Reuters interview, reported by European Pravda and analysed by TVP World; the defence minister spoke to Polsat News.",
+  "analysis": "Shows an open allied debate on eastern-flank air defence. Intent behind the November missiles remains unproven either way."
+ },
+ {
+  "key": "2026-12-10|kremlin-militarisation",
+  "date": "2026-12-10",
+  "order": 3,
+  "title": "Kremlin calls European rearmament a concern",
+  "summary": "Asked about Lithuania's readiness to send units to the Kaliningrad border and Denmark's shift toward drones, Kremlin spokesman Dmitry Peskov said Europe is militarising and turning into a military-political bloc, which Moscow finds worrying and which raises new issues for any Ukraine settlement.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by TASS from an interview with Izvestia.",
+  "analysis": "Familiar rhetoric with no explicit threat; it continues Moscow's line of linking European defence to the peace talks."
+ },
+ {
+  "key": "2026-12-10|v4rde-jamming",
+  "date": "2026-12-10",
+  "order": 4,
+  "title": "Study locates jamming transmitters in Russia and Belarus",
+  "summary": "The Norwegian maritime analytics platform V4RDE published a 30-day study of satellite-navigation interference in the Baltic region. It found the core over the Gulf of Finland, Kaliningrad and the Baltic states affected every day, placed transmitters at ten sites in Russia and Belarus (five in Belarus), and found that three in four ships losing their position were in the Gulf of Finland.",
+  "evidence": "Imagery or documents",
+  "corroboration": "Single commercial source; picked up by Belarusian opposition media. Consistent with earlier official attributions of jamming to Russia.",
+  "analysis": "Adds useful detail, especially on Belarus, but has not been confirmed by Baltic or Polish authorities."
+ },
+ {
+  "key": "2026-12-10|latvia-espionage",
+  "date": "2026-12-10",
+  "order": 5,
+  "title": "Latvia seeks prosecution of a couple for spying for the GRU",
+  "summary": "Latvia's State Security Service asked prosecutors to charge two Latvian citizens, a man and a woman detained in June, with collecting information on the defence sector, NATO forces and support for Ukraine for Russian military intelligence.",
+  "evidence": "Official statement",
+  "corroboration": "VDD statement reported by Reuters.",
+  "analysis": "A step in an existing case; it shows continued Russian intelligence recruitment of locals, as the Lithuanian baseline describes."
+ },
+ {
+  "key": "2026-12-10|lithuania-false-flag",
+  "date": "2026-12-10",
+  "order": 6,
+  "title": "Lithuania: no conventional threat from Kaliningrad, but a false-flag provocation is likely",
+  "summary": "Lithuania's top presidential security adviser, Deividas Matulionis, said in a radio interview that Lithuania sees no risk of conventional war from Kaliningrad, but treats a false-flag provocation as a likely scenario, and that public statements and talks with partners have so far helped prevent it.",
+  "evidence": "Official statement",
+  "corroboration": "Interview reported by Delfi and Militarnyi.",
+  "analysis": "Matches the government's decision to stand down extra troops while keeping watch; it is a warning, not evidence of a planned operation."
  }
 ]

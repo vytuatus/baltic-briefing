@@ -2781,5 +2781,71 @@
   "conflict": "NATO approved an AWACS deployment to Poland in November and says serious hybrid attacks can trigger Article 5; no response from NATO or Germany to the report was found.",
   "verdict": "Contested",
   "verdict_note": "Reflects a real allied debate, but the framing comes from one side."
+ },
+ {
+  "key": "2026-12-10|c1",
+  "date": "2026-12-10",
+  "order": 1,
+  "claim": "Britain and France plan to blockade and possibly annex Kaliningrad by early 2027",
+  "claimed_by": "Russian Defence Ministry, Kremlin, State Duma, Russian state media",
+  "evidence": "Unverified claim",
+  "conflict": "Britain and France deny any such call took place; Lithuania sees no conventional threat from Kaliningrad and has stood down extra troops. EUvsDisinfo lists invented Kaliningrad attack plans as a recurring Kremlin narrative, and local analysts quoted by The Moscow Times say daily life there carries on as usual.",
+  "verdict": "Unsupported",
+  "verdict_note": "Rests only on a document that is almost certainly forged."
+ },
+ {
+  "key": "2026-12-10|c2",
+  "date": "2026-12-10",
+  "order": 2,
+  "claim": "The leaked Macron–Burnham call transcript is authentic",
+  "claimed_by": "Russian state media, pro-Kremlin Telegram channels, State Duma",
+  "evidence": "Unverified claim",
+  "conflict": "Paris and London say the call never happened; fact-checkers found translation errors pointing to Russian origin. No new evidence for authenticity.",
+  "verdict": "False",
+  "verdict_note": "Fabricated; still cited by Russian officials."
+ },
+ {
+  "key": "2026-12-10|c8",
+  "date": "2026-12-10",
+  "order": 3,
+  "claim": "Russia wants NATO's posture in Central and Eastern Europe to be part of the Ukraine peace talks",
+  "claimed_by": "Kremlin",
+  "evidence": "Official statement",
+  "conflict": "Peskov again linked European rearmament to the talks on 9 December; NATO and the Baltic states reject any such link.",
+  "verdict": "Confirmed",
+  "verdict_note": "Moscow's own repeated statements."
+ },
+ {
+  "key": "2026-12-10|c11",
+  "date": "2026-12-10",
+  "order": 4,
+  "claim": "NATO is leaving Poland and the Baltic states to counter Russian hybrid attacks largely on their own",
+  "claimed_by": "Polish report citing unnamed government and military sources",
+  "evidence": "Anonymous sources",
+  "conflict": "Rutte says allies collectively do everything they can to stay ahead of Russia; a letter from Poland's chief of the general staff, reported by Reuters, says NATO lacks air-defence resources.",
+  "verdict": "Contested",
+  "verdict_note": "Real disagreement about burden-sharing, but no evidence of a formal NATO decision."
+ },
+ {
+  "key": "2026-12-10|c12",
+  "date": "2026-12-10",
+  "order": 5,
+  "claim": "Belarus hosts transmitters that jam satellite navigation in Lithuania and Poland",
+  "claimed_by": "V4RDE open-source study",
+  "evidence": "Imagery or documents",
+  "conflict": "Single commercial study; Lithuanian and Polish authorities have not publicly confirmed locations in Belarus, though they attribute regional jamming to Russia.",
+  "verdict": "Likely",
+  "verdict_note": "Plausible and consistent with known patterns, awaiting official confirmation."
+ },
+ {
+  "key": "2026-12-10|c13",
+  "date": "2026-12-10",
+  "order": 6,
+  "claim": "A ceasefire in Ukraine would redirect, not reduce, the Russian threat to the Baltic states",
+  "claimed_by": "US House Europe subcommittee chairman; Baltic and Finnish intelligence services",
+  "evidence": "Analysis",
+  "conflict": "Matches the Lithuanian 2026 assessment and Finnish intelligence warnings; Moscow says it has no plans to attack NATO.",
+  "verdict": "Likely",
+  "verdict_note": "A long-term judgement shared by several governments, not a forecast of imminent attack."
  }
 ]

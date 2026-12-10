@@ -2528,5 +2528,115 @@
   "trend": "Unchanged",
   "note": "No new misleading migration claim found since yesterday. Moscow's information effort remains focused on the forged transcript and Kaliningrad rather than migration.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-10|belarus-crossings",
+  "date": "2026-12-10",
+  "order": 1,
+  "group": "Belarus and Russia",
+  "indicator": "Crossing attempts from Belarus",
+  "status": "Elevated",
+  "trend": "Easing",
+  "note": "Latvia's State Border Guard chief, Guntis Pujāts, said no border violators have had to be stopped at the Latvia–Belarus border since 23 November; this year's total is 13,035. Lithuania's total is about 1,982 this year, above all of 2025, and Poland recorded 482 attempts from 1 January to 24 November. Winter lulls have ended in new waves before.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-10|smuggling",
+  "date": "2026-12-10",
+  "order": 2,
+  "group": "Belarus and Russia",
+  "indicator": "Smuggling networks and organised crossings",
+  "status": "Elevated",
+  "trend": "Rising",
+  "note": "Lithuanian police stopped a lorry with Lithuanian transit plates carrying 120 people who had left Latvian reception centres; the Serbian driver is under pre-trial investigation for illegally transporting people across the border, supervised by prosecutors who handle organised crime. Border guards say no vehicle in recent decades has carried so many.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-10|russia-border",
+  "date": "2026-12-10",
+  "order": 3,
+  "group": "Belarus and Russia",
+  "indicator": "Russia border: Estonia, Latvia, Finland",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No migrant movement reported at the borders with Russia. Estonia's road crossings stay closed, Finland's border stays shut, and Latvia's full vehicle scanning starts at Grebņeva on 15 December.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-10|eu-solidarity",
+  "date": "2026-12-10",
+  "order": 4,
+  "group": "EU and Schengen",
+  "indicator": "EU solidarity and relocation decisions",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new decision since the 3 December political agreement on the 2027 pool (30,000 relocations reference; about 10,700 relocations actually pledged). Formal adoption is expected later in December; some reports name 15 December. Estonia has a full deduction and Lithuania plans to pay.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-10|transfers",
+  "date": "2026-12-10",
+  "order": 5,
+  "group": "EU and Schengen",
+  "indicator": "Transfers back to the Baltic states",
+  "status": "Watch",
+  "trend": "Rising",
+  "note": "Lithuania will hand the 120 people from the lorry back to Latvia, where they were registered, as it usually does in such cases. This is a lawful return between neighbouring states, not a transfer organised by Western EU countries; no such plan aimed at the Baltic states has been reported.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-10|schengen-checks",
+  "date": "2026-12-10",
+  "order": 6,
+  "group": "EU and Schengen",
+  "indicator": "Border checks inside Schengen",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Poland's checks on its borders with Lithuania and Germany continue until 30 March 2027. President Gitanas Nausėda said he would prefer not to tighten checks on the Latvia–Lithuania border after the lorry case; no new internal check was announced.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-10|onward-routes",
+  "date": "2026-12-10",
+  "order": 7,
+  "group": "EU and Schengen",
+  "indicator": "Onward routes through the Baltics",
+  "status": "Elevated",
+  "trend": "Rising",
+  "note": "Lithuania has detained about 2,229 people this year who entered Latvia from Belarus and tried to move on, against 1,288 in all of 2025. The 120 in the lorry, from Afghanistan, Bangladesh, Egypt, Eritrea and Sudan, had left Latvia's Mucenieki and Liepna centres, according to Latvia's border guard as reported by Delfi.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-10|asylum-capacity",
+  "date": "2026-12-10",
+  "order": 8,
+  "group": "Domestic",
+  "indicator": "Asylum claims and reception capacity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No capacity problem reported. Lithuania's interior minister, Martynas Katelynas, urged Latvia to secure its reception centres better, and Latvia's opposition asked interior minister Jānis Dombrava to explain how the group left.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-10|law-rights",
+  "date": "2026-12-10",
+  "order": 9,
+  "group": "Domestic",
+  "indicator": "Pushback law, courts and rights",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new ruling or law. The lorry driver faces two to eight years in prison if convicted; Latvia says asylum seekers may move freely inside Latvia but may not leave the country on their own, and will assess grounds for expulsion. Rights groups' concerns about pushbacks at the Belarus border remain open.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-10|narratives",
+  "date": "2026-12-10",
+  "order": 10,
+  "group": "Information",
+  "indicator": "Migration disinformation and rhetoric",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new misleading migration claim found since yesterday. Some headlines call the lorry case part of a 'surge'; that rests on Lithuania's annual onward-movement figures, not on a new wave from Belarus.",
+  "evidence": "Analysis"
  }
 ]

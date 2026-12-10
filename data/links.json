@@ -6631,5 +6631,140 @@
   "perspective": "Baltic",
   "title": "National Threat Assessment 2026",
   "url": "https://www.vsd.lt/en/reports/national-threat-assessment-2026/"
+ },
+ {
+  "key": "2026-12-10|l1",
+  "date": "2026-12-10",
+  "topic": "Lithuanian national threat assessment (baseline)",
+  "outlet": "VSD / AOTD",
+  "perspective": "Baltic",
+  "title": "National Threat Assessment 2026",
+  "url": "https://www.vsd.lt/en/reports/national-threat-assessment-2026/"
+ },
+ {
+  "key": "2026-12-10|l2",
+  "date": "2026-12-10",
+  "topic": "US Congress hearing on Baltic security",
+  "outlet": "House Foreign Affairs Committee",
+  "perspective": "US and international",
+  "title": "Europe Subcommittee Chairman Self Delivers Opening Remarks at Hearing on Escalation and Looming Threats: Immediate Security Challenges in the Baltic States",
+  "url": "https://foreignaffairs.house.gov/news/press-releases/europe-subcommittee-chairman-self-delivers-opening-remarks-at-hearing-on-escalation-and-looming-threats-immediate-security-challenges-in-the-baltic-states"
+ },
+ {
+  "key": "2026-12-10|l3",
+  "date": "2026-12-10",
+  "topic": "US Congress hearing on Baltic security",
+  "outlet": "House Foreign Affairs Committee (Democrats)",
+  "perspective": "US and international",
+  "title": "Escalation and Looming Threats: Immediate Security Challenges in the Baltic States",
+  "url": "https://democrats-foreignaffairs.house.gov/2026/12/escalation-and-looming-threats-immediate-security-challenges-in-the-baltic-states/"
+ },
+ {
+  "key": "2026-12-10|l4",
+  "date": "2026-12-10",
+  "topic": "Rutte on missiles in Poland",
+  "outlet": "European Pravda (citing Reuters)",
+  "perspective": "Ukrainian",
+  "title": "Rutte: It is still unclear whether Russia deliberately targeted Poland with missiles",
+  "url": "https://www.eurointegration.com.ua/eng/news/2026/12/9/7251707/"
+ },
+ {
+  "key": "2026-12-10|l5",
+  "date": "2026-12-10",
+  "topic": "NATO air-defence debate",
+  "outlet": "TVP World",
+  "perspective": "Central Europe",
+  "title": "Europe's diplomatic ambitions may cost Poland dear [ANALYSIS]",
+  "url": "https://tvpworld.com/96955153/poland-faces-russian-hybrid-threats-amid-nato-disagreements-over-response"
+ },
+ {
+  "key": "2026-12-10|l6",
+  "date": "2026-12-10",
+  "topic": "NATO air-defence debate",
+  "outlet": "European Pravda",
+  "perspective": "Ukrainian",
+  "title": "Poland will not shoot down Russian missiles over Ukraine on its own",
+  "url": "https://www.eurointegration.com.ua/eng/news/2026/12/8/7251614/"
+ },
+ {
+  "key": "2026-12-10|l7",
+  "date": "2026-12-10",
+  "topic": "Kremlin on European militarisation",
+  "outlet": "TASS",
+  "perspective": "Russian state-aligned",
+  "title": "Europe pursuing militarization path — Kremlin",
+  "url": "https://tass.com/politics/2231579"
+ },
+ {
+  "key": "2026-12-10|l8",
+  "date": "2026-12-10",
+  "topic": "GPS jamming",
+  "outlet": "V4RDE",
+  "perspective": "OSINT and trackers",
+  "title": "GNSS jamming in the Baltic: a fixed core, a moving edge",
+  "url": "https://v4rde.io/insights/gnss-jamming-baltic-fixed-core"
+ },
+ {
+  "key": "2026-12-10|l9",
+  "date": "2026-12-10",
+  "topic": "Latvian espionage case",
+  "outlet": "U.S. News (Reuters)",
+  "perspective": "US and international",
+  "title": "Latvia Seeks Prosecution of Couple for Spying on Behalf of Russia",
+  "url": "https://www.usnews.com/news/world/articles/2026-12-09/latvia-seeks-prosecution-of-two-people-for-spying-on-behalf-of-russia"
+ },
+ {
+  "key": "2026-12-10|l10",
+  "date": "2026-12-10",
+  "topic": "Kaliningrad and false-flag risk",
+  "outlet": "Militarnyi",
+  "perspective": "Ukrainian",
+  "title": "Lithuania Sees No Military Threat from Kaliningrad but Does Not Rule Out Russian Provocations",
+  "url": "https://militarnyi.com/en/news/lithuania-sees-no-threat-from-kaliningrad/"
+ },
+ {
+  "key": "2026-12-10|l11",
+  "date": "2026-12-10",
+  "topic": "Kaliningrad blockade claims",
+  "outlet": "The Moscow Times",
+  "perspective": "Russian independent",
+  "title": "In Kaliningrad, Talk of a European Blockade Stirs Unease but Little Alarm",
+  "url": "https://www.themoscowtimes.com/2026/12/08/in-kaliningrad-talk-of-a-european-blockade-stirs-unease-but-little-alarm-a812477"
+ },
+ {
+  "key": "2026-12-10|l12",
+  "date": "2026-12-10",
+  "topic": "Forged transcript and Kaliningrad narratives",
+  "outlet": "EUvsDisinfo",
+  "perspective": "US and international",
+  "title": "All Articles - EUvsDisinfo",
+  "url": "https://euvsdisinfo.eu/articles/"
+ },
+ {
+  "key": "2026-12-10|l13",
+  "date": "2026-12-10",
+  "topic": "Latvia's Russia border controls",
+  "outlet": "LSM",
+  "perspective": "Baltic",
+  "title": "Latvia to check all vehicles entering from Russia",
+  "url": "https://eng.lsm.lv/article/economy/transport/09.12.2026-latvia-to-check-all-vehicles-entering-from-russia.a675325/"
+ },
+ {
+  "key": "2026-12-10|l14",
+  "date": "2026-12-10",
+  "topic": "Lithuania–Belarus contacts",
+  "outlet": "Mezha",
+  "perspective": "Ukrainian",
+  "title": "Lithuania hopes four of its citizens will be released in Belarus",
+  "url": "https://mezha.net/eng/news/mezha-d1a9690c78d3d941330b4b90_lithuania_hopes_four"
+ },
+ {
+  "key": "2026-12-10|l15",
+  "date": "2026-12-10",
+  "topic": "Commentary tier check",
+  "outlet": "Robert Lansing Institute",
+  "perspective": "Commentary",
+  "title": "Robert Lansing Institute (latest analyses)",
+  "url": "https://lansinginstitute.org/"
  }
 ]

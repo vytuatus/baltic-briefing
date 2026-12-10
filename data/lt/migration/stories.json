@@ -968,5 +968,55 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "Tarybos pranešimas spaudai ir „Brussels Times“; nuo gruodžio 3 d. pokyčių nėra.",
   "analysis": "Niekas sutartuose tekstuose neįpareigoja jokios Baltijos šalies priimti perkeliamų žmonių."
+ },
+ {
+  "key": "2026-12-10|lorry-120",
+  "date": "2026-12-10",
+  "order": 1,
+  "title": "Lietuva sustabdė sunkvežimį su 120 prieglobsčio prašytojų iš Latvijos",
+  "summary": "Pasieniečių pranešimu policija naktį Talkonių kaime, Pasvalio rajone, sustabdė uždarą sunkvežimį. Juo važiavo 120 žmonių iš Afganistano, Bangladešo, Egipto, Eritrėjos ir Sudano – daugiausia vyrai, nepilnamečių nebuvo, – palikę Latvijos priėmimo centrus. Pradėtas ikiteisminis tyrimas dėl neteisėto žmonių gabenimo, o grupė bus perduota atgal Latvijai.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Paskelbė Lietuvos vidaus reikalų ministras ir Valstybės sienos apsaugos tarnyba; pranešė LRT, LSM, „Euronews“ ir „InfoMigrants“, visi remdamiesi ta pačia oficialia informacija.",
+  "analysis": "Didžiausias tokio pobūdžio pavienis atvejis; jis rodo organizuotą paslaugą, gabenančią žmones į vakarus po to, kai jie patenka į Latviją, o ne naują spaudimą prie Baltarusijos sienos."
+ },
+ {
+  "key": "2026-12-10|onward-doubles",
+  "date": "2026-12-10",
+  "order": 2,
+  "title": "Tolesnis judėjimas iš Latvijos per Lietuvą beveik padvigubėjo",
+  "summary": "Lietuvos pasieniečiai sako šiais metais sulaikę apie 2 229 žmones, kurie į Latviją neteisėtai pateko iš Baltarusijos ir bandė keliauti toliau, palyginti su 1 288 per visus 2025 m. Lietuvos vidaus reikalų ministras paragino Latviją geriau apsaugoti centrus; prezidentas Gitanas Nausėda sakė, kad norėtų negriežtinti patikrų Latvijos pasienyje, tačiau išvykstančių iš centrų žmonių kontrolė galėtų būti didesnė.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Valstybės sienos apsaugos tarnybos duomenys, apie kuriuos pranešė „Euronews“ ir LRT; kitas pranešimas juos suapvalina iki maždaug 2 300 ir 1 200.",
+  "analysis": "Aiškus įrodymas, kad Latvija ir Lietuva tarnauja kaip tranzito koridorius; tai taip pat kelia politinę įtampą tarp dviejų kaimynių."
+ },
+ {
+  "key": "2026-12-10|latvia-accounts",
+  "date": "2026-12-10",
+  "order": 3,
+  "title": "Latvijos ir Lietuvos pasakojimai skiriasi dėl to, kas pastebėjo grupę",
+  "summary": "Latvijos valstybės sienos apsaugos tarnyba, kaip pranešė „Delfi“, sako, kad Latvijos pareigūnai pastebėjo grupę išvykstant iš Muceniekų ir Liepnos centrų ir veiksmus derino su Lietuva, kuri sustabdė sunkvežimį maždaug 40 km už sienos. Lietuvos pareigūnai tai pateikia kaip Lietuvos operaciją. Latvijos opozicija paprašė vidaus reikalų ministro paaiškinti, kaip sistema suklydo.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Latvijos versija – per „Delfi“ santrauką; Lietuvos versija – per LRT ir „S Ziņas“, kuri taip pat pažymi, kad operacija vykdyta kartu su Latvijos pasieniečiais.",
+  "analysis": "Skirtumas akcentuose, o ne faktuose: abi pusės patvirtina bendradarbiavimą."
+ },
+ {
+  "key": "2026-12-10|belarus-lull",
+  "date": "2026-12-10",
+  "order": 4,
+  "title": "Latvija: nuo lapkričio 23 d. bandymų kirsti sieną iš Baltarusijos nėra",
+  "summary": "Latvijos pasieniečių vadas Guntis Pujātas sakė, kad nuo lapkričio 23 d. prie Baltarusijos sienos neteko stabdyti nė vieno pažeidėjo, ir ramybę siejo su šaltesniu oru bei galimais Minsko taktikos pokyčiais. Latvijos metų suma lieka 13 035.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Pasakyta LETA, pranešė LSM.",
+  "analysis": "Tikras atoslūgis, tačiau ankstesnės žiemos rodo, kad tokios pertraukos gali greitai baigtis."
+ },
+ {
+  "key": "2026-12-10|eu-pool-adoption",
+  "date": "2026-12-10",
+  "order": 5,
+  "title": "ES 2027 m. fondas vis dar laukia oficialaus priėmimo",
+  "summary": "Taryba vis dar turėtų priimti 2027 m. solidarumo fondą ir sumažinimus vėliau gruodį; kai kurie pranešimai nurodo gruodžio 15 d. Įsipareigojimai siekia apie 10 700 perkėlimų ir 157 mln. eurų – gerokai mažiau nei 30 000 orientacinis dydis.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Tarybos puslapis ir ES reikalų leidiniai; tikslios datos Taryba nepatvirtino.",
+  "analysis": "Naujų prievolių Baltijos šalims nėra; oficialus priėmimas neturėtų pakeisti politinio susitarimo."
  }
 ]

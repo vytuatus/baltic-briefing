@@ -1638,5 +1638,45 @@
   "metric": "Official Russian threats",
   "value": 0,
   "note": "Naujų nėra: gruodžio 8 d. Dūmos priimtas kreipimasis kartoja jau vakar įskaitytą įspėjimą, o Peskovo komentarai nebuvo aiški grėsmė."
+ },
+ {
+  "key": "2026-12-10|airspace",
+  "date": "2026-12-10",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie pažeidimą ar drono įskridimą į Baltijos šalių, Lenkijos ar Suomijos oro erdvę naujai nepranešta; Rutte komentarai susiję su jau įskaitytomis lapkričio 20 d. raketomis."
+ },
+ {
+  "key": "2026-12-10|sabotage",
+  "date": "2026-12-10",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "Naujų nėra: Latvijos prašymas patraukti baudžiamojon atsakomybėn porą už šnipinėjimą Rusijos karinei žvalgybai yra šnipinėjimas anksčiau praneštoje byloje, o ne naujas sabotažo atvejis."
+ },
+ {
+  "key": "2026-12-10|jamming",
+  "date": "2026-12-10",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "Apie naują incidentą nepranešta; V4RDE tyrimas paskelbtas gruodžio 7 d. ir yra paminėtas, bet neįskaičiuotas."
+ },
+ {
+  "key": "2026-12-10|border",
+  "date": "2026-12-10",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "Nėra: apie naują provokaciją Baltijos šalių, Lenkijos ar Suomijos pasienyje su Rusija ar Baltarusija nepranešta."
+ },
+ {
+  "key": "2026-12-10|threats",
+  "date": "2026-12-10",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 0,
+  "note": "Naujų nėra: Peskovo komentaruose apie Europos militarizaciją aiškios grėsmės nebuvo."
  }
 ]

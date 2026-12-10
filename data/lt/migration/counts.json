@@ -918,5 +918,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "Nuo vakar naujai pastebėtų ar plintančių nėra."
+ },
+ {
+  "key": "2026-12-10|organised",
+  "date": "2026-12-10",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 1,
+  "note": "Vienas: gruodžio 8–9 d. naktį Pasvalio rajone sustabdytas sunkvežimis, kurį vairavo Serbijos pilietis ir kuriuo važiavo 120 žmonių iš Latvijos priėmimo centrų."
+ },
+ {
+  "key": "2026-12-10|measures",
+  "date": "2026-12-10",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "Naujų nėra; Lietuvos prezidentas sakė, kad norėtų negriežtinti patikrų Latvijos pasienyje."
+ },
+ {
+  "key": "2026-12-10|eu",
+  "date": "2026-12-10",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "Naujų nėra; oficialiai 2027 m. fondą vis dar numatoma priimti vėliau gruodį."
+ },
+ {
+  "key": "2026-12-10|transfers",
+  "date": "2026-12-10",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 1,
+  "note": "Vienas: Lietuvos planuojamas 120 žmonių perdavimas Latvijai – teisėtas grąžinimas tarp kaimynių, o ne Vakarų ES valstybių perdavimas."
+ },
+ {
+  "key": "2026-12-10|claims",
+  "date": "2026-12-10",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "Nuo vakar naujai pastebėtų ar plintančių nėra."
  }
 ]

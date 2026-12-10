@@ -1186,5 +1186,60 @@
   "conflict": "Border guard figures show breaches rose from 360 in 2024 to 1,493 in 2025; Russia has not commented on the new route plan.",
   "verdict": "Confirmed",
   "verdict_note": "Official figures, not disputed; they do not concern asylum seekers."
+ },
+ {
+  "key": "2026-12-10|forced-relocation",
+  "date": "2026-12-10",
+  "order": 1,
+  "claim": "The EU Migration Pact forces the Baltic states to accept migrants from other EU countries",
+  "claimed_by": "Social media posts and some politicians in the region",
+  "evidence": "Unverified claim",
+  "conflict": "The 2027 pool lets each state choose relocation, payment or other support; Estonia has a full deduction and Lithuania has chosen to pay. The return of the 120 people to Latvia is a different, routine procedure. No new spread found today.",
+  "verdict": "False",
+  "verdict_note": "No obligation to accept relocated people exists."
+ },
+ {
+  "key": "2026-12-10|latvia-required",
+  "date": "2026-12-10",
+  "order": 2,
+  "claim": "Latvia will be required to take in migrants in 2027",
+  "claimed_by": "Social media posts",
+  "evidence": "Unverified claim",
+  "conflict": "Latvia is listed among states at risk, which can lead to support or deductions, not forced intake; it can choose payments or other support.",
+  "verdict": "Misleading",
+  "verdict_note": "No forced relocation applies to Latvia."
+ },
+ {
+  "key": "2026-12-10|estonia-migration-push",
+  "date": "2026-12-10",
+  "order": 3,
+  "claim": "Russia may push migrants toward Estonia's border once the road crossings close",
+  "claimed_by": "Estonian and Baltic commentators",
+  "evidence": "Analysis",
+  "conflict": "Still no movement of migrants toward the Estonian or Latvian borders with Russia reported since 1 December.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A plausible risk, but no evidence yet."
+ },
+ {
+  "key": "2026-12-10|onward-doubling",
+  "date": "2026-12-10",
+  "order": 4,
+  "claim": "Onward movement of migrants from Latvia through Lithuania has nearly doubled this year",
+  "claimed_by": "Lithuanian State Border Guard Service",
+  "evidence": "Official statement",
+  "conflict": "Figures of 2,229 this year against 1,288 in 2025; another report rounds them to about 2,300 and 1,200. Latvia has not disputed them.",
+  "verdict": "Confirmed",
+  "verdict_note": "Official figures; small differences come from rounding."
+ },
+ {
+  "key": "2026-12-10|latvia-spotted-first",
+  "date": "2026-12-10",
+  "order": 5,
+  "claim": "Latvian border guards detected the 120 asylum seekers and coordinated their detention with Lithuania",
+  "claimed_by": "Latvian State Border Guard (via Delfi)",
+  "evidence": "Official statement",
+  "conflict": "Lithuanian officials present the stop as their own operation based on a tip; one report confirms it was carried out with Latvian border guards.",
+  "verdict": "Likely",
+  "verdict_note": "Both sides confirm cooperation; they differ on emphasis."
  }
 ]

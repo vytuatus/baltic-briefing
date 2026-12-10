@@ -2781,5 +2781,71 @@
   "conflict": "Lapkritį NATO patvirtino AWACS dislokavimą Lenkijoje ir sako, kad rimti hibridiniai išpuoliai gali lemti 5 straipsnio taikymą; NATO ar Vokietijos atsako į pranešimą nerasta.",
   "verdict": "Contested",
   "verdict_note": "Atspindi realią sąjungininkų diskusiją, tačiau pateikimas kyla iš vienos pusės."
+ },
+ {
+  "key": "2026-12-10|c1",
+  "date": "2026-12-10",
+  "order": 1,
+  "claim": "Didžioji Britanija ir Prancūzija planuoja iki 2027 m. pradžios blokuoti ir galbūt aneksuoti Karaliaučiaus sritį",
+  "claimed_by": "Rusijos gynybos ministerija, Kremlius, Valstybės Dūma, Rusijos valstybinė žiniasklaida",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Didžioji Britanija ir Prancūzija neigia, kad toks pokalbis vyko; Lietuva nemato konvencinės grėsmės iš Karaliaučiaus srities ir atšaukė papildomus karius. „EUvsDisinfo“ išgalvotus Karaliaučiaus srities puolimo planus įvardija kaip pasikartojantį Kremliaus naratyvą, o „The Moscow Times“ cituojami vietos analitikai sako, kad kasdienis gyvenimas ten tęsiasi kaip įprasta.",
+  "verdict": "Unsupported",
+  "verdict_note": "Remiasi tik beveik neabejotinai suklastotu dokumentu."
+ },
+ {
+  "key": "2026-12-10|c2",
+  "date": "2026-12-10",
+  "order": 2,
+  "claim": "Nutekinta Macrono ir Burnhamo pokalbio stenograma yra tikra",
+  "claimed_by": "Rusijos valstybinė žiniasklaida, Kremliui palankūs „Telegram“ kanalai, Valstybės Dūma",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Paryžius ir Londonas sako, kad pokalbio nebuvo; faktų tikrintojai rado vertimo klaidų, rodančių rusišką kilmę. Naujų autentiškumo įrodymų nėra.",
+  "verdict": "False",
+  "verdict_note": "Sufabrikuota; Rusijos pareigūnai ją vis dar cituoja."
+ },
+ {
+  "key": "2026-12-10|c8",
+  "date": "2026-12-10",
+  "order": 3,
+  "claim": "Rusija nori, kad NATO laikysena Vidurio ir Rytų Europoje būtų įtraukta į Ukrainos taikos derybas",
+  "claimed_by": "Kremlius",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Gruodžio 9 d. Peskovas vėl susiejo Europos ginklavimąsi su derybomis; NATO ir Baltijos šalys bet kokį tokį ryšį atmeta.",
+  "verdict": "Confirmed",
+  "verdict_note": "Pačios Maskvos pakartotiniai pareiškimai."
+ },
+ {
+  "key": "2026-12-10|c11",
+  "date": "2026-12-10",
+  "order": 4,
+  "claim": "NATO palieka Lenkiją ir Baltijos šalis prieš Rusijos hibridines atakas daugiausia vienas",
+  "claimed_by": "Lenkijos pranešimas, cituojantis neįvardytus vyriausybės ir kariuomenės šaltinius",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Rutte sako, kad sąjungininkės kartu daro viską, ką gali, kad aplenktų Rusiją; Lenkijos generalinio štabo viršininko laiškas, apie kurį pranešė „Reuters“, teigia, kad NATO trūksta oro gynybos išteklių.",
+  "verdict": "Contested",
+  "verdict_note": "Realus nesutarimas dėl naštos pasidalijimo, tačiau oficialaus NATO sprendimo įrodymų nėra."
+ },
+ {
+  "key": "2026-12-10|c12",
+  "date": "2026-12-10",
+  "order": 5,
+  "claim": "Baltarusijoje yra siųstuvų, trikdančių palydovinę navigaciją Lietuvoje ir Lenkijoje",
+  "claimed_by": "V4RDE atvirųjų šaltinių tyrimas",
+  "evidence": "Vaizdai ar dokumentai",
+  "conflict": "Vienas komercinis tyrimas; Lietuvos ir Lenkijos institucijos viešai nepatvirtino vietų Baltarusijoje, nors regiono trikdžius priskiria Rusijai.",
+  "verdict": "Likely",
+  "verdict_note": "Tikėtina ir atitinka žinomus modelius; laukiama oficialaus patvirtinimo."
+ },
+ {
+  "key": "2026-12-10|c13",
+  "date": "2026-12-10",
+  "order": 6,
+  "claim": "Paliaubos Ukrainoje nukreiptų, o ne sumažintų Rusijos grėsmę Baltijos šalims",
+  "claimed_by": "JAV Atstovų Rūmų Europos pakomitečio pirmininkas; Baltijos šalių ir Suomijos žvalgybos tarnybos",
+  "evidence": "Analizė",
+  "conflict": "Atitinka Lietuvos 2026 m. vertinimą ir Suomijos žvalgybos įspėjimus; Maskva sako neturinti planų pulti NATO.",
+  "verdict": "Likely",
+  "verdict_note": "Ilgalaikis kelių vyriausybių vertinimas, o ne artėjančio puolimo prognozė."
  }
 ]

@@ -1186,5 +1186,60 @@
   "conflict": "Pasieniečių duomenimis, pažeidimų padaugėjo nuo 360 2024 m. iki 1 493 2025 m.; Rusija naujo maršrutų plano nekomentavo.",
   "verdict": "Confirmed",
   "verdict_note": "Oficialūs, neginčijami duomenys; jie nesusiję su prieglobsčio prašytojais."
+ },
+ {
+  "key": "2026-12-10|forced-relocation",
+  "date": "2026-12-10",
+  "order": 1,
+  "claim": "ES migracijos paktas verčia Baltijos šalis priimti migrantus iš kitų ES šalių",
+  "claimed_by": "Socialinių tinklų įrašai ir kai kurie regiono politikai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "2027 m. fondas leidžia kiekvienai valstybei rinktis perkėlimą, mokėjimą ar kitą paramą; Estijai suteiktas visiškas sumažinimas, o Lietuva pasirinko mokėti. 120 žmonių grąžinimas Latvijai yra kita, įprasta procedūra. Šiandien naujos sklaidos nerasta.",
+  "verdict": "False",
+  "verdict_note": "Pareigos priimti perkeliamus žmones nėra."
+ },
+ {
+  "key": "2026-12-10|latvia-required",
+  "date": "2026-12-10",
+  "order": 2,
+  "claim": "Latvija 2027 m. bus įpareigota priimti migrantų",
+  "claimed_by": "Socialinių tinklų įrašai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Latvija įtraukta į valstybių, kurioms gresia spaudimas, sąrašą – tai gali lemti paramą ar sumažinimus, bet ne priverstinį priėmimą; ji gali rinktis mokėjimus ar kitą paramą.",
+  "verdict": "Misleading",
+  "verdict_note": "Latvijai priverstinis perkėlimas netaikomas."
+ },
+ {
+  "key": "2026-12-10|estonia-migration-push",
+  "date": "2026-12-10",
+  "order": 3,
+  "claim": "Uždarius kelių pasienio punktus, Rusija gali stumti migrantus prie Estijos sienos",
+  "claimed_by": "Estijos ir Baltijos šalių komentatoriai",
+  "evidence": "Analizė",
+  "conflict": "Nuo gruodžio 1 d. vis dar nepranešta apie migrantų judėjimą Estijos ar Latvijos sienų su Rusija link.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Tikėtina rizika, tačiau įrodymų kol kas nėra."
+ },
+ {
+  "key": "2026-12-10|onward-doubling",
+  "date": "2026-12-10",
+  "order": 4,
+  "claim": "Tolesnis migrantų judėjimas iš Latvijos per Lietuvą šiais metais beveik padvigubėjo",
+  "claimed_by": "Lietuvos valstybės sienos apsaugos tarnyba",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Duomenys: 2 229 šiais metais, palyginti su 1 288 2025 m.; kitas pranešimas juos suapvalina iki maždaug 2 300 ir 1 200. Latvija jų neginčijo.",
+  "verdict": "Confirmed",
+  "verdict_note": "Oficialūs duomenys; nedideli skirtumai kyla dėl apvalinimo."
+ },
+ {
+  "key": "2026-12-10|latvia-spotted-first",
+  "date": "2026-12-10",
+  "order": 5,
+  "claim": "Latvijos pasieniečiai pastebėjo 120 prieglobsčio prašytojų ir jų sulaikymą derino su Lietuva",
+  "claimed_by": "Latvijos valstybės sienos apsaugos tarnyba (per „Delfi“)",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Lietuvos pareigūnai sustabdymą pateikia kaip savo operaciją, atliktą gavus informaciją; vienas pranešimas patvirtina, kad ji vykdyta kartu su Latvijos pasieniečiais.",
+  "verdict": "Likely",
+  "verdict_note": "Abi pusės patvirtina bendradarbiavimą; skiriasi akcentai."
  }
 ]

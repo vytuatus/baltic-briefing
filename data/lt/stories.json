@@ -2468,5 +2468,65 @@
   "evidence": "Anoniminiai šaltiniai",
   "corroboration": "Vienas Lenkijos pranešimas, perteiktas Ukrainos leidinio; NATO ar Vokietijos komentaro nerasta. Lapkričio 23 d. NATO patvirtino AWACS dislokavimą Lenkijoje.",
   "analysis": "Laikytina viena sąjungininkių diskusijos puse, o ne NATO sprendimu. Oficiali NATO pozicija – rimti hibridiniai išpuoliai kiekvienu atveju atskirai gali lemti 5 straipsnio taikymą. Verta stebėti, nes būtent sąjungininkų nesutarimus Rusijos informacinės operacijos stengiasi didinti."
+ },
+ {
+  "key": "2026-12-10|house-hearing",
+  "date": "2026-12-10",
+  "order": 1,
+  "title": "JAV Atstovų Rūmų klausymai: Rusijos grėsmė Baltijos šalims išliks ir po karo",
+  "summary": "Gruodžio 9 d. Atstovų Rūmų Užsienio reikalų komiteto Europos pakomitetis surengė klausymus dėl Baltijos šalių saugumo iššūkių, kuriuose dalyvavo Hudsono instituto, FDD ir CNAS ekspertai. Jo pirmininkas Keithas Selfas teigė, kad paliaubos Ukrainoje nukreiptų, o ne sumažintų Rusijos grėsmę, nurodė Estijos sienos uždarymą ir sabotažo bandymus ir ragino greičiau tiekti JAV ginklus bei aiškiau signalizuoti dėl 5 straipsnio.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Pirmininko žodžius paskelbė komitetas; liudytojai nurodyti komiteto svetainėje.",
+  "analysis": "JAV Kongreso dėmesio ženklas, o ne JAV politikos pokytis. Ilgalaikis vertinimas sutampa su Baltijos šalių ir Suomijos žvalgybos vertinimais; kai kurie paminėti pavyzdžiai yra senesni incidentai."
+ },
+ {
+  "key": "2026-12-10|rutte-missiles",
+  "date": "2026-12-10",
+  "order": 2,
+  "title": "Rutte: neaišku, ar Rusijos raketos buvo nukreiptos į Lenkiją",
+  "summary": "NATO generalinis sekretorius „Reuters“ sakė, kad vis dar neaišku, ar trys Rusijos sparnuotosios raketos, lapkričio 20 d. nukritusios Lenkijoje, buvo ten nukreiptos tyčia, tačiau NATO incidentą vertina labai rimtai. „Reuters“ taip pat pranešė apie Lenkijos generalinio štabo viršininko laišką, kuriame įspėjama, kad aukščiausiajam NATO vadui trūksta oro gynybos išteklių Aljanso planams įgyvendinti. Lenkijos gynybos ministras sakė, kad Lenkija viena nenumušinės Rusijos raketų virš Ukrainos.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "„Reuters“ interviu, apie kurį pranešė „Europos tiesa“ ir kurį analizavo „TVP World“; gynybos ministras kalbėjo „Polsat News“.",
+  "analysis": "Rodo atvirą sąjungininkų diskusiją apie oro gynybą rytiniame flange. Lapkričio raketų ketinimas lieka neįrodytas nė viena kryptimi."
+ },
+ {
+  "key": "2026-12-10|kremlin-militarisation",
+  "date": "2026-12-10",
+  "order": 3,
+  "title": "Kremlius Europos ginklavimąsi vadina susirūpinimą keliančiu",
+  "summary": "Paklaustas apie Lietuvos pasirengimą siųsti dalinius prie Karaliaučiaus srities sienos ir Danijos posūkį dronų link, Kremliaus atstovas Dmitrijus Peskovas sakė, kad Europa militarizuojasi ir virsta kariniu-politiniu bloku, o tai Maskvai kelia nerimą ir kelia naujų klausimų bet kokiam susitarimui dėl Ukrainos.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Pranešė TASS iš interviu „Izvestija“.",
+  "analysis": "Pažįstama retorika be aiškios grėsmės; ji tęsia Maskvos liniją sieti Europos gynybą su taikos derybomis."
+ },
+ {
+  "key": "2026-12-10|v4rde-jamming",
+  "date": "2026-12-10",
+  "order": 4,
+  "title": "Tyrimas nustato trikdžių siųstuvų vietas Rusijoje ir Baltarusijoje",
+  "summary": "Norvegijos jūrų analitikos platforma V4RDE paskelbė 30 dienų palydovinės navigacijos trikdžių Baltijos regione tyrimą. Jis nustatė, kad branduolys virš Suomijos įlankos, Karaliaučiaus srities ir Baltijos šalių buvo paveiktas kiekvieną dieną, nurodė siųstuvus dešimtyje vietų Rusijoje ir Baltarusijoje (penkios – Baltarusijoje) ir nustatė, kad trys iš keturių padėtį praradusių laivų buvo Suomijos įlankoje.",
+  "evidence": "Vaizdai ar dokumentai",
+  "corroboration": "Vienas komercinis šaltinis; jį perėmė Baltarusijos opozicinė žiniasklaida. Sutampa su ankstesniais oficialiais trikdžių priskyrimais Rusijai.",
+  "analysis": "Prideda naudingų detalių, ypač apie Baltarusiją, tačiau Baltijos šalių ar Lenkijos institucijos to nepatvirtino."
+ },
+ {
+  "key": "2026-12-10|latvia-espionage",
+  "date": "2026-12-10",
+  "order": 5,
+  "title": "Latvija siekia patraukti porą baudžiamojon atsakomybėn už šnipinėjimą GRU",
+  "summary": "Latvijos valstybės saugumo tarnyba paprašė prokurorų pateikti kaltinimus dviem Latvijos piliečiams – birželį sulaikytiems vyrui ir moteriai – dėl informacijos apie gynybos sektorių, NATO pajėgas ir paramą Ukrainai rinkimo Rusijos karinei žvalgybai.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "VDD pareiškimas, apie kurį pranešė „Reuters“.",
+  "analysis": "Žingsnis jau esamoje byloje; rodo, kad Rusijos žvalgyba toliau verbuoja vietos gyventojus, kaip aprašo Lietuvos bazinė linija."
+ },
+ {
+  "key": "2026-12-10|lithuania-false-flag",
+  "date": "2026-12-10",
+  "order": 6,
+  "title": "Lietuva: konvencinės grėsmės iš Karaliaučiaus srities nėra, bet provokacija „svetima vėliava“ tikėtina",
+  "summary": "Vyriausiasis Lietuvos prezidento patarėjas saugumo klausimais Deividas Matulionis radijo interviu sakė, kad Lietuva nemato konvencinio karo rizikos iš Karaliaučiaus srities, tačiau provokaciją „svetima vėliava“ laiko tikėtinu scenarijumi, ir kad vieši pareiškimai bei pokalbiai su partneriais iki šiol padėjo jos išvengti.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Interviu perteikė „Delfi“ ir „Militarnyi“.",
+  "analysis": "Atitinka Vyriausybės sprendimą atšaukti papildomus karius, išlaikant budrumą; tai įspėjimas, o ne planuojamos operacijos įrodymas."
  }
 ]
