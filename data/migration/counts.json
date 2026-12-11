@@ -958,5 +958,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None newly seen or spreading since yesterday."
+ },
+ {
+  "key": "2026-12-11|organised",
+  "date": "2026-12-11",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "None new since the previous edition; the lorry carrying 120 people was counted yesterday."
+ },
+ {
+  "key": "2026-12-11|measures",
+  "date": "2026-12-11",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "None new at the border; Latvia's plan for closed asylum centres is a reception measure, not yet adopted, and is tracked under the domestic indicators."
+ },
+ {
+  "key": "2026-12-11|eu",
+  "date": "2026-12-11",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None new; formal adoption of the 2027 pool is expected around 15 December."
+ },
+ {
+  "key": "2026-12-11|transfers",
+  "date": "2026-12-11",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "None new; the return of the 120 people to Latvia completes the case counted yesterday."
+ },
+ {
+  "key": "2026-12-11|claims",
+  "date": "2026-12-11",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None newly seen or spreading since yesterday."
  }
 ]

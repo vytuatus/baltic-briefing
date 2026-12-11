@@ -2847,5 +2847,82 @@
   "conflict": "Matches the Lithuanian 2026 assessment and Finnish intelligence warnings; Moscow says it has no plans to attack NATO.",
   "verdict": "Likely",
   "verdict_note": "A long-term judgement shared by several governments, not a forecast of imminent attack."
+ },
+ {
+  "key": "2026-12-11|c1",
+  "date": "2026-12-11",
+  "order": 1,
+  "claim": "Britain and France plan to blockade and possibly annex Kaliningrad by early 2027",
+  "claimed_by": "Russian Defence Ministry, Kremlin, President Putin, State Duma, Russian state media",
+  "evidence": "Unverified claim",
+  "conflict": "Britain and France deny any such call took place; Britain's foreign secretary called the Russian claims absurd. Putin himself said the Baltic countries do not want escalation, and Lithuania withdrew its extra border troops after finding no change on the Russian side.",
+  "verdict": "Unsupported",
+  "verdict_note": "Rests only on a document that fact-checkers and both governments say is forged."
+ },
+ {
+  "key": "2026-12-11|c2",
+  "date": "2026-12-11",
+  "order": 2,
+  "claim": "The leaked Macron–Burnham call transcript is authentic",
+  "claimed_by": "Kremlin, President Putin, Russian state media, pro-Kremlin Telegram channels",
+  "evidence": "Unverified claim",
+  "conflict": "The transcript has no audio and no named source. StopFake found translation errors pointing to Russian authors, Alliance4Europe calls it a Russian operation, and London and Paris say it is fake.",
+  "verdict": "False",
+  "verdict_note": "Independent analyses and both governments agree it is fabricated; repetition by Putin adds reach, not evidence."
+ },
+ {
+  "key": "2026-12-11|c14",
+  "date": "2026-12-11",
+  "order": 3,
+  "claim": "Russia plans a new combined-arms army of more than 40,000 troops in Kaliningrad",
+  "claimed_by": "President Zelensky, citing Ukrainian military intelligence (HUR)",
+  "evidence": "Unverified claim",
+  "conflict": "Putin confirmed plans to strengthen Kaliningrad but gave no numbers. Lithuania said on 3 December its intelligence saw nothing on the Russian side to justify extra border troops; Poland said only that the move was expected. The documents have not been published.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Plausible as a long-term plan but rests on one interested source; it would take years to build."
+ },
+ {
+  "key": "2026-12-11|c15",
+  "date": "2026-12-11",
+  "order": 4,
+  "claim": "Russia will deploy new weapons to Kaliningrad",
+  "claimed_by": "President Putin",
+  "evidence": "Official statement",
+  "conflict": "No systems, numbers or timeline were given; Poland says the move fits Russia's established conduct.",
+  "verdict": "Confirmed",
+  "verdict_note": "Confirmed as an announced intention, not as a deployment: nothing has been observed yet."
+ },
+ {
+  "key": "2026-12-11|c16",
+  "date": "2026-12-11",
+  "order": 5,
+  "claim": "Moscow is considering a special counter-terrorism regime in Kaliningrad",
+  "claimed_by": "President Zelensky, citing Ukrainian military intelligence",
+  "evidence": "Unverified claim",
+  "conflict": "No Russian official has mentioned such a regime; Putin spoke only of economic, energy and military measures.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Single source; the view that it would mark the start of military measures is Zelensky's interpretation."
+ },
+ {
+  "key": "2026-12-11|c11",
+  "date": "2026-12-11",
+  "order": 6,
+  "claim": "NATO is leaving Poland and the Baltic states to counter Russian hybrid attacks largely on their own",
+  "claimed_by": "Polish report citing unnamed government and military sources; Politico citing NATO diplomats",
+  "evidence": "Anonymous sources",
+  "conflict": "Politico says diplomats told frontline states that threats below the threshold of war are mainly a national task, but also that Rutte asked NATO's top commander for options to strengthen the eastern flank by mid-January. NATO has not commented.",
+  "verdict": "Contested",
+  "verdict_note": "Both readings have some support; the January options report will be a test."
+ },
+ {
+  "key": "2026-12-11|c17",
+  "date": "2026-12-11",
+  "order": 7,
+  "claim": "The group that claimed the Threod Systems attacks is an independent anti-war movement",
+  "claimed_by": "Global Citizens Against War 1984 (its own description)",
+  "evidence": "Unverified claim",
+  "conflict": "Estonia's KAPO says the group is backed by Russian special services, and the government says the GRU ordered the 14 November attempt.",
+  "verdict": "Contested",
+  "verdict_note": "KAPO's attribution is on the record but its evidence is not public; the group offers no verifiable information about itself."
  }
 ]

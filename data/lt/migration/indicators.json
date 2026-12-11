@@ -2638,5 +2638,115 @@
   "trend": "Unchanged",
   "note": "Nuo vakar naujo klaidinančio teiginio apie migraciją nerasta. Kai kurios antraštės sunkvežimio atvejį vadina „antplūdžio“ dalimi; tai remiasi Lietuvos metiniais tolesnio judėjimo duomenimis, o ne nauja banga iš Baltarusijos.",
   "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-11|belarus-crossings",
+  "date": "2026-12-11",
+  "order": 1,
+  "group": "Belarus and Russia",
+  "indicator": "Bandymai kirsti sieną iš Baltarusijos",
+  "status": "Elevated",
+  "trend": "Easing",
+  "note": "Latvijos valstybės sienos apsaugos tarnybos dienos ataskaitos vis dar nerodo nė vieno prie Baltarusijos sienos sustabdyto asmens; šių metų suma lieka 13 035, o nuo lapkričio 23 d. nė vieno neteko stabdyti. Lietuvos suma šiais metais – apie 1 980, o Lenkija iki lapkričio užfiksavo 482 bandymus. Žiemos atoslūgiai anksčiau baigdavosi naujomis bangomis.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-11|smuggling",
+  "date": "2026-12-11",
+  "order": 2,
+  "group": "Belarus and Russia",
+  "indicator": "Kontrabandininkų tinklai ir organizuotas sienos kirtimas",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Nuo gruodžio 8–9 d. naktį sustabdyto sunkvežimio apie naują organizuotą atvejį nepranešta. Jo 23 metų vairuotojas iš Serbijos suimtas Lietuvoje; Latvijos pasieniečiai sako pastebėję grupę dar prieš jai kertant sieną, bet galėję veikti tik nusikaltimą įvykdžius.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-11|russia-border",
+  "date": "2026-12-11",
+  "order": 3,
+  "group": "Belarus and Russia",
+  "indicator": "Siena su Rusija: Estija, Latvija, Suomija",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Apie migrantų judėjimą prie sienų su Rusija nepranešta. Estijos kelių pasienio punktai lieka uždaryti, Suomijos siena – uždaryta, o Latvijos visiškas transporto priemonių skenavimas Grebņeva prasideda gruodžio 15 d.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-11|eu-solidarity",
+  "date": "2026-12-11",
+  "order": 4,
+  "group": "EU and Schengen",
+  "indicator": "ES solidarumo ir perkėlimo sprendimai",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujo sprendimo nėra. Taryba 2027 m. fondą oficialiai turėtų priimti apie gruodžio 15 d.: orientacinis dydis – 30 000 perkėlimų, iš kurių įsipareigota apie 10 700, daugiausia Vokietijos, Prancūzijos, Rumunijos ir Maltos. Estija 2027 m. neturi prisidėti, o Lietuva planuoja mokėti, o ne perkelti.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-11|transfers",
+  "date": "2026-12-11",
+  "order": 5,
+  "group": "EU and Schengen",
+  "indicator": "Perdavimai atgal į Baltijos šalis",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Lietuva grąžino visus 120 sunkvežimio keleivių Latvijai, kur jie buvo paprašę prieglobsčio; jie nuvežti į Muceniekus ir dabar laikomi keliose vietose, įskaitant užsieniečių sulaikymo centrus. Tai teisėtas grąžinimas tarp kaimynių pagal readmisijos susitarimus, o ne Vakarų ES šalių organizuotas perdavimas.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-11|schengen-checks",
+  "date": "2026-12-11",
+  "order": 6,
+  "group": "EU and Schengen",
+  "indicator": "Patikros Šengeno erdvės viduje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Lenkijos patikros pasienyje su Lietuva ir Vokietija tęsiasi iki 2027 m. kovo 30 d., o Vokietijos – visose jos sausumos sienose iki 2027 m. kovo 15 d. Naujų vidaus patikrų nepaskelbta; Lietuvos prezidentas sakė, kad norėtų negriežtinti patikrų Latvijos pasienyje.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-11|onward-routes",
+  "date": "2026-12-11",
+  "order": 7,
+  "group": "EU and Schengen",
+  "indicator": "Tranzito maršrutai per Baltijos šalis",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Lietuvos pasienio tarnyba dabar praneša apie daugiau nei 2 300 šiais metais sulaikytų žmonių, kurie į Latviją pateko iš Baltarusijos ir bandė keliauti į vakarus, palyginti su 1 288 per visus 2025 m. Latvijos vidaus reikalų ministras sako, kad šiais metais daugiau nei 1 700 žmonių be leidimo paliko jos prieglobsčio centrus.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-11|asylum-capacity",
+  "date": "2026-12-11",
+  "order": 8,
+  "group": "Domestic",
+  "indicator": "Prieglobsčio prašymai ir priėmimo pajėgumai",
+  "status": "Watch",
+  "trend": "Rising",
+  "note": "Pajėgumų trūkumo nepranešta, tačiau Latvijos vidaus reikalų ministras Jānis Dombrava gruodžio 15 d. pasiūlys atvirus Muceniekų ir Liepnos centrus palaipsniui paversti uždarais. Jis nurodo tolesnį judėjimą, Baltarusijos migracijos naudojimą kaip hibridinį įrankį, readmisijų kaštus ir apie 95 proc. atmetimo rodiklį.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-11|law-rights",
+  "date": "2026-12-11",
+  "order": 9,
+  "group": "Domestic",
+  "indicator": "Apgręžimo įstatymas, teismai ir teisės",
+  "status": "Watch",
+  "trend": "Rising",
+  "note": "Naujo sprendimo nėra. Uždari centrai apribotų prieglobsčio prašytojų judėjimo laisvę; ministras sakė nesibaiminantis galimos žmogaus teisių kritikos. Viešo UNHCR, Latvijos ombudsmeno ar vietos NVO atsako kol kas nerasta. Lapkričio 24 d. Europos Žmogaus Teisių Teismas nusprendė, kad išsiuntimas į migraciją instrumentalizuojančią valstybę savaime nėra pažeidimas, tačiau apsaugos priemonės vis tiek taikomos.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-11|narratives",
+  "date": "2026-12-11",
+  "order": 10,
+  "group": "Information",
+  "indicator": "Dezinformacija ir retorika apie migraciją",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nuo vakar naujo klaidinančio teiginio apie migraciją nerasta. Kai kurie pranešimai uždarų centrų planą pateikia kaip jau priimtą; tai pasiūlymas, kurio Vyriausybė dar nepriėmė.",
+  "evidence": "Analizė"
  }
 ]

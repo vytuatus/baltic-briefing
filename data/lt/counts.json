@@ -1678,5 +1678,45 @@
   "metric": "Official Russian threats",
   "value": 0,
   "note": "Naujų nėra: Peskovo komentaruose apie Europos militarizaciją aiškios grėsmės nebuvo."
+ },
+ {
+  "key": "2026-12-11|airspace",
+  "date": "2026-12-11",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie pažeidimą ar drono įskridimą į Baltijos šalių, Lenkijos ar Suomijos oro erdvę naujai nepranešta."
+ },
+ {
+  "key": "2026-12-11|sabotage",
+  "date": "2026-12-11",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "Naujų nėra: su Rusija siejamos grupės teiginys susijęs su dviem bandymais prieš „Threod Systems“, apie kuriuos jau pranešta lapkritį ir gruodžio pradžioje."
+ },
+ {
+  "key": "2026-12-11|jamming",
+  "date": "2026-12-11",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "Nuo vakar apie naują incidentą naujai nepranešta; tebesitęsiančios stebėsenos ataskaitos paminėtos, bet neįskaičiuotos."
+ },
+ {
+  "key": "2026-12-11|border",
+  "date": "2026-12-11",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "Nėra: apie naują provokaciją Baltijos šalių, Lenkijos ar Suomijos pasienyje su Rusija ar Baltarusija nepranešta."
+ },
+ {
+  "key": "2026-12-11|threats",
+  "date": "2026-12-11",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 1,
+  "note": "Viena: Putino metų pabaigos pareiškimai, kad Rusija sustiprins Karaliaučiaus sritį naujais ginklais ir imsis atitinkamų priemonių, kartu su teiginiais apie branduolinį pranašumą prieš NATO."
  }
 ]

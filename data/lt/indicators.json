@@ -6004,5 +6004,148 @@
   "trend": "Unchanged",
   "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link. Naujausi vaizdai rodo ilgalaikį geležinkelių ir bazių statymą prie Suomijos, o ne dabartinį karių gabenimą.",
   "evidence": "Vaizdai ar dokumentai"
+ },
+ {
+  "key": "2026-12-11|troops",
+  "date": "2026-12-11",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Karių judėjimas Baltijos šalių pasienio link",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Pranešimų apie Rusijos pajėgų judėjimą Baltijos šalių, Lenkijos ar Suomijos link nėra. Putino nurodymas sustiprinti Karaliaučiaus sritį ir Ukrainos teiginys apie planuojamą naują armiją ten aprašo ateities planus, o ne šiandien matomus judėjimus.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-11|kaliningrad",
+  "date": "2026-12-11",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Veikla Karaliaučiaus srityje",
+  "status": "Elevated",
+  "trend": "Rising",
+  "note": "Gruodžio 10 d. metų pabaigos spaudos konferencijoje Putinas sakė, kad Rusija stiprins Karaliaučiaus srities karinę gynybą ir dislokuos ten neįvardytus naujus ginklus, ir nurodė rūpintis jos ekonomika, aprūpinimu ir energijos atsargomis. Prezidentas Zelenskis, remdamasis Ukrainos karine žvalgyba, sakė, kad Rusija planuoja ten suformuoti naują bendrųjų pajėgų armiją, turinčią daugiau nei 40 000 karių, palyginti su maždaug 3 000 kariškių dabar, ir svarsto specialų kovos su terorizmu režimą; nė vienas teiginys nepriklausomai nepatvirtintas. Apie pajėgų judėjimą nepranešta.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-11|belarus",
+  "date": "2026-12-11",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Veikla Baltarusijoje",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Apie naują Baltarusijos karinę veiklą prie Lietuvos ar Lenkijos nepranešta. Praėjusią savaitę atvirųjų šaltinių tyrimo Baltarusijoje nustatyti trikdžių siųstuvai lieka konkrečiausias naujausias Baltarusijos dalyvavimo spaudime kaimynėms ženklas.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-11|exercises",
+  "date": "2026-12-11",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Paskelbtos pratybos",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Nepaskelbta jokių didelių Rusijos ar Baltarusijos pratybų prie Baltijos šalių sienų.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-11|gps",
+  "date": "2026-12-11",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS trikdymas ir klastojimas",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Nuo vakar apie naują pavienį incidentą naujai nepranešta. V4RDE ir „Windward“ stebėsena toliau rodo trikdžius virš Suomijos įlankos, Karaliaučiaus srities ir Baltijos šalių kaip nuolatinį modelį, o ne pavienius įvykius.",
+  "evidence": "Vaizdai ar dokumentai"
+ },
+ {
+  "key": "2026-12-11|airspace",
+  "date": "2026-12-11",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Oro erdvės pažeidimai ir dronai",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Apie naują pažeidimą ar drono įskridimą nepranešta. „Politico“, remdamasis NATO diplomatais, praneša, kad generalinis sekretorius Markas Rutte paprašė Aljanso vyriausiojo vado generolo Alexuso Grynkewicho iki sausio vidurio išnagrinėti rytinio flango oro gynybos stiprinimo variantus, po to, kai lapkričio 20 d. Lenkijoje nukrito trys Rusijos sparnuotosios raketos.",
+  "evidence": "Anoniminiai šaltiniai"
+ },
+ {
+  "key": "2026-12-11|sabotage",
+  "date": "2026-12-11",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotažo incidentai",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Apie naują sabotažo atvejį naujai nepranešta. Grupė, pasivadinusi „Global Citizens Against War 1984“, prisiėmė atsakomybę už du nepavykusius išpuolius prieš Estijos dronų gamintoją „Threod Systems“ ir grasino naujais; Estijos vidaus saugumo tarnyba (KAPO) sako, kad grupę remia Rusijos specialiosios tarnybos, ir teiginį pavadino bauginimo operacija. Abu bandymai jau buvo žinomi: po lapkričio 14 d. bandymo sulaikyti aštuoni įtariamieji.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-11|border",
+  "date": "2026-12-11",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Spaudimas Baltarusijos pasienyje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Apie naują provokaciją pasienyje su Rusija ar Baltarusija nepranešta. Estijos kelių pasienio punktai lieka uždaryti, Suomijos siena – uždaryta, o Latvijos visiškas transporto priemonių skenavimas Grebņeva prasideda gruodžio 15 d.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-11|rhetoric",
+  "date": "2026-12-11",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Oficiali Rusijos retorika",
+  "status": "Elevated",
+  "trend": "Rising",
+  "note": "Putinas sakė, kad Rusija negali ignoruoti to, ką jis pavadino grėsmėmis Karaliaučiaus sričiai ir išpuoliais prieš Rusijos laivus Baltijos jūroje, ir imsis atitinkamų priemonių; jis tvirtino, kad Rusijos taktinis branduolinis arsenalas kelis kartus didesnis už NATO, ir menkino Didžiosios Britanijos bei Prancūzijos branduolines pajėgas. Jis taip pat sakė, kad pačios Baltijos šalys nenori eskalacijos, kaltino tolimas sostines ir vėl citavo suklastotą Macrono ir Burnhamo stenogramą.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-11|mobilization",
+  "date": "2026-12-11",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilizacija ir rezervistų šaukimas",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Rusijos mobilizacijos dekreto nėra. Iki šiandien apie dekretą dėl rezervistų šaukimo į 2027 m. mokymus nepranešta; pernai jis buvo pasirašytas gruodžio 8 d. Zelenskis sako, kad naujai armijai Karaliaučiaus srityje suformuoti reikėtų gerokai padidinti verbavimą.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-11|hospitals",
+  "date": "2026-12-11",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Lauko ligoninės ir lovos ligoninėse",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujos informacijos nėra. Rugsėjo pranešimas apie 16 000–20 000 papildomų karinių lovų prie Baltijos šalių lieka vienintelis, anoniminiais šaltiniais grįstas teiginys. Lauko ligoninių prie Baltijos šalių sienų nepranešta.",
+  "evidence": "Anoniminiai šaltiniai"
+ },
+ {
+  "key": "2026-12-11|blood",
+  "date": "2026-12-11",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Kraujo atsargos",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Viešų pranešimų apie kraujo atsargų gabenimą Baltijos šalių pasienio link nėra. Pranešimų nebuvimas nėra įrodymas, kad to nevyksta: šis ženklas paprastai išryškėja vėlai, per Vakarų pareigūnus.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-11|rail",
+  "date": "2026-12-11",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Technikos gabenimas geležinkeliu Baltijos kryptimi",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link. Karaliaučiaus sritis neturi sausumos jungties su Rusija, išskyrus tranzitą per Lietuvą, todėl realus telkimas ten daugiausia remtųsi jūrų ir oro transportu; apie tai nepranešta.",
+  "evidence": "Analizė"
  }
 ]

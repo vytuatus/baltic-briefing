@@ -1018,5 +1018,55 @@
   "evidence": "Official statement",
   "corroboration": "Council page and EU-affairs outlets; the exact date is not confirmed by the Council.",
   "analysis": "No new obligations for the Baltic states; formal adoption should not change the political deal."
+ },
+ {
+  "key": "2026-12-11|latvia-closed-centres",
+  "date": "2026-12-11",
+  "order": 1,
+  "title": "Latvia plans to close its open asylum centres",
+  "summary": "Interior minister Jānis Dombrava said he will ask the cabinet, possibly on 15 December, to turn the Mucenieki and Liepna centres gradually into closed facilities. He cited Latvia's duty to prevent onward movement, Belarus's use of migration as a hybrid weapon, more than 1,700 unauthorised departures this year, the cost of readmissions and a rejection rate of about 95%. Residents now may leave during the day but must be back overnight.",
+  "evidence": "Official statement",
+  "corroboration": "Press conference reported by BNN and other Latvian outlets; the proposal text has not been published.",
+  "analysis": "A significant policy shift if adopted, aimed at onward movement. Its fit with EU reception rules and human-rights law will probably be tested; the minister's description of residents as security risks is not backed by published data."
+ },
+ {
+  "key": "2026-12-11|lorry-return",
+  "date": "2026-12-11",
+  "order": 2,
+  "title": "The 120 from the lorry are back in Latvia and detained",
+  "summary": "All 120 people stopped in Lithuania's Pasvalys district were handed back to Latvia; 72 had left Mucenieki and 48 Liepna. Latvia's interior minister ordered them detained on suspicion of a criminal offence and asked for their asylum cases to be sped up. The 23-year-old Serbian driver was arrested in Lithuania.",
+  "evidence": "Official statement",
+  "corroboration": "Lithuanian and Latvian officials, reported by dpa and BNN; the accounts are consistent.",
+  "analysis": "Shows the readmission arrangements between Lithuania and Latvia working. Latvian officials now say they spotted the group before it crossed but could act only once it was in Lithuania, which largely settles yesterday's question over who saw it first."
+ },
+ {
+  "key": "2026-12-11|onward-2300",
+  "date": "2026-12-11",
+  "order": 3,
+  "title": "Lithuania: more than 2,300 intercepted on route from Latvia this year",
+  "summary": "Lithuania's border agency, quoted by dpa, says more than 2,300 people who entered Latvia from Belarus and tried to travel west have been intercepted in 2026, up from 1,288 in all of 2025; on 9 December it gave 2,229 not counting the lorry.",
+  "evidence": "Official statement",
+  "corroboration": "One agency's figure repeated by several outlets: counted as one source.",
+  "analysis": "The rise is real but concerns movement inside Schengen after people have entered Latvia; it does not show new crossings from Belarus, which have paused."
+ },
+ {
+  "key": "2026-12-11|belarus-lull",
+  "date": "2026-12-11",
+  "order": 4,
+  "title": "Latvia's border with Belarus stays quiet",
+  "summary": "Latvia's State Border Guard daily reports continue to show nobody stopped at the Belarus border; this year's total remains 13,035, more than double that of 2024. Its chief has linked the lull, which began on 23 November, to cold weather and possible tactical changes by Minsk.",
+  "evidence": "Official statement",
+  "corroboration": "State Border Guard daily reports.",
+  "analysis": "Winter lulls are common. The figures count prevented attempts, not people, and say nothing about whether the route has closed."
+ },
+ {
+  "key": "2026-12-11|eu-pool",
+  "date": "2026-12-11",
+  "order": 5,
+  "title": "EU 2027 solidarity pool awaits formal adoption",
+  "summary": "The 2027 pool, agreed politically on 3 December, is expected to be adopted formally around 15 December: a reference of 30,000 relocations, about 10,700 actually pledged, plus about €157 million. Cyprus, Greece, Italy and Spain are the main beneficiaries; Estonia does not have to contribute; Lithuania plans to pay rather than relocate.",
+  "evidence": "Official statement",
+  "corroboration": "Council statement, with InfoMigrants, EU Perspectives and Euronews calculations.",
+  "analysis": "No rule forces a Baltic state to accept relocated people: states can choose payments or other support instead."
  }
 ]

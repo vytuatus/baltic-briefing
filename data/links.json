@@ -6766,5 +6766,194 @@
   "perspective": "Commentary",
   "title": "Robert Lansing Institute (latest analyses)",
   "url": "https://lansinginstitute.org/"
+ },
+ {
+  "key": "2026-12-11|l1",
+  "date": "2026-12-11",
+  "topic": "Lithuanian national threat assessment (baseline)",
+  "outlet": "VSD / AOTD",
+  "perspective": "Baltic",
+  "title": "National Threat Assessment 2026",
+  "url": "https://www.vsd.lt/en/reports/national-threat-assessment-2026/"
+ },
+ {
+  "key": "2026-12-11|l2",
+  "date": "2026-12-11",
+  "topic": "Putin's year-end press conference",
+  "outlet": "TASS",
+  "perspective": "Russian state-aligned",
+  "title": "Russia cannot ignore threats to Kaliningrad — Putin",
+  "url": "https://tass.com/politics/2232543"
+ },
+ {
+  "key": "2026-12-11|l3",
+  "date": "2026-12-11",
+  "topic": "Putin's year-end press conference",
+  "outlet": "TASS",
+  "perspective": "Russian state-aligned",
+  "title": "Putin says talk of 'seizing' Kaliningrad aims to divert Russia’s attention from Black Sea",
+  "url": "https://tass.com/politics/2232647"
+ },
+ {
+  "key": "2026-12-11|l4",
+  "date": "2026-12-11",
+  "topic": "Putin's year-end press conference",
+  "outlet": "The Defense Post",
+  "perspective": "US and international",
+  "title": "Putin Says Russia Will Strengthen Kaliningrad Defenses With New Weapons",
+  "url": "https://thedefensepost.com/2026/12/10/russia-strengthen-kaliningrad/"
+ },
+ {
+  "key": "2026-12-11|l5",
+  "date": "2026-12-11",
+  "topic": "Putin's year-end press conference",
+  "outlet": "Al Jazeera",
+  "perspective": "US and international",
+  "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
+  "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin"
+ },
+ {
+  "key": "2026-12-11|l6",
+  "date": "2026-12-11",
+  "topic": "Putin's year-end press conference",
+  "outlet": "Kyiv Independent (via Yahoo)",
+  "perspective": "Ukrainian",
+  "title": "Putin doubles down on war in year-end press conference, threatens NATO, invokes Roman Empire",
+  "url": "https://www.yahoo.com/news/world/articles/putin-uses-end-press-conference-130517729.html"
+ },
+ {
+  "key": "2026-12-11|l7",
+  "date": "2026-12-11",
+  "topic": "Putin's year-end press conference",
+  "outlet": "15min (AFP)",
+  "perspective": "Baltic",
+  "title": "Maratoninėje konferencijoje Vladimiras Putinas nesutiko pasakyti, kada baigsis karas Ukrainoje",
+  "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/maratonineje-konferencijoje-vladimiras-putinas-nesutiko-pasakyti-kada-baigsis-karas-ukrainoje-57-2825786"
+ },
+ {
+  "key": "2026-12-11|l8",
+  "date": "2026-12-11",
+  "topic": "Ukrainian claim of a new Kaliningrad army",
+  "outlet": "AP (via PBS)",
+  "perspective": "US and international",
+  "title": "Zelenskyy says Russia is boosting its forces near Poland and Lithuania",
+  "url": "https://www.pbs.org/newshour/world/zelenskyy-says-russia-is-boosting-its-forces-near-poland-and-lithuania"
+ },
+ {
+  "key": "2026-12-11|l9",
+  "date": "2026-12-11",
+  "topic": "Ukrainian claim of a new Kaliningrad army",
+  "outlet": "Kyiv Independent",
+  "perspective": "Ukrainian",
+  "title": "Russia plans to form new army of over 40,000 troops in Kaliningrad, Zelensky says",
+  "url": "https://kyivindependent.com/russia-plans-to-form-new-army-of-over-40-000-troops-in-kaliningrad-zelensky-says/"
+ },
+ {
+  "key": "2026-12-11|l10",
+  "date": "2026-12-11",
+  "topic": "Ukrainian claim of a new Kaliningrad army",
+  "outlet": "Meduza",
+  "perspective": "Russian independent",
+  "title": "Russia is building up military forces in Kaliningrad, Zelensky says",
+  "url": "https://meduza.io/en/news/2026/12/10/russia-is-building-up-military-forces-in-kaliningrad-zelensky-says"
+ },
+ {
+  "key": "2026-12-11|l11",
+  "date": "2026-12-11",
+  "topic": "Polish reaction",
+  "outlet": "European Pravda (via Yahoo)",
+  "perspective": "Ukrainian",
+  "title": "Poland not surprised by Putin's troop plans in Kaliningrad Oblast: \"We are building East Shield\"",
+  "url": "https://www.yahoo.com/news/world/articles/poland-not-surprised-putins-troop-183000733.html"
+ },
+ {
+  "key": "2026-12-11|l12",
+  "date": "2026-12-11",
+  "topic": "Polish reaction",
+  "outlet": "Wisevoter",
+  "perspective": "US and international",
+  "title": "Poland Says Putin's Kaliningrad Weapons Plan Does Not Surprise It",
+  "url": "https://wisevoter.com/world/2026/12/10/poland-responds-putin-kaliningrad-weapons"
+ },
+ {
+  "key": "2026-12-11|l13",
+  "date": "2026-12-11",
+  "topic": "Lithuania's Kaliningrad border deployment",
+  "outlet": "LRT",
+  "perspective": "Baltic",
+  "title": "Lithuania ends military assistance to border guards along Kaliningrad frontier",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3138131/lithuania-ends-military-assistance-to-border-guards-along-kaliningrad-frontier"
+ },
+ {
+  "key": "2026-12-11|l14",
+  "date": "2026-12-11",
+  "topic": "Lithuania's Kaliningrad border deployment",
+  "outlet": "Meduza",
+  "perspective": "Russian independent",
+  "title": "Lithuania suspends deployment of additional troops to the Kaliningrad border",
+  "url": "https://meduza.io/en/news/2026/12/04/lithuania-suspends-deployment-of-additional-troops-to-the-kaliningrad-border"
+ },
+ {
+  "key": "2026-12-11|l15",
+  "date": "2026-12-11",
+  "topic": "NATO eastern-flank options",
+  "outlet": "Mezha (citing Politico)",
+  "perspective": "Ukrainian",
+  "title": "Politico: Rutte asks NATO commander to study options for strengthening the eastern flank",
+  "url": "https://mezha.net/eng/news/mezha-da3e718ccf4927c7b09c92f7_politico-_rutte_asks"
+ },
+ {
+  "key": "2026-12-11|l16",
+  "date": "2026-12-11",
+  "topic": "Threod Systems attack claim",
+  "outlet": "The Defense Post",
+  "perspective": "US and international",
+  "title": "Russia-Linked Group Claims Failed Attacks on Estonian Drone Maker",
+  "url": "https://thedefensepost.com/2026/12/10/russia-linked-group-estonia-attack/"
+ },
+ {
+  "key": "2026-12-11|l17",
+  "date": "2026-12-11",
+  "topic": "Forged Macron–Burnham transcript",
+  "outlet": "StopFake",
+  "perspective": "Ukrainian",
+  "title": "Japanese translation errors point to Russian origins of fake Burnham-Macron transcript",
+  "url": "https://www.stopfake.org/en/japanese-translation-errors-point-to-russian-origins-of-fake-burnham-macron-transcript/"
+ },
+ {
+  "key": "2026-12-11|l18",
+  "date": "2026-12-11",
+  "topic": "Forged Macron–Burnham transcript",
+  "outlet": "Alliance4Europe",
+  "perspective": "OSINT and trackers",
+  "title": "The Fabricated Macron-Burnham Transcript: a Russian Operation Against the UK, France and Europe",
+  "url": "https://alliance4europe.eu/report/the-fabricated-macron-burnham-transcript-a-russian-operation-against-the-uk-france-and-europe"
+ },
+ {
+  "key": "2026-12-11|l19",
+  "date": "2026-12-11",
+  "topic": "GPS jamming",
+  "outlet": "V4RDE",
+  "perspective": "OSINT and trackers",
+  "title": "GNSS jamming in the Baltic: a fixed core, a moving edge",
+  "url": "https://v4rde.io/insights/gnss-jamming-baltic-fixed-core"
+ },
+ {
+  "key": "2026-12-11|l20",
+  "date": "2026-12-11",
+  "topic": "GPS jamming",
+  "outlet": "Windward",
+  "perspective": "OSINT and trackers",
+  "title": "GPS Jamming Monthly Intelligence Report: December 2026",
+  "url": "https://windward.ai/knowledge-base/gps-jamming-monthly-intelligence-report-december-2026/"
+ },
+ {
+  "key": "2026-12-11|l21",
+  "date": "2026-12-11",
+  "topic": "Russian reservist call-up decree (last year's)",
+  "outlet": "Meduza",
+  "perspective": "Russian independent",
+  "title": "Путин подписал указ о призыве россиян из запаса на военные сборы",
+  "url": "https://meduza.io/news/2025/12/08/putin-podpisal-ukaz-o-prizyve-rezervistov-na-voennye-sbory"
  }
 ]

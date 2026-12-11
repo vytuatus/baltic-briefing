@@ -2847,5 +2847,82 @@
   "conflict": "Atitinka Lietuvos 2026 m. vertinimą ir Suomijos žvalgybos įspėjimus; Maskva sako neturinti planų pulti NATO.",
   "verdict": "Likely",
   "verdict_note": "Ilgalaikis kelių vyriausybių vertinimas, o ne artėjančio puolimo prognozė."
+ },
+ {
+  "key": "2026-12-11|c1",
+  "date": "2026-12-11",
+  "order": 1,
+  "claim": "Didžioji Britanija ir Prancūzija planuoja iki 2027 m. pradžios blokuoti ir galbūt aneksuoti Karaliaučiaus sritį",
+  "claimed_by": "Rusijos gynybos ministerija, Kremlius, prezidentas Putinas, Valstybės Dūma, Rusijos valstybinė žiniasklaida",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Didžioji Britanija ir Prancūzija neigia, kad toks pokalbis vyko; Didžiosios Britanijos užsienio reikalų sekretorė Rusijos teiginius pavadino absurdiškais. Pats Putinas sakė, kad Baltijos šalys nenori eskalacijos, o Lietuva atšaukė papildomus pasienio karius, Rusijos pusėje neradusi pokyčių.",
+  "verdict": "Unsupported",
+  "verdict_note": "Remiasi tik dokumentu, kurį faktų tikrintojai ir abiejų šalių vyriausybės vadina suklastotu."
+ },
+ {
+  "key": "2026-12-11|c2",
+  "date": "2026-12-11",
+  "order": 2,
+  "claim": "Nutekinta Macrono ir Burnhamo pokalbio stenograma yra tikra",
+  "claimed_by": "Kremlius, prezidentas Putinas, Rusijos valstybinė žiniasklaida, Kremliui palankūs „Telegram“ kanalai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Stenograma neturi garso įrašo ir įvardyto šaltinio. „StopFake“ rado vertimo klaidų, rodančių rusų autorius, „Alliance4Europe“ ją vadina Rusijos operacija, o Londonas ir Paryžius sako, kad ji netikra.",
+  "verdict": "False",
+  "verdict_note": "Nepriklausomos analizės ir abiejų šalių vyriausybės sutaria, kad ji sufabrikuota; Putino pakartojimas didina sklaidą, bet ne įrodymus."
+ },
+ {
+  "key": "2026-12-11|c14",
+  "date": "2026-12-11",
+  "order": 3,
+  "claim": "Rusija planuoja Karaliaučiaus srityje naują bendrųjų pajėgų armiją, turinčią daugiau nei 40 000 karių",
+  "claimed_by": "Prezidentas Zelenskis, remdamasis Ukrainos karine žvalgyba (HUR)",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Putinas patvirtino planus stiprinti Karaliaučiaus sritį, bet skaičių nenurodė. Gruodžio 3 d. Lietuva sakė, kad jos žvalgyba nemato nieko Rusijos pusėje, kas pateisintų papildomus pasienio karius; Lenkija sakė tik, kad žingsnis buvo lauktas. Dokumentai nepaskelbti.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Tikėtina kaip ilgalaikis planas, tačiau remiasi vienu suinteresuotu šaltiniu; jam įgyvendinti prireiktų kelerių metų."
+ },
+ {
+  "key": "2026-12-11|c15",
+  "date": "2026-12-11",
+  "order": 4,
+  "claim": "Rusija dislokuos Karaliaučiaus srityje naujus ginklus",
+  "claimed_by": "Prezidentas Putinas",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Sistemos, skaičiai ar terminai nenurodyti; Lenkija sako, kad žingsnis atitinka nusistovėjusį Rusijos elgesį.",
+  "verdict": "Confirmed",
+  "verdict_note": "Patvirtinta kaip paskelbtas ketinimas, o ne dislokavimas: kol kas nieko nepastebėta."
+ },
+ {
+  "key": "2026-12-11|c16",
+  "date": "2026-12-11",
+  "order": 5,
+  "claim": "Maskva svarsto įvesti Karaliaučiaus srityje specialų kovos su terorizmu režimą",
+  "claimed_by": "Prezidentas Zelenskis, remdamasis Ukrainos karine žvalgyba",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Joks Rusijos pareigūnas tokio režimo neminėjo; Putinas kalbėjo tik apie ekonomines, energetines ir karines priemones.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Vienas šaltinis; požiūris, kad tai žymėtų karinių priemonių pradžią, yra Zelenskio interpretacija."
+ },
+ {
+  "key": "2026-12-11|c11",
+  "date": "2026-12-11",
+  "order": 6,
+  "claim": "NATO palieka Lenkiją ir Baltijos šalis prieš Rusijos hibridines atakas daugiausia vienas",
+  "claimed_by": "Lenkijos pranešimas, cituojantis neįvardytus vyriausybės ir kariuomenės šaltinius; „Politico“, cituojantis NATO diplomatus",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "„Politico“ teigia, kad diplomatai pafrontės valstybėms sakė, jog grėsmės žemiau karo slenksčio yra daugiausia nacionalinė užduotis, bet taip pat, kad Rutte paprašė aukščiausiojo NATO vado iki sausio vidurio parengti rytinio flango stiprinimo variantus. NATO nekomentavo.",
+  "verdict": "Contested",
+  "verdict_note": "Abu aiškinimai turi tam tikrą pagrindą; sausio variantų ataskaita bus išbandymas."
+ },
+ {
+  "key": "2026-12-11|c17",
+  "date": "2026-12-11",
+  "order": 7,
+  "claim": "Grupė, prisiėmusi atsakomybę už išpuolius prieš „Threod Systems“, yra nepriklausomas antikarinis judėjimas",
+  "claimed_by": "„Global Citizens Against War 1984“ (pačios grupės apibūdinimas)",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Estijos KAPO sako, kad grupę remia Rusijos specialiosios tarnybos, o Vyriausybė sako, kad lapkričio 14 d. bandymą užsakė GRU.",
+  "verdict": "Contested",
+  "verdict_note": "KAPO priskyrimas užfiksuotas oficialiai, bet jo įrodymai nevieši; grupė nepateikia jokios patikrinamos informacijos apie save."
  }
 ]

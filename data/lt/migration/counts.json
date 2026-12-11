@@ -958,5 +958,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "Nuo vakar naujai pastebėtų ar plintančių nėra."
+ },
+ {
+  "key": "2026-12-11|organised",
+  "date": "2026-12-11",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "Naujų nuo ankstesnio leidimo nėra; 120 žmonių sunkvežimis įskaičiuotas vakar."
+ },
+ {
+  "key": "2026-12-11|measures",
+  "date": "2026-12-11",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "Naujų pasienyje nėra; Latvijos uždarų prieglobsčio centrų planas yra priėmimo priemonė, dar nepriimta, ir stebima pagal vidaus rodiklius."
+ },
+ {
+  "key": "2026-12-11|eu",
+  "date": "2026-12-11",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "Naujų nėra; oficialiai 2027 m. fondą numatoma priimti apie gruodžio 15 d."
+ },
+ {
+  "key": "2026-12-11|transfers",
+  "date": "2026-12-11",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "Naujų nėra; 120 žmonių grąžinimas Latvijai užbaigia vakar įskaičiuotą atvejį."
+ },
+ {
+  "key": "2026-12-11|claims",
+  "date": "2026-12-11",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "Nuo vakar naujai pastebėtų ar plintančių nėra."
  }
 ]

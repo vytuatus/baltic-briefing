@@ -1241,5 +1241,71 @@
   "conflict": "Lithuanian officials present the stop as their own operation based on a tip; one report confirms it was carried out with Latvian border guards.",
   "verdict": "Likely",
   "verdict_note": "Both sides confirm cooperation; they differ on emphasis."
+ },
+ {
+  "key": "2026-12-11|forced-relocation",
+  "date": "2026-12-11",
+  "order": 1,
+  "claim": "The EU Migration Pact forces the Baltic states to accept migrants from other EU countries",
+  "claimed_by": "Social media posts and some politicians in the region",
+  "evidence": "Unverified claim",
+  "conflict": "Under the Pact each state chooses between relocation, payments or operational support; Lithuania plans to pay and Estonia does not have to contribute in 2027.",
+  "verdict": "False",
+  "verdict_note": "EU rules give each state a choice; no Baltic state is required to accept relocations."
+ },
+ {
+  "key": "2026-12-11|latvia-required",
+  "date": "2026-12-11",
+  "order": 2,
+  "claim": "Latvia will be required to take in migrants in 2027",
+  "claimed_by": "Social media posts",
+  "evidence": "Unverified claim",
+  "conflict": "Latvia can meet its share by payment or other support, and the pool's formal adoption is still pending.",
+  "verdict": "Misleading",
+  "verdict_note": "Latvia has a contribution share but no obligation to accept people."
+ },
+ {
+  "key": "2026-12-11|onward-doubling",
+  "date": "2026-12-11",
+  "order": 3,
+  "claim": "Onward movement of migrants from Latvia through Lithuania has nearly doubled this year",
+  "claimed_by": "Lithuanian State Border Guard Service",
+  "evidence": "Official statement",
+  "conflict": "Lithuania now gives more than 2,300 interceptions against 1,288 in 2025; figures count interceptions, not unique people.",
+  "verdict": "Confirmed",
+  "verdict_note": "Official figures from one agency, consistent over several days."
+ },
+ {
+  "key": "2026-12-11|latvia-spotted-first",
+  "date": "2026-12-11",
+  "order": 4,
+  "claim": "Latvian border guards detected the 120 asylum seekers and coordinated their detention with Lithuania",
+  "claimed_by": "Latvian State Border Guard",
+  "evidence": "Official statement",
+  "conflict": "Latvian officials say they spotted the group before it crossed but could act only once it was in Lithuania; Lithuanian accounts stress joint work by both services.",
+  "verdict": "Likely",
+  "verdict_note": "The two accounts now largely agree; details of the tip-off have not been published."
+ },
+ {
+  "key": "2026-12-11|estonia-migration-push",
+  "date": "2026-12-11",
+  "order": 5,
+  "claim": "Russia may push migrants toward Estonia's border once the road crossings close",
+  "claimed_by": "Estonian and Baltic commentators",
+  "evidence": "Analysis",
+  "conflict": "No migrant movement has been reported at Estonia's border with Russia since the road crossings closed on 1 December.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A risk scenario that has not been observed."
+ },
+ {
+  "key": "2026-12-11|latvia-centre-figures",
+  "date": "2026-12-11",
+  "order": 6,
+  "claim": "More than 1,700 people left Latvia's asylum centres without permission this year, and about 95% of asylum applications are rejected",
+  "claimed_by": "Latvian interior minister Jānis Dombrava",
+  "evidence": "Official statement",
+  "conflict": "Figures given at a press conference; full data have not been published, and rights groups have not commented.",
+  "verdict": "Likely",
+  "verdict_note": "Official figures, not yet independently checked; his description of residents as security risks is an opinion, not data."
  }
 ]

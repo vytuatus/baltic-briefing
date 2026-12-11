@@ -2528,5 +2528,65 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "Interviu perteikė „Delfi“ ir „Militarnyi“.",
   "analysis": "Atitinka Vyriausybės sprendimą atšaukti papildomus karius, išlaikant budrumą; tai įspėjimas, o ne planuojamos operacijos įrodymas."
+ },
+ {
+  "key": "2026-12-11|putin-kaliningrad",
+  "date": "2026-12-11",
+  "order": 1,
+  "title": "Putinas nurodo stiprinti Karaliaučiaus srities gynybą ir giriasi branduoliniu pranašumu",
+  "summary": "Gruodžio 10 d. metų pabaigos spaudos konferencijoje Putinas sakė, kad Rusija negali ignoruoti to, ką pavadino grėsmėmis Karaliaučiaus sričiai ar išpuoliais prieš Rusijos laivus Baltijos jūroje, ir stiprins eksklavo ekonomiką, aprūpinimą, energijos atsargas ir karinę gynybą, įskaitant neįvardytus naujus ginklus. Jis citavo suklastotą Macrono ir Burnhamo stenogramą, tvirtino, kad Rusijos taktinis branduolinis arsenalas kelis kartus didesnis už NATO, ir sakė, kad pačios Baltijos šalys nenori eskalacijos.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Iš transliacijos pranešė TASS, AP, „Al Jazeera“ ir „The Defense Post“: vienas įvykis, daug leidinių.",
+  "analysis": "Aiškus aukščiausio lygio ketinimų pareiškimas, tačiau be sistemų, skaičių ar datų. Jis kelias savaites trukusius Kremliaus teiginius apie Vakarų „blokados planą“ paverčia kariniams žingsniams pateisinti, kaip ir įspėjo Lietuvos pareigūnai."
+ },
+ {
+  "key": "2026-12-11|hur-kaliningrad-army",
+  "date": "2026-12-11",
+  "order": 2,
+  "title": "Ukraina: Rusija planuoja Karaliaučiaus srityje 40 000 karių armiją",
+  "summary": "Prezidentas Zelenskis, gavęs karinės žvalgybos vado Olego Ivaščenkos informaciją, sakė, kad vidaus Rusijos dokumentai rodo planus suformuoti Karaliaučiaus srityje naują daugiau nei 40 000 karių bendrųjų pajėgų armiją su daugiau pėstininkų, orlaivių ir smogiamųjų dronų, palyginti su maždaug 3 000 kariškių dabar. Jis sakė, kad Maskva taip pat svarsto ten specialų kovos su terorizmu režimą ir kad dokumentuose pripažįstama, jog regione nėra realios karinės grėsmės Rusijai.",
+  "evidence": "Nepatikrintas teiginys",
+  "corroboration": "Nepriklausomo patvirtinimo nėra; dokumentai nepaskelbti. Putinas bendrais bruožais patvirtino stiprinimą, bet skaičių nenurodė.",
+  "analysis": "Vienas suinteresuotas šaltinis. Tikėtina kaip ilgalaikis planas, nes Rusija jau anksčiau skelbė naujas armijas ir apygardas. Mažas dabartinis skaičius rodo, kad garnizonas buvo nusiaubtas karui Ukrainoje, o tai atitinka Baltijos šalių vertinimus. Laikytina nepatvirtinta, kol nepakomentuos Baltijos šalių, Lenkijos ar NATO žvalgyba."
+ },
+ {
+  "key": "2026-12-11|allied-reaction",
+  "date": "2026-12-11",
+  "order": 3,
+  "title": "Lenkija Karaliaučiaus srities planus vadina nestebinančiais; Lietuva dar nereagavo",
+  "summary": "Lenkijos gynybos ministras Władysławas Kosiniakas-Kamyszas sakė, kad Putino sprendimas atitinka nusistovėjusį Rusijos elgesį, kad Generalinis štabas apie tai įspėjo ir kad Lenkija atsako statydama „Rytų skydą“ ir dirbdama su sąjungininkėmis. Naujos viešos Lietuvos Vyriausybės, VSD ar AOTD reakcijos nerasta; gruodžio 3 d. Lietuvos krašto apsaugos ministras sakė, kad žvalgyba nemato nieko Rusijos pusėje, kas pateisintų papildomų karių laikymą prie Karaliaučiaus srities sienos, ir tie kariai išvyko lapkričio pabaigoje.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Lenkijos pareiškimus perteikė „Europos tiesa“ ir „Wisevoter“; Lietuvos kontekstas – iš LRT, BNS ir „Meduza“.",
+  "analysis": "Sąjungininkių pareigūnai reaguoja ramiai ir pranešimą vertina kaip lauktą, o ne kaip artėjančių veiksmų ženklą. Pagrindinis stebėtinas signalas būtų Lietuvos pakartotinis vertinimas po Putino žodžių."
+ },
+ {
+  "key": "2026-12-11|nato-flank-options",
+  "date": "2026-12-11",
+  "order": 4,
+  "title": "Rutte prašo NATO vado parengti rytinio flango variantus",
+  "summary": "„Politico“, remdamasis dviem NATO diplomatais ir dar vienu su klausimu susipažinusiu asmeniu, pranešė, kad uždarame ambasadorių susitikime Rutte paprašė generolo Alexuso Grynkewicho išnagrinėti rytinio flango gynybos stiprinimo būdus ir atsiskaityti iki sausio vidurio. Variantai apima naujus jutiklius ir geriausias dronų perėmimo vietas; Lenkija buvo paprašiusi sąjungininkių svarstyti raketų numušimą virš Ukrainos. Pranešama, kad Vokietija ir Švedija skeptiškos.",
+  "evidence": "Anoniminiai šaltiniai",
+  "corroboration": "Vieno leidinio pranešimas, perteiktas „Europos tiesos“ ir „Mezha“; NATO viešai nekomentavo.",
+  "analysis": "Rodo, kad Aljansas reaguoja į lapkričio raketų incidentą, bet ir jo nesutarimus. Tai neišsprendžia atviro teiginio, kad pafrontės valstybės prieš hibridines grėsmes daugiausia paliekamos vienos."
+ },
+ {
+  "key": "2026-12-11|threod-claim",
+  "date": "2026-12-11",
+  "order": 5,
+  "title": "Su Rusija siejama grupė prisiima atsakomybę už nepavykusius išpuolius prieš Estijos dronų gamintoją",
+  "summary": "Grupė, pasivadinusi „Global Citizens Against War 1984“, Estijos žiniasklaidai sakė stovinti už dviejų nepavykusių išpuolių prieš „Threod Systems“ Viimsyje ir grasino naujais, jei bendrovė nesustabdys karinio darbo. KAPO sako, kad grupę remia Rusijos specialiosios tarnybos, ir teiginį pavadino bauginti skirta informacine operacija; Estijos premjeras jau buvo sakęs, kad lapkričio 14 d. bandymą užsakė Rusijos GRU, o po jo sulaikyti aštuoni įtariamieji.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "ERR pranešimas, perteiktas „The Defense Post“; KAPO vertinimas užfiksuotas oficialiai.",
+  "analysis": "Ne naujas išpuolis, o bandymas išpūsti ankstesnius. Šiuo vardu teiginių kitur Europoje pasirodo nuo vasaros."
+ },
+ {
+  "key": "2026-12-11|forged-transcript",
+  "date": "2026-12-11",
+  "order": 6,
+  "title": "Putinas kartoja suklastotą stenogramą, kurią analitikai sieja su Rusija",
+  "summary": "Putinas citavo tariamą Macrono ir Burnhamo pokalbį, kurį Londonas ir Paryžius vadina netikru, kaip priežastį stiprinti Karaliaučiaus sritį. Gruodžio 7 d. „StopFake“ pranešė, kad pirmosios, japoniškos versijos vertimo klaidos rodo rusų autorius, o „Alliance4Europe“ dokumentą apibūdina kaip Rusijos operaciją, nukreiptą ir į Vengriją, Lenkiją, Čekiją bei Slovakiją.",
+  "evidence": "Analizė",
+  "corroboration": "Dvi nepriklausomos analizės ir oficialūs paneigimai; stenograma neturi garso įrašo ir įvardyto šaltinio.",
+  "analysis": "Klastotė iš valstybinės žiniasklaidos persikėlė į valstybės vadovo lūpas – ženklas, kaip dezinformacija naudojama politikai pateisinti. Tai nėra jokio Vakarų plano įrodymas."
  }
 ]

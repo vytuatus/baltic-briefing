@@ -2528,5 +2528,65 @@
   "evidence": "Official statement",
   "corroboration": "Interview reported by Delfi and Militarnyi.",
   "analysis": "Matches the government's decision to stand down extra troops while keeping watch; it is a warning, not evidence of a planned operation."
+ },
+ {
+  "key": "2026-12-11|putin-kaliningrad",
+  "date": "2026-12-11",
+  "order": 1,
+  "title": "Putin orders stronger Kaliningrad defences and boasts of nuclear edge",
+  "summary": "At his year-end press conference on 10 December, Putin said Russia cannot ignore what he called threats to Kaliningrad, or attacks on Russian ships in the Baltic, and will reinforce the exclave's economy, supplies, energy reserves and military defences, including unnamed new weapons. He cited the forged Macron–Burnham transcript, claimed Russia's tactical nuclear arsenal is several times NATO's, and said the Baltic states themselves do not want escalation.",
+  "evidence": "Official statement",
+  "corroboration": "Reported from the broadcast by TASS, AP, Al Jazeera and The Defense Post: one event, many outlets.",
+  "analysis": "A clear statement of intent from the top, but with no systems, numbers or dates. It turns weeks of Kremlin claims about a Western 'blockade plan' into a justification for military steps, as Lithuanian officials had warned."
+ },
+ {
+  "key": "2026-12-11|hur-kaliningrad-army",
+  "date": "2026-12-11",
+  "order": 2,
+  "title": "Ukraine says Russia plans a 40,000-strong army in Kaliningrad",
+  "summary": "President Zelensky, after a briefing from military intelligence chief Oleh Ivashchenko, said internal Russian documents show plans for a new combined-arms army of more than 40,000 in Kaliningrad, with more infantry, aircraft and attack drones, up from about 3,000 personnel now. He said Moscow is also considering a special counter-terrorism regime there and that the documents admit there is no real military threat to Russia in the region.",
+  "evidence": "Unverified claim",
+  "corroboration": "No independent confirmation; the documents have not been published. Putin confirmed reinforcement in general terms but gave no numbers.",
+  "analysis": "A single, interested source. Plausible as a long-term plan, since Russia has announced new armies and districts before. The small current figure suggests the garrison was drained for the war in Ukraine, which matches Baltic assessments. Treat as unconfirmed until Baltic, Polish or NATO intelligence comments."
+ },
+ {
+  "key": "2026-12-11|allied-reaction",
+  "date": "2026-12-11",
+  "order": 3,
+  "title": "Poland calls Kaliningrad plans no surprise; Lithuania yet to react",
+  "summary": "Polish defence minister Władysław Kosiniak-Kamysz said Putin's decision fits Russia's established conduct, that the General Staff had warned of it, and that Poland is responding by building its East Shield and working with allies. No new public reaction from Lithuania's government, VSD or AOTD was found; on 3 December Lithuania's defence minister said intelligence showed nothing on the Russian side to justify keeping extra troops at the Kaliningrad border, and those troops left at the end of November.",
+  "evidence": "Official statement",
+  "corroboration": "Polish remarks reported by European Pravda and Wisevoter; Lithuanian background from LRT, BNS and Meduza.",
+  "analysis": "Allied officials respond calmly and treat the announcement as expected, not as a sign of imminent action. A Lithuanian reassessment after Putin's words would be the key signal to watch."
+ },
+ {
+  "key": "2026-12-11|nato-flank-options",
+  "date": "2026-12-11",
+  "order": 4,
+  "title": "Rutte asks NATO commander for eastern-flank options",
+  "summary": "Politico, citing two NATO diplomats and another person familiar with the matter, reported that Rutte asked Gen. Alexus Grynkewich at a closed meeting of ambassadors to study ways to strengthen eastern-flank defences and report by mid-January. Options include new sensors and the best places to intercept drones; Poland had asked allies to consider shooting down missiles over Ukraine. Germany and Sweden are reported to be sceptical.",
+  "evidence": "Anonymous sources",
+  "corroboration": "One outlet's report, relayed by European Pravda and Mezha; NATO has not commented publicly.",
+  "analysis": "Shows the alliance reacting to the November missile incident, but also its divisions. It does not settle the open claim that frontline states are largely left alone against hybrid threats."
+ },
+ {
+  "key": "2026-12-11|threod-claim",
+  "date": "2026-12-11",
+  "order": 5,
+  "title": "Russia-linked group claims failed attacks on Estonian drone maker",
+  "summary": "A group calling itself Global Citizens Against War 1984 told Estonian media it was behind two failed attacks on Threod Systems in Viimsi and threatened more unless the firm stops military work. KAPO says the group is backed by Russian special services and called the claim an information operation meant to intimidate; Estonia's prime minister had already said Russia's GRU ordered the 14 November attempt, after which eight suspects were detained.",
+  "evidence": "Official statement",
+  "corroboration": "ERR report relayed by The Defense Post; KAPO's assessment is on the record.",
+  "analysis": "Not a new attack but an attempt to amplify earlier ones. Claims under this name have appeared elsewhere in Europe since the summer."
+ },
+ {
+  "key": "2026-12-11|forged-transcript",
+  "date": "2026-12-11",
+  "order": 6,
+  "title": "Putin repeats forged transcript that analysts trace to Russia",
+  "summary": "Putin cited the alleged Macron–Burnham call, which London and Paris say is fake, as a reason to reinforce Kaliningrad. StopFake reported on 7 December that translation errors in the first, Japanese-language version point to Russian authors, and Alliance4Europe describes the document as a Russian operation also aimed at Hungary, Poland, Czechia and Slovakia.",
+  "evidence": "Analysis",
+  "corroboration": "Two independent analyses plus official denials; the transcript has no audio and no named source.",
+  "analysis": "The forgery has moved from state media to the head of state, a sign of how disinformation is used to justify policy. It is not evidence of any Western plan."
  }
 ]
