@@ -1068,5 +1068,65 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "Tarybos pareiškimas su „InfoMigrants“, „EU Perspectives“ ir „Euronews“ skaičiavimais.",
   "analysis": "Jokia taisyklė neverčia Baltijos šalies priimti perkeliamų žmonių: valstybės vietoj to gali rinktis mokėjimus ar kitą paramą."
+ },
+ {
+  "key": "2026-12-12|latvia-emergency-order",
+  "date": "2026-12-12",
+  "order": 1,
+  "title": "Latvija rengia nepaprastąją padėtį savo prieglobsčio centrams uždaryti",
+  "summary": "Latvijos vidaus reikalų ministerija parengė Vyriausybės įsakymo projektą, skelbiantį nepaprastąją padėtį nuo gruodžio 15 d. iki kovo 14 d. Mucenieki nuo gruodžio 15 d., o Liepna nuo sausio 15 d. taptų uždarais Valstybės sienos apsaugos tarnybos objektais. Ministerija nurodo 1 444 prieglobsčio prašymus iki lapkričio 29 d. – daugiau nei per visus 2025 m. – ir dažnus išvykimus dar iki sprendimų priėmimo.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Įsakymo projektą perteikė „S Ziņas“; sutampa su gruodžio 10 d. ministro spaudos konferencija, apie kurią pranešė LSM/LETA ir BNN.",
+  "analysis": "Priėmus tai būtų didelis pokytis. Nepaprastosios padėties naudojimas visai prašytojų kategorijai sulaikyti bus tikrinamas pagal ES priėmimo taisykles ir žmogaus teisių teisę; Vyriausybės sprendimas laukiamas kitą savaitę."
+ },
+ {
+  "key": "2026-12-12|latvia-takebacks",
+  "date": "2026-12-12",
+  "order": 2,
+  "title": "Latvija šiais metais iš kitų ES valstybių atgal priėmė 1 388 žmones",
+  "summary": "Tame pačiame ministerijos dokumente teigiama, kad šiais metais Latvija atgal priėmė 1 388 žmones, kurie, neteisėtai kirtę Latvijos sieną, buvo rasti kitose ES šalyse. Duomenys pagal šalis nepateikti.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Vienas vyriausybės šaltinis; išskaidymas nepaskelbtas.",
+  "analysis": "Tai kol kas aiškiausias grąžinimų į Baltijos šalį skaičius. Tai teisėti grąžinimai žmonių, kurie į ES pateko per Latviją, už kuriuos pagal ES taisykles atsakinga Latvija; jie nerodo, kad kitos valstybės atsikratytų savo migrantų."
+ },
+ {
+  "key": "2026-12-12|onward-2349",
+  "date": "2026-12-12",
+  "order": 3,
+  "title": "Lietuva: šiais metais maršrute iš Latvijos sulaikyti 2 349 žmonės",
+  "summary": "Lietuvos pasienio tarnybos atstovas nurodė naują sumą – 2 349 šiais metais per Latvijos koridorių atkeliavę ir sulaikyti žmonės, palyginti su 1 288 per visus 2025 m. Prezidentas Nausėda sakė nenorintis patikrų Latvijos pasienyje; Lietuvos vidaus reikalų ministras vietoj to paprašė Latvijos apsaugoti savo centrus.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Skaičius pateiktas Bangladešo leidiniui „Waadaa“; sutampa su ankstesniu tarnybos skaičiumi – daugiau nei 2 300.",
+  "analysis": "Augimas tikras, tačiau susijęs su jau Latvijoje užregistruotų žmonių judėjimu Šengeno erdvėje."
+ },
+ {
+  "key": "2026-12-12|russia-border-steady",
+  "date": "2026-12-12",
+  "order": 4,
+  "title": "Po Estijos uždarymo sienos kirtimų iš Rusijos nepadaugėjo",
+  "summary": "Gruodžio 11 d. Latvijos ir Lietuvos premjerai sakė nepastebėję reikšmingo sienos kirtimų pokyčio nuo tada, kai Estija uždarė kelių pasienio punktus su Rusija. Nuo gruodžio 15 d. Latvija skenuos visas iš Rusijos atvykstančias transporto priemones ir krovinius.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "BNS per LRT; LSM.",
+  "analysis": "Baimintas eismo, o kartu ir galimo migracijos spaudimo, nukreipimas iš Estijos į Latviją kol kas nepastebėtas."
+ },
+ {
+  "key": "2026-12-12|belarus-lull",
+  "date": "2026-12-12",
+  "order": 5,
+  "title": "Baltarusijos pasienis ramus jau beveik tris savaites",
+  "summary": "Latvijos dienos ataskaitos vis dar rodo, kad nuo lapkričio 23 d. prie Baltarusijos sienos nesustabdytas nė vienas asmuo; metų suma – 13 035. Lenkijos šių metų bandymų sumažėjo daugiau nei 98 proc., palyginti su 2025 m., o jos buferinė zona galioja iki vasario 27 d.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Latvijos valstybės sienos apsaugos tarnyba; Lenkijos vidaus reikalų ministerija.",
+  "analysis": "Žiemos atoslūgiai įprasti, o skaičiuojami sustabdyti bandymai, o ne žmonės; ramybė nieko nepasako apie tai, ar maršrutas užsidarė."
+ },
+ {
+  "key": "2026-12-12|eu-pool",
+  "date": "2026-12-12",
+  "order": 6,
+  "title": "ES 2027 m. solidarumo fondą oficialiai numatoma priimti gruodžio 15 d.",
+  "summary": "Gruodžio 3 d. politiškai sutartas fondas nustato 30 000 perkėlimų orientacinį dydį; faktiškai įsipareigota apie 10 700, o kitų įnašų – apie 157 mln. eurų. Naudos gavėjos – Kipras, Graikija, Italija ir Ispanija; Estija neturi prisidėti; Lietuva planuoja mokėti, o ne perkelti.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Tarybos pranešimas spaudai; „InfoMigrants“ ir „EU Perspectives“.",
+  "analysis": "Jokia taisyklė neverčia Baltijos šalies priimti perkeliamų žmonių: valstybės vietoj to gali rinktis mokėjimus ar kitą paramą."
  }
 ]

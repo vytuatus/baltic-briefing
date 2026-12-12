@@ -6147,5 +6147,148 @@
   "trend": "Unchanged",
   "note": "No reports of equipment trains moving toward Baltic borders. Kaliningrad has no land link to Russia except transit through Lithuania, so a real build-up there would rely mainly on sea and air transport; none has been reported.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-12|troops",
+  "date": "2026-12-12",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Troop movements toward Baltic borders",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of Russian forces moving toward the Baltic states, Poland or Finland. Lithuania's defence minister Robertas Kaunas has said he sees no Russian troop or equipment movements, and that Lithuanian reinforcements could return to the Kaliningrad border at any time if needed.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-12|kaliningrad",
+  "date": "2026-12-12",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Kaliningrad activity",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new deployment reported since Putin's 10 December order to reinforce Kaliningrad. In his 11 December call with Donald Trump, Putin said Russia would respond harshly if Ukrainian drones threatened the exclave, according to Kremlin aide Yuri Ushakov. The European Commission said the principle of transit to Kaliningrad has always been maintained. Ukraine's claim of a planned army of more than 40,000 remains unconfirmed.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-12|belarus",
+  "date": "2026-12-12",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Belarus activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new Belarusian military activity near Lithuania or Poland reported. Jamming transmitters located in Belarus by an open-source study earlier this month and late-November call-ups of Belarus's territorial militia near the Lithuanian border remain the most recent signs.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-12|exercises",
+  "date": "2026-12-12",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Announced exercises",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No major Russian or Belarusian exercise near Baltic borders announced. On the allied side, about 150 French and German troops are due to train with Lithuanian border guards near Belarus in the coming weeks.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-12|gps",
+  "date": "2026-12-12",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS jamming and spoofing",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new single incident first reported since yesterday. Monitoring by V4RDE and Windward continues to show dense, persistent jamming over the Gulf of Finland, Kaliningrad and the Baltic states, with transmitters located in Russia and Belarus.",
+  "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-12|airspace",
+  "date": "2026-12-12",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Airspace violations and drones",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new violation or drone incursion reported. Ukraine struck the Novatek refinery at Ust-Luga, about 30 km from Estonia, overnight on 10–11 December; unlike the 11 November strike, when drones briefly entered Estonian airspace, no incursion has been reported this time. NATO is still studying stronger eastern-flank air defence after the November missile incident in Poland.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-12|sabotage",
+  "date": "2026-12-12",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotage incidents",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new sabotage case first reported. Polish police said on 10 December they had detained a second suspect, a 17-year-old Ukrainian, on 8 December as part of the joint Polish–Ukrainian 'Proxy Break' investigation into a Russian-run network preparing sabotage and attacks in the EU; he is being deported. This is part of a case already counted.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-12|border",
+  "date": "2026-12-12",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Border pressure from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new provocation at the borders with Russia or Belarus reported. Meeting in Tallinn on 11 December, the Lithuanian and Latvian prime ministers said they had seen no significant change in crossings since Estonia closed its road crossings with Russia; Latvia will start scanning all vehicles and cargo from Russia on 15 December.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-12|rhetoric",
+  "date": "2026-12-12",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Official Russian rhetoric",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Kremlin aide Yuri Ushakov said Putin told Trump Russia would take its harshest retaliatory measures if Ukrainian drones posed a real threat to Kaliningrad, and that Putin raised the forged Macron–Burnham transcript. Foreign Ministry spokeswoman Maria Zakharova called the EU's agreed 22nd sanctions package self-defeating for Europe. Rhetoric remains at yesterday's level.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-12|mobilization",
+  "date": "2026-12-12",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilization and reservist call-ups",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No Russian mobilization decree. No decree calling up reservists for training in 2027 had been reported as of today; last year's was signed on 8 December. Ukrainian military intelligence says Russia is widening foreign recruitment to avoid mass mobilization.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-12|hospitals",
+  "date": "2026-12-12",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Field hospitals and hospital beds",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new information. The September report of 16,000–20,000 extra military beds near the Baltic states remains a single, anonymous-source claim. No field hospitals reported near Baltic borders.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-12-12|blood",
+  "date": "2026-12-12",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Blood supplies",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No public reporting of blood supplies moved toward Baltic borders. Absence of reporting is not proof of absence: this sign usually surfaces late, through Western officials.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-12|rail",
+  "date": "2026-12-12",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Rail transport toward the Baltic direction",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No reports of equipment trains moving toward Baltic borders. Any real build-up in Kaliningrad would rely mainly on sea and air transport, since military transit through Lithuania is not allowed; none has been reported.",
+  "evidence": "Analysis"
  }
 ]

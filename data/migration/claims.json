@@ -1307,5 +1307,71 @@
   "conflict": "Figures given at a press conference; full data have not been published, and rights groups have not commented.",
   "verdict": "Likely",
   "verdict_note": "Official figures, not yet independently checked; his description of residents as security risks is an opinion, not data."
+ },
+ {
+  "key": "2026-12-12|forced-relocation",
+  "date": "2026-12-12",
+  "order": 1,
+  "claim": "The EU Migration Pact forces the Baltic states to accept migrants from other EU countries",
+  "claimed_by": "Social media posts and some politicians in the region",
+  "evidence": "Unverified claim",
+  "conflict": "Under the Pact each state chooses between relocation, payments or operational support; Lithuania plans to pay and Estonia does not have to contribute in 2027.",
+  "verdict": "False",
+  "verdict_note": "EU rules give each state a choice; no Baltic state is required to accept relocations."
+ },
+ {
+  "key": "2026-12-12|latvia-required",
+  "date": "2026-12-12",
+  "order": 2,
+  "claim": "Latvia will be required to take in migrants in 2027",
+  "claimed_by": "Social media posts",
+  "evidence": "Unverified claim",
+  "conflict": "Latvia can meet its share by payment or other support; the pool is due for formal adoption on 15 December.",
+  "verdict": "Misleading",
+  "verdict_note": "Latvia has a contribution share but no obligation to accept people."
+ },
+ {
+  "key": "2026-12-12|onward-doubling",
+  "date": "2026-12-12",
+  "order": 3,
+  "claim": "Onward movement of migrants from Latvia through Lithuania has nearly doubled this year",
+  "claimed_by": "Lithuanian State Border Guard Service",
+  "evidence": "Official statement",
+  "conflict": "Lithuania now gives 2,349 interceptions against 1,288 in 2025; figures count interceptions, not unique people.",
+  "verdict": "Confirmed",
+  "verdict_note": "Official figures from one agency, consistent over several days."
+ },
+ {
+  "key": "2026-12-12|latvia-centre-figures",
+  "date": "2026-12-12",
+  "order": 4,
+  "claim": "More than 1,700 people left Latvia's asylum centres without permission this year, and about 95% of asylum applications are rejected",
+  "claimed_by": "Latvian interior minister Jānis Dombrava",
+  "evidence": "Official statement",
+  "conflict": "The ministry's draft order adds that applications reached 1,444 by 29 November and that 1,388 people were taken back from other EU states; full data on departures and decisions have not been published.",
+  "verdict": "Likely",
+  "verdict_note": "Official figures, consistent with each other but not yet independently checked."
+ },
+ {
+  "key": "2026-12-12|centre-residents-risk",
+  "date": "2026-12-12",
+  "order": 5,
+  "claim": "Residents of Latvia's asylum centres are mostly men who pose a security risk and must be held in closed facilities",
+  "claimed_by": "Latvian interior minister Jānis Dombrava",
+  "evidence": "Official statement",
+  "conflict": "No evidence of security incidents involving centre residents has been published; EU law requires detention to be justified case by case, and the European Court of Human Rights has found against Latvia over detention conditions.",
+  "verdict": "Unsupported",
+  "verdict_note": "A political judgement offered without supporting data; first made on 10 December."
+ },
+ {
+  "key": "2026-12-12|estonia-migration-push",
+  "date": "2026-12-12",
+  "order": 6,
+  "claim": "Russia may push migrants toward the Baltic borders once Estonia's road crossings close",
+  "claimed_by": "Estonian and Baltic commentators",
+  "evidence": "Analysis",
+  "conflict": "No migrant movement has been reported at the borders with Russia, and Latvia and Lithuania report no rise in crossings since 1 December.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A risk scenario that has not been observed."
  }
 ]

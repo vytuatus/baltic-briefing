@@ -2924,5 +2924,71 @@
   "conflict": "Estijos KAPO sako, kad grupę remia Rusijos specialiosios tarnybos, o Vyriausybė sako, kad lapkričio 14 d. bandymą užsakė GRU.",
   "verdict": "Contested",
   "verdict_note": "KAPO priskyrimas užfiksuotas oficialiai, bet jo įrodymai nevieši; grupė nepateikia jokios patikrinamos informacijos apie save."
+ },
+ {
+  "key": "2026-12-12|c1",
+  "date": "2026-12-12",
+  "order": 1,
+  "claim": "Didžioji Britanija ir Prancūzija planuoja iki 2027 m. pradžios blokuoti ir galbūt aneksuoti Karaliaučiaus sritį",
+  "claimed_by": "Rusijos gynybos ministerija, Kremlius, prezidentas Putinas, Rusijos valstybinė žiniasklaida",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Didžioji Britanija ir Prancūzija sako, kad tokio pokalbio nebuvo; Europos Komisija sako, kad tranzitas į Karaliaučiaus sritį visada buvo išlaikytas. Nepaisant to, gruodžio 11 d. Putinas kėlė stenogramos klausimą su Trumpu.",
+  "verdict": "Unsupported",
+  "verdict_note": "Remiasi tik dokumentu, kurį faktų tikrintojai ir abiejų šalių vyriausybės vadina suklastotu."
+ },
+ {
+  "key": "2026-12-12|c2",
+  "date": "2026-12-12",
+  "order": 2,
+  "claim": "Nutekinta Macrono ir Burnhamo pokalbio stenograma yra tikra",
+  "claimed_by": "Kremliaus atstovas, Rusijos užsienio reikalų ministerija, Valstybės Dūma",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Dauningo gatvė ir Eliziejaus rūmai ją vadina netikra; „Meduza“ ir „Alliance4Europe“ ją atseka iki anoniminio „Medium“ įrašo ir su Kremliumi susijusių konsultantų.",
+  "verdict": "False",
+  "verdict_note": "Paneigta abiejų vyriausybių ir prieštarauja nepriklausomai analizei."
+ },
+ {
+  "key": "2026-12-12|c14",
+  "date": "2026-12-12",
+  "order": 3,
+  "claim": "Rusija planuoja Karaliaučiaus srityje naują bendrųjų pajėgų armiją, turinčią daugiau nei 40 000 karių",
+  "claimed_by": "Prezidentas Zelenskis, remdamasis Ukrainos karine žvalgyba (HUR)",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Nė vienas Baltijos šalių, Lenkijos ar NATO pareigūnas to nepatvirtino; Lietuva sako nematanti Rusijos karių judėjimo. Putinas patvirtino planus stiprinti Karaliaučiaus sritį, bet skaičių nenurodė.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Tikėtina kaip ilgalaikis planas, tačiau dokumentai nepaskelbti, o šaltinis suinteresuotas pabrėžti grėsmę."
+ },
+ {
+  "key": "2026-12-12|c18",
+  "date": "2026-12-12",
+  "order": 4,
+  "claim": "Ukraina planuoja oro ir jūrų dronais kelti grėsmę Karaliaučiaus sričiai ar ją izoliuoti",
+  "claimed_by": "Rusijos gynybos ministerija, Kremlius (Ušakovo pasakojimas apie Putino ir Trumpo pokalbį)",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Jokia Ukrainos ataka prieš Karaliaučiaus sritį nepatvirtinta; Ukrainos smūgiai taikėsi į Rusijos uostus ir laivus Suomijos įlankoje, už šimtų kilometrų. Lietuva ir Lenkija sako neleidusios naudoti savo oro erdvės atakoms prieš Rusiją.",
+  "verdict": "Unsupported",
+  "verdict_note": "Viešų įrodymų nėra; teiginys pirmą kartą pasirodė kartu su suklastota stenograma."
+ },
+ {
+  "key": "2026-12-12|c19",
+  "date": "2026-12-12",
+  "order": 5,
+  "claim": "ES ir Lietuva nutraukia tranzitą į Karaliaučiaus sritį",
+  "claimed_by": "Rusijos pareigūnai ir valstybinė žiniasklaida (Peskovas, Zacharova, Patruševas)",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Europos Komisija sako, kad tranzitas visada buvo išlaikytas; sankcionuotos prekės draudžiamos, o Lietuva tik parengė fiksuotų maršrutų Rusijos vairuotojams projektą.",
+  "verdict": "Misleading",
+  "verdict_note": "Realūs sankcionuotų prekių apribojimai pateikiami kaip tranzito blokada."
+ },
+ {
+  "key": "2026-12-12|c20",
+  "date": "2026-12-12",
+  "order": 6,
+  "claim": "Rusijos pajėgos 2026 m. užėmė apie 8 100 kv. km Ukrainos teritorijos",
+  "claimed_by": "Prezidentas Putinas",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "ISW vertina grynąjį Rusijos prieaugį šiais metais apie 83 kv. km; CŽV direktorius apibūdina aklavietę.",
+  "verdict": "Disputed",
+  "verdict_note": "Nepriklausomas žemėlapių sudarymas prieštarauja skaičiui dviem eilėmis; tai svarbu sprendžiant, ar Rusija gali atlaisvinti pajėgas."
  }
 ]

@@ -1068,5 +1068,65 @@
   "evidence": "Official statement",
   "corroboration": "Council statement, with InfoMigrants, EU Perspectives and Euronews calculations.",
   "analysis": "No rule forces a Baltic state to accept relocated people: states can choose payments or other support instead."
+ },
+ {
+  "key": "2026-12-12|latvia-emergency-order",
+  "date": "2026-12-12",
+  "order": 1,
+  "title": "Latvia drafts state of emergency to close its asylum centres",
+  "summary": "Latvia's interior ministry has drafted a government order declaring a state of emergency from 15 December to 14 March. Mucenieki would become a closed State Border Guard facility from 15 December and Liepna from 15 January. The ministry cites 1,444 asylum applications by 29 November, more than in all of 2025, and frequent departures before decisions.",
+  "evidence": "Official statement",
+  "corroboration": "Draft order reported by S Ziņas; consistent with the minister's 10 December press conference reported by LSM/LETA and BNN.",
+  "analysis": "A major change if adopted. Using an emergency to detain a whole category of applicants will be tested against EU reception rules and human-rights law; the cabinet decision is expected next week."
+ },
+ {
+  "key": "2026-12-12|latvia-takebacks",
+  "date": "2026-12-12",
+  "order": 2,
+  "title": "Latvia has taken back 1,388 people from other EU states this year",
+  "summary": "The same ministry document says Latvia has taken back 1,388 people this year who were found in other EU countries after crossing the Latvian border illegally. It does not give a breakdown by country.",
+  "evidence": "Official statement",
+  "corroboration": "One government source; no breakdown has been published.",
+  "analysis": "This is the clearest figure so far for returns to a Baltic state. They are lawful returns of people who entered the EU through Latvia, which EU rules make responsible; they do not show other states offloading their own migrants."
+ },
+ {
+  "key": "2026-12-12|onward-2349",
+  "date": "2026-12-12",
+  "order": 3,
+  "title": "Lithuania: 2,349 intercepted on route from Latvia this year",
+  "summary": "A spokesperson for Lithuania's border agency gave a new total of 2,349 people intercepted this year after travelling through the Latvian corridor, against 1,288 in all of 2025. President Nausėda has said he does not want checks on the Latvian border; Lithuania's interior minister has asked Latvia to secure its centres instead.",
+  "evidence": "Official statement",
+  "corroboration": "Figure given to Bangladeshi outlet Waadaa; consistent with the agency's earlier figure of over 2,300.",
+  "analysis": "The rise is real but concerns movement inside Schengen by people already registered in Latvia."
+ },
+ {
+  "key": "2026-12-12|russia-border-steady",
+  "date": "2026-12-12",
+  "order": 4,
+  "title": "No rise in crossings from Russia after Estonia's closure",
+  "summary": "Latvia's and Lithuania's prime ministers said on 11 December they had seen no significant change in crossings since Estonia closed its road crossings with Russia. Latvia will scan all vehicles and cargo from Russia from 15 December.",
+  "evidence": "Official statement",
+  "corroboration": "BNS via LRT; LSM.",
+  "analysis": "The feared diversion of traffic, and of possible migration pressure, from Estonia to Latvia has not been seen so far."
+ },
+ {
+  "key": "2026-12-12|belarus-lull",
+  "date": "2026-12-12",
+  "order": 5,
+  "title": "Belarus border quiet for almost three weeks",
+  "summary": "Latvia's daily reports still show nobody stopped at the Belarus border since 23 November; the year's total is 13,035. Poland's attempts this year are down over 98% on 2025, and its buffer zone runs to 27 February.",
+  "evidence": "Official statement",
+  "corroboration": "Latvian State Border Guard; Polish interior ministry.",
+  "analysis": "Winter lulls are common and figures count prevented attempts, not people; the quiet says nothing about whether the route has closed."
+ },
+ {
+  "key": "2026-12-12|eu-pool",
+  "date": "2026-12-12",
+  "order": 6,
+  "title": "EU 2027 solidarity pool due for formal adoption on 15 December",
+  "summary": "The pool agreed politically on 3 December sets a reference of 30,000 relocations, with about 10,700 actually pledged and about €157 million in other contributions. Cyprus, Greece, Italy and Spain are the beneficiaries; Estonia does not have to contribute; Lithuania plans to pay rather than relocate.",
+  "evidence": "Official statement",
+  "corroboration": "Council press release; InfoMigrants and EU Perspectives.",
+  "analysis": "No rule forces a Baltic state to accept relocated people: states can choose payments or other support instead."
  }
 ]

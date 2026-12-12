@@ -2924,5 +2924,71 @@
   "conflict": "Estonia's KAPO says the group is backed by Russian special services, and the government says the GRU ordered the 14 November attempt.",
   "verdict": "Contested",
   "verdict_note": "KAPO's attribution is on the record but its evidence is not public; the group offers no verifiable information about itself."
+ },
+ {
+  "key": "2026-12-12|c1",
+  "date": "2026-12-12",
+  "order": 1,
+  "claim": "Britain and France plan to blockade and possibly annex Kaliningrad by early 2027",
+  "claimed_by": "Russian Defence Ministry, Kremlin, President Putin, Russian state media",
+  "evidence": "Unverified claim",
+  "conflict": "Britain and France say no such call took place; the European Commission says transit to Kaliningrad has always been maintained. Putin nevertheless raised the transcript with Trump on 11 December.",
+  "verdict": "Unsupported",
+  "verdict_note": "Rests only on a document that fact-checkers and both governments call forged."
+ },
+ {
+  "key": "2026-12-12|c2",
+  "date": "2026-12-12",
+  "order": 2,
+  "claim": "The leaked Macron–Burnham call transcript is authentic",
+  "claimed_by": "Kremlin spokesman, Russian Foreign Ministry, State Duma",
+  "evidence": "Unverified claim",
+  "conflict": "Downing Street and the Élysée call it fake; Meduza and Alliance4Europe trace it to an anonymous Medium post and Kremlin-linked consultants.",
+  "verdict": "False",
+  "verdict_note": "Denied by both governments and contradicted by independent analysis."
+ },
+ {
+  "key": "2026-12-12|c14",
+  "date": "2026-12-12",
+  "order": 3,
+  "claim": "Russia plans a new combined-arms army of more than 40,000 troops in Kaliningrad",
+  "claimed_by": "President Zelensky, citing Ukrainian military intelligence (HUR)",
+  "evidence": "Unverified claim",
+  "conflict": "No Baltic, Polish or NATO official has confirmed it; Lithuania says it sees no Russian troop movements. Putin confirmed plans to reinforce Kaliningrad but gave no numbers.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Plausible as a long-term plan, but the documents are unpublished and the source has an interest in stressing the threat."
+ },
+ {
+  "key": "2026-12-12|c18",
+  "date": "2026-12-12",
+  "order": 4,
+  "claim": "Ukraine plans to use aerial and naval drones to threaten or isolate Kaliningrad",
+  "claimed_by": "Russian Defence Ministry, Kremlin (Ushakov's account of the Putin–Trump call)",
+  "evidence": "Unverified claim",
+  "conflict": "No Ukrainian attack on Kaliningrad has been confirmed; Ukraine's strikes have hit Russian ports and ships in the Gulf of Finland, hundreds of kilometres away. Lithuania and Poland say they have not allowed their airspace to be used for attacks on Russia.",
+  "verdict": "Unsupported",
+  "verdict_note": "No public evidence; the claim first appeared alongside the forged transcript."
+ },
+ {
+  "key": "2026-12-12|c19",
+  "date": "2026-12-12",
+  "order": 5,
+  "claim": "The EU and Lithuania are cutting off transit to Kaliningrad",
+  "claimed_by": "Russian officials and state media (Peskov, Zakharova, Patrushev)",
+  "evidence": "Official statement",
+  "conflict": "The European Commission says transit has always been maintained; sanctioned goods are barred, and Lithuania has only drafted fixed routes for Russian drivers.",
+  "verdict": "Misleading",
+  "verdict_note": "Real restrictions on sanctioned goods are presented as a blockade of transit."
+ },
+ {
+  "key": "2026-12-12|c20",
+  "date": "2026-12-12",
+  "order": 6,
+  "claim": "Russian forces took about 8,100 sq km of Ukrainian territory in 2026",
+  "claimed_by": "President Putin",
+  "evidence": "Official statement",
+  "conflict": "ISW estimates net Russian gains of about 83 sq km this year; the CIA director describes a stalemate.",
+  "verdict": "Disputed",
+  "verdict_note": "Independent mapping contradicts the figure by two orders of magnitude; it matters for whether Russia can free up forces."
  }
 ]

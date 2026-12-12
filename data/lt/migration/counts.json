@@ -998,5 +998,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "Nuo vakar naujai pastebėtų ar plintančių nėra."
+ },
+ {
+  "key": "2026-12-12|organised",
+  "date": "2026-12-12",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "Naujų nuo ankstesnio leidimo nėra."
+ },
+ {
+  "key": "2026-12-12|measures",
+  "date": "2026-12-12",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "Priimtų nėra; Latvijos nepaprastosios padėties įsakymo projektas dėl uždarų prieglobsčio centrų laukia Vyriausybės sprendimo ir stebimas pagal vidaus rodiklius."
+ },
+ {
+  "key": "2026-12-12|eu",
+  "date": "2026-12-12",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "Naujų nėra; oficialiai 2027 m. fondą numatoma priimti gruodžio 15 d."
+ },
+ {
+  "key": "2026-12-12|transfers",
+  "date": "2026-12-12",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "Naujo atvejo ar plano nėra; Latvijos skaičius – 1 388 šiais metais atgal priimti asmenys – yra suminis ankstesnių grąžinimų skaičius, paminėtas, bet neįskaičiuotas."
+ },
+ {
+  "key": "2026-12-12|claims",
+  "date": "2026-12-12",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "Nuo vakar naujai pastebėtų ar plintančių nėra."
  }
 ]

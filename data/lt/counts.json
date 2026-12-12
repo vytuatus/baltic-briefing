@@ -1718,5 +1718,45 @@
   "metric": "Official Russian threats",
   "value": 1,
   "note": "Viena: Putino metų pabaigos pareiškimai, kad Rusija sustiprins Karaliaučiaus sritį naujais ginklais ir imsis atitinkamų priemonių, kartu su teiginiais apie branduolinį pranašumą prieš NATO."
+ },
+ {
+  "key": "2026-12-12|airspace",
+  "date": "2026-12-12",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie pažeidimą ar drono įskridimą į Baltijos šalių, Lenkijos ar Suomijos oro erdvę naujai nepranešta, įskaitant smūgio Ust Lugai metu."
+ },
+ {
+  "key": "2026-12-12|sabotage",
+  "date": "2026-12-12",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "Naujų nėra: antrasis Lenkijos sulaikymas priklauso jau įskaičiuotai „Proxy Break“ bylai."
+ },
+ {
+  "key": "2026-12-12|jamming",
+  "date": "2026-12-12",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "Nuo vakar apie naują incidentą naujai nepranešta; tebesitęsiančios stebėsenos ataskaitos paminėtos, bet neįskaičiuotos."
+ },
+ {
+  "key": "2026-12-12|border",
+  "date": "2026-12-12",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "Nėra: apie naują provokaciją Baltijos šalių, Lenkijos ar Suomijos pasienyje su Rusija ar Baltarusija nepranešta."
+ },
+ {
+  "key": "2026-12-12|threats",
+  "date": "2026-12-12",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 1,
+  "note": "Viena: Kremliaus pasakojimas, kad Putinas pasakė Trumpui, jog Rusija imtųsi griežčiausių atsakomųjų priemonių, jei Ukrainos dronai keltų grėsmę Karaliaučiaus sričiai."
  }
 ]

@@ -2588,5 +2588,75 @@
   "evidence": "Analysis",
   "corroboration": "Two independent analyses plus official denials; the transcript has no audio and no named source.",
   "analysis": "The forgery has moved from state media to the head of state, a sign of how disinformation is used to justify policy. It is not evidence of any Western plan."
+ },
+ {
+  "key": "2026-12-12|putin-trump-kaliningrad",
+  "date": "2026-12-12",
+  "order": 1,
+  "title": "Putin raises Kaliningrad in call with Trump",
+  "summary": "In a 45-minute call on 11 December, Putin told Donald Trump that Russia would take its harshest retaliatory measures if Ukrainian drones posed a real threat to Kaliningrad, and gave his view of the forged Macron–Burnham transcript, according to Kremlin aide Yuri Ushakov. The leaders also agreed holiday ceasefires in Ukraine (31 December–2 January and 6–8 January), which Ukraine's president said he supports.",
+  "evidence": "Official statement",
+  "corroboration": "Kremlin readout via TASS, reported by Al Jazeera, ABC News, Xinhua and others; the White House account focused on the ceasefires and did not mention Kaliningrad.",
+  "analysis": "The warning is conditional and aimed at Ukraine, not NATO, but it carries the Kaliningrad narrative to Washington. No Ukrainian attack on Kaliningrad has been confirmed. Only the Russian side has described this part of the call."
+ },
+ {
+  "key": "2026-12-12|ec-transit",
+  "date": "2026-12-12",
+  "order": 2,
+  "title": "EU says transit to Kaliningrad has always been kept open",
+  "summary": "European Commission spokesperson Christian Wigand said on 11 December that the EU had never sought to restrict transit to Kaliningrad as a principle, while sanctions on Russia stay and will grow. It answered Putin's claims and Russian complaints about Lithuania's draft fixed routes for Russian drivers in transit.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by Russian media (TVC) and consistent with earlier EU guidance; Lithuania's route plan was reported by LRT on 8 December.",
+  "analysis": "Both things are true: sanctioned goods cannot pass, and ordinary transit continues. Russian officials blur the two to present sanctions as a blockade."
+ },
+ {
+  "key": "2026-12-12|baltic-pms",
+  "date": "2026-12-12",
+  "order": 3,
+  "title": "Baltic prime ministers see no change at Russian borders",
+  "summary": "Meeting in Tallinn on 11 December, Lithuania's Mindaugas Sinkevičius and Latvia's Andris Kulbergs said crossings had not risen since Estonia closed its road crossings with Russia on 1 December; car traffic from Estonia to Russia via Latvia has fallen. Latvia will begin comprehensive checks of cargo from Russia on 15 December, and Lithuania said it will push for stronger airspace defence during its EU Council presidency.",
+  "evidence": "Official statement",
+  "corroboration": "BNS via LRT and LSM.",
+  "analysis": "Fears that Estonia's closure would push traffic and risk onto Latvia and Lithuania have not materialised so far."
+ },
+ {
+  "key": "2026-12-12|kaliningrad-claim-check",
+  "date": "2026-12-12",
+  "order": 4,
+  "title": "40,000-troop Kaliningrad claim still stands alone",
+  "summary": "Two days after President Zelensky said Ukrainian intelligence had documents on a planned new army of more than 40,000 in Kaliningrad, no Baltic, Polish or NATO official has confirmed the figure. Lithuania says it sees no movements; Poland's defence minister called Putin's plans no surprise and pointed to its East Shield programme. LRT noted that a misreading of President Nausėda's words had earlier spread a false story of new Lithuanian border reinforcements.",
+  "evidence": "Unverified claim",
+  "corroboration": "AP and others say the claim could not be independently verified; the documents have not been published.",
+  "analysis": "A long-term plan of this kind is plausible given Russia's announced reorganisation, but timing and scale are unknown. Headlines saying a build-up 'has begun' run ahead of the evidence."
+ },
+ {
+  "key": "2026-12-12|isw-gains",
+  "date": "2026-12-12",
+  "order": 5,
+  "title": "ISW: Putin overstated this year's gains about 100-fold",
+  "summary": "The Institute for the Study of War estimates Russia's net territorial gain in Ukraine in 2026 at about 83 sq km, against the 8,100 sq km Putin claimed on 10 December, and says Russian offensives largely stalled while Ukraine counter-attacked.",
+  "evidence": "Analysis",
+  "corroboration": "ISW assessment reported by Ukrainska Pravda; the CIA director has also described the war as a stalemate.",
+  "analysis": "Relevant to the Baltic baseline: a stalled front keeps Russian forces committed in Ukraine, which argues against a near-term redirection toward the Baltic states. ISW is an independent analyst, not an official source."
+ },
+ {
+  "key": "2026-12-12|ust-luga",
+  "date": "2026-12-12",
+  "order": 6,
+  "title": "Ukraine strikes Ust-Luga refinery near Estonia",
+  "summary": "Ukraine's General Staff confirmed a strike on the Novatek refinery at Ust-Luga, one of Russia's main Baltic export hubs, overnight on 10–11 December; the regional governor reported a fire in the port area. No drone incursion into Estonian or Finnish airspace has been reported.",
+  "evidence": "Official statement",
+  "corroboration": "Ukrainian General Staff and Leningrad region governor, via Kyiv Independent and Reuters.",
+  "analysis": "Ukrainian strikes in the Gulf of Finland are the backdrop to Moscow's drone warnings about Kaliningrad, and stray drones have entered Estonian airspace before."
+ },
+ {
+  "key": "2026-12-12|proxy-break-arrest",
+  "date": "2026-12-12",
+  "order": 7,
+  "title": "Poland detains second suspect in Russian sabotage-network case",
+  "summary": "Polish police said a 17-year-old Ukrainian was detained near Warsaw on 8 December on suspicion of spying and preparing sabotage and terrorist acts for Russian intelligence, the second arrest in Poland under the joint 'Proxy Break' operation with Ukraine. He has been handed to the border guard for deportation.",
+  "evidence": "Official statement",
+  "corroboration": "Polish police statement reported by Notes from Poland and UA News.",
+  "analysis": "Fits the pattern, also described in Lithuania's threat assessment, of Russian services recruiting young or vulnerable people online for low-cost operations. The suspect has not been convicted."
  }
 ]
