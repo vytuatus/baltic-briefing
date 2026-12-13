@@ -2858,5 +2858,115 @@
   "trend": "Unchanged",
   "note": "Nuo vakar naujo klaidinančio teiginio apie migraciją nerasta. Latvijos vidaus reikalų ministras centrų gyventojus apibūdina kaip daugiausia darbingo amžiaus vyrus, keliančius riziką; tai politinis vertinimas be paskelbtų patvirtinančių duomenų. Kai kurie pranešimai uždarų centrų planą vis dar pateikia kaip nuspręstą.",
   "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-13|belarus-crossings",
+  "date": "2026-12-13",
+  "order": 1,
+  "group": "Belarus and Russia",
+  "indicator": "Bandymai kirsti sieną iš Baltarusijos",
+  "status": "Elevated",
+  "trend": "Easing",
+  "note": "Iki šiol paskelbtos Latvijos valstybės sienos apsaugos tarnybos dienos ataskaitos rodo, kad nuo lapkričio 23 d. prie Baltarusijos sienos nesustabdytas nė vienas asmuo; šių metų suma lieka 13 035. Lietuvos suma – apie 1 980, o Lenkija iki lapkričio 24 d. užfiksavo 482 bandymus – daugiau nei 98 proc. mažiau nei pernai. Žiemos atoslūgiai anksčiau baigdavosi naujomis bangomis.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-13|smuggling",
+  "date": "2026-12-13",
+  "order": 2,
+  "group": "Belarus and Russia",
+  "indicator": "Kontrabandininkų tinklai ir organizuotas sienos kirtimas",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Nuo gruodžio 9 d. šiaurės Lietuvoje sustabdyto sunkvežimio su 120 žmonių apie naują organizuotą atvejį nepranešta; jo vairuotojas, 23 metų Serbijos pilietis, suimtas ir nenuteistas.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-13|russia-border",
+  "date": "2026-12-13",
+  "order": 3,
+  "group": "Belarus and Russia",
+  "indicator": "Siena su Rusija: Estija, Latvija, Suomija",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Apie migrantų judėjimą prie sienų su Rusija nepranešta. Estijos kelių pasienio punktai lieka uždaryti; Latvija nuo gruodžio 15 d. pradeda skenuoti visas iš Rusijos atvykstančias transporto priemones ir krovinius. Suomijos siena lieka uždaryta, o gruodžio 12 d. jos sausumos pajėgų vadas paskelbė planus įtvirtinti jos dalis.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-13|eu-solidarity",
+  "date": "2026-12-13",
+  "order": 4,
+  "group": "EU and Schengen",
+  "indicator": "ES solidarumo ir perkėlimo sprendimai",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujo sprendimo nėra. Taryba 2027 m. fondą oficialiai turėtų priimti gruodžio 15 d.: orientacinis dydis – 30 000 perkėlimų, iš kurių įsipareigota apie 10 700. Estija 2027 m. neturi prisidėti, o Lietuva planuoja mokėti, o ne perkelti.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-13|transfers",
+  "date": "2026-12-13",
+  "order": 5,
+  "group": "EU and Schengen",
+  "indicator": "Perdavimai atgal į Baltijos šalis",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujo atvejo ar plano nėra. Latvija sako šiais metais atgal priėmusi 1 388 žmones, kurie, kirtę jos sieną, buvo rasti kitose ES šalyse; Lietuva grąžino Latvijai 120 žmonių iš gruodžio 9 d. sunkvežimio. Tai teisėti grąžinimai pagal ES atsakomybės taisykles ir kaimynių susitarimus, o ne perdavimai, organizuoti kitų valstybių migrantams perkelti.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-13|schengen-checks",
+  "date": "2026-12-13",
+  "order": 6,
+  "group": "EU and Schengen",
+  "indicator": "Patikros Šengeno erdvės viduje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Lenkijos patikros pasienyje su Lietuva ir Vokietija tęsiasi iki 2027 m. kovo 30 d., o Vokietijos – visose jos sausumos sienose iki 2027 m. kovo 15 d. Lietuvos prezidentas nenori patikrų Latvijos pasienyje; vidaus reikalų ministras vietoj to paprašė Latvijos apsaugoti savo centrus.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-13|onward-routes",
+  "date": "2026-12-13",
+  "order": 7,
+  "group": "EU and Schengen",
+  "indicator": "Tranzito maršrutai per Baltijos šalis",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Lietuvos pasienio tarnyba skaičiuoja 2 349 šiais metais sulaikytus žmones, kurie į Latviją pateko iš Baltarusijos ir bandė keliauti į vakarus, palyginti su 1 288 per visus 2025 m. Latvijos vidaus reikalų ministras sako, kad šiais metais daugiau nei 1 700 žmonių be leidimo paliko jos prieglobsčio centrus.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-13|asylum-capacity",
+  "date": "2026-12-13",
+  "order": 8,
+  "group": "Domestic",
+  "indicator": "Prieglobsčio prašymai ir priėmimo pajėgumai",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Iki lapkričio 29 d. Latvija gavo 1 444 prieglobsčio prašymus – daugiau nei per visus 2025 m. Gruodžio 15 d. jos Vyriausybė turi svarstyti nepaprastąją padėtį iki kovo 14 d., pagal kurią Mucenieki (nuo gruodžio 15 d.) ir Liepna (nuo sausio 15 d.) taptų uždarais Valstybės sienos apsaugos tarnybos objektais; sprendimo dar nėra.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-13|law-rights",
+  "date": "2026-12-13",
+  "order": 9,
+  "group": "Domestic",
+  "indicator": "Apgręžimo įstatymas, teismai ir teisės",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujo sprendimo ar pareiškimo nėra. Uždari centrai atimtų laisvę prieglobsčio prašytojams kaip grupei, o tai turi atitikti ES priėmimo taisykles; lapkritį Europos Žmogaus Teisių Teismas nustatė pažeidimus dėl Latvijos vykdyto vaikų sulaikymo apgyvendinimo centre. Viešo UNHCR, Latvijos ombudsmeno ar vietos NVO atsako nerasta.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-13|narratives",
+  "date": "2026-12-13",
+  "order": 10,
+  "group": "Information",
+  "indicator": "Dezinformacija ir retorika apie migraciją",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Kai kurie užsienio leidiniai Lietuvoje sustabdytus 120 žmonių apibūdina kaip tiesiai per Baltarusijos sieną atgabentus kontrabandos būdu, nors jie buvo užregistruoti Latvijos prieglobsčio centruose. Latvijos vidaus reikalų ministro centrų gyventojų apibūdinimas kaip saugumo rizikos lieka nepagrįstas paskelbtais duomenimis.",
+  "evidence": "Analizė"
  }
 ]

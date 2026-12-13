@@ -1128,5 +1128,45 @@
   "evidence": "Official statement",
   "corroboration": "Council press release; InfoMigrants and EU Perspectives.",
   "analysis": "No rule forces a Baltic state to accept relocated people: states can choose payments or other support instead."
+ },
+ {
+  "key": "2026-12-13|latvia-cabinet",
+  "date": "2026-12-13",
+  "order": 1,
+  "title": "Latvian cabinet to weigh closed asylum centres on Tuesday",
+  "summary": "Latvia's interior ministry will ask the government on 15 December to declare a state of emergency until 14 March so that the Mucenieki and Liepna centres can become closed State Border Guard facilities. Interior Minister Jānis Dombrava says people who entered illegally should lose free movement while their claims are pending.",
+  "evidence": "Official statement",
+  "corroboration": "LSM, S Ziņas and reflect.ee, based on the ministry's statements and draft order.",
+  "analysis": "If adopted, the order would be a significant change for asylum seekers in Latvia and is likely to be challenged; it would also be the first concrete Baltic response to the onward-movement problem that does not involve internal Schengen checks."
+ },
+ {
+  "key": "2026-12-13|eu-pool-adoption",
+  "date": "2026-12-13",
+  "order": 2,
+  "title": "EU set to adopt 2027 solidarity pool",
+  "summary": "The Council is expected formally to adopt on 15 December the 2027 solidarity pool agreed politically on 3 December: a reference of 30,000 relocations or €600 million, with about 10,700 relocations and €157 million actually pledged. Cyprus, Greece, Italy and Spain are the beneficiaries; Estonia is exempt; Lithuania plans to pay rather than relocate.",
+  "evidence": "Official statement",
+  "corroboration": "Council of the EU press release and policy page; reporting by EU Perspectives.",
+  "analysis": "Adoption is a formality; it creates no obligation for any Baltic state to accept migrants, because each state chooses how to contribute."
+ },
+ {
+  "key": "2026-12-13|belarus-quiet",
+  "date": "2026-12-13",
+  "order": 3,
+  "title": "Belarus border remains quiet",
+  "summary": "Latvia's latest published daily reports show no one stopped at the Belarus border since 23 November, with this year's total at 13,035. Poland's buffer zone along the Belarus border runs to 27 February, with attempts this year down over 98%.",
+  "evidence": "Official statement",
+  "corroboration": "Latvian State Border Guard reports; Polish interior ministry figures via Polish media.",
+  "analysis": "The lull is real but seasonal patterns and Belarusian policy can change quickly; daily figures are uneven and should not be compared like a complete series."
+ },
+ {
+  "key": "2026-12-13|lorry-misreported",
+  "date": "2026-12-13",
+  "order": 4,
+  "title": "120-person lorry case misreported abroad",
+  "summary": "Several foreign outlets have described the 120 people stopped in northern Lithuania on 9 December as smuggled across the border from Belarus. Lithuanian and Latvian authorities say the group had applied for asylum in Latvia, left the Mucenieki and Liepna centres and crossed the internal Latvia–Lithuania border; they have since been returned to Latvia.",
+  "evidence": "Official statement",
+  "corroboration": "Lithuania's State Border Guard Service via LRT, Euronews and InfoMigrants.",
+  "analysis": "Most had originally entered the EU from Belarus, so Belarus is part of the story, but the case is about onward movement inside Schengen, not a new breach of the Belarus border."
  }
 ]

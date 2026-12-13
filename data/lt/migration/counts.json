@@ -1038,5 +1038,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "Nuo vakar naujai pastebėtų ar plintančių nėra."
+ },
+ {
+  "key": "2026-12-13|organised",
+  "date": "2026-12-13",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "Naujų nuo ankstesnio leidimo nėra."
+ },
+ {
+  "key": "2026-12-13|measures",
+  "date": "2026-12-13",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "Priimtų nėra; Latvijos nepaprastosios padėties įsakymo projektas dėl uždarų prieglobsčio centrų teikiamas Vyriausybei gruodžio 15 d."
+ },
+ {
+  "key": "2026-12-13|eu",
+  "date": "2026-12-13",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "Naujų nėra; oficialiai 2027 m. fondą numatoma priimti gruodžio 15 d."
+ },
+ {
+  "key": "2026-12-13|transfers",
+  "date": "2026-12-13",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "Naujo atvejo, plano ar susitarimo nepranešta."
+ },
+ {
+  "key": "2026-12-13|claims",
+  "date": "2026-12-13",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "Nuo vakar naujai plintančių nėra; klaidinantis gruodžio 9 d. sunkvežimio atvejo apibūdinimas „atgabenti iš Baltarusijos“ pasirodė gruodžio 10 d. ir yra stebimas, bet neįskaičiuotas."
  }
 ]

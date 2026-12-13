@@ -2658,5 +2658,65 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "Lenkijos policijos pareiškimas, apie kurį pranešė „Notes from Poland“ ir „UA News“.",
   "analysis": "Atitinka ir Lietuvos grėsmių vertinime aprašytą modelį, kai Rusijos tarnybos internetu verbuoja jaunus ar pažeidžiamus žmones pigioms operacijoms. Įtariamasis nenuteistas."
+ },
+ {
+  "key": "2026-12-13|kaliningrad-airlift",
+  "date": "2026-12-13",
+  "order": 1,
+  "title": "Rekordinis Rusijos oro tiltas į Karaliaučiaus sritį",
+  "summary": "Rusijos karinę aviaciją stebintis atvirųjų šaltinių analitikas užfiksavo šešis Karaliaučiaus srityje nusileidusius transporto lėktuvus Il-76 gruodžio 9 d. – dvigubai daugiau nei ankstesnis vienos dienos rekordas nuo stebėjimo pradžios 2025 m. vasarį, – po to dar penkis ir An-124 gruodžio 10 d. ir dar tris gruodžio 11 d.: mažiausiai 14 Il-76 per tris dienas. Pranešama, kad du iš jų lydėjo NATO greitojo reagavimo naikintuvai.",
+  "evidence": "Vaizdai ar dokumentai",
+  "corroboration": "Viešus skrydžių stebėjimo duomenis perteikė „Militarnyi“, UNITED24 Media ir kiti; visi remiasi tuo pačiu analitiku. Nė vienas Rusijos, NATO ar Baltijos šalių pareigūnas nepatvirtino ir nekomentavo. Stebėjimo priemonės užfiksuoja tik dalį tokio eismo.",
+  "analysis": "Tai pirmasis pastebimas žingsnis po gruodžio 10 d. Putino nurodymo, todėl jį verta atidžiai stebėti. Tačiau transporto skrydžiai gali gabenti karius, oro gynybos dalis, atsargas ar rotuojamą personalą; be oficialaus patvirtinimo ar vaizdų, kas atgabenta, tai pagrindžia „vykstantį stiprinimą“, o ne „telkimą puolimui“."
+ },
+ {
+  "key": "2026-12-13|sikorski-nuclear",
+  "date": "2026-12-13",
+  "order": 2,
+  "title": "Lenkija Rusijos branduolinius ginklus Karaliaučiaus srityje vadina realia grėsme",
+  "summary": "Gruodžio 11 d. Varšuvoje kartu su ES vyriausiąja įgaliotine užsienio politikai Kaja Kallas kalbėjęs Lenkijos užsienio reikalų ministras Radosławas Sikorskis sakė, kad Rusija Karaliaučiaus srityje laiko taktinius branduolinius ginklus ir turi priemonių juos panaudoti prieš kelias Europos sostines. Jis sakė, kad sąjungininkės gali rengti pratybas savo teritorijoje, bet neturi jokių kėslų jokiai Rusijos daliai. Kallas sakė, kad Rusijos hibridinių atakų daugėja.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Iš spaudos konferencijos pranešė TVP World, „Ukrainska pravda“, NV ir kiti.",
+  "analysis": "Aštrus viešas įspėjimas, o ne nauji žvalgybos duomenys: branduolinį ginklą galinčių nešti sistemų buvimas Karaliaučiaus srityje seniai laikomas savaime suprantamu, o Sikorskis nesakė, kad kas nors pasikeitė. Tai taip pat atsakas į Maskvos teiginį, kad Vakarai planuoja užimti eksklavą."
+ },
+ {
+  "key": "2026-12-13|finland-fortify",
+  "date": "2026-12-13",
+  "order": 3,
+  "title": "Suomija planuoja įtvirtintas zonas pasienyje su Rusija",
+  "summary": "Gruodžio 12 d. Suomijos sausumos pajėgų vadas generolas leitenantas Pasi Välimäki „Yle“ sakė, kad dalis 1 340 km rytinės sienos bus įtvirtinta daugiasluoksnėmis užtvaromis ir nepilotuojamomis sistemomis, remiantis Ukrainos pamokomis, sutelkiant dėmesį į vietas, kuriomis užpuolikui tektų naudotis, o ne į ištisinę liniją. Rusijos valstybinė žiniasklaida citavo Rusijos ambasadorių, sakiusį, kad Rusija imsis priemonių atsakydama į Suomijos militarizaciją.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "„Yle“ interviu perteikė „Ukrainska pravda“ ir UNITED24 Media; Rusijos pateikimą skelbė „Sputnik“ ir EADaily.",
+  "analysis": "Gynybinis ilgalaikis planas, o ne reakcija į konkrečią grėsmę. Tikėtina, kad Rusijos žiniasklaida jį pateiks kaip provokaciją; apie Rusijos karinį žingsnį prie Suomijos nepranešta."
+ },
+ {
+  "key": "2026-12-13|isw-front",
+  "date": "2026-12-13",
+  "order": 4,
+  "title": "ISW: Rusijos puolimai Ukrainoje tebėra riboti",
+  "summary": "Karo studijų instituto gruodžio 12 d. vertinime aprašomi tęsiami riboti Rusijos puolimai su nedideliu arba jokiu pažangumu keliuose ruožuose, smarkiai išaugęs Rusijos sklandančiųjų bombų naudojimas ir Rusijos teiginiai apie artėjimą prie Zaporižios, kuriuos ISW vadina išgalvotais. Dieną anksčiau ISW grynąjį Rusijos prieaugį šiais metais įvertino apie 83 kv. km.",
+  "evidence": "Analizė",
+  "corroboration": "ISW vertinimus apibendrino „Mezha“ ir „Ukrainska pravda“; ISW yra nepriklausomas JAV analitinis centras.",
+  "analysis": "Svarbu Baltijos bazinei linijai: frontas, kuris vis dar sugeria Rusijos pajėgas, prieštarauja artimiausio laikotarpio perkreipimui Baltijos šalių link, net ir stiprinant Karaliaučiaus sritį."
+ },
+ {
+  "key": "2026-12-13|euvsdisinfo-qa",
+  "date": "2026-12-13",
+  "order": 5,
+  "title": "ES dezinformacijos skyrius: Putino tiesioginė linija skleidė netikrą stenogramą",
+  "summary": "Gruodžio 11 d. ES Rytų strateginės komunikacijos darbo grupė (EUvsDisinfo) sakė, kad Putinas per metinę tiesioginę liniją išpūtė suklastotą Macrono ir Burnhamo stenogramą ir tvirtino, kad Vakarų priešiškumas nepalieka Rusijai kito pasirinkimo, kaip tik toliau kariauti.",
+  "evidence": "Analizė",
+  "corroboration": "EUvsDisinfo analizė; sutampa su ankstesnėmis „Meduzos“ išvadomis ir Didžiosios Britanijos bei Prancūzijos paneigimais.",
+  "analysis": "Patvirtina, kad Karaliaučiaus srities „aneksijos sąmokslo“ naratyvą dabar skleidžia pati Rusijos valstybės viršūnė, o tai svarbu, nes tas pats naratyvas naudojamas stiprinimui pateisinti."
+ },
+ {
+  "key": "2026-12-13|nato-arf",
+  "date": "2026-12-13",
+  "order": 6,
+  "title": "Vokietijos žiniasklaida: atsvara yra NATO reagavimo pajėgos",
+  "summary": "Šveicarijos ir Vokietijos žiniasklaida („Blick“, remdamasis „t-online“) NATO sąjungininkų reagavimo pajėgas – apie 40 000 karių, kurių pirmieji elementai gali būti dislokuoti per maždaug dešimt dienų – apibūdina kaip pagrindinę Aljanso priemonę sustabdyti bet kokį greitą Rusijos žingsnį rytiniame flange.",
+  "evidence": "Analizė",
+  "corroboration": "Žiniasklaidos analizė, grįsta viešai prieinama NATO informacija; naujo NATO sprendimo nėra.",
+  "analysis": "Naudingas kontekstas, o ne žinia apie dislokavimą: NATO nepaskelbė jokio laikysenos pokyčio reaguodama į Karaliaučiaus sritį."
  }
 ]

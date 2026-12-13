@@ -2658,5 +2658,65 @@
   "evidence": "Official statement",
   "corroboration": "Polish police statement reported by Notes from Poland and UA News.",
   "analysis": "Fits the pattern, also described in Lithuania's threat assessment, of Russian services recruiting young or vulnerable people online for low-cost operations. The suspect has not been convicted."
+ },
+ {
+  "key": "2026-12-13|kaliningrad-airlift",
+  "date": "2026-12-13",
+  "order": 1,
+  "title": "Record Russian airlift into Kaliningrad",
+  "summary": "An open-source analyst who tracks Russian military aviation recorded six Il-76 transports landing in Kaliningrad on 9 December, double the previous one-day high since monitoring began in February 2025, followed by five more and an An-124 on 10 December and three more on 11 December: at least 14 Il-76s in three days. Two of the aircraft were reportedly escorted by NATO quick-reaction fighters.",
+  "evidence": "Imagery or documents",
+  "corroboration": "Public flight-tracking data relayed by Militarnyi, UNITED24 Media and others; all trace back to the same analyst. No Russian, NATO or Baltic official has confirmed or commented. Trackers capture only part of such traffic.",
+  "analysis": "This is the first observable step after Putin's 10 December order, so it deserves close watching. But transport flights can carry troops, air-defence parts, supplies or rotating personnel; without official confirmation or imagery of what arrived, it supports 'reinforcement under way' and not 'build-up for an attack'."
+ },
+ {
+  "key": "2026-12-13|sikorski-nuclear",
+  "date": "2026-12-13",
+  "order": 2,
+  "title": "Poland calls Russian nuclear weapons in Kaliningrad a real threat",
+  "summary": "Speaking in Warsaw on 11 December alongside EU foreign policy chief Kaja Kallas, Polish Foreign Minister Radosław Sikorski said Russia keeps tactical nuclear weapons in Kaliningrad and has the means to use them against several European capitals. He said allies may exercise on their own territory but have no designs on any part of Russia. Kallas said Russian hybrid attacks are increasing.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by TVP World, Ukrainska Pravda, NV and others from the press conference.",
+  "analysis": "A pointed public warning rather than new intelligence: the presence of nuclear-capable systems in Kaliningrad has long been assumed, and Sikorski did not say anything had changed. It also answers Moscow's claim that the West plans to seize the exclave."
+ },
+ {
+  "key": "2026-12-13|finland-fortify",
+  "date": "2026-12-13",
+  "order": 3,
+  "title": "Finland plans fortified zones on Russian border",
+  "summary": "Finland's army commander, Lieutenant General Pasi Välimäki, told Yle on 12 December that parts of the 1,340 km eastern border will be fortified with layered barriers and unmanned systems, drawing on lessons from Ukraine, focused on areas an attacker would need to use rather than a continuous line. Russian state media quoted Russia's ambassador as saying Russia would take measures in response to Finland's militarisation.",
+  "evidence": "Official statement",
+  "corroboration": "Yle interview reported by Ukrainska Pravda and UNITED24 Media; Sputnik and EADaily carried the Russian framing.",
+  "analysis": "A defensive, long-term plan rather than a reaction to a specific threat. Expect Russian media to present it as provocation; no Russian military move near Finland has been reported."
+ },
+ {
+  "key": "2026-12-13|isw-front",
+  "date": "2026-12-13",
+  "order": 4,
+  "title": "ISW: Russian offensives in Ukraine still limited",
+  "summary": "The Institute for the Study of War's 12 December assessment describes continued limited Russian attacks with few or no advances in several sectors, a sharp rise in Russian glide-bomb use, and Russian claims about nearing Zaporizhzhia that it calls fictitious. A day earlier ISW put Russia's net gains this year at about 83 sq km.",
+  "evidence": "Analysis",
+  "corroboration": "ISW assessments summarised by Mezha and Ukrainska Pravda; ISW is an independent US think tank.",
+  "analysis": "Relevant to the Baltic baseline: a front that still absorbs Russia's forces argues against a near-term redirection toward the Baltic states, even as Kaliningrad is reinforced."
+ },
+ {
+  "key": "2026-12-13|euvsdisinfo-qa",
+  "date": "2026-12-13",
+  "order": 5,
+  "title": "EU disinformation unit: Putin's Q&A spread the fake transcript",
+  "summary": "The EU's East StratCom Task Force (EUvsDisinfo) said on 11 December that Putin used his annual Direct Line to amplify the forged Macron–Burnham transcript and to argue that Western hostility leaves Russia no choice but to keep fighting.",
+  "evidence": "Analysis",
+  "corroboration": "EUvsDisinfo analysis; consistent with earlier findings by Meduza and the British and French denials.",
+  "analysis": "Confirms that the Kaliningrad 'annexation plot' narrative is now being carried at the very top of the Russian state, which matters because the same narrative is used to justify the reinforcement."
+ },
+ {
+  "key": "2026-12-13|nato-arf",
+  "date": "2026-12-13",
+  "order": 6,
+  "title": "German media: NATO's reaction force is the counterweight",
+  "summary": "Swiss and German media (Blick, citing t-online) describe NATO's Allied Reaction Force, about 40,000 troops whose first elements can deploy within about ten days, as the alliance's main tool to stop any rapid Russian move on the eastern flank.",
+  "evidence": "Analysis",
+  "corroboration": "Media analysis based on public NATO information; no new NATO decision.",
+  "analysis": "Useful context, not news of a deployment: NATO has announced no change in posture in response to Kaliningrad."
  }
 ]

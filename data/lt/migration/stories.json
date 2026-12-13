@@ -1128,5 +1128,45 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "Tarybos pranešimas spaudai; „InfoMigrants“ ir „EU Perspectives“.",
   "analysis": "Jokia taisyklė neverčia Baltijos šalies priimti perkeliamų žmonių: valstybės vietoj to gali rinktis mokėjimus ar kitą paramą."
+ },
+ {
+  "key": "2026-12-13|latvia-cabinet",
+  "date": "2026-12-13",
+  "order": 1,
+  "title": "Antradienį Latvijos Vyriausybė svarstys uždarus prieglobsčio centrus",
+  "summary": "Gruodžio 15 d. Latvijos vidaus reikalų ministerija paprašys Vyriausybės paskelbti nepaprastąją padėtį iki kovo 14 d., kad Muceniekų ir Liepnos centrai taptų uždarais Valstybės sienos apsaugos tarnybos objektais. Vidaus reikalų ministras Jānis Dombrava sako, kad neteisėtai atvykę žmonės, kol nagrinėjami jų prašymai, turėtų netekti judėjimo laisvės.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "LSM, „S Ziņas“ ir reflect.ee, remiantis ministerijos pareiškimais ir įsakymo projektu.",
+  "analysis": "Priimtas įsakymas būtų reikšmingas pokytis prieglobsčio prašytojams Latvijoje ir tikėtinai būtų ginčijamas; tai taip pat būtų pirmasis konkretus Baltijos šalių atsakas į tolesnio judėjimo problemą be patikrų Šengeno vidaus sienose."
+ },
+ {
+  "key": "2026-12-13|eu-pool-adoption",
+  "date": "2026-12-13",
+  "order": 2,
+  "title": "ES ruošiasi priimti 2027 m. solidarumo fondą",
+  "summary": "Gruodžio 15 d. Taryba turėtų oficialiai priimti gruodžio 3 d. politiškai sutartą 2027 m. solidarumo fondą: orientacinis dydis – 30 000 perkėlimų arba 600 mln. eurų, faktiškai įsipareigota apie 10 700 perkėlimų ir 157 mln. eurų. Naudos gavėjos – Kipras, Graikija, Italija ir Ispanija; Estija atleista; Lietuva planuoja mokėti, o ne perkelti.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "ES Tarybos pranešimas spaudai ir politikos puslapis; „EU Perspectives“ pranešimai.",
+  "analysis": "Priėmimas yra formalumas; jis nesukuria jokios prievolės Baltijos šalims priimti migrantų, nes kiekviena valstybė pati renkasi, kaip prisidėti."
+ },
+ {
+  "key": "2026-12-13|belarus-quiet",
+  "date": "2026-12-13",
+  "order": 3,
+  "title": "Baltarusijos pasienis lieka ramus",
+  "summary": "Naujausios paskelbtos Latvijos dienos ataskaitos rodo, kad nuo lapkričio 23 d. prie Baltarusijos sienos nesustabdytas nė vienas asmuo, o šių metų suma – 13 035. Lenkijos buferinė zona prie Baltarusijos sienos galioja iki vasario 27 d., o bandymų šiais metais sumažėjo daugiau nei 98 proc.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Latvijos valstybės sienos apsaugos tarnybos ataskaitos; Lenkijos vidaus reikalų ministerijos duomenys per Lenkijos žiniasklaidą.",
+  "analysis": "Atoslūgis tikras, tačiau sezoniniai modeliai ir Baltarusijos politika gali greitai pasikeisti; dienos duomenys netolygūs ir neturėtų būti lyginami kaip išsami seka."
+ },
+ {
+  "key": "2026-12-13|lorry-misreported",
+  "date": "2026-12-13",
+  "order": 4,
+  "title": "120 žmonių sunkvežimio atvejis užsienyje pateikiamas klaidingai",
+  "summary": "Keli užsienio leidiniai gruodžio 9 d. šiaurės Lietuvoje sustabdytus 120 žmonių apibūdino kaip per sieną iš Baltarusijos atgabentus kontrabandos būdu. Lietuvos ir Latvijos institucijos sako, kad grupė buvo paprašiusi prieglobsčio Latvijoje, paliko Muceniekų ir Liepnos centrus ir kirto Latvijos ir Lietuvos vidaus sieną; nuo to laiko jie grąžinti Latvijai.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Lietuvos valstybės sienos apsaugos tarnyba per LRT, „Euronews“ ir „InfoMigrants“.",
+  "analysis": "Dauguma iš pradžių į ES pateko iš Baltarusijos, todėl Baltarusija yra istorijos dalis, tačiau šis atvejis susijęs su tolesniu judėjimu Šengeno erdvėje, o ne nauju Baltarusijos sienos pažeidimu."
  }
 ]

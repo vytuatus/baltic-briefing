@@ -2990,5 +2990,71 @@
   "conflict": "ISW vertina grynąjį Rusijos prieaugį šiais metais apie 83 kv. km; CŽV direktorius apibūdina aklavietę.",
   "verdict": "Disputed",
   "verdict_note": "Nepriklausomas žemėlapių sudarymas prieštarauja skaičiui dviem eilėmis; tai svarbu sprendžiant, ar Rusija gali atlaisvinti pajėgas."
+ },
+ {
+  "key": "2026-12-13|c21",
+  "date": "2026-12-13",
+  "order": 1,
+  "claim": "Gruodžio 9–11 d. Rusija smarkiai padidino karinių transporto skrydžių į Karaliaučiaus sritį skaičių – nusileido mažiausiai 14 Il-76",
+  "claimed_by": "Atvirųjų šaltinių skrydžių stebėjimo analitikas, kurį perteikė „Militarnyi“, UNITED24 Media ir kiti",
+  "evidence": "Vaizdai ar dokumentai",
+  "conflict": "Daug leidinių kartoja vieną šaltinį; nė vienas Rusijos, NATO ar Baltijos šalių pareigūnas nepatvirtino skrydžių ir nepasakė, ką jie gabeno.",
+  "verdict": "Likely",
+  "verdict_note": "Nuoseklūs vieši stebėjimo duomenys ir paties Putino nurodymas stiprinti daro skrydžius patikimus; tikslas ir krovinys nežinomi."
+ },
+ {
+  "key": "2026-12-13|c14",
+  "date": "2026-12-13",
+  "order": 2,
+  "claim": "Rusija planuoja Karaliaučiaus srityje naują bendrųjų pajėgų armiją, turinčią daugiau nei 40 000 karių",
+  "claimed_by": "Prezidentas Zelenskis, remdamasis Ukrainos karine žvalgyba (HUR)",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Nė vienas Baltijos šalių, Lenkijos ar NATO pareigūnas to nepatvirtino; Lenkijos užsienio reikalų ministras minėjo tik „pranešimus“. Naujas oro tiltas rodo veiklą, bet ne jos mastą.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Tikėtina kaip ilgalaikis planas, tačiau dokumentai nepaskelbti, o šaltinis suinteresuotas pabrėžti grėsmę."
+ },
+ {
+  "key": "2026-12-13|c22",
+  "date": "2026-12-13",
+  "order": 3,
+  "claim": "Rusija Karaliaučiaus srityje laiko taktinius branduolinius ginklus, galinčius pasiekti kelias Europos sostines",
+  "claimed_by": "Lenkijos užsienio reikalų ministras Radosławas Sikorskis",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Rusija nei patvirtina, nei paneigia branduolinių galvučių buvimą eksklave; žinoma, kad ten dislokuotos branduolinį ginklą galinčios nešti raketos „Iskander“, o atvirųjų šaltinių analitikai seniai nurodo modernizuotą saugyklą.",
+  "verdict": "Likely",
+  "verdict_note": "Branduolinį ginklą galinčios nešti sistemos patvirtintos; galvučių buvimas plačiai vertinamas, bet viešai neįrodytas."
+ },
+ {
+  "key": "2026-12-13|c1",
+  "date": "2026-12-13",
+  "order": 4,
+  "claim": "Didžioji Britanija ir Prancūzija planuoja iki 2027 m. pradžios blokuoti ir galbūt aneksuoti Karaliaučiaus sritį",
+  "claimed_by": "Rusijos gynybos ministerija, Kremlius, prezidentas Putinas, Rusijos valstybinė žiniasklaida",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Didžioji Britanija ir Prancūzija sako, kad tokio pokalbio nebuvo; Europos Komisija sako, kad tranzitas visada buvo išlaikytas; EUvsDisinfo sako, kad Putinas pakartojo teiginį per metinę tiesioginę liniją.",
+  "verdict": "Unsupported",
+  "verdict_note": "Remiasi tik dokumentu, kurį faktų tikrintojai ir abiejų šalių vyriausybės vadina suklastotu."
+ },
+ {
+  "key": "2026-12-13|c2",
+  "date": "2026-12-13",
+  "order": 5,
+  "claim": "Nutekinta Macrono ir Burnhamo pokalbio stenograma yra tikra",
+  "claimed_by": "Kremliaus atstovas, Rusijos užsienio reikalų ministerija, Valstybės Dūma",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Dauningo gatvė ir Eliziejaus rūmai ją vadina netikra; „Meduza“ ir EUvsDisinfo ją atseka iki anoniminio internetinio įrašo, kurį išpūtė Rusijos pareigūnai.",
+  "verdict": "False",
+  "verdict_note": "Paneigta abiejų vyriausybių ir prieštarauja nepriklausomai analizei."
+ },
+ {
+  "key": "2026-12-13|c18",
+  "date": "2026-12-13",
+  "order": 6,
+  "claim": "Ukraina planuoja oro ir jūrų dronais kelti grėsmę Karaliaučiaus sričiai ar ją izoliuoti",
+  "claimed_by": "Rusijos gynybos ministerija, Kremlius (Ušakovo pasakojimas apie Putino ir Trumpo pokalbį)",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Jokia Ukrainos ataka prieš Karaliaučiaus sritį nepatvirtinta; Lietuva ir Lenkija sako neleidusios naudoti savo oro erdvės atakoms prieš Rusiją.",
+  "verdict": "Unsupported",
+  "verdict_note": "Viešų įrodymų nėra; teiginys pirmą kartą pasirodė kartu su suklastota stenograma."
  }
 ]
