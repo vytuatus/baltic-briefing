@@ -2718,5 +2718,55 @@
   "evidence": "Analysis",
   "corroboration": "Media analysis based on public NATO information; no new NATO decision.",
   "analysis": "Useful context, not news of a deployment: NATO has announced no change in posture in response to Kaliningrad."
+ },
+ {
+  "key": "2026-12-14|sarmat",
+  "date": "2026-12-14",
+  "order": 1,
+  "title": "Putin: Sarmat missile on combat duty",
+  "summary": "In a state-television interview broadcast on 13 December, Putin said Russia's armed forces and industry had placed the RS-28 Sarmat intercontinental missile on combat duty a couple of months ago, adding that he had not mentioned it at his 10 December press conference. The missile, meant to replace Soviet-era heavy missiles, is years behind schedule; Russia announced a successful test in May.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by TASS and widely relayed (Militarnyi, Business Standard, The Moscow Times). There is no independent confirmation of full combat readiness; IISS said in June that satellite images suggested the missile was beginning service at Uzhur in Siberia, but could not confirm it.",
+  "analysis": "This is a strategic weapon aimed mainly at the United States, not a Baltic-specific capability. Its timing, in the middle of the Kaliningrad campaign, fits the nuclear signalling that Lithuania's threat assessment describes. Putin has overstated Sarmat's readiness before, so the claim should be treated with caution."
+ },
+ {
+  "key": "2026-12-14|rg-nuclear",
+  "date": "2026-12-14",
+  "order": 2,
+  "title": "State-paper commentator claims warheads in Kaliningrad",
+  "summary": "A military commentator writing in Rossiyskaya Gazeta, the Russian government's official daily, claimed on 11 December that Russia had placed nuclear warheads for the Iskander missiles in Kaliningrad for the first time in modern history. The same piece played down Ukraine's figure of a 40,000-strong army, saying Russia is only turning its existing army corps there into an army.",
+  "evidence": "Unverified claim",
+  "corroboration": "Reported on 13 December by Militarnyi and Euromaidan Press. The Kremlin and Defence Ministry have made no statement. Poland's foreign minister said on 11 December that Russia stores tactical nuclear weapons in the exclave, and Lithuanian officials said as early as 2022 that such weapons were already there.",
+  "analysis": "A commentary in a government paper lets Moscow send a nuclear message without owning it. If Lithuanian officials were right in 2022, the 'first time' claim is itself doubtful. It adds to the information pressure but does not show a change in what is actually deployed."
+ },
+ {
+  "key": "2026-12-14|isw-pressure",
+  "date": "2026-12-14",
+  "order": 3,
+  "title": "ISW: Kaliningrad talk is a pressure campaign",
+  "summary": "The Institute for the Study of War's 13 December assessment noted the reported surge in heavy transport flights into Kaliningrad since 9 December, but judged that the Kremlin is likely using talk of a build-up mainly to raise Western threat perceptions and weaken European support for Ukraine. It also assessed that Moscow wants to tie down Western air defences in Europe during its winter strike campaign against Ukraine.",
+  "evidence": "Analysis",
+  "corroboration": "ISW's flight data come from the same open-source reporting already covered here. Its reading matches Lithuania's defence minister, who said earlier this month that Russia keeps threatening Europe but intelligence shows no troop movements.",
+  "analysis": "ISW does not dismiss the flights; it separates the real but modest reinforcement from the much larger story Moscow wants Europe to believe. That distinction is the key one for readers: a louder message is not the same as a bigger threat on the ground."
+ },
+ {
+  "key": "2026-12-14|finland-garrisons",
+  "date": "2026-12-14",
+  "order": 4,
+  "title": "Finland: Russian bases rising fast, troops still in Ukraine",
+  "summary": "Finland's army commander, Lieutenant General Pasi Välimäki, told Yle on 12 December that Russia is building new garrisons and other military infrastructure behind Finland's border surprisingly fast. He added that nearly all the soldiers meant for those bases are fighting in Ukraine and that many will not return, and said Finland plans fortified zones on its side.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by Yle and relayed by The Defense Post and others; Reuters reported satellite imagery of expanding Russian sites near Finland on 4 December. Russian state media present Finland's fortification plan as hostile.",
+  "analysis": "This is the clearest official description of the long-term picture: infrastructure is being built now, but the forces to fill it are still committed in Ukraine. It matches the baseline judgement of a low near-term threat and a growing longer-term one."
+ },
+ {
+  "key": "2026-12-14|kagan-warning",
+  "date": "2026-12-14",
+  "order": 5,
+  "title": "US analyst warns of attack 'within weeks'",
+  "summary": "In an essay for The Atlantic, summarised on 14 December by Ukraine's Mezha, Brookings senior fellow Robert Kagan argued that Russia may be preparing military pressure or aggression against European states and that the danger could become real within weeks. He pointed to Moscow's Kaliningrad accusations, sabotage in Europe and uncertainty about the US role.",
+  "evidence": "Commentary",
+  "corroboration": "No government or intelligence service has publicly backed a timeline of weeks. Denmark's defence intelligence said in September there was a low but growing risk of a limited attack in the coming months; NATO and Baltic officials say there is no sign of imminent preparations.",
+  "analysis": "Kagan is a respected analyst and his warning about intentions deserves attention, but it is an argument, not new evidence. It should not be read as an intelligence finding."
  }
 ]

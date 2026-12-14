@@ -3056,5 +3056,82 @@
   "conflict": "No Ukrainian attack on Kaliningrad has been confirmed; Lithuania and Poland say they have not allowed their airspace to be used for attacks on Russia.",
   "verdict": "Unsupported",
   "verdict_note": "No public evidence; the claim first appeared alongside the forged transcript."
+ },
+ {
+  "key": "2026-12-14|c23",
+  "date": "2026-12-14",
+  "order": 1,
+  "claim": "Russia has placed nuclear warheads in Kaliningrad for the first time in modern history",
+  "claimed_by": "Aleksey Ramm, military commentator for the Russian government daily Rossiyskaya Gazeta",
+  "evidence": "Unverified claim",
+  "conflict": "No official Russian confirmation. Lithuanian officials said in 2022 that non-strategic nuclear weapons were already in the region, which contradicts 'first time'; Poland's foreign minister says a storage site exists.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Plausible that warheads are stored there, but neither the timing nor the novelty claimed can be checked."
+ },
+ {
+  "key": "2026-12-14|c24",
+  "date": "2026-12-14",
+  "order": 2,
+  "claim": "Russia's new Sarmat intercontinental missile has been on combat duty for about two months",
+  "claimed_by": "President Putin, in an interview with Russian state television",
+  "evidence": "Official statement",
+  "conflict": "The programme has missed many deadlines and Putin has walked back earlier readiness claims; IISS saw signs of operational service starting in June but could not confirm combat duty.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "An official claim that cannot be independently verified, from a source that has overstated this programme before."
+ },
+ {
+  "key": "2026-12-14|c25",
+  "date": "2026-12-14",
+  "order": 3,
+  "claim": "Russia may launch aggression against European states within weeks",
+  "claimed_by": "Robert Kagan, Brookings senior fellow, in The Atlantic",
+  "evidence": "Commentary",
+  "conflict": "Denmark's defence intelligence saw in September a low but growing risk of a limited attack within months; Lithuania's defence minister and Finland's army commander report no troop movements and forces still tied down in Ukraine.",
+  "verdict": "Contested",
+  "verdict_note": "Respected analysts and services differ on timing; no public evidence of preparations within weeks."
+ },
+ {
+  "key": "2026-12-14|c21",
+  "date": "2026-12-14",
+  "order": 4,
+  "claim": "Russia sharply increased military transport flights into Kaliningrad on 9–11 December, landing at least 14 Il-76s",
+  "claimed_by": "An open-source flight-tracking analyst, relayed by Militarnyi and others; also cited by ISW",
+  "evidence": "Imagery or documents",
+  "conflict": "Many outlets, and now ISW, repeat one source; no Russian, NATO or Baltic official has confirmed the flights or said what they carried. No new flights reported since 11 December.",
+  "verdict": "Likely",
+  "verdict_note": "Consistent public tracking data and Putin's own reinforcement order make the flights credible; cargo and purpose unknown."
+ },
+ {
+  "key": "2026-12-14|c14",
+  "date": "2026-12-14",
+  "order": 5,
+  "claim": "Russia plans a new combined-arms army of more than 40,000 troops in Kaliningrad",
+  "claimed_by": "President Zelensky, citing Ukrainian military intelligence (HUR)",
+  "evidence": "Unverified claim",
+  "conflict": "No Baltic, Polish or NATO official has confirmed it. A Russian state-paper commentator now says only the existing army corps is being upgraded to an army, without giving numbers.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Plausible as a long-term plan, but the documents are unpublished and both sides have reasons to shape the figure."
+ },
+ {
+  "key": "2026-12-14|c1",
+  "date": "2026-12-14",
+  "order": 6,
+  "claim": "Britain and France plan to blockade and possibly annex Kaliningrad by early 2027",
+  "claimed_by": "Russian Defence Ministry, Kremlin, President Putin, Russian state media",
+  "evidence": "Unverified claim",
+  "conflict": "Britain and France say no such call took place; ISW says nobody is threatening Kaliningrad and that Moscow is using the story to raise fear in Europe.",
+  "verdict": "Unsupported",
+  "verdict_note": "Rests only on a document that fact-checkers and both governments call forged."
+ },
+ {
+  "key": "2026-12-14|c2",
+  "date": "2026-12-14",
+  "order": 7,
+  "claim": "The leaked Macron–Burnham call transcript is authentic",
+  "claimed_by": "Kremlin spokesman, Russian Foreign Ministry, State Duma",
+  "evidence": "Unverified claim",
+  "conflict": "Downing Street and the Élysée call it fake; Meduza traces it to Kremlin-linked consultants. The State Duma speaker still discussed it with visiting European lawmakers, The Moscow Times reports.",
+  "verdict": "False",
+  "verdict_note": "Denied by both governments and contradicted by independent analysis."
  }
 ]

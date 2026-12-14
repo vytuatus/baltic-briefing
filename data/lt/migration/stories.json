@@ -1168,5 +1168,45 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "Lietuvos valstybės sienos apsaugos tarnyba per LRT, „Euronews“ ir „InfoMigrants“.",
   "analysis": "Dauguma iš pradžių į ES pateko iš Baltarusijos, todėl Baltarusija yra istorijos dalis, tačiau šis atvejis susijęs su tolesniu judėjimu Šengeno erdvėje, o ne nauju Baltarusijos sienos pažeidimu."
+ },
+ {
+  "key": "2026-12-14|latvia-pool-vote",
+  "date": "2026-12-14",
+  "order": 1,
+  "title": "Latvija balsuos prieš ES solidarumo fondą",
+  "summary": "Gruodžio 10 d. Tarybos dokumente, parengtame oficialiam 2027 m. solidarumo fondo priėmimui, užfiksuota, kad Latvija balsuos prieš abu įgyvendinimo sprendimus. Latvija teigia, kad Komisijos vertinimas neatspindi jos sukaupto migracijos spaudimo, sienos apsaugos išlaidų ir Baltarusijos vykdomos migracijos instrumentalizacijos, kurią, jos teigimu, remia Rusija, ir prašo visiškai sumažinti jos 2027 m. įnašą. Slovakija taip pat balsuos prieš, bet dėl kitų priežasčių.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Paties Tarybos paskelbtas dokumentas; nė vienas Latvijos ministras dar viešai nekomentavo. Komisija neįvertino Latvijos kaip patiriančios reikšmingą migracijos padėtį, o Estija ir Lenkija gavo atleidimus.",
+  "analysis": "Tai priešinga populiariam teiginiui, kad Briuselis verčia Baltijos šalis priimti migrantus: Latvija ginčija net finansinį įnašą. Ministrai fondą sutarė gruodžio 3 d., todėl du balsai prieš jo greičiausiai nesustabdys; ginčas vyksta dėl spaudimo iš Baltarusijos pripažinimo."
+ },
+ {
+  "key": "2026-12-14|latvia-cabinet",
+  "date": "2026-12-14",
+  "order": 2,
+  "title": "Sprendimas dėl uždarų centrų – antradienį",
+  "summary": "Gruodžio 15 d. Latvijos Vyriausybė turi svarstyti Vidaus reikalų ministerijos parengtą nepaprastosios padėties nuo gruodžio 15 d. iki kovo 14 d. projektą, pagal kurį Muceniekų ir Liepnos prieglobsčio centrai taptų uždarais Valstybės sienos apsaugos tarnybos objektais, o gyventojų judėjimas būtų ribojamas. Planas atsirado po to, kai gruodžio 9 d. Lietuvoje buvo sustabdytas sunkvežimis, vežęs 120 prieglobsčio prašytojų, palikusių centrus.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Pranešė LSM, „S Ziņas“ ir BNN; Rusijos valstybinė žiniasklaida (TASS, Baltarusijos svetainė News.by) perteikia planą, centrus vadindama sulaikymo centrais. Balsavimas dar neįvyko.",
+  "analysis": "Priėmus tai būtų vienas griežčiausių žingsnių Baltijos šalyse nuo 2021 m. Jo teisėtumas priklausys nuo individualaus vertinimo ir ES teisės reikalaujamų apsaugos priemonių; žmogaus teisių organizacijos dar nereagavo."
+ },
+ {
+  "key": "2026-12-14|belarus-quiet",
+  "date": "2026-12-14",
+  "order": 3,
+  "title": "Baltarusijos pasienis lieka ramus",
+  "summary": "Naujausios paskelbtos Latvijos dienos ataskaitos rodo, kad nuo lapkričio pabaigos prie Baltarusijos sienos nesustabdytas nė vienas asmuo, o šių metų suma – 13 035. Lenkija, iki lapkričio 24 d. užfiksavusi 482 bandymus, planuoja nuo sausio 1 d. vėl atidaryti Kuźnicos pasienio punktą su Baltarusija autobusams ir sunkvežimiams, išlaikydama buferinę zoną iki vasario 27 d.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Latvijos valstybės sienos apsaugos tarnybos dienos ataskaitos ir Lenkijos vidaus reikalų ministerijos duomenys. Latvijos dienos ataskaitų po gruodžio 9 d. nerasta, todėl seka gali būti neišsami.",
+  "analysis": "Atoslūgis tikras, tačiau sezoniniai modeliai ir Baltarusijos taktika gali greitai pasikeisti. Skaičiuojami sustabdyti bandymai, o ne žmonės, todėl jų negalima lyginti diena po dienos kaip išsamios sekos."
+ },
+ {
+  "key": "2026-12-14|dublin-context",
+  "date": "2026-12-14",
+  "order": 4,
+  "title": "Perdavimai tarp ES valstybių: Baltijos šalių dalis lieka maža",
+  "summary": "Kontekstiniai duomenys rodo, kokia maža Baltijos šalių dalis ES perdavimuose. Per pirmuosius devynis 2026 m. mėnesius Vokietija pagal atsakomybės taisykles perdavė kitoms ES šalims 2 103 žmones, daugiausia Pietų ir Vidurio Europos valstybėms, o 2025 m. „Eurostat“ duomenimis Estija gavo tik 12 perdavimų. Latvijos 1 388 šių metų grąžinimai susiję su žmonėmis, kirtusiais jos pačios sieną.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "„Eurostat“ statistika ir Vokietijos vyriausybės duomenys, apie kuriuos pranešė „InfoMigrants“; apie naują perdavimo susitarimą su Baltijos šalimi nepranešta.",
+  "analysis": "Šie skaičiai nepagrindžia baimių, kad kitos ES valstybės perkelia savo migrantus į Baltijos šalis. Juos reikėtų patikrinti dar kartą, kai naujosios ES atsakomybės taisyklės galios ilgiau."
  }
 ]

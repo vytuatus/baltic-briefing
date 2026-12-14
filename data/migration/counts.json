@@ -1078,5 +1078,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None newly spreading since yesterday; the misleading 'smuggled from Belarus' description of the 9 December lorry case dates from 10 December and is tracked but not counted."
+ },
+ {
+  "key": "2026-12-14|organised",
+  "date": "2026-12-14",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "None new since the previous edition."
+ },
+ {
+  "key": "2026-12-14|measures",
+  "date": "2026-12-14",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "None adopted; Latvia's emergency order for closed asylum centres goes to the cabinet on 15 December, and Poland's plan to reopen the Kuźnica crossing to buses and lorries from 1 January is an easing, not a new restriction."
+ },
+ {
+  "key": "2026-12-14|eu",
+  "date": "2026-12-14",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None adopted; formal adoption of the 2027 pool is expected on 15 December. Latvia's and Slovakia's announced votes against are positions, not decisions."
+ },
+ {
+  "key": "2026-12-14|transfers",
+  "date": "2026-12-14",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "No new case, plan or agreement reported."
+ },
+ {
+  "key": "2026-12-14|claims",
+  "date": "2026-12-14",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None newly spreading since yesterday; claims already in the tracker are not recounted."
  }
 ]

@@ -1439,5 +1439,82 @@
   "conflict": "Two weeks after the closure, Latvia and Lithuania report no rise in crossings from Russia.",
   "verdict": "Unconfirmed",
   "verdict_note": "A risk scenario that has not been observed."
+ },
+ {
+  "key": "2026-12-14|forced-relocation",
+  "date": "2026-12-14",
+  "order": 1,
+  "claim": "The EU Migration Pact forces the Baltic states to accept migrants from other EU countries",
+  "claimed_by": "Social media posts and some politicians in the region",
+  "evidence": "Unverified claim",
+  "conflict": "Each state chooses between relocation, payment or operational support; Lithuania plans to pay, Estonia is exempt in 2027, and Latvia will vote against the pool and seek a full deduction.",
+  "verdict": "False",
+  "verdict_note": "EU rules give each state a choice; no Baltic state is required to accept relocations."
+ },
+ {
+  "key": "2026-12-14|latvia-required",
+  "date": "2026-12-14",
+  "order": 2,
+  "claim": "Latvia will be required to take in migrants in 2027",
+  "claimed_by": "Social media posts",
+  "evidence": "Unverified claim",
+  "conflict": "Latvia has a contribution share under the pool but can meet it by payment or support, and it is asking for its whole contribution to be deducted.",
+  "verdict": "Misleading",
+  "verdict_note": "Latvia has a contribution share but no obligation to accept people."
+ },
+ {
+  "key": "2026-12-14|latvia-pressure-unrecognised",
+  "date": "2026-12-14",
+  "order": 3,
+  "claim": "The EU's assessment does not properly reflect the migration pressure Latvia faces from Belarus",
+  "claimed_by": "The Latvian government, in a statement for the Council minutes",
+  "evidence": "Official statement",
+  "conflict": "The Commission did not list Latvia among states in a significant migratory situation, while Estonia and Poland were exempted; Latvia stopped 13,035 crossing attempts this year, more than in 2024.",
+  "verdict": "Contested",
+  "verdict_note": "A genuine disagreement over how pressure is measured; both sides rely on official figures."
+ },
+ {
+  "key": "2026-12-14|lorry-from-belarus",
+  "date": "2026-12-14",
+  "order": 4,
+  "claim": "The 120 migrants stopped in Lithuania on 9 December were smuggled across the border from Belarus",
+  "claimed_by": "Several foreign news sites",
+  "evidence": "Unverified claim",
+  "conflict": "Lithuanian and Latvian authorities say the group had applied for asylum in Latvia and crossed the internal Latvia–Lithuania border after leaving Latvian centres.",
+  "verdict": "Misleading",
+  "verdict_note": "Most first entered the EU from Belarus, but this case was onward movement from Latvia, not a crossing from Belarus."
+ },
+ {
+  "key": "2026-12-14|onward-doubling",
+  "date": "2026-12-14",
+  "order": 5,
+  "claim": "Onward movement of migrants from Latvia through Lithuania has nearly doubled this year",
+  "claimed_by": "Lithuania's State Border Guard Service",
+  "evidence": "Official statement",
+  "conflict": "No contrary figures; Latvia's own count of more than 1,700 departures from its centres points the same way.",
+  "verdict": "Confirmed",
+  "verdict_note": "Official figures from one agency, consistent over several days."
+ },
+ {
+  "key": "2026-12-14|centre-residents-risk",
+  "date": "2026-12-14",
+  "order": 6,
+  "claim": "Residents of Latvia's asylum centres are mostly men who pose a security risk and must be held in closed facilities",
+  "claimed_by": "Latvian interior minister Jānis Dombrava",
+  "evidence": "Official statement",
+  "conflict": "No evidence of security incidents involving centre residents has been published; EU law requires detention to be justified case by case. Rights bodies have not yet responded.",
+  "verdict": "Unsupported",
+  "verdict_note": "A political judgement offered without supporting data."
+ },
+ {
+  "key": "2026-12-14|estonia-migration-push",
+  "date": "2026-12-14",
+  "order": 7,
+  "claim": "Russia may push migrants toward the Baltic borders once Estonia's road crossings close",
+  "claimed_by": "Estonian and Baltic commentators",
+  "evidence": "Analysis",
+  "conflict": "Two weeks after the closure, Latvia and Lithuania report no rise in crossings from Russia.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A risk scenario that has not been observed."
  }
 ]

@@ -1168,5 +1168,45 @@
   "evidence": "Official statement",
   "corroboration": "Lithuania's State Border Guard Service via LRT, Euronews and InfoMigrants.",
   "analysis": "Most had originally entered the EU from Belarus, so Belarus is part of the story, but the case is about onward movement inside Schengen, not a new breach of the Belarus border."
+ },
+ {
+  "key": "2026-12-14|latvia-pool-vote",
+  "date": "2026-12-14",
+  "order": 1,
+  "title": "Latvia to vote against EU solidarity pool",
+  "summary": "A Council document dated 10 December, prepared for the formal adoption of the 2027 solidarity pool, records that Latvia will vote against both implementing decisions. Latvia argues that the Commission's assessment does not reflect its cumulative migration pressure, its border-protection spending or Belarus's instrumentalisation of migration, which it says Russia supports, and asks for a full deduction of its 2027 contribution. Slovakia will also vote against, for different reasons.",
+  "evidence": "Official statement",
+  "corroboration": "The Council's own published document; no Latvian minister has yet commented publicly. The Commission did not rate Latvia as facing a significant migratory situation, while Estonia and Poland received exemptions.",
+  "analysis": "This is the opposite of the popular claim that Brussels forces the Baltic states to take migrants: Latvia is contesting even a financial contribution. The pool was agreed by ministers on 3 December, so two votes against are not expected to stop it; the dispute is about recognition of pressure from Belarus."
+ },
+ {
+  "key": "2026-12-14|latvia-cabinet",
+  "date": "2026-12-14",
+  "order": 2,
+  "title": "Closed-centre decision due Tuesday",
+  "summary": "Latvia's cabinet is due on 15 December to consider the interior ministry's draft state of emergency from 15 December to 14 March, which would turn the Mucenieki and Liepna asylum centres into closed State Border Guard facilities and restrict residents' movement. The plan followed the 9 December interception in Lithuania of a lorry carrying 120 asylum seekers who had left the centres.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by LSM, S Ziņas and BNN; Russian state media (TASS, the Belarusian site News.by) relay the plan, describing the centres as detention centres. No vote has taken place.",
+  "analysis": "If adopted, it would be one of the most restrictive steps in the Baltic states since 2021. Its legality will depend on individual assessment and safeguards required by EU law; rights groups have not yet reacted."
+ },
+ {
+  "key": "2026-12-14|belarus-quiet",
+  "date": "2026-12-14",
+  "order": 3,
+  "title": "Belarus border remains quiet",
+  "summary": "Latvia's latest published daily reports show nobody stopped at the Belarus border since late November, with this year's total at 13,035. Poland, which recorded 482 attempts by 24 November, plans to reopen its Kuźnica crossing with Belarus to buses and lorries from 1 January while keeping its border buffer zone until 27 February.",
+  "evidence": "Official statement",
+  "corroboration": "Latvian State Border Guard daily reports and Polish interior ministry figures. Daily Latvian reports after 9 December were not found, so the series may be incomplete.",
+  "analysis": "The lull is real but seasonal patterns and Belarusian tactics can change quickly. The figures count prevented attempts, not people, so they cannot be compared day to day as a complete series."
+ },
+ {
+  "key": "2026-12-14|dublin-context",
+  "date": "2026-12-14",
+  "order": 4,
+  "title": "Transfers between EU states: Baltic share stays small",
+  "summary": "Background figures show how small the Baltic states' role in EU transfers is. Germany sent 2,103 people to other EU countries under the responsibility rules in the first nine months of 2026, mostly to southern and central European states, and Eurostat's 2025 data show Estonia received only 12 incoming transfers. Latvia's 1,388 returns this year are of people who crossed its own border.",
+  "evidence": "Official statement",
+  "corroboration": "Eurostat statistics and German government data reported by InfoMigrants; no new transfer agreement involving a Baltic state has been reported.",
+  "analysis": "These numbers do not support fears that other EU states are moving their migrants onto the Baltic states. They should be checked again when the new EU responsibility rules have been in force for longer."
  }
 ]

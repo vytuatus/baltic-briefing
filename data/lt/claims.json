@@ -3056,5 +3056,82 @@
   "conflict": "Jokia Ukrainos ataka prieš Karaliaučiaus sritį nepatvirtinta; Lietuva ir Lenkija sako neleidusios naudoti savo oro erdvės atakoms prieš Rusiją.",
   "verdict": "Unsupported",
   "verdict_note": "Viešų įrodymų nėra; teiginys pirmą kartą pasirodė kartu su suklastota stenograma."
+ },
+ {
+  "key": "2026-12-14|c23",
+  "date": "2026-12-14",
+  "order": 1,
+  "claim": "Rusija pirmą kartą naujųjų laikų istorijoje dislokavo Karaliaučiaus srityje branduolines galvutes",
+  "claimed_by": "Aleksejus Rammas, Rusijos vyriausybės dienraščio „Rossijskaja gazeta“ karinis apžvalgininkas",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Oficialaus Rusijos patvirtinimo nėra. Lietuvos pareigūnai 2022 m. sakė, kad nestrateginiai branduoliniai ginklai regione jau buvo, o tai prieštarauja teiginiui apie „pirmą kartą“; Lenkijos užsienio reikalų ministras sako, kad saugykla egzistuoja.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Tikėtina, kad galvutės ten laikomos, tačiau nei laiko, nei teigiamo naujumo patikrinti negalima."
+ },
+ {
+  "key": "2026-12-14|c24",
+  "date": "2026-12-14",
+  "order": 2,
+  "claim": "Naujoji Rusijos tarpžemyninė raketa „Sarmat“ jau apie du mėnesius budi kovinėje parengtyje",
+  "claimed_by": "Prezidentas Putinas, interviu Rusijos valstybinei televizijai",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Programa praleido daug terminų, o Putinas yra atsiėmęs ankstesnius teiginius apie parengtį; IISS birželį matė ženklų, kad pradedama operatyvinė tarnyba, bet kovinio budėjimo patvirtinti negalėjo.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Oficialus teiginys, kurio negalima nepriklausomai patikrinti, iš šaltinio, kuris anksčiau yra pervertinęs šią programą."
+ },
+ {
+  "key": "2026-12-14|c25",
+  "date": "2026-12-14",
+  "order": 3,
+  "claim": "Rusija gali per kelias savaites pradėti agresiją prieš Europos valstybes",
+  "claimed_by": "Robertas Kaganas, „Brookings“ vyresnysis mokslinis bendradarbis, „The Atlantic“",
+  "evidence": "Komentaras",
+  "conflict": "Rugsėjį Danijos gynybos žvalgyba matė mažą, bet augančią ribotos atakos riziką per kelis mėnesius; Lietuvos krašto apsaugos ministras ir Suomijos sausumos pajėgų vadas nepraneša apie karių judėjimą, o pajėgos lieka įstrigusios Ukrainoje.",
+  "verdict": "Contested",
+  "verdict_note": "Gerbiami analitikai ir tarnybos skirtingai vertina laiką; viešų įrodymų apie pasirengimą per kelias savaites nėra."
+ },
+ {
+  "key": "2026-12-14|c21",
+  "date": "2026-12-14",
+  "order": 4,
+  "claim": "Gruodžio 9–11 d. Rusija smarkiai padidino karinių transporto skrydžių į Karaliaučiaus sritį skaičių – nusileido mažiausiai 14 Il-76",
+  "claimed_by": "Atvirųjų šaltinių skrydžių stebėjimo analitikas, kurį perteikė „Militarnyi“ ir kiti; taip pat cituoja ISW",
+  "evidence": "Vaizdai ar dokumentai",
+  "conflict": "Daug leidinių, o dabar ir ISW, kartoja vieną šaltinį; nė vienas Rusijos, NATO ar Baltijos šalių pareigūnas nepatvirtino skrydžių ir nepasakė, ką jie gabeno. Nuo gruodžio 11 d. apie naujus skrydžius nepranešta.",
+  "verdict": "Likely",
+  "verdict_note": "Nuoseklūs vieši stebėjimo duomenys ir paties Putino nurodymas stiprinti daro skrydžius patikimus; krovinys ir tikslas nežinomi."
+ },
+ {
+  "key": "2026-12-14|c14",
+  "date": "2026-12-14",
+  "order": 5,
+  "claim": "Rusija planuoja Karaliaučiaus srityje naują bendrųjų pajėgų armiją, turinčią daugiau nei 40 000 karių",
+  "claimed_by": "Prezidentas Zelenskis, remdamasis Ukrainos karine žvalgyba (HUR)",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Nė vienas Baltijos šalių, Lenkijos ar NATO pareigūnas to nepatvirtino. Rusijos valstybinio laikraščio apžvalgininkas dabar sako, kad tik esamas armijos korpusas pertvarkomas į armiją, skaičių nenurodydamas.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Tikėtina kaip ilgalaikis planas, tačiau dokumentai nepaskelbti, o abi pusės turi priežasčių formuoti skaičių."
+ },
+ {
+  "key": "2026-12-14|c1",
+  "date": "2026-12-14",
+  "order": 6,
+  "claim": "Didžioji Britanija ir Prancūzija planuoja iki 2027 m. pradžios blokuoti ir galbūt aneksuoti Karaliaučiaus sritį",
+  "claimed_by": "Rusijos gynybos ministerija, Kremlius, prezidentas Putinas, Rusijos valstybinė žiniasklaida",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Didžioji Britanija ir Prancūzija sako, kad tokio pokalbio nebuvo; ISW sako, kad niekas negrasina Karaliaučiaus sričiai ir kad Maskva naudoja šią istoriją baimei Europoje kelti.",
+  "verdict": "Unsupported",
+  "verdict_note": "Remiasi tik dokumentu, kurį faktų tikrintojai ir abiejų šalių vyriausybės vadina suklastotu."
+ },
+ {
+  "key": "2026-12-14|c2",
+  "date": "2026-12-14",
+  "order": 7,
+  "claim": "Nutekinta Macrono ir Burnhamo pokalbio stenograma yra tikra",
+  "claimed_by": "Kremliaus atstovas, Rusijos užsienio reikalų ministerija, Valstybės Dūma",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Dauningo gatvė ir Eliziejaus rūmai ją vadina netikra; „Meduza“ ją atseka iki su Kremliumi susijusių konsultantų. „The Moscow Times“ praneša, kad Valstybės Dūmos pirmininkas vis dar aptarė ją su atvykusiais Europos parlamentarais.",
+  "verdict": "False",
+  "verdict_note": "Paneigta abiejų vyriausybių ir prieštarauja nepriklausomai analizei."
  }
 ]

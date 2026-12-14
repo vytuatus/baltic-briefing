@@ -1798,5 +1798,45 @@
   "metric": "Official Russian threats",
   "value": 0,
   "note": "Naujų nėra: nuo vakarykščio leidimo naujos aiškios aukšto rango Rusijos pareigūno grėsmės NATO ar Baltijos šalims nerasta."
+ },
+ {
+  "key": "2026-12-14|airspace",
+  "date": "2026-12-14",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie pažeidimą ar drono įskridimą į Baltijos šalių, Lenkijos ar Suomijos oro erdvę naujai nepranešta."
+ },
+ {
+  "key": "2026-12-14|sabotage",
+  "date": "2026-12-14",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "Naujų su Rusija siejamų nėra; gruodžio 12 d. sprogimas Serbijos šaudmenų gamykloje Rusijai nepriskirtas ir neįskaičiuotas."
+ },
+ {
+  "key": "2026-12-14|jamming",
+  "date": "2026-12-14",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "Nuo vakar apie naują incidentą naujai nepranešta; tebesitęsiančios stebėsenos ataskaitos paminėtos, bet neįskaičiuotos."
+ },
+ {
+  "key": "2026-12-14|border",
+  "date": "2026-12-14",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "Nėra: apie naują provokaciją Baltijos šalių, Lenkijos ar Suomijos pasienyje su Rusija ar Baltarusija nepranešta."
+ },
+ {
+  "key": "2026-12-14|threats",
+  "date": "2026-12-14",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 0,
+  "note": "Neįskaičiuota: gruodžio 13 d. Putino pastaba, kad Rusija pasirengusi atremti Europos puolimą, yra sąlyginė, o pranešimas apie „Sarmat“ ir valstybinio laikraščio branduolinis teiginys yra signalizavimas, o ne aiškios grėsmės."
  }
 ]

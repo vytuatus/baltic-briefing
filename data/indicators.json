@@ -6433,5 +6433,148 @@
   "trend": "Unchanged",
   "note": "No reports of equipment trains moving toward Baltic borders. As expected, the first visible movement into Kaliningrad is by air (see Kaliningrad activity), since military transit through Lithuania is not allowed; no unusual sea deliveries have been reported.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-14|troops",
+  "date": "2026-12-14",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Troop movements toward Baltic borders",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of Russian ground forces moving toward the Baltic states, Poland or Finland. Finland's army commander said on 12 December that nearly all troops meant for Russia's new bases near Finland are fighting in Ukraine. Lithuania ended its extra Kaliningrad border deployment on 1 December after intelligence showed no Russian troop movements.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-14|kaliningrad",
+  "date": "2026-12-14",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Kaliningrad activity",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new transport flights reported after the at least 14 Il-76 arrivals on 9–11 December; ISW now also notes the increase, but relies on the same open-source tracking. A commentator in Russia's government daily claims nuclear warheads have been placed in the exclave; there is no official Russian statement. Ukraine's claim of a planned army of more than 40,000 remains unconfirmed.",
+  "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-14|belarus",
+  "date": "2026-12-14",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Belarus activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new Belarusian military activity near Lithuania or Poland reported. Jamming transmitters located in Belarus by an open-source study earlier this month and late-November call-ups of Belarus's territorial militia near the Lithuanian border remain the most recent signs.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-14|exercises",
+  "date": "2026-12-14",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Announced exercises",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No major Russian or Belarusian exercise near Baltic borders announced. On the allied side, about 150 French and German troops are due to train with Lithuanian border guards near Belarus in the coming weeks.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-14|gps",
+  "date": "2026-12-14",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS jamming and spoofing",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new single incident first reported since yesterday. Monitoring by V4RDE continues to show dense, persistent jamming over the Gulf of Finland, Kaliningrad and the Baltic states, with transmitters located in Russia and Belarus.",
+  "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-14|airspace",
+  "date": "2026-12-14",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Airspace violations and drones",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new violation or drone incursion into Baltic, Polish or Finnish airspace reported. The rating reflects the run of incursions in November, including Latvia's 27 November drone alert in Ludza.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-14|sabotage",
+  "date": "2026-12-14",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotage incidents",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new Russia-linked sabotage case first reported. Recent cases remain under investigation, including Poland's 'Proxy Break' arrests and its charges over the Starlink station arson; none of the suspects has been convicted. A 12 December explosion at a Serbian munitions plant has not been linked to Russia.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-14|border",
+  "date": "2026-12-14",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Border pressure from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new provocation at the borders with Russia or Belarus reported. Finland plans layered fortifications along parts of its Russian border; Latvia starts scanning all vehicles from Russia on 15 December; Lithuania's draft order limiting Russian Kaliningrad transit drivers to two routes is still unsigned.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-14|rhetoric",
+  "date": "2026-12-14",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Official Russian rhetoric",
+  "status": "Elevated",
+  "trend": "Rising",
+  "note": "On 13 December Putin told state television that the Sarmat strategic missile has been on combat duty for a couple of months and, according to TASS, that Russia is ready to repel any attack by Europe. A commentator in the government daily Rossiyskaya Gazeta claimed nuclear warheads are now in Kaliningrad. These add to nuclear signalling but are not new explicit threats against NATO or the Baltic states.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-14|mobilization",
+  "date": "2026-12-14",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilization and reservist call-ups",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No Russian mobilization decree. No decree calling up reservists for training in 2027 had been reported as of today; last year's was signed on 8 December and a separate one for guarding infrastructure on 30 December.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-14|hospitals",
+  "date": "2026-12-14",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Field hospitals and hospital beds",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new information. The September report of 16,000–20,000 extra military beds near the Baltic states remains a single, anonymous-source claim. No field hospitals reported near Baltic borders.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-12-14|blood",
+  "date": "2026-12-14",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Blood supplies",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No public reporting of blood supplies moved toward Baltic borders. Absence of reporting is not proof of absence: this sign usually surfaces late, through Western officials.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-14|rail",
+  "date": "2026-12-14",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Rail transport toward the Baltic direction",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No reports of equipment trains moving toward Baltic borders. Movement into Kaliningrad so far has been seen by air, since military transit through Lithuania is not allowed; no unusual sea deliveries have been reported.",
+  "evidence": "Analysis"
  }
 ]
