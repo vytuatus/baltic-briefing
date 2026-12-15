@@ -1208,5 +1208,45 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "„Eurostat“ statistika ir Vokietijos vyriausybės duomenys, apie kuriuos pranešė „InfoMigrants“; apie naują perdavimo susitarimą su Baltijos šalimi nepranešta.",
   "analysis": "Šie skaičiai nepagrindžia baimių, kad kitos ES valstybės perkelia savo migrantus į Baltijos šalis. Juos reikėtų patikrinti dar kartą, kai naujosios ES atsakomybės taisyklės galios ilgiau."
+ },
+ {
+  "key": "2026-12-15|latvia-cabinet",
+  "date": "2026-12-15",
+  "order": 1,
+  "title": "Šiandien Latvijos Vyriausybė sprendžia dėl uždarų centrų",
+  "summary": "Šiandien Latvijos Vyriausybė posėdžiauja dėl Vidaus reikalų ministerijos projekto, skelbiančio nepaprastąją padėtį nuo gruodžio 15 d. iki kovo 14 d. Jis leistų Valstybės sienos apsaugos tarnybai iš karto paversti atvirą Muceniekų centrą uždaru, o Liepną – nuo sausio 15 d., ribojant gyventojų judėjimą. Ministerija planą sieja su 120 prieglobsčio prašytojų, gruodžio 9 d. sulaikytų sunkvežimyje Lietuvoje, ir daugiau nei 1 700 neleistinų išvykimų iš centrų šiais metais.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Įsakymo projektą perteikė LSM, „S Ziņas“ ir BNN; rašymo metu sprendimas dar nepriimtas.",
+  "analysis": "Priemonė nukreipta į jau Latvijoje esančių žmonių tolesnį judėjimą, o ne į naujus atvykėlius iš Baltarusijos. Prieglobsčio prašytojų laikymas kaip grupės uždaruose centruose bus tikrinamas pagal ES taisykles, reikalaujančias individualiai pagrįsti sulaikymą."
+ },
+ {
+  "key": "2026-12-15|pool-today",
+  "date": "2026-12-15",
+  "order": 2,
+  "title": "ES turėtų priimti 2027 m. solidarumo fondą; Latvija balsuoja prieš",
+  "summary": "ES ministrai šiandien turėtų priimti du sprendimus, nustatančius 2027 m. solidarumo fondą ir suteikiančius sumažinimus reikšmingą migracijos padėtį patiriančioms valstybėms, po gruodžio 3 d. politinio susitarimo. Orientacinis dydis – 30 000 perkėlimų arba 600 mln. eurų; valstybės įsipareigojo apie 10 700 perkėlimų, kuriuos pasiūlė tik Vokietija, Prancūzija, Rumunija ir Malta, ir apie 157 mln. eurų. Latvija ir Slovakija sakė balsuosiančios prieš.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "ES Tarybos dokumentai ir politikos puslapis; pranešė „Archyde“ ir kiti.",
+  "analysis": "Nė viena Baltijos šalis neįsipareigojo priimti perkeliamų žmonių. Tikimasi, kad balsavimas bus sėkmingas, tačiau Latvijos prieštaravimas palaiko jos ginčą dėl to, kaip pripažįstamas spaudimas iš Baltarusijos."
+ },
+ {
+  "key": "2026-12-15|belarus-uptick",
+  "date": "2026-12-15",
+  "order": 3,
+  "title": "Prie Latvijos ir Baltarusijos sienos grįžta keli bandymai ją kirsti",
+  "summary": "Latvijos valstybės sienos apsaugos tarnyba sakė, kad gruodžio 13 d. prie Baltarusijos sienos niekas nebuvo sustabdytas, tačiau jos metų suma dabar siekia 13 042, palyginti su 13 035 gruodžio 8 d. Vadinasi, per tas dienas buvo sustabdyti septyni žmonės – pirmieji bandymai nuo lapkričio pabaigos; tarnybos vadas atoslūgį siejo su atšiauriais orais ir galimais Baltarusijos taktikos pokyčiais.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Latvijos valstybės sienos apsaugos tarnybos dienos ataskaitos; ne visų gruodžio 8–12 d. ataskaitų pavyko gauti, todėl tikslios dienos neaiškios.",
+  "analysis": "Septyni bandymai per penkias dienas – labai mažai, palyginti su rudeniu, kai kai kuriomis dienomis būdavo sustabdoma dešimtys. Per anksti kalbėti apie atsinaujinusį spaudimą, o žiemos atoslūgiai anksčiau yra pasibaigę."
+ },
+ {
+  "key": "2026-12-15|latvia-scanning",
+  "date": "2026-12-15",
+  "order": 4,
+  "title": "Latvija nuo šiandien griežtina patikras pasienyje su Rusija",
+  "summary": "Nuo gruodžio 15 d. Grebņevoje skenuojama kiekviena iš Rusijos atvykstanti transporto priemonė ir visi kroviniai, o keliautojai daugiau apklausiami ir profiliuojami. Sugedus skeneriams, pasieniečiai gali sustabdyti eismą. Vidaus reikalų ministerija nurodė saugumo grėsmes iš Rusijos ir Baltarusijos bei Estijos kelių pasienio punktų uždarymą, nukreipusį daugiau eismo į Latvijos kelius.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Latvijos vidaus reikalų ministerija, per LSM ir „Anadolu“.",
+  "analysis": "Priemonė susijusi su saugumu ir kontrabanda, o ne migracija; apie padidėjusį migrantų sienos kirtimą iš Rusijos nepranešta."
  }
 ]

@@ -1838,5 +1838,45 @@
   "metric": "Official Russian threats",
   "value": 0,
   "note": "Neįskaičiuota: gruodžio 13 d. Putino pastaba, kad Rusija pasirengusi atremti Europos puolimą, yra sąlyginė, o pranešimas apie „Sarmat“ ir valstybinio laikraščio branduolinis teiginys yra signalizavimas, o ne aiškios grėsmės."
+ },
+ {
+  "key": "2026-12-15|airspace",
+  "date": "2026-12-15",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie pažeidimą ar drono įskridimą į Baltijos šalių, Lenkijos ar Suomijos oro erdvę naujai nepranešta; TASS praneštieji NATO žvalgybiniai skrydžiai nebuvo pažeidimai."
+ },
+ {
+  "key": "2026-12-15|sabotage",
+  "date": "2026-12-15",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie su Rusija siejamą sabotažo incidentą, sulaikymą ar kaltinimą Europoje naujai nepranešta."
+ },
+ {
+  "key": "2026-12-15|jamming",
+  "date": "2026-12-15",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "Naujo oficialaus ar didelės žiniasklaidos pranešimo apie konkretų GNSS trikdžių incidentą nėra; tebesitęsiančios stebėsenos duomenys paminėti, bet neįskaičiuoti."
+ },
+ {
+  "key": "2026-12-15|border",
+  "date": "2026-12-15",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "Nėra: apie naują provokaciją Baltijos šalių, Lenkijos ar Suomijos pasienyje su Rusija ar Baltarusija nepranešta."
+ },
+ {
+  "key": "2026-12-15|threats",
+  "date": "2026-12-15",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 0,
+  "note": "Nėra: joks aukšto rango Rusijos pareigūnas neišsakė naujos aiškios grėsmės NATO ar Baltijos šalims; Peskovo pastaba buvo raginimas vengti konfrontacijos."
  }
 ]

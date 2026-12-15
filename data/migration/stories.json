@@ -1208,5 +1208,45 @@
   "evidence": "Official statement",
   "corroboration": "Eurostat statistics and German government data reported by InfoMigrants; no new transfer agreement involving a Baltic state has been reported.",
   "analysis": "These numbers do not support fears that other EU states are moving their migrants onto the Baltic states. They should be checked again when the new EU responsibility rules have been in force for longer."
+ },
+ {
+  "key": "2026-12-15|latvia-cabinet",
+  "date": "2026-12-15",
+  "order": 1,
+  "title": "Latvia's cabinet decides on closed centres today",
+  "summary": "Latvia's government meets today on an interior ministry draft declaring a state of emergency from 15 December to 14 March. It would let the State Border Guard turn the open Mucenieki centre into a closed facility at once and Liepna from 15 January, restricting residents' movement. The ministry links the plan to the 120 asylum seekers caught in a lorry in Lithuania on 9 December and to more than 1,700 unauthorised departures from the centres this year.",
+  "evidence": "Official statement",
+  "corroboration": "Draft order reported by LSM, S Ziņas and BNN; no decision had been taken at the time of writing.",
+  "analysis": "The measure targets onward movement by people already in Latvia, not new arrivals from Belarus. Holding asylum seekers as a group in closed centres will be tested against EU rules that require an individual justification for detention."
+ },
+ {
+  "key": "2026-12-15|pool-today",
+  "date": "2026-12-15",
+  "order": 2,
+  "title": "EU due to adopt 2027 solidarity pool; Latvia votes against",
+  "summary": "EU ministers are expected to adopt today the two decisions establishing the 2027 solidarity pool and granting deductions to states facing a significant migratory situation, after political agreement on 3 December. The reference level is 30,000 relocations or €600 million; states pledged about 10,700 relocations, offered only by Germany, France, Romania and Malta, and about €157 million. Latvia and Slovakia have said they will vote against.",
+  "evidence": "Official statement",
+  "corroboration": "Council of the EU documents and policy page; reported by Archyde and others.",
+  "analysis": "No Baltic state has pledged to receive relocated people. The vote is expected to pass, but Latvia's opposition keeps alive its dispute over how pressure from Belarus is recognised."
+ },
+ {
+  "key": "2026-12-15|belarus-uptick",
+  "date": "2026-12-15",
+  "order": 3,
+  "title": "A few crossing attempts return at Latvia's Belarus border",
+  "summary": "Latvia's State Border Guard said nobody was stopped at the Belarus border on 13 December, but its year total now stands at 13,042, up from 13,035 on 8 December. That means seven people were stopped in the days between, the first attempts since late November; the border guard chief has linked the lull to harsh weather and possible tactical changes by Belarus.",
+  "evidence": "Official statement",
+  "corroboration": "Latvian State Border Guard daily reports; not all reports for 8–12 December could be retrieved, so the exact days are unclear.",
+  "analysis": "Seven attempts in five days is very low compared with the autumn, when dozens were stopped on some days. It is too early to speak of a renewed push, and winter lulls have ended before."
+ },
+ {
+  "key": "2026-12-15|latvia-scanning",
+  "date": "2026-12-15",
+  "order": 4,
+  "title": "Latvia tightens checks on its Russian border from today",
+  "summary": "From 15 December every vehicle and all cargo entering Latvia from Russia at Grebņeva is scanned, and travellers face more questioning and profiling. Border guards may halt traffic if scanners fail. The interior ministry cited security threats from Russia and Belarus and the closure of Estonia's road crossings, which has pushed more traffic onto Latvian roads.",
+  "evidence": "Official statement",
+  "corroboration": "Latvian interior ministry, via LSM and Anadolu.",
+  "analysis": "The measure is about security and smuggling rather than migration; no rise in migrant crossings from Russia has been reported."
  }
 ]

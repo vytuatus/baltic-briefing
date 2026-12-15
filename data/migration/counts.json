@@ -1118,5 +1118,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None newly spreading since yesterday; claims already in the tracker are not recounted."
+ },
+ {
+  "key": "2026-12-15|organised",
+  "date": "2026-12-15",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "None new since the previous edition."
+ },
+ {
+  "key": "2026-12-15|measures",
+  "date": "2026-12-15",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "None newly adopted: Latvia's full scanning of vehicles from Russia, in force from today, was announced on 8 December and is not recounted; the cabinet's decision on closed asylum centres is due later today."
+ },
+ {
+  "key": "2026-12-15|eu",
+  "date": "2026-12-15",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None adopted yet; formal adoption of the 2027 pool is expected later today."
+ },
+ {
+  "key": "2026-12-15|transfers",
+  "date": "2026-12-15",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "No new case, plan or agreement reported."
+ },
+ {
+  "key": "2026-12-15|claims",
+  "date": "2026-12-15",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None newly spreading since yesterday; claims already in the tracker are not recounted."
  }
 ]

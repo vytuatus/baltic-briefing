@@ -1118,5 +1118,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "Nuo vakar naujai plintančių nėra; jau stebimi teiginiai iš naujo neskaičiuojami."
+ },
+ {
+  "key": "2026-12-15|organised",
+  "date": "2026-12-15",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "Naujų nuo ankstesnio leidimo nėra."
+ },
+ {
+  "key": "2026-12-15|measures",
+  "date": "2026-12-15",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "Naujai priimtų nėra: Latvijos visiškas transporto priemonių iš Rusijos skenavimas, įsigaliojantis šiandien, buvo paskelbtas gruodžio 8 d. ir iš naujo neskaičiuojamas; Vyriausybės sprendimas dėl uždarų prieglobsčio centrų laukiamas vėliau šiandien."
+ },
+ {
+  "key": "2026-12-15|eu",
+  "date": "2026-12-15",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "Kol kas priimtų nėra; oficialų 2027 m. fondo priėmimą numatoma atlikti vėliau šiandien."
+ },
+ {
+  "key": "2026-12-15|transfers",
+  "date": "2026-12-15",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "Naujo atvejo, plano ar susitarimo nepranešta."
+ },
+ {
+  "key": "2026-12-15|claims",
+  "date": "2026-12-15",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "Nuo vakar naujai plintančių nėra; jau stebimi teiginiai iš naujo neskaičiuojami."
  }
 ]

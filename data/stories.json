@@ -2768,5 +2768,65 @@
   "evidence": "Commentary",
   "corroboration": "No government or intelligence service has publicly backed a timeline of weeks. Denmark's defence intelligence said in September there was a low but growing risk of a limited attack in the coming months; NATO and Baltic officials say there is no sign of imminent preparations.",
   "analysis": "Kagan is a respected analyst and his warning about intentions deserves attention, but it is an argument, not new evidence. It should not be read as an intelligence finding."
+ },
+ {
+  "key": "2026-12-15|lt-no-40k",
+  "date": "2026-12-15",
+  "order": 1,
+  "title": "Lithuania: no sign of a 40,000-strong army in Kaliningrad",
+  "summary": "After a State Defence Council meeting on 14 December, President Nausėda's chief national security adviser Deividas Matulionis said Lithuania has no intelligence that Russia will soon deploy more than 40,000 extra troops to Kaliningrad, as Ukraine's president said on 10 December. He said troop numbers have risen somewhat but Lithuania's threat indicators do not show a rising threat; the risk of invasion is low, while hybrid risk has grown. Defence Minister Robertas Kaunas said this year's Russian transport flights to the region are about as many as last year's.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by LRT/BNS and relayed by Militarnyi, Yahoo News and others; all trace back to the same remarks to journalists. Kyiv has not published the documents behind its figure.",
+  "analysis": "This is the clearest contradiction of the week, and it is between allies. Lithuania's view rests on its own intelligence and matches its threat assessment; Kyiv has an interest in keeping European attention on Russia's build-up. Both can be partly right: the 40,000 figure may describe a long-term plan rather than a near-term deployment."
+ },
+ {
+  "key": "2026-12-15|uk-jic",
+  "date": "2026-12-15",
+  "order": 2,
+  "title": "UK intelligence: Russia does not want war with NATO, but more sabotage ahead",
+  "summary": "Britain's Ministry of Defence released a declassified judgement of the Joint Intelligence Committee on 14 December. It says Russia almost certainly does not want war with NATO but is highly likely to intensify its war against Ukraine and will probably step up sabotage, cyber attacks and other pressure on NATO countries in 2027. The Chief of the Defence Staff, Richard Knighton, said Putin will probably act more assertively just below the threshold of war.",
+  "evidence": "Official statement",
+  "corroboration": "An AP report carried by many outlets (one source), also reported by Sky News. The full text of the assessment was not available to us.",
+  "analysis": "This is the most senior Western intelligence judgement this month, and it closely matches Lithuania's 2026 threat assessment. It undercuts warnings of an imminent Russian attack but confirms the hybrid pressure the Baltic states already face."
+ },
+ {
+  "key": "2026-12-15|flights-20",
+  "date": "2026-12-15",
+  "order": 3,
+  "title": "Trackers count 20 heavy transport flights into Kaliningrad",
+  "summary": "Open-source flight trackers, cited by Newsweek and ISW, recorded 20 Il-76 and An-124 heavy transport aircraft landing in Kaliningrad on 9–12 December, against a previous daily peak of three since February 2025. What they carried is unknown, and more may have flown with transponders off. ISW assesses that the Kremlin is using talk of a build-up to raise Western threat perceptions and discourage aid to Ukraine.",
+  "evidence": "Imagery or documents",
+  "corroboration": "Flight data from a single OSINT channel, repeated by Newsweek, ISW, RBC-Ukraine and others. Lithuania's defence minister says this year's total is similar to last year's and attributes the rise to rotation.",
+  "analysis": "The burst over a few days is real, but annual totals and the cargo matter more than the peak. Without evidence of new units arriving, the flights fit both a rotation and a deliberate show of force; on their own they are not a sign of preparation for an attack."
+ },
+ {
+  "key": "2026-12-15|rc135",
+  "date": "2026-12-15",
+  "order": 4,
+  "title": "TASS: NATO spy planes 'over' Kaliningrad",
+  "summary": "Russian state news agency TASS, citing an unnamed air-traffic control source, said a British RC-135W and a US RC-135U electronic-intelligence aircraft were over the Kaliningrad Region on 14 December. The same report says one aircraft circled the region through Polish and Lithuanian airspace and over international waters.",
+  "evidence": "Anonymous sources",
+  "corroboration": "Only TASS and outlets repeating it; no statement from NATO or Russia's defence ministry. Such flights along the region's edges are routine.",
+  "analysis": "The headline wording suggests an intrusion into Russian airspace, but the report's own details describe flights in allied and international airspace. It fits the Kremlin narrative of NATO pressure on Kaliningrad."
+ },
+ {
+  "key": "2026-12-15|latvia-scan",
+  "date": "2026-12-15",
+  "order": 5,
+  "title": "Latvia starts scanning every vehicle from Russia",
+  "summary": "From today, 15 December, Latvia's border and customs services scan all vehicles and cargo entering from Russia at the Grebņeva crossing and question travellers more closely. Border guards may suspend traffic if scanners fail. The government cited threats from Russia and Belarus and Estonia's closure of its road crossings.",
+  "evidence": "Official statement",
+  "corroboration": "Announced by Latvia's interior ministry and reported by LSM, Anadolu and others.",
+  "analysis": "A defensive control measure, not a reaction to a new incident. Customs expects crossing times to rise by 20–30%."
+ },
+ {
+  "key": "2026-12-15|euvsdisinfo",
+  "date": "2026-12-15",
+  "order": 6,
+  "title": "EU monitor rejects the Kaliningrad 'annexation' story again",
+  "summary": "On 13 December EUvsDisinfo, the EU's counter-disinformation project, repeated that nobody is threatening to attack or annex Kaliningrad and that the French and British authorities have called the alleged Macron–Burnham call transcript fake. Putin used the transcript at his 10 December press conference to justify reinforcing the exclave.",
+  "evidence": "Analysis",
+  "corroboration": "EUvsDisinfo statement; earlier, Meduza traced the fake to Kremlin-linked consultants.",
+  "analysis": "The Kaliningrad build-up is being justified by a story that has been shown to be false. That supports ISW's reading that the campaign is partly aimed at Western public opinion."
  }
 ]

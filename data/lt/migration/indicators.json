@@ -3078,5 +3078,115 @@
   "trend": "Unchanged",
   "note": "Nuo vakar naujo plintančio klaidinančio teiginio apie migraciją nerasta. Rusijos valstybinė žiniasklaida perteikia Latvijos uždarų centrų planą, centrus vadindama migrantų sulaikymo centrais, kokiais jie dar nėra. Gruodžio 9 d. sunkvežimio atvejo apibūdinimas „atgabenti iš Baltarusijos“ tebecirkuliuoja.",
   "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-15|belarus-crossings",
+  "date": "2026-12-15",
+  "order": 1,
+  "group": "Belarus and Russia",
+  "indicator": "Bandymai kirsti sieną iš Baltarusijos",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Latvijos valstybės sienos apsaugos tarnyba praneša, kad gruodžio 13 d. niekas nebuvo sustabdytas, tačiau šių metų suma nuo gruodžio 8 d. padidėjo nuo 13 035 iki 13 042, vadinasi, gruodžio 8–12 d. po maždaug trijų savaičių be bandymų buvo sustabdyti septyni žmonės. Suma viršija visų 2024 m. Lietuva ir Lenkija praneša apie labai mažus skaičius; Lenkija iki lapkričio 24 d. suskaičiavo 482 bandymus.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-15|smuggling",
+  "date": "2026-12-15",
+  "order": 2,
+  "group": "Belarus and Russia",
+  "indicator": "Kontrabandininkų tinklai ir organizuotas sienos kirtimas",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Nuo gruodžio 9 d. šiaurės Lietuvoje sustabdyto sunkvežimio su 120 žmonių apie naują organizuotą atvejį nepranešta; jo vairuotojas, Serbijos pilietis, yra tiriamas ir nenuteistas. Latvijos vidaus reikalų ministras sako, kad operacija buvo nukreipta prieš organizuotus kontrabandos tinklus Latvijoje.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-15|russia-border",
+  "date": "2026-12-15",
+  "order": 3,
+  "group": "Belarus and Russia",
+  "indicator": "Siena su Rusija: Estija, Latvija, Suomija",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Apie migrantų judėjimą prie sienų su Rusija nepranešta. Nuo šiandien Latvija Grebņevoje skenuoja kiekvieną iš Rusijos atvykstančią transporto priemonę ir visus krovinius; Estijos kelių pasienio punktai lieka uždaryti, o Suomijos siena lieka uždaryta iki 2028 m. pabaigos.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-15|eu-solidarity",
+  "date": "2026-12-15",
+  "order": 4,
+  "group": "EU and Schengen",
+  "indicator": "ES solidarumo ir perkėlimo sprendimai",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "ES ministrai šiandien turėtų oficialiai priimti 2027 m. fondą (orientacinis dydis – 30 000 perkėlimų arba 600 mln. eurų; įsipareigota apie 10 700 perkėlimų, tik Vokietijos, Prancūzijos, Rumunijos ir Maltos). Užfiksuota, kad Latvija ir Slovakija balsuos prieš; Latvija siekia visiško sumažinimo, Estija atleista, o Lietuva planuoja mokėti.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-15|transfers",
+  "date": "2026-12-15",
+  "order": 5,
+  "group": "EU and Schengen",
+  "indicator": "Perdavimai atgal į Baltijos šalis",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujo atvejo ar plano nėra. Lietuva grąžino 120 prieglobsčio prašytojų iš gruodžio 9 d. sunkvežimio Latvijai, kur nagrinėjami jų prašymai; Latvija sako šiais metais atgal priėmusi 1 388 žmones, kurie, kirtę jos sieną, buvo rasti kitose ES šalyse.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-15|schengen-checks",
+  "date": "2026-12-15",
+  "order": 6,
+  "group": "EU and Schengen",
+  "indicator": "Patikros Šengeno erdvės viduje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Lenkijos patikros pasienyje su Lietuva ir Vokietija tęsiasi iki 2027 m. kovo 30 d., o Vokietijos – visose jos sausumos sienose iki 2027 m. kovo 15 d. Naujos Baltijos šalis liečiančios vidaus patikros nepaskelbta.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-15|onward-routes",
+  "date": "2026-12-15",
+  "order": 7,
+  "group": "EU and Schengen",
+  "indicator": "Tranzito maršrutai per Baltijos šalis",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Lietuvos pasienio tarnyba skaičiuoja apie 2 350 šiais metais sulaikytų žmonių, kurie į Latviją pateko iš Baltarusijos ir bandė keliauti į vakarus, palyginti su 1 288 per visus 2025 m. Latvijos vidaus reikalų ministras sako, kad šiais metais daugiau nei 1 700 žmonių be leidimo paliko jos prieglobsčio centrus.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-15|asylum-capacity",
+  "date": "2026-12-15",
+  "order": 8,
+  "group": "Domestic",
+  "indicator": "Prieglobsčio prašymai ir priėmimo pajėgumai",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Iki lapkričio 29 d. Latvija gavo 1 444 prieglobsčio prašymus – daugiau nei per visus 2025 m. Šiandien jos Vyriausybė posėdžiauja dėl Vidaus reikalų ministerijos projekto, skelbiančio nepaprastąją padėtį nuo gruodžio 15 d. iki kovo 14 d., pagal kurį Mucenieki (450 vietų) iš karto, o Liepna (252 vietos) nuo sausio 15 d. taptų Valstybės sienos apsaugos tarnybos valdomais uždarais centrais.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-15|law-rights",
+  "date": "2026-12-15",
+  "order": 9,
+  "group": "Domestic",
+  "indicator": "Apgręžimo įstatymas, teismai ir teisės",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujo sprendimo ar pareiškimo nėra. Uždari centrai atimtų laisvę prieglobsčio prašytojams kaip grupei, o ES priėmimo taisyklės reikalauja sulaikymą pagrįsti kiekvienu atveju atskirai; lapkritį Europos Žmogaus Teisių Teismas nustatė pažeidimus dėl Latvijos vykdyto vaikų sulaikymo apgyvendinimo centre. Viešo UNHCR, Latvijos ombudsmeno ar vietos NVO atsako nerasta.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-15|narratives",
+  "date": "2026-12-15",
+  "order": 10,
+  "group": "Information",
+  "indicator": "Dezinformacija ir retorika apie migraciją",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nuo vakar naujo plintančio klaidinančio teiginio apie migraciją nerasta. Pasikartojantis melagingas teiginys, kad ES paktas verčia Baltijos šalis priimti migrantus, gali vėl iškilti per šiandienos ES balsavimą; Rusijos valstybinė žiniasklaida toliau vadina Latvijos centrus migrantų sulaikymo centrais, kokiais jie dar nėra.",
+  "evidence": "Analizė"
  }
 ]

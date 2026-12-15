@@ -1516,5 +1516,71 @@
   "conflict": "Praėjus dviem savaitėms po uždarymo, Latvija ir Lietuva nepraneša apie padidėjusį sienos kirtimą iš Rusijos.",
   "verdict": "Unconfirmed",
   "verdict_note": "Rizikos scenarijus, kuris nepastebėtas."
+ },
+ {
+  "key": "2026-12-15|forced-relocation",
+  "date": "2026-12-15",
+  "order": 1,
+  "claim": "ES migracijos paktas verčia Baltijos šalis priimti migrantus iš kitų ES šalių",
+  "claimed_by": "Socialinių tinklų įrašai ir kai kurie regiono politikai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Kiekviena valstybė renkasi perkėlimą, mokėjimą ar operatyvinę paramą; Lietuva planuoja mokėti, Estija 2027 m. atleista, o Latvija šiandien balsuos prieš fondą ir sieks visiško sumažinimo. Perkėlimus pasiūlė tik Vokietija, Prancūzija, Rumunija ir Malta.",
+  "verdict": "False",
+  "verdict_note": "ES taisyklės suteikia kiekvienai valstybei pasirinkimą; nė viena Baltijos šalis neprivalo priimti perkeliamų žmonių."
+ },
+ {
+  "key": "2026-12-15|latvia-required",
+  "date": "2026-12-15",
+  "order": 2,
+  "claim": "Latvija 2027 m. bus įpareigota priimti migrantų",
+  "claimed_by": "Socialinių tinklų įrašai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Latvija turi įnašo dalį pagal fondą, bet gali ją įvykdyti mokėdama ar teikdama paramą, ir prašo visą savo įnašą sumažinti.",
+  "verdict": "Misleading",
+  "verdict_note": "Latvija turi įnašo dalį, bet ne prievolę priimti žmones."
+ },
+ {
+  "key": "2026-12-15|latvia-pressure-unrecognised",
+  "date": "2026-12-15",
+  "order": 3,
+  "claim": "ES vertinimas tinkamai neatspindi migracijos spaudimo, kurį Latvija patiria iš Baltarusijos",
+  "claimed_by": "Latvijos Vyriausybė, pareiškime Tarybos protokolui",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Komisija neįtraukė Latvijos į valstybių, patiriančių reikšmingą migracijos padėtį, sąrašą, o Estija ir Lenkija buvo atleistos; šiais metais Latvija sustabdė 13 042 bandymus kirsti sieną – daugiau nei 2024 m.",
+  "verdict": "Contested",
+  "verdict_note": "Tikras nesutarimas dėl to, kaip matuojamas spaudimas; abi pusės remiasi oficialiais duomenimis."
+ },
+ {
+  "key": "2026-12-15|centre-residents-risk",
+  "date": "2026-12-15",
+  "order": 4,
+  "claim": "Latvijos prieglobsčio centrų gyventojai – daugiausia vyrai, keliantys saugumo riziką, todėl turi būti laikomi uždaruose objektuose",
+  "claimed_by": "Latvijos vidaus reikalų ministras Jānis Dombrava",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Įrodymų apie saugumo incidentus, susijusius su centrų gyventojais, nepaskelbta; ES teisė reikalauja sulaikymą pagrįsti kiekvienu atveju atskirai. Teisių institucijos dar nereagavo.",
+  "verdict": "Unsupported",
+  "verdict_note": "Politinis vertinimas be patvirtinančių duomenų."
+ },
+ {
+  "key": "2026-12-15|onward-doubling",
+  "date": "2026-12-15",
+  "order": 5,
+  "claim": "Tolesnis migrantų judėjimas iš Latvijos per Lietuvą šiais metais beveik padvigubėjo",
+  "claimed_by": "Lietuvos valstybės sienos apsaugos tarnyba",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Priešingų duomenų nėra; paties Latvijos skaičius – daugiau nei 1 700 išvykimų iš jos centrų – rodo ta pačia kryptimi.",
+  "verdict": "Confirmed",
+  "verdict_note": "Vienos tarnybos oficialūs duomenys, nuoseklūs per kelias dienas."
+ },
+ {
+  "key": "2026-12-15|estonia-migration-push",
+  "date": "2026-12-15",
+  "order": 6,
+  "claim": "Uždarius Estijos kelių pasienio punktus, Rusija gali stumti migrantus prie Baltijos šalių sienų",
+  "claimed_by": "Estijos ir Baltijos šalių komentatoriai",
+  "evidence": "Analizė",
+  "conflict": "Praėjus dviem savaitėms po uždarymo, Latvija ir Lietuva nepraneša apie padidėjusį sienos kirtimą iš Rusijos.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Rizikos scenarijus, kuris nepastebėtas."
  }
 ]

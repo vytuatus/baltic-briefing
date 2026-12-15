@@ -3133,5 +3133,82 @@
   "conflict": "Dauningo gatvė ir Eliziejaus rūmai ją vadina netikra; „Meduza“ ją atseka iki su Kremliumi susijusių konsultantų. „The Moscow Times“ praneša, kad Valstybės Dūmos pirmininkas vis dar aptarė ją su atvykusiais Europos parlamentarais.",
   "verdict": "False",
   "verdict_note": "Paneigta abiejų vyriausybių ir prieštarauja nepriklausomai analizei."
+ },
+ {
+  "key": "2026-12-15|c14",
+  "date": "2026-12-15",
+  "order": 1,
+  "claim": "Rusija planuoja Karaliaučiaus srityje naują bendrųjų pajėgų armiją, turinčią daugiau nei 40 000 karių",
+  "claimed_by": "Prezidentas Zelenskis, remdamasis Ukrainos karine žvalgyba (HUR)",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Gruodžio 14 d. vyriausiasis Lietuvos nacionalinio saugumo patarėjas sakė, kad Lietuvos žvalgyba šiuo metu tokių skaičių nerodo, tik nedidelį padidėjimą, nors ilgainiui jie galėtų atsirasti.",
+  "verdict": "Disputed",
+  "verdict_note": "Sąjungininkė vyriausybė su savo žvalgyba paneigia artimiausio laikotarpio teiginio dalį; ilgalaikis planas lieka galimas, bet neįrodytas."
+ },
+ {
+  "key": "2026-12-15|c21",
+  "date": "2026-12-15",
+  "order": 2,
+  "claim": "Rusija smarkiai padidino karinių transporto skrydžių į Karaliaučiaus sritį skaičių – gruodžio 9–12 d. nusileido 20 sunkiųjų orlaivių",
+  "claimed_by": "Atvirųjų šaltinių skrydžių stebėtojai, cituojami „Newsweek“ ir ISW",
+  "evidence": "Vaizdai ar dokumentai",
+  "conflict": "Lietuvos krašto apsaugos ministras sako, kad šių metų tokių skrydžių skaičius beveik toks pat kaip pernai, o gruodžio padidėjimą sieja su karių rotacija.",
+  "verdict": "Likely",
+  "verdict_note": "Trumpas šuolis gerai dokumentuotas; ką jis gabeno ir ar jis prideda pajėgų, nežinoma."
+ },
+ {
+  "key": "2026-12-15|c26",
+  "date": "2026-12-15",
+  "order": 3,
+  "claim": "Rusija beveik neabejotinai nenori karo su NATO, bet 2027 m. suaktyvins sabotažą ir kitą spaudimą",
+  "claimed_by": "Didžiosios Britanijos Jungtinis žvalgybos komitetas, gynybos ministerijos paskelbtame išslaptintame vertinime",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Prieštarauja kai kurių JAV komentatorių įspėjimams apie puolimą per kelias savaites; atitinka Lietuvos grėsmių vertinimą ir jos pareigūnų pareiškimus.",
+  "verdict": "Likely",
+  "verdict_note": "Oficialus žvalgybos vertinimas, sutampantis su kitų vyriausybių požiūriu; jo prognozės dar negalima patikrinti."
+ },
+ {
+  "key": "2026-12-15|c25",
+  "date": "2026-12-15",
+  "order": 4,
+  "claim": "Rusija gali per kelias savaites pradėti agresiją prieš Europos valstybes",
+  "claimed_by": "Robertas Kaganas, „Brookings“ vyresnysis mokslinis bendradarbis, „The Atlantic“",
+  "evidence": "Komentaras",
+  "conflict": "Didžiosios Britanijos žvalgyba sako, kad Rusija beveik neabejotinai nenori karo su NATO; Lietuvos vadovybė nemato didėjančios konvencinės grėsmės iš Karaliaučiaus srities.",
+  "verdict": "Contested",
+  "verdict_note": "Nė viena vyriausybė nepranešė apie pasirengimą artėjančiam puolimui."
+ },
+ {
+  "key": "2026-12-15|c27",
+  "date": "2026-12-15",
+  "order": 5,
+  "claim": "Gruodžio 14 d. NATO elektroninės žvalgybos lėktuvai skrido virš Rusijos Karaliaučiaus srities",
+  "claimed_by": "TASS, remdamasi neįvardytu skrydžių valdymo šaltiniu",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Tame pačiame pranešime sakoma, kad lėktuvai apskrido sritį per Lenkijos ir Lietuvos oro erdvę ir virš tarptautinių vandenų; Rusijos gynybos ministerija apie jokį oro erdvės pažeidimą neskelbė.",
+  "verdict": "Misleading",
+  "verdict_note": "Žodis „virš“ užsimena apie įsiveržimą; paties pranešimo detalės aprašo įprastus skrydžius už Rusijos oro erdvės ribų."
+ },
+ {
+  "key": "2026-12-15|c23",
+  "date": "2026-12-15",
+  "order": 6,
+  "claim": "Rusija pirmą kartą naujųjų laikų istorijoje dislokavo Karaliaučiaus srityje branduolines galvutes",
+  "claimed_by": "Aleksejus Rammas, Rusijos vyriausybės dienraščio „Rossijskaja gazeta“ karinis apžvalgininkas",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Oficialaus Rusijos patvirtinimo nėra, šiandien naujų įrodymų taip pat nėra. Lietuvos pareigūnai 2022 m. sakė, kad nestrateginiai branduoliniai ginklai regione jau buvo, o tai prieštarauja teiginiui apie „pirmą kartą“; Lenkijos užsienio reikalų ministras sako, kad saugykla egzistuoja.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Tikėtina, kad galvutės ten laikomos, tačiau nei laiko, nei teigiamo naujumo patikrinti negalima."
+ },
+ {
+  "key": "2026-12-15|c1",
+  "date": "2026-12-15",
+  "order": 7,
+  "claim": "Didžioji Britanija ir Prancūzija planuoja iki 2027 m. pradžios blokuoti ir galbūt aneksuoti Karaliaučiaus sritį",
+  "claimed_by": "Rusijos gynybos ministerija, Kremlius, prezidentas Putinas, Rusijos valstybinė žiniasklaida",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Didžioji Britanija ir Prancūzija sako, kad tokio pokalbio nebuvo; gruodžio 13 d. EUvsDisinfo vėl sakė, kad niekas negrasina pulti ar aneksuoti Karaliaučiaus srities, o ISW sako, kad Maskva naudoja šią istoriją baimei Europoje kelti.",
+  "verdict": "Unsupported",
+  "verdict_note": "Remiasi tik dokumentu, kurį faktų tikrintojai ir abiejų šalių vyriausybės vadina suklastotu."
  }
 ]
