@@ -3210,5 +3210,71 @@
   "conflict": "Didžioji Britanija ir Prancūzija sako, kad tokio pokalbio nebuvo; gruodžio 13 d. EUvsDisinfo vėl sakė, kad niekas negrasina pulti ar aneksuoti Karaliaučiaus srities, o ISW sako, kad Maskva naudoja šią istoriją baimei Europoje kelti.",
   "verdict": "Unsupported",
   "verdict_note": "Remiasi tik dokumentu, kurį faktų tikrintojai ir abiejų šalių vyriausybės vadina suklastotu."
+ },
+ {
+  "key": "2026-12-16|c14",
+  "date": "2026-12-16",
+  "order": 1,
+  "claim": "Rusija planuoja Karaliaučiaus srityje naują bendrųjų pajėgų armiją, turinčią daugiau nei 40 000 karių",
+  "claimed_by": "Prezidentas Zelenskis, remdamasis Ukrainos karine žvalgyba (HUR)",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Gruodžio 14 d. vyriausiasis Lietuvos nacionalinio saugumo patarėjas sakė, kad jos žvalgyba šiuo metu tokių skaičių nerodo; gruodžio 15 d. ISW įvertino, kad Rusijai labai tikėtina trūksta 40 000 neįsipareigojusių kovinių karių, ir sakė nepastebėjęs reikšmingo perdislokavimo.",
+  "verdict": "Disputed",
+  "verdict_note": "Du nepriklausomi vertinimai, vienas – sąjungininkės vyriausybės su savo žvalgyba, prieštarauja tokio dydžio artimiausio laikotarpio telkimui; ilgalaikis planas galimas, bet dokumentai neparodyti."
+ },
+ {
+  "key": "2026-12-16|c28",
+  "date": "2026-12-16",
+  "order": 2,
+  "claim": "Rusija perkelia personalą iš Ukrainos fronto ir Kursko srities į Karaliaučiaus sritį",
+  "claimed_by": "Rusijos karinio tinklaraštininko kanalas, rašantis apie Šiaurės pajėgų grupuotę",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "ISW negalėjo to patikrinti ir pažymi, kad du iš minimų dalinių jau dislokuoti Karaliaučiaus srityje; Lietuvos pareigūnai mato tik nedidelį karių skaičiaus padidėjimą.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Vienas šališkas šaltinis, nurodantis nedidelius skaičius; reikia vaizdų ar oficialaus patvirtinimo."
+ },
+ {
+  "key": "2026-12-16|c21",
+  "date": "2026-12-16",
+  "order": 3,
+  "claim": "Nuo gruodžio 9 d. Rusija smarkiai padidino karinių transporto skrydžių į Karaliaučiaus sritį skaičių",
+  "claimed_by": "Atvirųjų šaltinių skrydžių stebėtojai, cituojami „Newsweek“, ISW ir „Defence24“",
+  "evidence": "Vaizdai ar dokumentai",
+  "conflict": "Skaičiai skiriasi: pagal kai kuriuos stebėjimus – 20 sunkiųjų orlaivių gruodžio 9–12 d., pagal „Defence24“ analizę – 16 nusileidimų gruodžio 9–13 d. Lietuvos krašto apsaugos ministras sako, kad šių metų suma maždaug tokia pat kaip pernai.",
+  "verdict": "Likely",
+  "verdict_note": "Gruodžio padidėjimas gerai pagrįstas; jo dydis ir krovinys – ne, o metinė suma nerodo neįprasto telkimo."
+ },
+ {
+  "key": "2026-12-16|c29",
+  "date": "2026-12-16",
+  "order": 4,
+  "claim": "Gruodžio 13 d. naktį Rusijos oro objektas įskrido į Lenkijos oro erdvę",
+  "claimed_by": "Internetinis naujienų agregatorius",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Lenkijos operatyvinė vadovybė sakė, kad Lenkijos oro erdvės pažeidimo nepastebėta, o artimiausias Rusijos drono smūgis buvo maždaug 15 km nuo sienos.",
+  "verdict": "False",
+  "verdict_note": "Paneigta atsakingos karinės institucijos; jokio oficialaus šaltinio, kuris tai paremtų, nėra."
+ },
+ {
+  "key": "2026-12-16|c27",
+  "date": "2026-12-16",
+  "order": 5,
+  "claim": "NATO elektroninės žvalgybos lėktuvai skraido virš Rusijos Karaliaučiaus srities",
+  "claimed_by": "TASS, remdamasi skrydžių valdymo šaltiniu",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Paties TASS gruodžio 15 d. pranešime sakoma, kad lėktuvai apskrenda sritį per Lenkijos ir Lietuvos oro erdvę ir neutralius vandenis, t. y. už Rusijos oro erdvės ribų.",
+  "verdict": "Misleading",
+  "verdict_note": "Žvalgybiniai skrydžiai prie srities yra įprasti ir teisėti; jų apibūdinimas kaip skrydžių „virš“ Karaliaučiaus srities užsimena apie pažeidimą, apie kurį pati TASS nepraneša."
+ },
+ {
+  "key": "2026-12-16|c1",
+  "date": "2026-12-16",
+  "order": 6,
+  "claim": "Didžioji Britanija ir Prancūzija planuoja iki 2027 m. pradžios blokuoti ir galbūt aneksuoti Karaliaučiaus sritį",
+  "claimed_by": "Rusijos gynybos ministerija ir valstybinė žiniasklaida, remdamosi suklastota stenograma",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Londonas ir Paryžius stenogramą atmetė; „Meduza“ ją atsekė iki sankcionuotos, su Kremliumi susijusios „Social Design Agency“; gruodžio 14 d. ES įvedė sankcijas dar keliems informacijos manipuliavimo vykdytojams.",
+  "verdict": "Unsupported",
+  "verdict_note": "Remiasi dokumentu, kurį faktų tikrintojai pripažįsta netikru; jokio tokio plano įrodymų nėra."
  }
 ]

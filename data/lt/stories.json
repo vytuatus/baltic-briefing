@@ -2828,5 +2828,65 @@
   "evidence": "Analizė",
   "corroboration": "EUvsDisinfo pareiškimas; anksčiau „Meduza“ klastotę atsekė iki su Kremliumi susijusių konsultantų.",
   "analysis": "Karaliaučiaus srities stiprinimas grindžiamas istorija, kuri įrodyta esanti melaginga. Tai paremia ISW vertinimą, kad kampanija iš dalies nukreipta į Vakarų visuomenės nuomonę."
+ },
+ {
+  "key": "2026-12-16|isw-redeploy",
+  "date": "2026-12-16",
+  "order": 1,
+  "title": "Karinis tinklaraštininkas teigia, kad kariai perkeliami iš Ukrainos fronto į Karaliaučiaus sritį",
+  "summary": "Apie Šiaurės pajėgų grupuotę rašantis karą remiantis Rusijos šaltinis gruodžio 13–14 d. teigė, kad personalas iš dalinių prie Kursko ir šiaurės Ukrainoje siunčiamas į Karaliaučiaus sritį, oficialiai – sienos apsaugai stiprinti. Gruodžio 15 d. ISW šį teiginį perteikė, bet negalėjo jo patikrinti ir pažymėjo, kad du iš minimų dalinių nuolat dislokuoti Karaliaučiaus srityje, o pirmasis teiginys kalbėjo tik apie du žmones iš bataliono, siunčiamus mokyti šauktinių.",
+  "evidence": "Nepatikrintas teiginys",
+  "corroboration": "Vienas šališkas šaltinis, perteiktas ISW; jokio oficialaus, vaizdais grįsto ar nepriklausomo patvirtinimo.",
+  "analysis": "Tai būtų pirmasis ženklas, kad pajėgos atitraukiamos iš Ukrainos fronto Baltijos kryptimi – vienas pagrindinių būdų, kaip vaizdas galėtų nutolti nuo bazinės linijos. Kol kas tai silpna: vienas karinis tinklaraštininkas, nedideli skaičiai ir daliniai, kurie jau ten yra. ISW vertina, kad Rusijai labai tikėtina trūksta 40 000 neįsipareigojusių karių. Verta stebėti, bet tai dar ne įrodymas."
+ },
+ {
+  "key": "2026-12-16|eu-hybrid",
+  "date": "2026-12-16",
+  "order": 2,
+  "title": "ES pasmerkia Rusijos hibridinę kampaniją ir įveda papildomų sankcijų",
+  "summary": "Gruodžio 14 d. ES vyriausioji įgaliotinė Kaja Kallas ES vardu paskelbė pareiškimą, kuriame pasmerkė suaktyvėjusią Rusijos hibridinę veiklą ir išvardijo nacionalinių institucijų Rusijai priskirtus incidentus, įskaitant sabotažą, padegimus, pasikėsinimų planus ir Lenkijos oro erdvės pažeidimus. Tą pačią dieną Taryba įvedė sankcijas aštuoniems asmenims ir trims subjektams už informacijos manipuliavimą ir kišimąsi, tarp jų – aukšto rango Kremliaus pareigūnui Sergejui Kirijenkai.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Tarybos pranešimas spaudai; pranešė dpa, „Agence Europe“ ir kiti.",
+  "analysis": "Tai oficialus politinis priskyrimas, o ne nauji žvalgybos duomenys: jis apibendrina valstybių narių jau priskirtus incidentus. Tai atitinka Lietuvos 2026 m. vertinimo hibridinių grėsmių vaizdą ir didina tokių operacijų kainą; tai nerodo jokio Rusijos karinės laikysenos pokyčio."
+ },
+ {
+  "key": "2026-12-16|jef",
+  "date": "2026-12-16",
+  "order": 3,
+  "title": "Didžiosios Britanijos vadovaujamos pajėgos sako galinčios veikti dar prieš NATO 5 straipsnį",
+  "summary": "Didžiosios Britanijos vadovaujamų Jungtinių ekspedicinių pajėgų (JEF) vadas generolas majoras Olly Brownas LRT sakė, kad JEF aktyvuotų atsako priemones ir dislokuotų pajėgas Baltijos šalyse dar prieš NATO įjungiant 5 straipsnį ir kad Didžioji Britanija galėtų pradėti operaciją vos su viena kita nare. Gruodžio 10 d. Londone JEF sausumos pajėgų vadai pasirašė ketinimų pareiškimą.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Interviu LRT, apie kurį pranešė „Intellinews“, „Reflect.ee“ ir kiti.",
+  "analysis": "Atgrasymo žinia apie greitį, skirta hibridiniams ar ribotiems scenarijams, kai NATO sutarimas galėtų būti lėtas. Ji nieko nesako apie artėjančią grėsmę; Rusijos žiniasklaida gali ją pateikti kaip agresyvių Vakarų planų įrodymą."
+ },
+ {
+  "key": "2026-12-16|finland-garrisons",
+  "date": "2026-12-16",
+  "order": 4,
+  "title": "Suomija: Rusijos bazės dygsta greitai, bet kariai – Ukrainoje",
+  "summary": "Suomijos sausumos pajėgų vadas generolas leitenantas Pasi Välimäki „Yle“ sakė, kad Rusija stebėtinai greitai stato naujus garnizonus prie Suomijos sienos, tačiau beveik visi joms skirti kariai kariauja Ukrainoje ir daugelis negrįš. Suomija planuoja daugiasluoksnius įtvirtinimus ir dronais dengiamas zonas dalyje savo rytinės sienos.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "„Yle“ interviu, apie kurį pranešė „The Defense Post“, „United24“ ir kiti; gruodžio 4 d. „Reuters“ palydoviniai vaizdai rodė besiplečiančius objektus.",
+  "analysis": "Aiškus Lietuvos vertinime aprašyto ilgalaikio atkūrimo pavyzdys: infrastruktūra dabar, pajėgos vėliau. Tai paremia vertinimą, kad artimiausiu metu grėsmė maža, o ilgesniu laikotarpiu auga."
+ },
+ {
+  "key": "2026-12-16|poland-airspace",
+  "date": "2026-12-16",
+  "order": 5,
+  "title": "Lenkija: per gruodžio 12–13 d. smūgius oro erdvės pažeidimo nebuvo",
+  "summary": "Per didelę Rusijos naktinę ataką prieš vakarų Ukrainą Lenkija pakėlė orlaivius ir aktyvavo oro gynybą. Gruodžio 12 d. vėlai vakare jos operatyvinė vadovybė sakė, kad Lenkijos oro erdvės pažeidimo nepastebėta, o artimiausias Rusijos drono smūgis buvo maždaug 15 km nuo sienos. Vis dėlto naujienų agregatorius pranešė, kad gruodžio 13 d. naktį Rusijos objektas įskrido į Lenkijos oro erdvę.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Lenkijos operatyvinės vadovybės pareiškimas, apie kurį pranešė „Wprost“; priešingoje versijoje nenurodomas joks oficialus šaltinis.",
+  "analysis": "Tipiškas atvejis, kai internetinė santrauka aplenkia faktus. Oficiali Lenkijos versija yra geresnis įrodymas, ir incidentas neįskaičiuojamas."
+ },
+ {
+  "key": "2026-12-16|donbas-goal",
+  "date": "2026-12-16",
+  "order": 6,
+  "title": "Kremliaus patarėjai: Putinas siekia užimti likusią Donbaso dalį iki 2027 m. vidurio",
+  "summary": "Gruodžio 15 d. Rusijos prezidento patarėjai „Bloomberg“ sakė, kad Putinas įsitikinęs, jog jo pajėgos gali užimti likusią Donbaso dalį iki 2027 m. birželio. ISW vertina, kad jis vilkina prasmingas derybas, siekdamas tikslų mūšio lauke.",
+  "evidence": "Anoniminiai šaltiniai",
+  "corroboration": "„Bloomberg“ pranešimas, perteiktas ISW; sutampa su gruodžio 5 d. CŽV direktoriaus Johno Ratcliffe'o pastaba, kad Putinas vargu ar rimtai derėsis iki 2027 m. pavasario.",
+  "analysis": "Jei tai tiesa, pagrindinės Rusijos sausumos pajėgos lieka įsipareigojusios Ukrainoje bent iki 2027 m. vidurio. Tai paremia bazinės linijos vertinimą, kad artimiausiu metu konvencinė grėsmė Baltijos šalims maža, o ilgesnio laikotarpio rizika išlieka."
  }
 ]

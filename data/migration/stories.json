@@ -1248,5 +1248,45 @@
   "evidence": "Official statement",
   "corroboration": "Latvian interior ministry, via LSM and Anadolu.",
   "analysis": "The measure is about security and smuggling rather than migration; no rise in migrant crossings from Russia has been reported."
+ },
+ {
+  "key": "2026-12-16|poland-24",
+  "date": "2026-12-16",
+  "order": 1,
+  "title": "Poland stops 24 asylum seekers from Latvia; four suspected organisers charged",
+  "summary": "On 11 December Polish border guards stopped a minibus that tried to avoid the temporary checkpoint at Budzisko on the Lithuanian border; the driver abandoned it near Szelment. Inside were 24 men from Bangladesh, Afghanistan, Pakistan and India who had applied for asylum in Latvia. Four Ukrainian citizens suspected of organising the transport were charged and remanded in custody. The 24 were handed to Lithuania on 12 December and returned to Latvia that evening. Interior Minister Marcin Kierwiński announced the case on 15 December.",
+  "evidence": "Official statement",
+  "corroboration": "Polish interior minister and border guard, reported by Polsat News and Radio5; Lithuanian border guard details via The New Backyard. One official announcement repeated by several outlets.",
+  "analysis": "The second organised group from Latvia's asylum centres caught in a week, this time in Poland. It shows the route runs through Lithuania into Poland and on west, and that internal Schengen checks are catching it. The return to Latvia is routine under EU rules."
+ },
+ {
+  "key": "2026-12-16|pool-council",
+  "date": "2026-12-16",
+  "order": 2,
+  "title": "2027 solidarity pool on EU ministers' agenda for formal adoption",
+  "summary": "The decisions setting up the 2027 solidarity pool and the deductions for states facing a significant migratory situation were on the list of items for adoption without debate at the General Affairs Council on 15 December, after EU ambassadors approved them on 11 December. Latvia and Slovakia entered statements voting against. Confirmation of the vote had not been published by this edition.",
+  "evidence": "Official statement",
+  "corroboration": "Council documents; pledges as agreed on 3 December, about 10,700 relocations against a 30,000 reference figure.",
+  "analysis": "Formal adoption changes nothing for the Baltic states: Estonia is exempt, Lithuania plans to pay and Latvia seeks a full deduction. No Baltic state has to take in migrants under this pool."
+ },
+ {
+  "key": "2026-12-16|latvia-centres",
+  "date": "2026-12-16",
+  "order": 3,
+  "title": "Latvia's closed-centre plan: decision still not published",
+  "summary": "The interior ministry's draft emergency from 15 December to 14 March, turning Mucenieki and later Liepna into closed border-guard facilities, was due before the cabinet on 15 December, but no decision had been published by this edition. Border guard chief Guntis Pujāts said the uproar over the 120 asylum seekers caught in Lithuania was somewhat exaggerated and that letting the vehicle cross the border made it possible to gather evidence against the carrier.",
+  "evidence": "Official statement",
+  "corroboration": "LSM on the draft order; Diena on Pujāts's TV3 interview; no official cabinet record found.",
+  "analysis": "The border guard chief's account softens the interior minister's framing of a security failure. Whether the government adopts the emergency, and how it squares group detention with EU rules, are the next things to watch."
+ },
+ {
+  "key": "2026-12-16|onward-2375",
+  "date": "2026-12-16",
+  "order": 4,
+  "title": "Lithuania's count of onward movers from Latvia reaches 2,375",
+  "summary": "Lithuania's State Border Guard Service now counts 2,375 people detained this year in connection with irregular onward movement from Latvia, up from about 1,288 in all of 2025, according to figures reported on 16 December. Poland's regional border guard reports 93 suspected organisers and accomplices detained on the Lithuanian border this year.",
+  "evidence": "Official statement",
+  "corroboration": "Lithuanian and Polish border guard figures via The New Backyard; consistent with earlier figures of about 2,350.",
+  "analysis": "The near-doubling confirms that the main pressure is onward movement within the EU after entry via Belarus and Latvia. It is distinct from any EU decision and from returns, which go the other way, back to Latvia."
  }
 ]

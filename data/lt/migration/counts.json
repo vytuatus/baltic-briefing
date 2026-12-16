@@ -1158,5 +1158,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "Nuo vakar naujai plintančių nėra; jau stebimi teiginiai iš naujo neskaičiuojami."
+ },
+ {
+  "key": "2026-12-16|organised",
+  "date": "2026-12-16",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 1,
+  "note": "Vienas: gruodžio 11 d. Lenkijos atliktas mikroautobuso su 24 prieglobsčio prašytojais iš Latvijos sulaikymas prie Budzisko; keturiems įtariamiems organizatoriams pateikti kaltinimai, pirmą kartą pranešta gruodžio 15 d."
+ },
+ {
+  "key": "2026-12-16|measures",
+  "date": "2026-12-16",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "Naujai priimtų nėra; paskelbto sprendimo dėl Latvijos uždarų centrų nepaprastosios padėties dar nėra."
+ },
+ {
+  "key": "2026-12-16|eu",
+  "date": "2026-12-16",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "Patvirtintų nėra: 2027 m. fondo sprendimai buvo įtraukti į gruodžio 15 d. priėmimo sąrašą, tačiau balsavimo patvirtinimas dar nepaskelbtas."
+ },
+ {
+  "key": "2026-12-16|transfers",
+  "date": "2026-12-16",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 1,
+  "note": "Vienas atvejis: 24 prieglobsčio prašytojai, gruodžio 12 d. Lenkijos perduoti Lietuvai ir pagal ES readmisijos taisykles grąžinti Latvijai (teisėtas grąžinimas, o ne organizuotas spaudimas)."
+ },
+ {
+  "key": "2026-12-16|claims",
+  "date": "2026-12-16",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "Nuo vakar naujai plintančių nėra; jau stebimi teiginiai iš naujo neskaičiuojami."
  }
 ]

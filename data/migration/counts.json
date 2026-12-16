@@ -1158,5 +1158,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None newly spreading since yesterday; claims already in the tracker are not recounted."
+ },
+ {
+  "key": "2026-12-16|organised",
+  "date": "2026-12-16",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 1,
+  "note": "One: Poland's 11 December interception near Budzisko of a minibus carrying 24 asylum seekers from Latvia, with four suspected organisers charged, first reported on 15 December."
+ },
+ {
+  "key": "2026-12-16|measures",
+  "date": "2026-12-16",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "None newly adopted; no published decision yet on Latvia's closed-centre emergency."
+ },
+ {
+  "key": "2026-12-16|eu",
+  "date": "2026-12-16",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None confirmed: the 2027 pool decisions were listed for adoption on 15 December, but confirmation of the vote was not yet published."
+ },
+ {
+  "key": "2026-12-16|transfers",
+  "date": "2026-12-16",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 1,
+  "note": "One case: the 24 asylum seekers handed by Poland to Lithuania and returned to Latvia on 12 December under EU readmission rules (a lawful return, not organised pressure)."
+ },
+ {
+  "key": "2026-12-16|claims",
+  "date": "2026-12-16",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None newly spreading since yesterday; claims already in the tracker are not recounted."
  }
 ]

@@ -2828,5 +2828,65 @@
   "evidence": "Analysis",
   "corroboration": "EUvsDisinfo statement; earlier, Meduza traced the fake to Kremlin-linked consultants.",
   "analysis": "The Kaliningrad build-up is being justified by a story that has been shown to be false. That supports ISW's reading that the campaign is partly aimed at Western public opinion."
+ },
+ {
+  "key": "2026-12-16|isw-redeploy",
+  "date": "2026-12-16",
+  "order": 1,
+  "title": "Milblogger claims troops moving from Ukraine front to Kaliningrad",
+  "summary": "A pro-war Russian source reporting on the Northern Grouping of Forces claimed on 13–14 December that personnel from units near Kursk and in northern Ukraine were being sent to Kaliningrad, officially to strengthen border security. ISW relayed the claim on 15 December but could not verify it, noting that two of the units named are permanently based in Kaliningrad and that the first claim spoke of only two people per battalion, sent to train conscripts.",
+  "evidence": "Unverified claim",
+  "corroboration": "A single partisan source relayed by ISW; no official, imagery-based or independent confirmation.",
+  "analysis": "This would be the first sign of forces being pulled from the Ukraine front toward the Baltic direction, a key way the picture could move away from the baseline. As it stands it is thin: one milblogger, small numbers and units that are already there. ISW judges that Russia very likely lacks 40,000 uncommitted troops. Worth watching, not yet evidence."
+ },
+ {
+  "key": "2026-12-16|eu-hybrid",
+  "date": "2026-12-16",
+  "order": 2,
+  "title": "EU condemns Russia's hybrid campaign and adds sanctions",
+  "summary": "On 14 December the EU's High Representative, Kaja Kallas, issued a statement on behalf of the EU condemning Russia's intensified hybrid activity and listing incidents that national authorities have attributed to Russia, including sabotage, arson, assassination plots and violations of Polish airspace. The same day the Council sanctioned eight people and three entities for information manipulation and interference, among them senior Kremlin official Sergey Kiriyenko.",
+  "evidence": "Official statement",
+  "corroboration": "Council press release; reported by dpa, Agence Europe and others.",
+  "analysis": "This is a formal political attribution, not new intelligence: it bundles incidents already attributed by member states. It matches the hybrid-threat picture in Lithuania's 2026 assessment and raises the cost of such operations; it does not signal any change in Russia's military posture."
+ },
+ {
+  "key": "2026-12-16|jef",
+  "date": "2026-12-16",
+  "order": 3,
+  "title": "UK-led force says it could act before NATO's Article 5",
+  "summary": "Major General Olly Brown, commander of the UK-led Joint Expeditionary Force, told LRT that JEF would activate response measures and deploy forces to the Baltic states even before NATO triggers Article 5, and that Britain could launch an operation with just one other member. JEF land commanders signed a statement of intent in London on 10 December.",
+  "evidence": "Official statement",
+  "corroboration": "Interview with LRT, reported by Intellinews, Reflect.ee and others.",
+  "analysis": "A deterrence message about speed, aimed at hybrid or limited scenarios in which NATO consensus could be slow. It says nothing about an imminent threat; Russian media may present it as proof of Western aggressive plans."
+ },
+ {
+  "key": "2026-12-16|finland-garrisons",
+  "date": "2026-12-16",
+  "order": 4,
+  "title": "Finland: Russian bases rising fast, but the troops are in Ukraine",
+  "summary": "Finland's army commander, Lieutenant General Pasi Välimäki, told Yle that Russia is building new garrisons near the Finnish border surprisingly fast, but that almost all the soldiers meant for them are fighting in Ukraine and many will not return. Finland plans layered fortifications and drone-covered zones on parts of its eastern border.",
+  "evidence": "Official statement",
+  "corroboration": "Yle interview, reported by The Defense Post, United24 and others; Reuters satellite imagery on 4 December showed expanding sites.",
+  "analysis": "A clear example of the long-term rebuilding described in Lithuania's assessment: infrastructure now, forces later. It supports the judgement that the near-term threat is low while the longer-term one grows."
+ },
+ {
+  "key": "2026-12-16|poland-airspace",
+  "date": "2026-12-16",
+  "order": 5,
+  "title": "Poland: no airspace violation during 12–13 December strikes",
+  "summary": "During Russia's large overnight attack on western Ukraine, Poland scrambled aircraft and activated air defences. Its Operational Command said late on 12 December that no violation of Polish airspace had been observed and that the nearest Russian drone strike was about 15 km from the border. A news aggregator nevertheless reported that a Russian object had entered Polish airspace overnight into 13 December.",
+  "evidence": "Official statement",
+  "corroboration": "Polish Operational Command statement reported by Wprost; the contrary account cites no official source.",
+  "analysis": "A typical case of an online summary running ahead of the facts. The official Polish account is the better evidence, and the incident is not counted."
+ },
+ {
+  "key": "2026-12-16|donbas-goal",
+  "date": "2026-12-16",
+  "order": 6,
+  "title": "Kremlin aides: Putin aims to take rest of Donbas by mid-2027",
+  "summary": "Russian presidential aides told Bloomberg on 15 December that Putin is confident his forces can capture the rest of Donbas by June 2027. ISW assesses that he is delaying meaningful negotiations while pursuing battlefield goals.",
+  "evidence": "Anonymous sources",
+  "corroboration": "Bloomberg report relayed by ISW; consistent with CIA Director John Ratcliffe's 5 December remark that Putin is unlikely to negotiate seriously before spring 2027.",
+  "analysis": "If accurate, Russia's main ground forces stay committed in Ukraine at least until mid-2027. That supports the baseline judgement of a low near-term conventional threat to the Baltic states, while the longer-term risk remains."
  }
 ]

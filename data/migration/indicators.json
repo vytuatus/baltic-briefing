@@ -3188,5 +3188,115 @@
   "trend": "Unchanged",
   "note": "No new misleading migration claim found spreading since yesterday. The recurring false claim that the EU pact forces the Baltic states to take migrants may resurface around today's EU vote; Russian state media continue to describe Latvia's centres as migrant detention centres, which they are not yet.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-16|belarus-crossings",
+  "date": "2026-12-16",
+  "order": 1,
+  "group": "Belarus and Russia",
+  "indicator": "Crossing attempts from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new daily figure found since 13 December, when Latvia's year total stood at 13,042 after seven people were stopped on 8–12 December. Poland recorded 482 attempts by 24 November, far fewer than a year earlier. Figures count prevented attempts and are published unevenly.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-16|smuggling",
+  "date": "2026-12-16",
+  "order": 2,
+  "group": "Belarus and Russia",
+  "indicator": "Smuggling networks and organised crossings",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "On 11 December Polish border guards stopped a minibus near the temporary checkpoint at Budzisko carrying 24 men from Bangladesh, Afghanistan, Pakistan and India who had applied for asylum in Latvia; four Ukrainian citizens suspected of organising the trip were charged and remanded in custody, and none has been convicted. Poland's regional border guard says it has detained 93 suspected organisers and accomplices on the Lithuanian border this year.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-16|russia-border",
+  "date": "2026-12-16",
+  "order": 3,
+  "group": "Belarus and Russia",
+  "indicator": "Russia border: Estonia, Latvia, Finland",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No migrant movement reported at the borders with Russia. Latvia scans every vehicle from Russia at Grebņeva; Estonia's road crossings stay closed and Finland's border remains shut until the end of 2028.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-16|eu-solidarity",
+  "date": "2026-12-16",
+  "order": 4,
+  "group": "EU and Schengen",
+  "indicator": "EU solidarity and relocation decisions",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Both 2027 decisions, on the pool and on deductions for states facing a significant migratory situation, were on the list of items for adoption without debate at the 15 December General Affairs Council, after ambassadors approved them on 11 December; confirmation of the vote was not yet published. Latvia and Slovakia entered statements voting against; Latvia says its pressure from Belarus is not properly recognised.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-16|transfers",
+  "date": "2026-12-16",
+  "order": 5,
+  "group": "EU and Schengen",
+  "indicator": "Transfers back to the Baltic states",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Poland handed the 24 asylum seekers to Lithuania on 12 December under readmission rules, and Lithuania returned them the same evening to Latvia, where their claims are pending. These are lawful returns of people who entered the EU through Latvia; no plan by another EU state to send its own migrants to the Baltic states has been reported.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-16|schengen-checks",
+  "date": "2026-12-16",
+  "order": 6,
+  "group": "EU and Schengen",
+  "indicator": "Border checks inside Schengen",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Poland's checks on its borders with Lithuania and Germany continue until 30 March 2027, and the Budzisko case shows them catching smuggling vehicles; Germany's checks on all its land borders run until 15 March 2027. No new internal check affecting the Baltic states has been announced.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-16|onward-routes",
+  "date": "2026-12-16",
+  "order": 7,
+  "group": "EU and Schengen",
+  "indicator": "Onward routes through the Baltics",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Lithuania counts 2,375 people intercepted this year in connection with onward movement from Latvia, against about 1,288 in all of 2025. Latvia's border guard chief says about 100 asylum seekers were also stopped trying to leave through Riga airport, some using other people's documents.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-16|asylum-capacity",
+  "date": "2026-12-16",
+  "order": 8,
+  "group": "Domestic",
+  "indicator": "Asylum claims and reception capacity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No published government decision was found on the interior ministry's draft emergency that would turn Mucenieki (450 places) and later Liepna into closed border-guard facilities. The border guard has taken custody of the group returned from Lithuania at Mucenieki, where two people were injured jumping from a window on 11 December.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-16|law-rights",
+  "date": "2026-12-16",
+  "order": 9,
+  "group": "Domestic",
+  "indicator": "Pushback law, courts and rights",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new ruling or statement. Closed centres would deprive asylum seekers of liberty as a group, while EU reception rules require detention to be justified case by case; in November the European Court of Human Rights found violations over Latvia's detention practice. Rights groups have not yet commented publicly on the plan.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-16|narratives",
+  "date": "2026-12-16",
+  "order": 10,
+  "group": "Information",
+  "indicator": "Migration disinformation and rhetoric",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new misleading migration claim found spreading since yesterday. Latvia's border guard chief said the public uproar over the 120-person case was somewhat exaggerated, because the operation was planned with Lithuania to build a case against the smugglers. Russian state media continue to cover Latvia's closed-centre plan.",
+  "evidence": "Analysis"
  }
 ]

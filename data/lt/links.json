@@ -7846,5 +7846,194 @@
   "perspective": "Russian state-aligned",
   "title": "Putin signs annual decree to call up reservists for military training",
   "url": "https://tass.com/defense/2055491"
+ },
+ {
+  "key": "2026-12-16|l1",
+  "date": "2026-12-16",
+  "topic": "Lietuvos grėsmių nacionaliniam saugumui vertinimas (bazinė linija)",
+  "outlet": "VSD / AOTD",
+  "perspective": "Baltic",
+  "title": "National Threat Assessment 2026",
+  "url": "https://www.vsd.lt/en/reports/national-threat-assessment-2026/"
+ },
+ {
+  "key": "2026-12-16|l2",
+  "date": "2026-12-16",
+  "topic": "Lietuva apie teiginį dėl 40 000 karių",
+  "outlet": "The Defense Post",
+  "perspective": "US and international",
+  "title": "Lithuania Plays Down Reports of 40,000-Strong Russian Force in Kaliningrad",
+  "url": "https://thedefensepost.com/2026/12/15/lithuania-russian-force-kaliningrad/"
+ },
+ {
+  "key": "2026-12-16|l3",
+  "date": "2026-12-16",
+  "topic": "Lietuva apie teiginį dėl 40 000 karių",
+  "outlet": "Militarnyi",
+  "perspective": "Ukrainian",
+  "title": "Lithuania Denies Reports of 40,000 Russian Troops in Kaliningrad Region",
+  "url": "https://militarnyi.com/en/news/lithuania-denies-more-troops-in-kaliningrad/"
+ },
+ {
+  "key": "2026-12-16|l4",
+  "date": "2026-12-16",
+  "topic": "Lietuva apie teiginį dėl 40 000 karių",
+  "outlet": "Mezha",
+  "perspective": "Ukrainian",
+  "title": "Lithuania has no intelligence that Russia plans to deploy more than 40,000 additional troops to Kaliningrad soon",
+  "url": "https://mezha.net/eng/news/mezha-05160e5acaf360680801c7f1_lithuania_has_no"
+ },
+ {
+  "key": "2026-12-16|l5",
+  "date": "2026-12-16",
+  "topic": "Tariamas perdislokavimas į Karaliaučiaus sritį; Donbaso tikslas",
+  "outlet": "ISW (via Mezha)",
+  "perspective": "OSINT and trackers",
+  "title": "Russian Offensive Campaign Assessment, December 15, 2026",
+  "url": "https://mezha.net/eng/news/mezha-7796e4a9742f678210bf3aba_russian_offensive_campaign"
+ },
+ {
+  "key": "2026-12-16|l6",
+  "date": "2026-12-16",
+  "topic": "Transporto skrydžiai į Karaliaučiaus sritį",
+  "outlet": "Defence24",
+  "perspective": "Central Europe",
+  "title": "Russia's \"air bridge\" to Kaliningrad is a major success for NATO",
+  "url": "https://defence24.com/geopolitics/russias-air-bridge-to-kaliningrad-is-a-major-success-for-nato"
+ },
+ {
+  "key": "2026-12-16|l7",
+  "date": "2026-12-16",
+  "topic": "Transporto skrydžiai į Karaliaučiaus sritį",
+  "outlet": "Newsweek (via Yahoo News)",
+  "perspective": "US and international",
+  "title": "Russian military transport planes flood exclave after Putin vow",
+  "url": "https://www.yahoo.com/news/world/articles/russian-military-transport-planes-flood-172324385.html"
+ },
+ {
+  "key": "2026-12-16|l8",
+  "date": "2026-12-16",
+  "topic": "ES pareiškimas dėl Rusijos hibridinės veiklos",
+  "outlet": "Council of the EU",
+  "perspective": "US and international",
+  "title": "Statement by the High Representative on behalf of the EU on Russia's intensifying hybrid activity against the EU and its member states",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/"
+ },
+ {
+  "key": "2026-12-16|l9",
+  "date": "2026-12-16",
+  "topic": "ES sankcijos už informacijos manipuliavimą",
+  "outlet": "Agence Europe",
+  "perspective": "US and international",
+  "title": "EU sanctions eight people, three entities deemed responsible for information manipulation and interference",
+  "url": "https://agenceurope.eu/en/bulletin/article/14003/7/eu-sanctions-eight-people-three-entities-deemed-responsible-for-information-manipulation-and-interference"
+ },
+ {
+  "key": "2026-12-16|l10",
+  "date": "2026-12-16",
+  "topic": "JEF vadas apie Baltijos šalių gynybą",
+  "outlet": "Reflect.ee",
+  "perspective": "Baltic",
+  "title": "British general: JEF to protect Baltic states before NATO Article 5 is activated",
+  "url": "https://en.reflect.ee/article/british-general-jef-to-protect-baltic-states-before-nato-article-5-is-activated-20c006"
+ },
+ {
+  "key": "2026-12-16|l11",
+  "date": "2026-12-16",
+  "topic": "JEF vadas apie Baltijos šalių gynybą",
+  "outlet": "Intellinews",
+  "perspective": "US and international",
+  "title": "UK-led 10-nation force ready to defend Baltics before Nato Article 5 activation",
+  "url": "https://www.intellinews.com/uk-led-10-nation-force-ready-to-defend-baltics-before-nato-article-5-activation/"
+ },
+ {
+  "key": "2026-12-16|l12",
+  "date": "2026-12-16",
+  "topic": "Rusijos garnizonai prie Suomijos",
+  "outlet": "The Defense Post",
+  "perspective": "US and international",
+  "title": "Finnish Army Chief Says Russia Is Building Bases Near Border Surprisingly Fast",
+  "url": "https://thedefensepost.com/2026/12/13/finnish-army-chief-says-russia-is-building-bases-near-border-surprisingly-fast/"
+ },
+ {
+  "key": "2026-12-16|l13",
+  "date": "2026-12-16",
+  "topic": "Lenkijos oro erdvė gruodžio 12–13 d.",
+  "outlet": "Wprost",
+  "perspective": "Central Europe",
+  "title": "Polskie wojsko poderwało myśliwce. „Najbliższe uderzenie drona 15 km od granicy z Polską”",
+  "url": "https://www.wprost.pl/kraj/12530674/polskie-wojsko-poderwalo-mysliwce-najblizsze-drona-15-km-od-granicy-z-polska.html"
+ },
+ {
+  "key": "2026-12-16|l14",
+  "date": "2026-12-16",
+  "topic": "Lenkijos oro erdvė gruodžio 12–13 d.",
+  "outlet": "Newzino",
+  "perspective": "Commentary",
+  "title": "Polish and Swedish jets scramble as Russian object breaches Polish airspace",
+  "url": "https://newzino.com/story/poland-airspace-violation"
+ },
+ {
+  "key": "2026-12-16|l15",
+  "date": "2026-12-16",
+  "topic": "Kremliaus naratyvas: NATO skrydžiai prie Karaliaučiaus srities",
+  "outlet": "TASS",
+  "perspective": "Russian state-aligned",
+  "title": "NATO reconnaissance plane spotted near Kaliningrad Region for sixth time since December 1",
+  "url": "https://tass.com/world/2235311"
+ },
+ {
+  "key": "2026-12-16|l16",
+  "date": "2026-12-16",
+  "topic": "Teiginiai apie telkimą Karaliaučiaus srityje",
+  "outlet": "Meduza",
+  "perspective": "Russian independent",
+  "title": "Russia is building up military forces in Kaliningrad, Zelensky says",
+  "url": "https://meduza.io/en/news/2026/12/10/russia-is-building-up-military-forces-in-kaliningrad-zelensky-says"
+ },
+ {
+  "key": "2026-12-16|l17",
+  "date": "2026-12-16",
+  "topic": "Karaliaučiaus srities blokados naratyvas",
+  "outlet": "The Moscow Times",
+  "perspective": "Russian independent",
+  "title": "In Kaliningrad, Moscow's Claims of a European Blockade Stir Unease but Little Alarm",
+  "url": "https://www.themoscowtimes.com/2026/12/08/in-kaliningrad-moscow-s-claims-of-a-european-blockade-stir-unease-but-little-a812477"
+ },
+ {
+  "key": "2026-12-16|l18",
+  "date": "2026-12-16",
+  "topic": "Netikros stenogramos faktų patikrinimas",
+  "outlet": "Kyiv Independent",
+  "perspective": "Ukrainian",
+  "title": "Fact check: Russia turns fake Macron-Burnham call into Kaliningrad war scare",
+  "url": "https://kyivindependent.com/fact-check-russia-turns-fake-macron-burnham-call-into-kaliningrad-war-scare/"
+ },
+ {
+  "key": "2026-12-16|l19",
+  "date": "2026-12-16",
+  "topic": "GNSS trikdžiai Baltijos regione",
+  "outlet": "V4RDE",
+  "perspective": "OSINT and trackers",
+  "title": "GNSS jamming in the Baltic: a fixed core, a moving edge",
+  "url": "https://v4rde.io/insights/gnss-jamming-baltic-fixed-core"
+ },
+ {
+  "key": "2026-12-16|l20",
+  "date": "2026-12-16",
+  "topic": "Rezervistų dekreto laikas",
+  "outlet": "TASS",
+  "perspective": "Russian state-aligned",
+  "title": "Putin signs annual decree to call up reservists for military training",
+  "url": "https://tass.com/defense/2055491"
+ },
+ {
+  "key": "2026-12-16|l21",
+  "date": "2026-12-16",
+  "topic": "Estijos sienos uždarymas",
+  "outlet": "ERR",
+  "perspective": "Baltic",
+  "title": "Estonia to close land border with Russia from December 1",
+  "url": "https://news.err.ee/1610201515/estonia-to-close-land-border-with-russia-from-december-1"
  }
 ]

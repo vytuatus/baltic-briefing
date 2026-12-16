@@ -3188,5 +3188,115 @@
   "trend": "Unchanged",
   "note": "Nuo vakar naujo plintančio klaidinančio teiginio apie migraciją nerasta. Pasikartojantis melagingas teiginys, kad ES paktas verčia Baltijos šalis priimti migrantus, gali vėl iškilti per šiandienos ES balsavimą; Rusijos valstybinė žiniasklaida toliau vadina Latvijos centrus migrantų sulaikymo centrais, kokiais jie dar nėra.",
   "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-16|belarus-crossings",
+  "date": "2026-12-16",
+  "order": 1,
+  "group": "Belarus and Russia",
+  "indicator": "Bandymai kirsti sieną iš Baltarusijos",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Po gruodžio 13 d., kai Latvijos metų suma po septynių gruodžio 8–12 d. sustabdytų žmonių siekė 13 042, naujų dienos duomenų nerasta. Lenkija iki lapkričio 24 d. užfiksavo 482 bandymus – gerokai mažiau nei prieš metus. Skaičiuojami sustabdyti bandymai, o duomenys skelbiami nevienodai.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-16|smuggling",
+  "date": "2026-12-16",
+  "order": 2,
+  "group": "Belarus and Russia",
+  "indicator": "Kontrabandininkų tinklai ir organizuotas sienos kirtimas",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Gruodžio 11 d. Lenkijos pasieniečiai prie laikinojo kontrolės punkto Budziske sustabdė mikroautobusą, vežusį 24 vyrus iš Bangladešo, Afganistano, Pakistano ir Indijos, paprašiusius prieglobsčio Latvijoje; keturiems Ukrainos piliečiams, įtariamiems organizavus kelionę, pateikti kaltinimai ir paskirtas suėmimas, nė vienas nenuteistas. Lenkijos regioninė pasienio tarnyba sako šiais metais pasienyje su Lietuva sulaikiusi 93 įtariamus organizatorius ir bendrininkus.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-16|russia-border",
+  "date": "2026-12-16",
+  "order": 3,
+  "group": "Belarus and Russia",
+  "indicator": "Siena su Rusija: Estija, Latvija, Suomija",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Apie migrantų judėjimą prie sienų su Rusija nepranešta. Latvija Grebņevoje skenuoja kiekvieną iš Rusijos atvykstančią transporto priemonę; Estijos kelių pasienio punktai lieka uždaryti, o Suomijos siena lieka uždaryta iki 2028 m. pabaigos.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-16|eu-solidarity",
+  "date": "2026-12-16",
+  "order": 4,
+  "group": "EU and Schengen",
+  "indicator": "ES solidarumo ir perkėlimo sprendimai",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Abu 2027 m. sprendimai – dėl fondo ir dėl sumažinimų reikšmingą migracijos padėtį patiriančioms valstybėms – buvo gruodžio 15 d. Bendrųjų reikalų tarybos sąraše tvirtinti be diskusijų, kai gruodžio 11 d. jiems pritarė ambasadoriai; balsavimo patvirtinimas dar nepaskelbtas. Latvija ir Slovakija pateikė pareiškimus, kad balsuoja prieš; Latvija sako, kad jos patiriamas spaudimas iš Baltarusijos nėra tinkamai pripažintas.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-16|transfers",
+  "date": "2026-12-16",
+  "order": 5,
+  "group": "EU and Schengen",
+  "indicator": "Perdavimai atgal į Baltijos šalis",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Gruodžio 12 d. Lenkija pagal readmisijos taisykles perdavė 24 prieglobsčio prašytojus Lietuvai, o Lietuva tą patį vakarą juos grąžino Latvijai, kur nagrinėjami jų prašymai. Tai teisėti grąžinimai žmonių, kurie į ES pateko per Latviją; apie kitos ES valstybės planą siųsti savo migrantus į Baltijos šalis nepranešta.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-16|schengen-checks",
+  "date": "2026-12-16",
+  "order": 6,
+  "group": "EU and Schengen",
+  "indicator": "Patikros Šengeno erdvės viduje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Lenkijos patikros pasienyje su Lietuva ir Vokietija tęsiasi iki 2027 m. kovo 30 d., o Budzisko atvejis rodo, kad jos sulaiko kontrabandos transporto priemones; Vokietijos patikros visose jos sausumos sienose galioja iki 2027 m. kovo 15 d. Naujos Baltijos šalis liečiančios vidaus patikros nepaskelbta.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-16|onward-routes",
+  "date": "2026-12-16",
+  "order": 7,
+  "group": "EU and Schengen",
+  "indicator": "Tranzito maršrutai per Baltijos šalis",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Lietuva šiais metais skaičiuoja 2 375 su tolesniu judėjimu iš Latvijos susijusius sulaikytus žmones, palyginti su maždaug 1 288 per visus 2025 m. Latvijos pasieniečių vadas sako, kad apie 100 prieglobsčio prašytojų taip pat buvo sustabdyti bandantys išvykti per Rygos oro uostą, kai kurie – su kitų žmonių dokumentais.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-16|asylum-capacity",
+  "date": "2026-12-16",
+  "order": 8,
+  "group": "Domestic",
+  "indicator": "Prieglobsčio prašymai ir priėmimo pajėgumai",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Paskelbto Vyriausybės sprendimo dėl Vidaus reikalų ministerijos nepaprastosios padėties projekto, pagal kurį Mucenieki (450 vietų), o vėliau ir Liepna taptų uždarais pasieniečių objektais, nerasta. Pasieniečiai Muceniekuose perėmė iš Lietuvos grąžintą grupę; gruodžio 11 d. ten du žmonės susižeidė iššokę pro langą.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-16|law-rights",
+  "date": "2026-12-16",
+  "order": 9,
+  "group": "Domestic",
+  "indicator": "Apgręžimo įstatymas, teismai ir teisės",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujo sprendimo ar pareiškimo nėra. Uždari centrai atimtų laisvę prieglobsčio prašytojams kaip grupei, o ES priėmimo taisyklės reikalauja sulaikymą pagrįsti kiekvienu atveju atskirai; lapkritį Europos Žmogaus Teisių Teismas nustatė pažeidimus dėl Latvijos sulaikymo praktikos. Žmogaus teisių organizacijos plano dar viešai nekomentavo.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-16|narratives",
+  "date": "2026-12-16",
+  "order": 10,
+  "group": "Information",
+  "indicator": "Dezinformacija ir retorika apie migraciją",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nuo vakar naujo plintančio klaidinančio teiginio apie migraciją nerasta. Latvijos pasieniečių vadas sakė, kad visuomenės sujudimas dėl 120 žmonių atvejo buvo kiek perdėtas, nes operacija buvo suplanuota su Lietuva, siekiant surinkti įrodymus prieš kontrabandininkus. Rusijos valstybinė žiniasklaida toliau rašo apie Latvijos uždarų centrų planą.",
+  "evidence": "Analizė"
  }
 ]
