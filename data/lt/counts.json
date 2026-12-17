@@ -1918,5 +1918,45 @@
   "metric": "Official Russian threats",
   "value": 0,
   "note": "Nėra: joks aukšto rango Rusijos pareigūnas neišsakė naujos aiškios grėsmės NATO ar Baltijos šalims."
+ },
+ {
+  "key": "2026-12-17|airspace",
+  "date": "2026-12-17",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "Nėra: apie naują pažeidimą ar drono įskridimą į Baltijos šalių, Lenkijos ar Suomijos oro erdvę nepranešta; praėjusios savaitės NATO perėmimai vyko tarptautinėje oro erdvėje."
+ },
+ {
+  "key": "2026-12-17|sabotage",
+  "date": "2026-12-17",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie su Rusija siejamą sabotažo incidentą, sulaikymą ar kaltinimą Europoje naujai nepranešta; gruodžio 14 d. Didžiosios Britanijos kibernetinės atakos priskyrimas paskelbtas iki ankstesnio leidimo."
+ },
+ {
+  "key": "2026-12-17|jamming",
+  "date": "2026-12-17",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "Naujo oficialaus ar didelės žiniasklaidos pranešimo apie konkretų GNSS trikdžių incidentą nėra; Danijos prognozė dėl didesnio trikdymo yra vertinimas, o ne incidentas."
+ },
+ {
+  "key": "2026-12-17|border",
+  "date": "2026-12-17",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "Nėra: apie naują provokaciją Baltijos šalių, Lenkijos ar Suomijos pasienyje su Rusija ar Baltarusija nepranešta."
+ },
+ {
+  "key": "2026-12-17|threats",
+  "date": "2026-12-17",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 0,
+  "note": "Nėra: Rusijos ambasados perspėjimas Nyderlandams miglotas ir išsakytas ne aukšto rango pareigūno, o Peskovo pastaboje jokia grėsmė neįvardyta."
  }
 ]

@@ -2888,5 +2888,65 @@
   "evidence": "Anonymous sources",
   "corroboration": "Bloomberg report relayed by ISW; consistent with CIA Director John Ratcliffe's 5 December remark that Putin is unlikely to negotiate seriously before spring 2027.",
   "analysis": "If accurate, Russia's main ground forces stay committed in Ukraine at least until mid-2027. That supports the baseline judgement of a low near-term conventional threat to the Baltic states, while the longer-term risk remains."
+ },
+ {
+  "key": "2026-12-17|ddis-baltic",
+  "date": "2026-12-17",
+  "order": 1,
+  "title": "Danish intelligence: Baltic Sea is NATO's highest-risk area",
+  "summary": "Denmark's Defence Intelligence Service published its annual risk assessment on 16 December. It says tension in the Baltic Sea region will keep rising and that nowhere else is the risk of a Russian military operation against NATO as high. Russia is building barracks and depots in the region and will probably station more fighter aircraft there in 2027; heavy military activity on both sides raises the risk of incidents. The service still judges the risk of a limited Russian attack on NATO countries bordering Russia to be low, though slowly growing, and its chief said Europe is in the middle of a hybrid war.",
+  "evidence": "Official statement",
+  "corroboration": "Reported from the published assessment by dpa, Ritzau and the Danish broadcaster DR, and relayed by many outlets; this is one document, not several sources.",
+  "analysis": "The judgement is a ranking of regions, not a forecast of attack: the same text keeps a limited attack low-probability. It agrees with Lithuania's 2026 National Threat Assessment, which sees a low near-term threat but a growing long-term risk as Russia rebuilds. Some headlines drop the caveat."
+ },
+ {
+  "key": "2026-12-17|moshchny",
+  "date": "2026-12-17",
+  "order": 2,
+  "title": "Russia rebuilding a Soviet-era base in the Gulf of Finland",
+  "summary": "Satellite images reported by the Estonian outlets Postimees and The Baltic Sentinel and reviewed by RFE/RL show new buildings, helicopter pads and harbour works on Moshchny Island, about 30 km from Finnish waters, where a Soviet naval base stood during the Second World War. Activity appears to have surged from spring 2026. The island lies near the oil ports of Ust-Luga and Primorsk, which Ukrainian drones have repeatedly hit.",
+  "evidence": "Imagery or documents",
+  "corroboration": "Independent imagery reviewed by at least two outlets; Russia has not commented.",
+  "analysis": "Estonian analyst Meelis Oidsalu sees it as a way to keep shipping lanes open in a crisis; helicopters based there could also help against Ukrainian drones. It fits the wider pattern of Russian infrastructure building on NATO's north-eastern flank, a long-term step rather than a sign of imminent action."
+ },
+ {
+  "key": "2026-12-17|legoland",
+  "date": "2026-12-17",
+  "order": 3,
+  "title": "Dutch report on European cyber sabotage; Moscow warns The Hague",
+  "summary": "On 15 December the Dutch newspaper de Volkskrant reported that intelligence services of six European countries, including the Netherlands, cooperate in a network codenamed Legoland that shares intelligence with Ukraine and carries out cyber sabotage against Russian infrastructure used in the war. The Dutch defence ministry had gone to court to block parts of the story, and says the Netherlands commits no acts of war. On 16 December Russia's embassy said Moscow factors Dutch actions into its military planning, and Kremlin spokesman Peskov said countermeasures are being taken.",
+  "evidence": "Anonymous sources",
+  "corroboration": "One investigation based on unnamed officials; the Russian reaction is on the record. Other countries have not commented.",
+  "analysis": "The details cannot be checked, but the government's legal action suggests the network is real. Expect Russian outlets to present it as proof that Europe started the hybrid war; that does not change the evidence on Russian sabotage in Europe. The embassy's warning is noted, not counted as a senior-level threat."
+ },
+ {
+  "key": "2026-12-17|vsd-recruitment",
+  "date": "2026-12-17",
+  "order": 4,
+  "title": "Lithuania's VSD: Telegram recruitment and pressure via Latvia",
+  "summary": "Lithuania's State Security Department director Remigijus Bridikis said on 16 December that Russia and Belarus now focus migration pressure on Latvia and watch how Riga reacts. Security services also warned that foreign intelligence agencies use Telegram and other encrypted apps to recruit people in Lithuania, often those in financial trouble, giving simple tasks in Russian such as going to a site, photographing it and sending the pictures.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by Lithuanian media (Lrytas, Delfi) and relayed by an aggregator; consistent with earlier VSD warnings.",
+  "analysis": "This is the recruitment threat named in the 2026 National Threat Assessment, not a new type of activity. The migration remark links the two tabs of this briefing: organised pressure from Belarus is a security issue, separate from lawful returns between EU states."
+ },
+ {
+  "key": "2026-12-17|airlift-capacity",
+  "date": "2026-12-17",
+  "order": 5,
+  "title": "Kaliningrad airlift: real, but small and of unknown purpose",
+  "summary": "Russian Il-76 and An-124 transport flights into Kaliningrad continued after the surge that began on 9 December. Defence24 estimates the aircraft could have carried up to about 850 tonnes on 9–13 December. The tracker Coffee Report notes that such flights happen throughout the year and that the cargo is unknown.",
+  "evidence": "Imagery or documents",
+  "corroboration": "Several open-source trackers agree on a rise, but their counts differ; no official confirmation of what is carried.",
+  "analysis": "A few hundred tonnes is far below what a 40,000-strong force would need, which is why Polish analysts read the airlift as a sign of Kaliningrad's logistical weakness rather than a rapid build-up. Worth tracking alongside any sea or rail deliveries."
+ },
+ {
+  "key": "2026-12-17|uk-fsb-cyber",
+  "date": "2026-12-17",
+  "order": 6,
+  "title": "UK blames FSB unit for June cyberattack on energy sector",
+  "summary": "On 14 December the UK government said the FSB's Centre 16 almost certainly carried out a cyberattack on a target in Britain's energy sector in June, the first known Russian state attack of its kind on the UK, and sanctioned the unit. London says the same unit was behind the failed December 2025 attack on Poland's power grid, already attributed with the EU in July. Energy supply was not affected.",
+  "evidence": "Official statement",
+  "corroboration": "Government attribution at the highest confidence level, reported by Reuters, AFP and others.",
+  "analysis": "This item was published before yesterday's edition and is not counted today, but it matters for the Baltic states: the same unit has targeted a neighbouring power grid, and Denmark's assessment expects hybrid attacks to intensify."
  }
 ]

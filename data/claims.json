@@ -3276,5 +3276,71 @@
   "conflict": "London and Paris rejected the transcript; Meduza traced it to the sanctioned, Kremlin-linked Social Design Agency; on 14 December the EU sanctioned further actors for information manipulation.",
   "verdict": "Unsupported",
   "verdict_note": "It rests on a document that fact-checkers identify as fake; there is no evidence of any such plan."
+ },
+ {
+  "key": "2026-12-17|ddis-baltic",
+  "date": "2026-12-17",
+  "order": 1,
+  "claim": "The risk of a Russian military operation against NATO is highest in the Baltic Sea region",
+  "claimed_by": "Danish Defence Intelligence Service, annual risk assessment (16 December)",
+  "evidence": "Official statement",
+  "conflict": "Lithuania's threat assessment and Finland's army chief stress that most Russian forces are tied up in Ukraine; the Danish text itself keeps a limited attack low-probability. Some headlines present it as a warning of attack.",
+  "verdict": "Likely",
+  "verdict_note": "A relative judgement by an allied intelligence service that fits other assessments; it does not say an attack is coming."
+ },
+ {
+  "key": "2026-12-17|c14",
+  "date": "2026-12-17",
+  "order": 2,
+  "claim": "Russia plans a new combined-arms army of more than 40,000 troops in Kaliningrad",
+  "claimed_by": "President Zelensky, citing Ukrainian military intelligence (HUR)",
+  "evidence": "Unverified claim",
+  "conflict": "Lithuania's chief national security adviser said on 14 December that its intelligence shows no such figures; ISW judged that Russia very likely lacks 40,000 uncommitted combat troops. Denmark's new assessment notes rising activity in Kaliningrad but gives no figure.",
+  "verdict": "Disputed",
+  "verdict_note": "No new evidence for the figure; independent assessments still contradict a near-term build-up of that size."
+ },
+ {
+  "key": "2026-12-17|c21",
+  "date": "2026-12-17",
+  "order": 3,
+  "claim": "Russia sharply increased military transport flights into Kaliningrad from 9 December",
+  "claimed_by": "Open-source flight trackers, cited by Defence24, ISW and Kyiv Post",
+  "evidence": "Imagery or documents",
+  "conflict": "Counts differ between trackers; one stresses that such flights are routine. Defence24 estimates up to about 850 tonnes on 9–13 December.",
+  "verdict": "Likely",
+  "verdict_note": "The rise is well supported; its purpose and cargo are not, and the volume is small for a large deployment."
+ },
+ {
+  "key": "2026-12-17|moshchny",
+  "date": "2026-12-17",
+  "order": 4,
+  "claim": "Russia is reviving a military base on Moshchny Island in the Gulf of Finland",
+  "claimed_by": "Postimees, The Baltic Sentinel and RFE/RL, from satellite imagery",
+  "evidence": "Imagery or documents",
+  "conflict": "The purpose is unclear: Estonian analysts link it to protecting shipping and possibly anti-drone helicopters; some tabloid headlines call it a base aimed at NATO.",
+  "verdict": "Likely",
+  "verdict_note": "Construction is visible in imagery; claims about its purpose go beyond what is shown."
+ },
+ {
+  "key": "2026-12-17|legoland",
+  "date": "2026-12-17",
+  "order": 5,
+  "claim": "Six European intelligence services run a secret network, Legoland, that carries out cyber sabotage against Russia",
+  "claimed_by": "De Volkskrant, citing unnamed intelligence and defence sources",
+  "evidence": "Anonymous sources",
+  "conflict": "The Dutch defence ministry does not confirm details and says it commits no acts of war, but tried in court to block parts of the article. Russia's embassy treats the report as fact.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Credible reporting with indirect support, but the network's scope and members are not on the record."
+ },
+ {
+  "key": "2026-12-17|c28",
+  "date": "2026-12-17",
+  "order": 6,
+  "claim": "Russia is redeploying personnel from the Ukraine front and the Kursk area to Kaliningrad",
+  "claimed_by": "A Russian milblogger channel covering the Northern Grouping of Forces",
+  "evidence": "Unverified claim",
+  "conflict": "No new confirmation since ISW said it could not verify the claim and that two of the units named are already based in Kaliningrad.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Still a single partisan source; it needs imagery or official confirmation."
  }
 ]

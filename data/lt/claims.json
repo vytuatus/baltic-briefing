@@ -3276,5 +3276,71 @@
   "conflict": "Londonas ir Paryžius stenogramą atmetė; „Meduza“ ją atsekė iki sankcionuotos, su Kremliumi susijusios „Social Design Agency“; gruodžio 14 d. ES įvedė sankcijas dar keliems informacijos manipuliavimo vykdytojams.",
   "verdict": "Unsupported",
   "verdict_note": "Remiasi dokumentu, kurį faktų tikrintojai pripažįsta netikru; jokio tokio plano įrodymų nėra."
+ },
+ {
+  "key": "2026-12-17|ddis-baltic",
+  "date": "2026-12-17",
+  "order": 1,
+  "claim": "Rusijos karinės operacijos prieš NATO rizika didžiausia Baltijos jūros regione",
+  "claimed_by": "Danijos gynybos žvalgybos tarnyba, metinis rizikos vertinimas (gruodžio 16 d.)",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Lietuvos grėsmių vertinimas ir Suomijos sausumos pajėgų vadas pabrėžia, kad dauguma Rusijos pajėgų įsipareigojusios Ukrainoje; pačiame Danijos tekste ribotas puolimas laikomas mažai tikėtinu. Kai kurios antraštės tai pateikia kaip įspėjimą apie puolimą.",
+  "verdict": "Likely",
+  "verdict_note": "Santykinis sąjungininkės žvalgybos tarnybos vertinimas, derantis su kitais vertinimais; jame nesakoma, kad puolimas artėja."
+ },
+ {
+  "key": "2026-12-17|c14",
+  "date": "2026-12-17",
+  "order": 2,
+  "claim": "Rusija planuoja Karaliaučiaus srityje naują bendrųjų pajėgų armiją, turinčią daugiau nei 40 000 karių",
+  "claimed_by": "Prezidentas Zelenskis, remdamasis Ukrainos karine žvalgyba (HUR)",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Gruodžio 14 d. vyriausiasis Lietuvos nacionalinio saugumo patarėjas sakė, kad jos žvalgyba tokių skaičių nerodo; ISW įvertino, kad Rusijai labai tikėtina trūksta 40 000 neįsipareigojusių kovinių karių. Naujajame Danijos vertinime pažymima didėjanti veikla Karaliaučiaus srityje, bet skaičius nenurodomas.",
+  "verdict": "Disputed",
+  "verdict_note": "Naujų šį skaičių patvirtinančių įrodymų nėra; nepriklausomi vertinimai ir toliau prieštarauja tokio dydžio artimiausio laikotarpio telkimui."
+ },
+ {
+  "key": "2026-12-17|c21",
+  "date": "2026-12-17",
+  "order": 3,
+  "claim": "Nuo gruodžio 9 d. Rusija smarkiai padidino karinių transporto skrydžių į Karaliaučiaus sritį skaičių",
+  "claimed_by": "Atvirųjų šaltinių skrydžių stebėtojai, cituojami „Defence24“, ISW ir „Kyiv Post“",
+  "evidence": "Vaizdai ar dokumentai",
+  "conflict": "Stebėtojų skaičiai skiriasi; vienas pabrėžia, kad tokie skrydžiai įprasti. „Defence24“ vertina iki maždaug 850 tonų gruodžio 9–13 d.",
+  "verdict": "Likely",
+  "verdict_note": "Padidėjimas gerai pagrįstas; jo paskirtis ir krovinys – ne, o apimtis didelei dislokacijai maža."
+ },
+ {
+  "key": "2026-12-17|moshchny",
+  "date": "2026-12-17",
+  "order": 4,
+  "claim": "Rusija atgaivina karinę bazę Moščnyj saloje Suomijos įlankoje",
+  "claimed_by": "„Postimees“, „The Baltic Sentinel“ ir RFE/RL, remdamiesi palydoviniais vaizdais",
+  "evidence": "Vaizdai ar dokumentai",
+  "conflict": "Paskirtis neaiški: Estijos analitikai ją sieja su laivybos apsauga ir galbūt sraigtasparniais prieš dronus; kai kurių bulvarinių leidinių antraštės ją vadina prieš NATO nukreipta baze.",
+  "verdict": "Likely",
+  "verdict_note": "Statybos matomos vaizduose; teiginiai apie jų paskirtį viršija tai, kas parodyta."
+ },
+ {
+  "key": "2026-12-17|legoland",
+  "date": "2026-12-17",
+  "order": 5,
+  "claim": "Šešios Europos žvalgybos tarnybos valdo slaptą tinklą „Legoland“, vykdantį kibernetinį sabotažą prieš Rusiją",
+  "claimed_by": "„De Volkskrant“, remdamasis neįvardytais žvalgybos ir gynybos šaltiniais",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Nyderlandų gynybos ministerija detalių nepatvirtina ir sako, kad nevykdo karo veiksmų, tačiau teisme bandė sustabdyti dalį straipsnio. Rusijos ambasada pranešimą laiko faktu.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Patikimas pranešimas su netiesioginiu patvirtinimu, tačiau tinklo mastas ir narės oficialiai neatskleisti."
+ },
+ {
+  "key": "2026-12-17|c28",
+  "date": "2026-12-17",
+  "order": 6,
+  "claim": "Rusija perkelia personalą iš Ukrainos fronto ir Kursko srities į Karaliaučiaus sritį",
+  "claimed_by": "Rusijos karinio tinklaraštininko kanalas, rašantis apie Šiaurės pajėgų grupuotę",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Naujo patvirtinimo nėra nuo tada, kai ISW sakė negalintis teiginio patikrinti ir kad du iš minimų dalinių jau dislokuoti Karaliaučiaus srityje.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Vis dar vienas šališkas šaltinis; reikia vaizdų ar oficialaus patvirtinimo."
  }
 ]

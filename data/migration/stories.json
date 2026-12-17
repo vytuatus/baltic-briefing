@@ -1288,5 +1288,45 @@
   "evidence": "Official statement",
   "corroboration": "Lithuanian and Polish border guard figures via The New Backyard; consistent with earlier figures of about 2,350.",
   "analysis": "The near-doubling confirms that the main pressure is onward movement within the EU after entry via Belarus and Latvia. It is distinct from any EU decision and from returns, which go the other way, back to Latvia."
+ },
+ {
+  "key": "2026-12-17|vsd-latvia",
+  "date": "2026-12-17",
+  "order": 1,
+  "title": "Lithuania's security chief: Latvia is now the main target",
+  "summary": "Remigijus Bridikis, director of Lithuania's State Security Department, said on 16 December that Russia and Belarus have shifted their use of migration as a pressure tool toward Latvia and are waiting to see how Riga's institutions react. He linked the point to the 9 December case of 120 asylum seekers from Latvian centres stopped in a lorry in northern Lithuania and returned to Latvia.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by Lithuanian media (Lrytas, Delfi) and relayed by an aggregator; it matches Latvian border figures and the Lithuanian 2026 threat assessment.",
+  "analysis": "This is the first VSD statement framing the onward movement from Latvia as part of the hybrid campaign, not just a policing issue. It concerns pressure organised from Belarus and Russia, which is separate from lawful returns between EU states."
+ },
+ {
+  "key": "2026-12-17|pool-votes",
+  "date": "2026-12-17",
+  "order": 2,
+  "title": "Latvia and Slovakia explain votes against the 2027 pool",
+  "summary": "Statements entered in the Council minutes show Latvia voting against both 2027 decisions, on the pool and on deductions, arguing that the burden of resisting hybrid threats at the external border is not recognised, and Slovakia voting against the pool over the legal basis for some forms of support. Both decisions were on the 15 December General Affairs Council list for adoption without debate; confirmation of the vote was not yet published.",
+  "evidence": "Official statement",
+  "corroboration": "Primary Council documents; consistent with earlier reporting on the 3 December political deal.",
+  "analysis": "A vote against does not create any obligation to take people in. Latvia's objection is about recognition of its border burden, not about migrants being imposed on it."
+ },
+ {
+  "key": "2026-12-17|latvia-centres",
+  "date": "2026-12-17",
+  "order": 3,
+  "title": "Latvia's closed-centre plan: still no published decision",
+  "summary": "The interior ministry's draft would declare an emergency from 15 December to 14 March and turn Mucenieki into a closed border-guard facility from 15 December and Liepna from 15 January. As of this morning no government decision had been published. A regional outlet reports that residents near Mucenieki largely support the plan, while questions remain about its fit with EU rules and asylum seekers' rights.",
+  "evidence": "Official statement",
+  "corroboration": "Draft order reported by LSM, LETA and others; no confirmation of adoption found.",
+  "analysis": "Closed centres would hold asylum seekers as a group, while EU reception rules require detention to be justified case by case, and the European Court of Human Rights found violations over Latvia's detention practice in November. Until a decision is published, reports that the centres are already closed run ahead of the facts."
+ },
+ {
+  "key": "2026-12-17|border-quiet",
+  "date": "2026-12-17",
+  "order": 4,
+  "title": "Belarus border quiet; checks shift to Russia crossings",
+  "summary": "Latvia's border guard reported no crossing attempts from Belarus on 12–13 December, bringing the year total to 13,042. Poland has recorded about 500 attempts this year, against nearly 29,400 in the same period of 2025. Latvia has scanned vehicles entering from Russia since 15 December, and the queue at Grebņeva is about 12 km.",
+  "evidence": "Official statement",
+  "corroboration": "Border-guard figures reported by several outlets; one source each.",
+  "analysis": "Low numbers in December fit the seasonal pattern seen before, and crossing figures count prevented attempts, not people. The pressure that matters now is onward movement from Latvia, which the VSD links to Belarus and Russia."
  }
 ]

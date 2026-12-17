@@ -1198,5 +1198,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "Nuo vakar naujai plintančių nėra; jau stebimi teiginiai iš naujo neskaičiuojami."
+ },
+ {
+  "key": "2026-12-17|organised",
+  "date": "2026-12-17",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie lydimą grupę, kontrabandos transporto priemonę, tunelį ar pasienio įrangos pažeidimą naujai nepranešta."
+ },
+ {
+  "key": "2026-12-17|measures",
+  "date": "2026-12-17",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "Naujai priimtų nėra; paskelbto sprendimo dėl Latvijos uždarų centrų nepaprastosios padėties dar nėra."
+ },
+ {
+  "key": "2026-12-17|eu",
+  "date": "2026-12-17",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "Patvirtintų nėra: 2027 m. fondo sprendimų oficialus priėmimas dar nepaskelbtas."
+ },
+ {
+  "key": "2026-12-17|transfers",
+  "date": "2026-12-17",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "Nėra: apie naują atvejį, planą ar susitarimą siųsti migrantus į Baltijos šalį nepranešta."
+ },
+ {
+  "key": "2026-12-17|claims",
+  "date": "2026-12-17",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "Nuo vakar naujai plintančių nėra; jau stebimi teiginiai iš naujo neskaičiuojami."
  }
 ]

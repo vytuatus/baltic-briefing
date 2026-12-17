@@ -1637,5 +1637,49 @@
   "conflict": "Two weeks after the closure, Latvia and Lithuania report no rise in crossings from Russia.",
   "verdict": "Unconfirmed",
   "verdict_note": "A risk scenario that has not been observed."
+ },
+ {
+  "key": "2026-12-17|latvia-main-target",
+  "date": "2026-12-17",
+  "order": 1,
+  "claim": "Russia and Belarus are now directing their migration pressure mainly at Latvia",
+  "claimed_by": "Lithuania's State Security Department director",
+  "evidence": "Official statement",
+  "conflict": "Supported by figures: 13,042 attempts at Latvia's border this year against about 500 in Poland and far fewer in Lithuania, and onward movement from Latvia nearly doubling. Neither Minsk nor Moscow accepts that it organises crossings.",
+  "verdict": "Likely",
+  "verdict_note": "Consistent official and statistical evidence; the claim of state direction rests on intelligence assessments and earlier Latvian evidence."
+ },
+ {
+  "key": "2026-12-17|forced-relocation",
+  "date": "2026-12-17",
+  "order": 2,
+  "claim": "The EU Migration Pact forces the Baltic states to accept migrants from other EU countries",
+  "claimed_by": "Social media posts and some politicians in the region",
+  "evidence": "Unverified claim",
+  "conflict": "Each state chooses between relocation, payment or operational support; Estonia is exempt in 2027 and Latvia voted against the pool decisions. Only Germany, France, Romania, Malta and Bulgaria pledged relocations.",
+  "verdict": "False",
+  "verdict_note": "EU rules give each state a choice; no Baltic state is required to accept relocations."
+ },
+ {
+  "key": "2026-12-17|latvia-required",
+  "date": "2026-12-17",
+  "order": 3,
+  "claim": "Latvia will be required to take in migrants in 2027",
+  "claimed_by": "Social media posts",
+  "evidence": "Unverified claim",
+  "conflict": "Latvia has a contribution share under the pool but can meet it by payment or support; it voted against the decisions and asked for its whole contribution to be deducted.",
+  "verdict": "Misleading",
+  "verdict_note": "Latvia has a contribution share but no obligation to accept people."
+ },
+ {
+  "key": "2026-12-17|centre-residents-risk",
+  "date": "2026-12-17",
+  "order": 4,
+  "claim": "Residents of Latvia's asylum centres are mostly men who pose a security risk and must be held in closed facilities",
+  "claimed_by": "Latvia's interior minister",
+  "evidence": "Official statement",
+  "conflict": "Most residents are men of working age, but no public data show that they pose a security risk as a group; EU rules require detention to be decided case by case.",
+  "verdict": "Unsupported",
+  "verdict_note": "The demographic point is accurate; the security conclusion is not backed by published evidence."
  }
 ]

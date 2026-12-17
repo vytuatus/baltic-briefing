@@ -1198,5 +1198,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None newly spreading since yesterday; claims already in the tracker are not recounted."
+ },
+ {
+  "key": "2026-12-17|organised",
+  "date": "2026-12-17",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "None new: no escorted group, smuggling vehicle, tunnel or damage to border equipment was first reported since yesterday."
+ },
+ {
+  "key": "2026-12-17|measures",
+  "date": "2026-12-17",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "None newly adopted; no published decision yet on Latvia's closed-centre emergency."
+ },
+ {
+  "key": "2026-12-17|eu",
+  "date": "2026-12-17",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None confirmed: formal adoption of the 2027 pool decisions has not yet been published."
+ },
+ {
+  "key": "2026-12-17|transfers",
+  "date": "2026-12-17",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "None: no new case, plan or agreement to send migrants to a Baltic state was reported."
+ },
+ {
+  "key": "2026-12-17|claims",
+  "date": "2026-12-17",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None newly spreading since yesterday; claims already in the tracker are not recounted."
  }
 ]

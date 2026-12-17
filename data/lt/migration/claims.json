@@ -1637,5 +1637,49 @@
   "conflict": "Praėjus dviem savaitėms po uždarymo, Latvija ir Lietuva nepraneša apie padidėjusį sienos kirtimą iš Rusijos.",
   "verdict": "Unconfirmed",
   "verdict_note": "Rizikos scenarijus, kuris nepastebėtas."
+ },
+ {
+  "key": "2026-12-17|latvia-main-target",
+  "date": "2026-12-17",
+  "order": 1,
+  "claim": "Rusija ir Baltarusija dabar daugiausia nukreipia migracijos spaudimą į Latviją",
+  "claimed_by": "Lietuvos Valstybės saugumo departamento direktorius",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Patvirtina duomenys: šiais metais prie Latvijos sienos 13 042 bandymai, palyginti su maždaug 500 Lenkijoje ir gerokai mažiau Lietuvoje, o tolesnis judėjimas iš Latvijos beveik padvigubėjo. Nei Minskas, nei Maskva nepripažįsta organizuojantys sienos kirtimus.",
+  "verdict": "Likely",
+  "verdict_note": "Nuoseklūs oficialūs ir statistiniai įrodymai; teiginys apie valstybės vadovavimą remiasi žvalgybos vertinimais ir ankstesniais Latvijos įrodymais."
+ },
+ {
+  "key": "2026-12-17|forced-relocation",
+  "date": "2026-12-17",
+  "order": 2,
+  "claim": "ES migracijos paktas verčia Baltijos šalis priimti migrantus iš kitų ES šalių",
+  "claimed_by": "Socialinių tinklų įrašai ir kai kurie regiono politikai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Kiekviena valstybė renkasi perkėlimą, mokėjimą ar operatyvinę paramą; Estija 2027 m. atleista, o Latvija balsavo prieš fondo sprendimus. Perkėlimus pasiūlė tik Vokietija, Prancūzija, Rumunija, Malta ir Bulgarija.",
+  "verdict": "False",
+  "verdict_note": "ES taisyklės suteikia kiekvienai valstybei pasirinkimą; nė viena Baltijos šalis neprivalo priimti perkeliamų žmonių."
+ },
+ {
+  "key": "2026-12-17|latvia-required",
+  "date": "2026-12-17",
+  "order": 3,
+  "claim": "Latvija 2027 m. bus įpareigota priimti migrantų",
+  "claimed_by": "Socialinių tinklų įrašai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Latvija turi įnašo dalį pagal fondą, bet gali ją įvykdyti mokėdama ar teikdama paramą; ji balsavo prieš sprendimus ir prašė visą jos įnašą sumažinti.",
+  "verdict": "Misleading",
+  "verdict_note": "Latvija turi įnašo dalį, bet ne prievolę priimti žmones."
+ },
+ {
+  "key": "2026-12-17|centre-residents-risk",
+  "date": "2026-12-17",
+  "order": 4,
+  "claim": "Latvijos prieglobsčio centrų gyventojai – daugiausia vyrai, keliantys saugumo riziką, todėl turi būti laikomi uždaruose objektuose",
+  "claimed_by": "Latvijos vidaus reikalų ministras",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Dauguma gyventojų – darbingo amžiaus vyrai, tačiau jokie vieši duomenys nerodo, kad jie kaip grupė kelia saugumo riziką; ES taisyklės reikalauja sulaikymą spręsti kiekvienu atveju atskirai.",
+  "verdict": "Unsupported",
+  "verdict_note": "Demografinis teiginys tikslus; išvada dėl saugumo nepagrįsta paskelbtais įrodymais."
  }
 ]
