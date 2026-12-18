@@ -2948,5 +2948,85 @@
   "evidence": "Official statement",
   "corroboration": "Government attribution at the highest confidence level, reported by Reuters, AFP and others.",
   "analysis": "This item was published before yesterday's edition and is not counted today, but it matters for the Baltic states: the same unit has targeted a neighbouring power grid, and Denmark's assessment expects hybrid attacks to intensify."
+ },
+ {
+  "key": "2026-12-18|putin-board",
+  "date": "2026-12-18",
+  "order": 1,
+  "title": "Putin orders bases for more troops near NATO's newest members",
+  "summary": "At the Defence Ministry's annual board meeting on 17 December, Putin told the ministry to prepare military infrastructure for new units, including near the borders of NATO's newest members, Finland and Sweden. He called it a forced response to NATO enlargement, not aggression. Defence Minister Belousov said NATO is preparing for a large-scale war around 2030 and listed preventing a blockade and invasion of Kaliningrad among the army's tasks. Putin also confirmed the Russian-Belarusian exercise Union Shield for 2027.",
+  "evidence": "Official statement",
+  "corroboration": "On the record: reported by TASS, Meduza, Verstka, The Moscow Times and others from one public meeting.",
+  "analysis": "The order puts an official stamp on construction that satellite images have shown since late 2025. It points to a long-term posture, as the Lithuanian baseline describes, not to a sudden move. The Kaliningrad invasion claim has no evidence behind it and follows a transcript that London and Paris call fake."
+ },
+ {
+  "key": "2026-12-18|weeks-fear",
+  "date": "2026-12-18",
+  "order": 2,
+  "title": "Telegraph: some officials fear an attack within weeks; intelligence services disagree",
+  "summary": "The Telegraph reported on 17 December that some European officials fear Putin could order a conventional attack on NATO within weeks, citing worries about his judgement and the growing sabotage campaign. The same report includes experts and diplomats who think he may be bluffing. Bloomberg reports that Britain and most northern European governments see more hybrid attacks but no signs of preparation for war.",
+  "evidence": "Anonymous sources",
+  "corroboration": "One newspaper's report, mostly unnamed officials; relayed by Kyiv Post, Meduza and others, which adds no independent confirmation.",
+  "analysis": "This is today's clearest contradiction. Published judgements from Britain, Denmark and Latvia all keep a conventional attack unlikely, and no troop movements have been reported. The report describes officials' fears, not intelligence about a plan."
+ },
+ {
+  "key": "2026-12-18|orlen-cyber",
+  "date": "2026-12-18",
+  "order": 3,
+  "title": "Cyberattack on Poland's Orlen closes all its stations in Lithuania",
+  "summary": "The Polish energy group Orlen was hit by a major cyberattack on 17 December. It disconnected its Płock refinery from company IT systems, stopped gas trading on the Polish exchange and warned of card-payment problems. All 30 Orlen petrol stations in Lithuania closed before 11 a.m. as a precaution. The company says refineries kept working and fuel supply was not interrupted.",
+  "evidence": "Official statement",
+  "corroboration": "Confirmed by Orlen and Polish and Lithuanian media. Orlen says the attack probably came from the east; Russia denies involvement and no government has formally attributed it.",
+  "analysis": "The suspicion is reasonable, since an FSB unit was blamed for the December 2025 attack on Poland's power grid, but it is not a finding. It is therefore not counted as a sabotage case today. It shows how an attack in one country can stop services in another."
+ },
+ {
+  "key": "2026-12-18|romania-plots",
+  "date": "2026-12-18",
+  "order": 4,
+  "title": "Romania says it foiled Russian-coordinated sabotage plots",
+  "summary": "Romania's intelligence service and defence ministry said on 17 December that they had stopped several sabotage attempts coordinated from Russia. In late November recruiters sought people to photograph the Mihail Kogălniceanu air base, which hosts NATO troops. In December the targets were explosives and drone makers and energy sites. Recruiters used Telegram job adverts and offered cryptocurrency, mainly to foreigners in financial trouble.",
+  "evidence": "Official statement",
+  "corroboration": "One joint official statement, carried by AP, dpa and Euronews. No details of individual plots or arrests were published.",
+  "analysis": "The method matches what Lithuania's VSD described on 10 December: Telegram offers of easy money for small tasks. The claim of Russian coordination is official but cannot be checked independently."
+ },
+ {
+  "key": "2026-12-18|csis-sabotage",
+  "date": "2026-12-18",
+  "order": 5,
+  "title": "CSIS: Russian sabotage now aims more at arms makers",
+  "summary": "A Washington think tank, CSIS, published a study on 17 December linking Russian intelligence to roughly 120 violent attacks and plots in Europe since February 2022. About one in five of this year's cases targeted defence companies, and about half were linked to support for Ukraine, up from about 15% in 2025. Arson is the most common method. Estonia is among the countries named.",
+  "evidence": "Analysis",
+  "corroboration": "One research dataset. Media reports cite 114 cases, CSIS's own summary roughly 120; the difference is not explained in what we could read.",
+  "analysis": "The trend agrees with the attempted arson at an Estonian drone maker in November and with Romania's statement. Attribution in such datasets varies in strength, so the direction matters more than the exact number."
+ },
+ {
+  "key": "2026-12-18|sab-latvia",
+  "date": "2026-12-18",
+  "order": 6,
+  "title": "Latvian security service: more hybrid attacks, no greater military threat in 2027",
+  "summary": "Egils Zviedris, director of Latvia's Constitution Protection Bureau, wrote in an assessment published on 16 December that Russia's hybrid attacks will almost certainly grow in number and scale in 2027, possibly damaging infrastructure and costing civilian lives. He judged that the military threat to Latvia will not change significantly and that a conventional attack on the Baltic states or NATO remains unlikely.",
+  "evidence": "Official statement",
+  "corroboration": "Published by the service and reported by LSM. It matches the British judgement of 14 December and Lithuania's 2026 assessment.",
+  "analysis": "Three allied services now say the same thing in different words: expect more sabotage, not an invasion. It appeared before yesterday's edition but was not included then."
+ },
+ {
+  "key": "2026-12-18|lukashenko-oreshnik",
+  "date": "2026-12-18",
+  "order": 7,
+  "title": "Lukashenko says he would order an Oreshnik launch if NATO attacked",
+  "summary": "Speaking in Minsk on 17 December, Lukashenko said he would personally order the launch of Russian Oreshnik missiles based in Belarus if NATO attacked Belarus or Russia. He claimed Belarus could quickly mobilise about 700,000 people, accused the West of opening a second front around Kaliningrad, and said he could not guarantee that Russian troops would never enter Europe through Belarus. A day earlier US envoys had been in Belarus for a prisoner exchange.",
+  "evidence": "Official statement",
+  "corroboration": "On the record; TASS and several international outlets. Ukraine's military intelligence, as cited in media, says a Russian brigade operates the launchers.",
+  "analysis": "The threat is conditional on a NATO attack nobody has proposed. The baseline sees the Oreshnik in Belarus mainly as a signalling tool, and these remarks fit that."
+ },
+ {
+  "key": "2026-12-18|supo-signal",
+  "date": "2026-12-18",
+  "order": 8,
+  "title": "Finland: Russia tried to take over officials' Signal accounts",
+  "summary": "Finland's security service Supo said on 17 December that Russian services had tried to hijack messaging accounts, mainly on Signal, belonging to government staff working on foreign and security policy and to managers of defence companies. It said such attempts have increased this year and described several phishing campaigns.",
+  "evidence": "Official statement",
+  "corroboration": "Official statement reported by Reuters and Yle.",
+  "analysis": "This is espionage rather than sabotage and is not counted as a sabotage case. The target group, defence firms, is the same one seen in this week's plots."
  }
 ]

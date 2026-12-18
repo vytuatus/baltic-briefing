@@ -1681,5 +1681,60 @@
   "conflict": "Dauguma gyventojų – darbingo amžiaus vyrai, tačiau jokie vieši duomenys nerodo, kad jie kaip grupė kelia saugumo riziką; ES taisyklės reikalauja sulaikymą spręsti kiekvienu atveju atskirai.",
   "verdict": "Unsupported",
   "verdict_note": "Demografinis teiginys tikslus; išvada dėl saugumo nepagrįsta paskelbtais įrodymais."
+ },
+ {
+  "key": "2026-12-18|forced-relocation",
+  "date": "2026-12-18",
+  "order": 1,
+  "claim": "ES migracijos paktas verčia Baltijos šalis priimti migrantus iš kitų ES šalių",
+  "claimed_by": "Socialinių tinklų įrašai ir kai kurie regiono politikai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Kiekviena valstybė renkasi perkėlimą, mokėjimą ar kitokią paramą. Lietuva 2027 m. mokės, Estija atleista, o Latvija balsavo prieš fondą. 58 žmonės iš Kipro šiais metais buvo pačios Lietuvos įsipareigojimas.",
+  "verdict": "False",
+  "verdict_note": "Naujasis Lietuvos įstatymas to nekeičia: jame nėra žmonių kvotos."
+ },
+ {
+  "key": "2026-12-18|lithuania-law-liberal",
+  "date": "2026-12-18",
+  "order": 2,
+  "claim": "Naujasis Lietuvos įstatymas migracijos taisykles padaro švelnesnes nei kaimyninėse šalyse",
+  "claimed_by": "Seimo narys Vytautas Sinica",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Jis nurodo šeimos susijungimo taisykles. Tas pats įstatymas griežtina patikrą, riboja judėjimą pasienio procedūrų metu ir numato reikalavimų neatitinkančių žmonių grąžinimą; komiteto pirmininkas sako, kad jis daro migraciją labiau valdomą.",
+  "verdict": "Contested",
+  "verdict_note": "Šeimos teisės išplečiamos, o kontrolė kartu griežtinama; paskelbto palyginimo su kaimyninių šalių įstatymais neradome."
+ },
+ {
+  "key": "2026-12-18|emergency-needed",
+  "date": "2026-12-18",
+  "order": 3,
+  "claim": "Latvija turi paskelbti nepaprastąją padėtį, kad greitai paverstų prieglobsčio centrus uždarais objektais",
+  "claimed_by": "Latvijos vidaus reikalų ministerija",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Teisingumo ministerija sako, kad Prieglobsčio įstatymas jau leidžia tokį pakeitimą perduodant centrus pasieniečiams; finansų ministerija sako, kad vien skubumas nepateisina viešųjų pirkimų taisyklių apėjimo.",
+  "verdict": "Disputed",
+  "verdict_note": "Dvi tos pačios Vyriausybės ministerijos nesutinka su vidaus reikalų ministerija dėl teisinio kelio."
+ },
+ {
+  "key": "2026-12-18|closed-centres-unlawful",
+  "date": "2026-12-18",
+  "order": 4,
+  "claim": "Uždari prieglobsčio centrai Latvijoje pažeistų ES teisę ir Europos žmogaus teisių konvenciją",
+  "claimed_by": "Pabėgėlių pagalbos grupė „Gribu palīdzēt bēgļiem“",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Teisingumo ministerija nemato teisinių kliūčių uždariems centrams kaip tokiems. ES taisyklės reikalauja sulaikymą pagrįsti kiekvienu atveju atskirai, o lapkritį Europos Žmogaus Teisių Teismas priėmė sprendimą prieš Latviją dėl sulaikymo.",
+  "verdict": "Contested",
+  "verdict_note": "Priklauso nuo to, kaip centrai veiktų praktiškai; joks teismas šio plano nenagrinėjo."
+ },
+ {
+  "key": "2026-12-18|latvia-main-target",
+  "date": "2026-12-18",
+  "order": 5,
+  "claim": "Rusija ir Baltarusija dabar daugiausia nukreipia migracijos spaudimą į Latviją",
+  "claimed_by": "Lietuvos Valstybės saugumo departamento direktorius",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Tai patvirtina metinės sumos: 13 042 bandymai Latvijoje, palyginti su beveik 2 000 Lietuvoje ir apie 500 Lenkijoje. Vis dėlto šią savaitę Lietuva užfiksavo kelis bandymus, o Latvija – nė vieno. Minskas ir Maskva neigia organizuojantys sienos kirtimus.",
+  "verdict": "Likely",
+  "verdict_note": "Gerai pagrįsta per metus; kelios ramios dienos modelio nekeičia."
  }
 ]

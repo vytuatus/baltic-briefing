@@ -3408,5 +3408,115 @@
   "trend": "Unchanged",
   "note": "No new misleading migration claim found spreading since yesterday. Belarusian and Russian state outlets cover Latvia's closed-centre plan, broadly accurately, as a sign of crisis.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-18|belarus-crossings",
+  "date": "2026-12-18",
+  "order": 1,
+  "group": "Belarus and Russia",
+  "indicator": "Crossing attempts from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Lithuania turned back six people in the day reported on 17 December and two the day before; its total this year is nearly 2,000, against more than 1,600 in 2025. Latvia recorded no attempts on 16 December and Poland none on 15 December. Figures count prevented attempts and are published unevenly.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-18|smuggling",
+  "date": "2026-12-18",
+  "order": 2,
+  "group": "Belarus and Russia",
+  "indicator": "Smuggling networks and organised crossings",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new organised case reported since yesterday. Investigations continue into the lorry stopped with 120 asylum seekers on 9 December and the minibus stopped near Budzisko on 11 December; nobody has been convicted in either case. Latvia's border guard chief called the reaction to the lorry case somewhat exaggerated.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-18|russia-border",
+  "date": "2026-12-18",
+  "order": 3,
+  "group": "Belarus and Russia",
+  "indicator": "Russia border: Estonia, Latvia, Finland",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No migrant movement reported at the borders with Russia. Estonia's road crossings and Finland's land border stay closed; Latvia scans vehicles arriving from Russia.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-18|eu-solidarity",
+  "date": "2026-12-18",
+  "order": 4,
+  "group": "EU and Schengen",
+  "indicator": "EU solidarity and relocation decisions",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "The Seimas wrote the EU solidarity mechanism into Lithuanian law on 17 December. It sets no quota: the government decides yearly and has chosen to pay, not relocate, for 2027; about half of the 58 people pledged from Cyprus for 2026 had arrived by late November. Published confirmation that the Council formally adopted the 2027 pool on 15 December was not found.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-18|transfers",
+  "date": "2026-12-18",
+  "order": 5,
+  "group": "EU and Schengen",
+  "indicator": "Transfers back to the Baltic states",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No plan by another EU state to send its own migrants to the Baltic states was found. Estonia returned 14 people to Latvia on 14 December, reported before our last edition but not included in it. These are lawful returns of people who entered through Latvia; Latvia says it has taken back 1,388 people this year.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-18|schengen-checks",
+  "date": "2026-12-18",
+  "order": 6,
+  "group": "EU and Schengen",
+  "indicator": "Border checks inside Schengen",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Poland's checks on its borders with Lithuania and Germany continue until 30 March 2027 and Germany's checks on its land borders until mid-March 2027. No new internal check affecting the Baltic states has been announced.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-18|onward-routes",
+  "date": "2026-12-18",
+  "order": 7,
+  "group": "EU and Schengen",
+  "indicator": "Onward routes through the Baltics",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Nearly 460 irregular arrivals have been detected in Estonia since late July, against 39 in all of 2025; eleven people were detained on 12–13 December. Latvia's interior ministry says more than 1,700 people have left its asylum centres without permission this year.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-18|asylum-capacity",
+  "date": "2026-12-18",
+  "order": 8,
+  "group": "Domestic",
+  "indicator": "Asylum claims and reception capacity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Latvia's interior minister did not put the closed-centre draft to the government on 15 December; the justice ministry objects to using an emergency and the finance ministry to skipping procurement rules. No new date is known, so Mucenieki and Liepna remain open centres. Latvia received 1,444 asylum applications by 29 November, more than in all of 2025.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-18|law-rights",
+  "date": "2026-12-18",
+  "order": 9,
+  "group": "Domestic",
+  "indicator": "Pushback law, courts and rights",
+  "status": "Watch",
+  "trend": "Rising",
+  "note": "Lithuania's new law, mostly in force from 1 January 2027, allows border procedures of up to 12 weeks without free movement in the country, extends security screening to 42 days and creates permanent monitoring of deportations. In Latvia the group Gribu palīdzēt bēgļiem says closed centres would breach EU law and the European Convention on Human Rights. No new court ruling.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-18|narratives",
+  "date": "2026-12-18",
+  "order": 10,
+  "group": "Information",
+  "indicator": "Migration disinformation and rhetoric",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new misleading migration claim was found spreading since yesterday. Lithuania's new law could revive the false claim that the EU forces the Baltic states to take migrants, because its solidarity clause is often described without mentioning the option to pay.",
+  "evidence": "Analysis"
  }
 ]

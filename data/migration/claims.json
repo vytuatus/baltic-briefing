@@ -1681,5 +1681,60 @@
   "conflict": "Most residents are men of working age, but no public data show that they pose a security risk as a group; EU rules require detention to be decided case by case.",
   "verdict": "Unsupported",
   "verdict_note": "The demographic point is accurate; the security conclusion is not backed by published evidence."
+ },
+ {
+  "key": "2026-12-18|forced-relocation",
+  "date": "2026-12-18",
+  "order": 1,
+  "claim": "The EU Migration Pact forces the Baltic states to accept migrants from other EU countries",
+  "claimed_by": "Social media posts and some politicians in the region",
+  "evidence": "Unverified claim",
+  "conflict": "Each state chooses relocation, payment or other support. Lithuania will pay for 2027, Estonia is exempt, and Latvia voted against the pool. The 58 people from Cyprus this year were Lithuania's own pledge.",
+  "verdict": "False",
+  "verdict_note": "The new Lithuanian law does not change this: it contains no quota of people."
+ },
+ {
+  "key": "2026-12-18|lithuania-law-liberal",
+  "date": "2026-12-18",
+  "order": 2,
+  "claim": "Lithuania's new law makes migration rules looser than in neighbouring countries",
+  "claimed_by": "Vytautas Sinica, member of the Seimas",
+  "evidence": "Unverified claim",
+  "conflict": "He points to family reunification rules. The same law tightens screening, limits movement during border procedures and provides for returning people who do not qualify; the committee chair says it makes migration more manageable.",
+  "verdict": "Contested",
+  "verdict_note": "Family rights are widened and controls tightened at once; we found no published comparison with neighbouring laws."
+ },
+ {
+  "key": "2026-12-18|emergency-needed",
+  "date": "2026-12-18",
+  "order": 3,
+  "claim": "Latvia must declare an emergency to turn its asylum centres into closed facilities quickly",
+  "claimed_by": "Latvia's interior ministry",
+  "evidence": "Official statement",
+  "conflict": "The justice ministry says the Asylum Law already allows the change by handing the centres to the border guard; the finance ministry says urgency alone does not justify skipping procurement rules.",
+  "verdict": "Disputed",
+  "verdict_note": "Two ministries in the same government disagree with the interior ministry on the legal route."
+ },
+ {
+  "key": "2026-12-18|closed-centres-unlawful",
+  "date": "2026-12-18",
+  "order": 4,
+  "claim": "Closed asylum centres in Latvia would breach EU law and the European Convention on Human Rights",
+  "claimed_by": "The refugee aid group Gribu palīdzēt bēgļiem",
+  "evidence": "Official statement",
+  "conflict": "The justice ministry sees no legal bar to closed centres as such. EU rules require detention to be justified case by case, and the European Court of Human Rights ruled against Latvia over detention in November.",
+  "verdict": "Contested",
+  "verdict_note": "It depends on how the centres would work in practice; no court has examined this plan."
+ },
+ {
+  "key": "2026-12-18|latvia-main-target",
+  "date": "2026-12-18",
+  "order": 5,
+  "claim": "Russia and Belarus are now directing their migration pressure mainly at Latvia",
+  "claimed_by": "Lithuania's State Security Department director",
+  "evidence": "Official statement",
+  "conflict": "The yearly totals support it: 13,042 attempts in Latvia against nearly 2,000 in Lithuania and about 500 in Poland. This week, though, Lithuania recorded a few attempts and Latvia none. Minsk and Moscow deny organising crossings.",
+  "verdict": "Likely",
+  "verdict_note": "Well supported over the year; a few quiet days do not change the pattern."
  }
 ]

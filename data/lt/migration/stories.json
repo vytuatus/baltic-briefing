@@ -1328,5 +1328,45 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "Pasieniečių duomenys, apie kuriuos pranešė keli leidiniai; kiekvienam – po vieną šaltinį.",
   "analysis": "Nedideli gruodžio skaičiai atitinka anksčiau matytą sezoninį modelį, o sienos kirtimo duomenys rodo sustabdytus bandymus, o ne žmones. Dabar svarbiausias spaudimas – tolesnis judėjimas iš Latvijos, kurį VSD sieja su Baltarusija ir Rusija."
+ },
+ {
+  "key": "2026-12-18|seimas-pact",
+  "date": "2026-12-18",
+  "order": 1,
+  "title": "Lietuva perkelia ES migracijos paktą į įstatymą",
+  "summary": "Gruodžio 17 d. Seimas 90 balsų prieš 4, 14 susilaikius, pakeitė Įstatymą dėl užsieniečių teisinės padėties. Jis įveda išsamesnę patikrą su nuotraukomis ir pirštų atspaudais, iki 12 savaičių trunkančias pasienio procedūras, kurių metu prašytojai negali laisvai judėti šalyje, ir iki 42 dienų saugumo patikrą. Jis taip pat įtraukia ES solidarumo mechanizmą ir platesnę paramą apsaugą gavusių asmenų šeimos nariams. Dauguma pakeitimų įsigalios 2027 m. sausio 1 d.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Pranešė keli Lietuvos leidiniai iš vieno Seimo balsavimo.",
+  "analysis": "Pats paktas taikomas nuo birželio 12 d., todėl tai yra atsilikimo pasivijimas, o ne naujas ES reikalavimas. Šalininkai pabrėžia kontrolę; opozicijos politikas teigia, kad šeimos taisyklės per dosnios. Įstatymas nenustato, kiek žmonių Lietuva turi priimti: tai kasmetinis Vyriausybės sprendimas."
+ },
+ {
+  "key": "2026-12-18|latvia-stalled",
+  "date": "2026-12-18",
+  "order": 2,
+  "title": "Latvijos uždarų centrų planas įstringa dėl įgyvendinimo būdo",
+  "summary": "Vidaus reikalų ministerijos nepaprastosios padėties įsakymo projektas gruodžio 15 d. Vyriausybei nepateiktas. Teisingumo ministerija pritaria uždariems centrams, bet sako, kad Prieglobsčio įstatymas juos jau leidžia be nepaprastosios padėties. Finansų ministerija reikalauja pagrįsti viešųjų pirkimų taisyklių apėjimą. Pabėgėlių pagalbos grupė „Gribu palīdzēt bēgļiem“ planui apskritai prieštarauja. Nauja data nenurodyta.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "„S Ziņas“, remdamasis naujienų portalu TVNET; grupės kreipimąsi pakartojo ir kita Latvijos žiniasklaida.",
+  "analysis": "Centrai vis dar atviri, todėl pranešimai, kad jie uždaryti, klaidingi. Įprastos teisės naudojimas galėtų pakeitimą sulėtinti, bet padaryti jį lengviau apginamą teisme, ypač po lapkričio Europos Žmogaus Teisių Teismo sprendimo dėl Latvijos."
+ },
+ {
+  "key": "2026-12-18|border-quiet",
+  "date": "2026-12-18",
+  "order": 3,
+  "title": "Baltarusijos pasienis: keli bandymai Lietuvoje, nė vieno Latvijoje",
+  "summary": "Gruodžio 17 d. paskelbtą parą Lietuvos pasieniečiai apgręžė šešis žmones, o dieną prieš – du. Latvija gruodžio 15 ir 16 d. bandymų neužfiksavo, Lenkija – gruodžio 14 ir 15 d. Lietuvos šių metų suma artėja prie 2 000 ir viršija pernykštę; Latvijos suma gruodžio 13 d. siekė 13 042.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Pasieniečių duomenys, paskelbti Lietuvos žiniasklaidoje; kiekvienai šaliai – po vieną šaltinį.",
+  "analysis": "Nedideli žiemos skaičiai įprasti ir nerodo, kad organizatoriai liovėsi. Tai sustabdyti bandymai, o ne žmonės, todėl vienas žmogus gali būti suskaičiuotas kelis kartus."
+ },
+ {
+  "key": "2026-12-18|estonia-latvia-returns",
+  "date": "2026-12-18",
+  "order": 4,
+  "title": "Estija toliau grąžina žmones Latvijai",
+  "summary": "Gruodžio 12–13 d. savaitgalį Estijos policija sulaikė vienuolika žmonių, o pirmadienį grąžino 14 Latvijai. Nuo liepos pabaigos nustatyta beveik 460 neteisėtų atvykimų, palyginti su 39 per visus 2025 m. Policijos sulaikymo centre yra apie 100 žmonių, kai kurie – dėl kitų imigracijos priežasčių.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "„The New Backyard“, remdamasis Estijos pasienio pareigūno pasisakymu visuomeniniam transliuotojui ERR.",
+  "analysis": "Tai teisėti kaimynių grąžinimai žmonių, kurie pirmiausia pateko per Latviją. Jie yra našta Latvijai, tačiau kitos ES valstybės neperduoda savo migrantų. Institucijos vis tiek turi išnagrinėti kiekvieną prieglobsčio prašymą."
  }
 ]

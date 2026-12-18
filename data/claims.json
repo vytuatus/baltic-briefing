@@ -3342,5 +3342,93 @@
   "conflict": "No new confirmation since ISW said it could not verify the claim and that two of the units named are already based in Kaliningrad.",
   "verdict": "Unconfirmed",
   "verdict_note": "Still a single partisan source; it needs imagery or official confirmation."
+ },
+ {
+  "key": "2026-12-18|c25",
+  "date": "2026-12-18",
+  "order": 1,
+  "claim": "Russia could launch a conventional attack on a NATO country within weeks",
+  "claimed_by": "Some European officials, mostly unnamed, quoted by The Telegraph",
+  "evidence": "Anonymous sources",
+  "conflict": "Britain's declassified assessment says Russia almost certainly does not want war with NATO; Latvia's and Denmark's services keep a conventional attack unlikely; Bloomberg reports no signs of war preparations.",
+  "verdict": "Contested",
+  "verdict_note": "A fear reported by one newspaper, not a finding; no government has reported preparations."
+ },
+ {
+  "key": "2026-12-18|c1",
+  "date": "2026-12-18",
+  "order": 2,
+  "claim": "NATO countries plan to blockade Kaliningrad and invade it",
+  "claimed_by": "Russian Defence Minister Belousov, 17 December",
+  "evidence": "Unverified claim",
+  "conflict": "He gave no evidence. The story grew from a transcript that London and Paris call fabricated; Lithuania says it keeps its transit commitments and sees no change in the threat assessment.",
+  "verdict": "Unsupported",
+  "verdict_note": "The claim has moved from a fake document to a minister's speech without gaining any proof."
+ },
+ {
+  "key": "2026-12-18|orlen-russia",
+  "date": "2026-12-18",
+  "order": 3,
+  "claim": "Russian hackers carried out the cyberattack on Orlen",
+  "claimed_by": "Polish media; Orlen says only that it probably came from the east",
+  "evidence": "Anonymous sources",
+  "conflict": "Russia denies involvement. No Polish authority has formally attributed the attack and no group has claimed it.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Plausible given earlier attacks on Polish energy, but no public evidence yet."
+ },
+ {
+  "key": "2026-12-18|romania-plots",
+  "date": "2026-12-18",
+  "order": 4,
+  "claim": "Russia coordinated recent sabotage attempts against military, arms and energy sites in Romania",
+  "claimed_by": "Romanian intelligence service and defence ministry",
+  "evidence": "Official statement",
+  "conflict": "No arrests or details of single plots were published, so outsiders cannot check the claim. It matches recruitment methods described by Lithuania's VSD and CSIS data.",
+  "verdict": "Likely",
+  "verdict_note": "A joint on-the-record statement by two institutions that fits a known pattern."
+ },
+ {
+  "key": "2026-12-18|c21",
+  "date": "2026-12-18",
+  "order": 5,
+  "claim": "Russia sharply increased military transport flights into Kaliningrad from 9 December",
+  "claimed_by": "Open-source flight trackers, cited by ISW and others",
+  "evidence": "Imagery or documents",
+  "conflict": "Lithuania's defence minister says flights total about 151 this year against 148 in the same period of 2025, and explains the December rise by troop rotation. Trackers count 15 to 20 heavy aircraft within days, against about three flights in a normal week.",
+  "verdict": "Likely",
+  "verdict_note": "Both can be true: a short spike within an ordinary yearly total. Cargo and purpose remain unknown."
+ },
+ {
+  "key": "2026-12-18|c14",
+  "date": "2026-12-18",
+  "order": 6,
+  "claim": "Russia plans a new army of more than 40,000 troops in Kaliningrad",
+  "claimed_by": "President Zelensky, citing Ukrainian military intelligence",
+  "evidence": "Unverified claim",
+  "conflict": "Lithuania's armed forces say the usual presence is several times smaller and the flights do not change that; President Nausėda considers the warning exaggerated; ISW says Russia very likely lacks 40,000 free combat troops.",
+  "verdict": "Disputed",
+  "verdict_note": "A long-term plan is possible, but the documents have not been shown and nothing on the ground supports the number."
+ },
+ {
+  "key": "2026-12-18|oreshnik-control",
+  "date": "2026-12-18",
+  "order": 7,
+  "claim": "Lukashenko can himself order the launch of Oreshnik missiles in Belarus",
+  "claimed_by": "Alexander Lukashenko",
+  "evidence": "Unverified claim",
+  "conflict": "Ukraine's military intelligence, as cited in media, says a Russian missile brigade runs the launchers and Moscow keeps control over firing.",
+  "verdict": "Disputed",
+  "verdict_note": "Neither side has shown proof; the claim works mainly as a political signal."
+ },
+ {
+  "key": "2026-12-18|csis-defence",
+  "date": "2026-12-18",
+  "order": 8,
+  "claim": "About a fifth of Russia's sabotage attacks in Europe this year targeted the defence industry",
+  "claimed_by": "CSIS, a Washington think tank",
+  "evidence": "Analysis",
+  "conflict": "Totals differ: 114 cases in media reports, roughly 120 in CSIS's own summary. Some reports say no such attacks occurred in 2025, while CSIS says only that the share rose.",
+  "verdict": "Likely",
+  "verdict_note": "The trend is backed by known cases in Estonia, Germany and Romania; the exact share depends on how cases are attributed."
  }
 ]

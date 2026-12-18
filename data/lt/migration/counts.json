@@ -1238,5 +1238,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "Nuo vakar naujai plintančių nėra; jau stebimi teiginiai iš naujo neskaičiuojami."
+ },
+ {
+  "key": "2026-12-18|organised",
+  "date": "2026-12-18",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie lydimą grupę, kontrabandos transporto priemonę, tunelį ar pasienio įrangos pažeidimą naujai nepranešta."
+ },
+ {
+  "key": "2026-12-18|measures",
+  "date": "2026-12-18",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 1,
+  "note": "Viena: gruodžio 17 d. Lietuvos įstatymas, griežtinantis patikrą ir ribojantis judėjimą pasienio procedūrų metu, daugiausia įsigaliosiantis nuo 2027 m. sausio 1 d."
+ },
+ {
+  "key": "2026-12-18|eu",
+  "date": "2026-12-18",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "Patvirtintų nėra: Lietuvos balsavimas yra nacionalinis sprendimas, o 2027 m. fondo oficialus priėmimas paskelbtame šaltinyje nepatvirtintas."
+ },
+ {
+  "key": "2026-12-18|transfers",
+  "date": "2026-12-18",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "Naujų nėra: apie gruodžio 14 d. Estijos atliktą 14 žmonių grąžinimą Latvijai pranešta iki ankstesnio leidimo, todėl jis neįskaičiuojamas."
+ },
+ {
+  "key": "2026-12-18|claims",
+  "date": "2026-12-18",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "Nuo vakar naujai plintančių nėra; klaidingas teiginys apie priverstinį perkėlimą jau stebimas ir iš naujo neskaičiuojamas."
  }
 ]

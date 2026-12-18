@@ -3342,5 +3342,93 @@
   "conflict": "Naujo patvirtinimo nėra nuo tada, kai ISW sakė negalintis teiginio patikrinti ir kad du iš minimų dalinių jau dislokuoti Karaliaučiaus srityje.",
   "verdict": "Unconfirmed",
   "verdict_note": "Vis dar vienas šališkas šaltinis; reikia vaizdų ar oficialaus patvirtinimo."
+ },
+ {
+  "key": "2026-12-18|c25",
+  "date": "2026-12-18",
+  "order": 1,
+  "claim": "Rusija per kelias savaites galėtų pradėti konvencinį puolimą prieš NATO šalį",
+  "claimed_by": "Kai kurie Europos pareigūnai, daugiausia neįvardyti, cituojami „The Telegraph“",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Išslaptintame Didžiosios Britanijos vertinime teigiama, kad Rusija beveik neabejotinai nenori karo su NATO; Latvijos ir Danijos tarnybos konvencinį puolimą laiko mažai tikėtinu; „Bloomberg“ praneša, kad pasirengimo karui ženklų nėra.",
+  "verdict": "Contested",
+  "verdict_note": "Vieno laikraščio aprašyta baimė, o ne nustatytas faktas; jokia vyriausybė apie pasirengimą nepranešė."
+ },
+ {
+  "key": "2026-12-18|c1",
+  "date": "2026-12-18",
+  "order": 2,
+  "claim": "NATO šalys planuoja blokuoti Karaliaučiaus sritį ir į ją įsiveržti",
+  "claimed_by": "Rusijos gynybos ministras Belousovas, gruodžio 17 d.",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Jis nepateikė jokių įrodymų. Istorija išaugo iš stenogramos, kurią Londonas ir Paryžius vadina suklastota; Lietuva sako vykdanti tranzito įsipareigojimus ir nematanti grėsmės vertinimo pokyčio.",
+  "verdict": "Unsupported",
+  "verdict_note": "Teiginys iš netikro dokumento persikėlė į ministro kalbą, neįgijęs jokių įrodymų."
+ },
+ {
+  "key": "2026-12-18|orlen-russia",
+  "date": "2026-12-18",
+  "order": 3,
+  "claim": "Kibernetinę ataką prieš „Orlen“ įvykdė Rusijos įsilaužėliai",
+  "claimed_by": "Lenkijos žiniasklaida; „Orlen“ sako tik tai, kad ataka greičiausiai atėjo iš rytų",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Rusija dalyvavimą neigia. Jokia Lenkijos institucija atakos oficialiai nepriskyrė, ir jokia grupė neprisiėmė atsakomybės.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Tikėtina, atsižvelgiant į ankstesnes atakas prieš Lenkijos energetiką, tačiau viešų įrodymų kol kas nėra."
+ },
+ {
+  "key": "2026-12-18|romania-plots",
+  "date": "2026-12-18",
+  "order": 4,
+  "claim": "Rusija koordinavo naujausius sabotažo bandymus prieš karinius, ginklų ir energetikos objektus Rumunijoje",
+  "claimed_by": "Rumunijos žvalgybos tarnyba ir gynybos ministerija",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Sulaikymų ar atskirų planų detalių nepaskelbta, todėl pašaliniai negali teiginio patikrinti. Jis sutampa su Lietuvos VSD aprašytais verbavimo metodais ir CSIS duomenimis.",
+  "verdict": "Likely",
+  "verdict_note": "Bendras dviejų institucijų viešas pareiškimas, derantis su žinomu modeliu."
+ },
+ {
+  "key": "2026-12-18|c21",
+  "date": "2026-12-18",
+  "order": 5,
+  "claim": "Nuo gruodžio 9 d. Rusija smarkiai padidino karinių transporto skrydžių į Karaliaučiaus sritį skaičių",
+  "claimed_by": "Atvirųjų šaltinių skrydžių stebėtojai, cituojami ISW ir kitų",
+  "evidence": "Vaizdai ar dokumentai",
+  "conflict": "Lietuvos krašto apsaugos ministras sako, kad šiais metais skrydžių iš viso apie 151, palyginti su 148 per tą patį 2025 m. laikotarpį, o gruodžio padidėjimą aiškina karių rotacija. Stebėtojai per kelias dienas suskaičiavo 15–20 sunkiųjų orlaivių, palyginti su maždaug trimis skrydžiais per įprastą savaitę.",
+  "verdict": "Likely",
+  "verdict_note": "Abu dalykai gali būti tiesa: trumpas šuolis įprastoje metinėje sumoje. Krovinys ir paskirtis lieka nežinomi."
+ },
+ {
+  "key": "2026-12-18|c14",
+  "date": "2026-12-18",
+  "order": 6,
+  "claim": "Rusija planuoja Karaliaučiaus srityje naują daugiau nei 40 000 karių armiją",
+  "claimed_by": "Prezidentas Zelenskis, remdamasis Ukrainos karine žvalgyba",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Lietuvos kariuomenė sako, kad įprastas pajėgų skaičius kelis kartus mažesnis, o skrydžiai to nekeičia; prezidentas Nausėda įspėjimą laiko perdėtu; ISW teigia, kad Rusijai labai tikėtina trūksta 40 000 laisvų kovinių karių.",
+  "verdict": "Disputed",
+  "verdict_note": "Ilgalaikis planas galimas, tačiau dokumentai neparodyti, ir niekas vietoje šio skaičiaus nepatvirtina."
+ },
+ {
+  "key": "2026-12-18|oreshnik-control",
+  "date": "2026-12-18",
+  "order": 7,
+  "claim": "Lukašenka pats gali įsakyti paleisti „Orešnik“ raketas Baltarusijoje",
+  "claimed_by": "Aliaksandras Lukašenka",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Ukrainos karinė žvalgyba, kaip cituoja žiniasklaida, teigia, kad paleidimo įrenginius valdo Rusijos raketų brigada, o Maskva kontroliuoja šaudymą.",
+  "verdict": "Disputed",
+  "verdict_note": "Nė viena pusė nepateikė įrodymų; teiginys daugiausia veikia kaip politinis signalas."
+ },
+ {
+  "key": "2026-12-18|csis-defence",
+  "date": "2026-12-18",
+  "order": 8,
+  "claim": "Maždaug penktadalis šių metų Rusijos sabotažo atakų Europoje buvo nukreipta prieš gynybos pramonę",
+  "claimed_by": "CSIS, Vašingtono analitinis centras",
+  "evidence": "Analizė",
+  "conflict": "Sumos skiriasi: žiniasklaidoje – 114 atvejų, pačios CSIS santraukoje – apie 120. Kai kuriuose pranešimuose teigiama, kad 2025 m. tokių atakų nebuvo, o CSIS sako tik tai, kad jų dalis išaugo.",
+  "verdict": "Likely",
+  "verdict_note": "Tendenciją patvirtina žinomi atvejai Estijoje, Vokietijoje ir Rumunijoje; tiksli dalis priklauso nuo to, kaip atvejai priskiriami."
  }
 ]

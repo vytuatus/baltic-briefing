@@ -1328,5 +1328,45 @@
   "evidence": "Official statement",
   "corroboration": "Border-guard figures reported by several outlets; one source each.",
   "analysis": "Low numbers in December fit the seasonal pattern seen before, and crossing figures count prevented attempts, not people. The pressure that matters now is onward movement from Latvia, which the VSD links to Belarus and Russia."
+ },
+ {
+  "key": "2026-12-18|seimas-pact",
+  "date": "2026-12-18",
+  "order": 1,
+  "title": "Lithuania writes the EU Migration Pact into law",
+  "summary": "The Seimas voted on 17 December by 90 to 4, with 14 abstentions, to change the law on foreigners. It brings in fuller screening with photographs and fingerprints, border procedures of up to 12 weeks during which applicants may not move freely in the country, and security screening of up to 42 days. It also adds the EU solidarity mechanism and wider support for family members of people granted protection. Most changes start on 1 January 2027.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by several Lithuanian outlets from one parliamentary vote.",
+  "analysis": "The pact itself has applied since 12 June, so this is catching up, not a new EU demand. Supporters stress control; an opposition politician argues the family rules are too generous. The law does not set how many people Lithuania must take: that is a yearly government decision."
+ },
+ {
+  "key": "2026-12-18|latvia-stalled",
+  "date": "2026-12-18",
+  "order": 2,
+  "title": "Latvia's closed-centre plan stalls over how to do it",
+  "summary": "The interior ministry's draft emergency order did not go to the government on 15 December. The justice ministry accepts closed centres but says the Asylum Law already allows them without an emergency. The finance ministry wants reasons for skipping procurement rules. The refugee aid group Gribu palīdzēt bēgļiem opposes the plan altogether. No new date has been given.",
+  "evidence": "Official statement",
+  "corroboration": "S Ziņas, citing the TVNET news site; the group's appeal was also carried by other Latvian media.",
+  "analysis": "The centres are still open, so reports that they have been closed are wrong. Using ordinary law could make the change slower but easier to defend in court, especially after November's European Court of Human Rights judgment on Latvia."
+ },
+ {
+  "key": "2026-12-18|border-quiet",
+  "date": "2026-12-18",
+  "order": 3,
+  "title": "Belarus border: a handful of attempts in Lithuania, none in Latvia",
+  "summary": "Lithuania's border guard turned back six people in the day reported on 17 December and two the day before. Latvia recorded no attempts on 15 or 16 December, and Poland none on 14 or 15 December. Lithuania's total this year is nearly 2,000, above last year's; Latvia's was 13,042 by 13 December.",
+  "evidence": "Official statement",
+  "corroboration": "Border guard figures carried by Lithuanian media; one source per country.",
+  "analysis": "Low winter numbers are normal and do not show that organisers have stopped. These are prevented attempts, not people, so one person can be counted several times."
+ },
+ {
+  "key": "2026-12-18|estonia-latvia-returns",
+  "date": "2026-12-18",
+  "order": 4,
+  "title": "Estonia keeps returning people to Latvia",
+  "summary": "Estonian police detained eleven people over the weekend of 12–13 December and returned 14 to Latvia on Monday. Nearly 460 irregular arrivals have been detected since late July, against 39 in all of 2025. About 100 people are in the police detention centre, some for other immigration reasons.",
+  "evidence": "Official statement",
+  "corroboration": "The New Backyard, citing an Estonian border official speaking to the public broadcaster ERR.",
+  "analysis": "These are lawful returns between neighbours of people who first entered through Latvia. They put a burden on Latvia, but other EU states are not passing on their own migrants. Authorities must still examine each asylum claim."
  }
 ]

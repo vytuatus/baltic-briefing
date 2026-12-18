@@ -7005,5 +7005,148 @@
   "trend": "Unchanged",
   "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link. Pristatymai į Karaliaučiaus sritį matomi oru; karinis tranzitas per Lietuvą neleidžiamas, o apie neįprastus jūrų pristatymus nepranešta.",
   "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-18|troops",
+  "date": "2026-12-18",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Karių judėjimas Baltijos šalių pasienio link",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Pranešimų apie Rusijos sausumos pajėgų judėjimą Baltijos šalių, Lenkijos ar Suomijos link nėra. Gruodžio 17 d. Putinas įsakė Gynybos ministerijai paruošti bazes papildomiems daliniams prie naujausių NATO narių; „The Moscow Times“ nurodo mažiausiai aštuonias bazes ir garnizonus prie Suomijos bei kelio platinimą nuo Lugos Estijos sienos link. Tai objektai, o ne karių judėjimas.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-18|kaliningrad",
+  "date": "2026-12-18",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Veikla Karaliaučiaus srityje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Gruodžio 17 d. Belousovas sakė, kad užkirsti kelią Karaliaučiaus srities blokadai ir sužlugdyti tariamą NATO invazijos planą yra kariuomenės uždavinys; įrodymų jis nepateikė. Stebėtojai vis dar aprašo transporto skrydžių šuolį nuo gruodžio 9 d., tačiau Lietuvos krašto apsaugos ministras šiais metais skaičiuoja apie 151 skrydį, palyginti su 148 per tą patį 2025 m. laikotarpį, ir gruodžio padidėjimą sieja su karių rotacija. Naujų skrydžių skaičių po gruodžio 13 d. nerasta.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-18|belarus",
+  "date": "2026-12-18",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Veikla Baltarusijoje",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Apie naują karinį judėjimą prie Lietuvos ar Lenkijos nepranešta. Gruodžio 17 d. Lukašenka sakė, kad pats įsakytų paleisti „Orešnik“, jei NATO užpultų Baltarusiją ar Rusiją, teigė, kad Baltarusija galėtų mobilizuoti apie 700 000 žmonių, ir sakė negalintis garantuoti, kad Rusijos kariai niekada neįžengs į Europą per Baltarusiją. Bazinė linija „Orešnik“ dislokavimą vertina daugiausia kaip signalą.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-18|exercises",
+  "date": "2026-12-18",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Paskelbtos pratybos",
+  "status": "Watch",
+  "trend": "Rising",
+  "note": "Gruodžio 17 d. Putinas patvirtino, kad Rusija ir Baltarusija 2027 m. surengs bendras operatyvines pratybas „Sąjungos skydas“, kartu su strateginėmis pratybomis „Vostok 2027“ ir daugiau nei 560 kitų pratybų. „Sąjungos skydas“ pirmą kartą paskelbtas gegužę, o jo koncepcija patvirtinta spalį; datos ar vietos prie Baltijos šalių sienų nenurodytos, o Minskas pratybas vadina gynybinėmis. Šiuo metu niekas nevyksta.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-18|gps",
+  "date": "2026-12-18",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS trikdymas ir klastojimas",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Apie naują pavienį incidentą naujai nepranešta. Šį mėnesį paskelbta stebėsena vis dar rodo nuolatinį trikdžių branduolį virš Suomijos įlankos, Karaliaučiaus srities ir Baltijos šalių.",
+  "evidence": "Vaizdai ar dokumentai"
+ },
+ {
+  "key": "2026-12-18|airspace",
+  "date": "2026-12-18",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Oro erdvės pažeidimai ir dronai",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Naujo pažeidimo ar drono įskridimo į Baltijos šalių, Lenkijos ar Suomijos oro erdvę nerasta. Gruodžio 17 d. Švedija nusprendė ir 2027 m. toliau remti Suomijos oro ir jūros stebėjimą.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-18|sabotage",
+  "date": "2026-12-18",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotažo incidentai",
+  "status": "High",
+  "trend": "Rising",
+  "note": "Gruodžio 17 d. Rumunija pranešė sužlugdžiusi Rusijos koordinuotus bandymus prieš oro bazę, kurioje dislokuoti NATO kariai, ir prieš sprogmenų, dronų bei energetikos objektus. „Orlen“ patyrė didelę kibernetinę ataką, kuri, pasak bendrovės, greičiausiai atėjo iš rytų; oficialaus priskyrimo nėra. Latvijos Konstitucijos apsaugos biuras tikisi, kad 2027 m. hibridinių atakų skaičius ir mastas augs.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-18|border",
+  "date": "2026-12-18",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Spaudimas Baltarusijos pasienyje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Apie naują provokaciją pasienyje su Rusija ar Baltarusija nepranešta. Estijos kelių pasienio punktai su Rusija lieka uždaryti, o Latvija toliau skenuoja iš Rusijos atvykstančias transporto priemones.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-18|rhetoric",
+  "date": "2026-12-18",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Oficiali Rusijos retorika",
+  "status": "Elevated",
+  "trend": "Rising",
+  "note": "Gruodžio 17 d. kolegijos posėdyje Putinas pateisino papildomas pajėgas prie naujausių NATO narių ir kalbas apie Rusijos puolimą prieš NATO pavadino nesąmone, o Belousovas sakė, kad NATO ruošiasi didelio masto karui apie 2030 m. ir invazijai į Karaliaučiaus sritį. Kremliaus atstovas Peskovas apkaltino Europos šalis priešiška veikla aplink Karaliaučiaus sritį, bet sakė, kad Rusija neeskaluoja.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-18|mobilization",
+  "date": "2026-12-18",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilizacija ir rezervistų šaukimas",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Rusijos mobilizacijos dekreto nėra, kaip ir dekreto dėl rezervistų mokymų 2027 m.; pernai jis buvo pasirašytas 2025 m. gruodžio 8 d., todėl netrukus pasirodęs dekretas būtų įprastas. Lukašenkos skaičius – 700 000 – yra teiginys apie potencialą, o ne šaukimas.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-18|hospitals",
+  "date": "2026-12-18",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Lauko ligoninės ir lovos ligoninėse",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujos informacijos nėra. Rugsėjo pranešimas apie 16 000–20 000 papildomų karinių lovų prie Baltijos šalių lieka vienintelis, anoniminiais šaltiniais grįstas teiginys. Pranešimų nebuvimas nėra įrodymas, kad to nevyksta.",
+  "evidence": "Anoniminiai šaltiniai"
+ },
+ {
+  "key": "2026-12-18|blood",
+  "date": "2026-12-18",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Kraujo atsargos",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Viešų pranešimų apie kraujo atsargų gabenimą Baltijos šalių pasienio link nėra. Pranešimų nebuvimas nėra įrodymas, kad to nevyksta: šis ženklas paprastai išryškėja vėlai, per Vakarų pareigūnus.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-18|rail",
+  "date": "2026-12-18",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Technikos gabenimas geležinkeliu Baltijos kryptimi",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link. Pranešami pristatymai į Karaliaučiaus sritį vyksta oru; pranešimų apie geležinkelį nebuvimas nėra įrodymas, kad jų nevyksta.",
+  "evidence": "Analizė"
  }
 ]

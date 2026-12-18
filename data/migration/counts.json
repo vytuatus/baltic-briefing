@@ -1238,5 +1238,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None newly spreading since yesterday; claims already in the tracker are not recounted."
+ },
+ {
+  "key": "2026-12-18|organised",
+  "date": "2026-12-18",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "None new: no escorted group, smuggling vehicle, tunnel or damage to border equipment was first reported since yesterday."
+ },
+ {
+  "key": "2026-12-18|measures",
+  "date": "2026-12-18",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 1,
+  "note": "One: Lithuania's 17 December law tightening screening and restricting movement during border procedures, mostly in force from 1 January 2027."
+ },
+ {
+  "key": "2026-12-18|eu",
+  "date": "2026-12-18",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None confirmed: Lithuania's vote is a national decision, and formal adoption of the 2027 pool has not been confirmed in a published source."
+ },
+ {
+  "key": "2026-12-18|transfers",
+  "date": "2026-12-18",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "None new: Estonia's return of 14 people to Latvia on 14 December was reported before the previous edition and is not counted."
+ },
+ {
+  "key": "2026-12-18|claims",
+  "date": "2026-12-18",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None newly spreading since yesterday; the false claim about forced relocation is already in the tracker and is not recounted."
  }
 ]

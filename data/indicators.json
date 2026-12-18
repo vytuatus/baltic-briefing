@@ -7005,5 +7005,148 @@
   "trend": "Unchanged",
   "note": "No reports of equipment trains moving toward Baltic borders. Deliveries to Kaliningrad are being seen by air; military transit through Lithuania is not allowed and no unusual sea deliveries have been reported.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-18|troops",
+  "date": "2026-12-18",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Troop movements toward Baltic borders",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of Russian ground forces moving toward the Baltic states, Poland or Finland. On 17 December Putin ordered the Defence Ministry to prepare bases for additional units near NATO's newest members; The Moscow Times cites at least eight bases and garrisons near Finland and road widening from Luga toward the Estonian border. These are facilities, not troop movements.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-18|kaliningrad",
+  "date": "2026-12-18",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Kaliningrad activity",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Belousov said on 17 December that preventing a blockade of Kaliningrad and thwarting an alleged NATO invasion plan is an army task; he gave no evidence. Trackers still describe a surge of transport flights from 9 December, but Lithuania's defence minister counts about 151 flights this year against 148 in the same period of 2025 and links the December rise to troop rotation. No new flight count after 13 December was found.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-18|belarus",
+  "date": "2026-12-18",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Belarus activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new military movement near Lithuania or Poland reported. On 17 December Lukashenko said he would personally order an Oreshnik launch if NATO attacked Belarus or Russia, claimed Belarus could mobilise about 700,000 people, and said he could not guarantee that Russian troops would never enter Europe through Belarus. The baseline treats the Oreshnik deployment mainly as signalling.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-18|exercises",
+  "date": "2026-12-18",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Announced exercises",
+  "status": "Watch",
+  "trend": "Rising",
+  "note": "Putin confirmed on 17 December that Russia and Belarus will hold the joint operational exercise Union Shield in 2027, alongside the strategic exercise Vostok 2027 and more than 560 drills. Union Shield was first announced in May and its concept was approved in October; no dates or locations near Baltic borders have been given, and Minsk calls it defensive. Nothing is under way now.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-18|gps",
+  "date": "2026-12-18",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS jamming and spoofing",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new single incident first reported. Monitoring published this month still shows a constant core of jamming over the Gulf of Finland, Kaliningrad and the Baltic states.",
+  "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-18|airspace",
+  "date": "2026-12-18",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Airspace violations and drones",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new violation or drone incursion into Baltic, Polish or Finnish airspace found. Sweden decided on 17 December to keep supporting Finland's air and sea surveillance in 2027.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-18|sabotage",
+  "date": "2026-12-18",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotage incidents",
+  "status": "High",
+  "trend": "Rising",
+  "note": "Romania said on 17 December it had foiled Russian-coordinated attempts against an air base hosting NATO troops and against explosives, drone and energy sites. Orlen was hit by a major cyberattack it says probably came from the east; no official attribution exists. Latvia's Constitution Protection Bureau expects hybrid attacks to grow in number and scale in 2027.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-18|border",
+  "date": "2026-12-18",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Border pressure from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new provocation at the borders with Russia or Belarus reported. Estonia's road crossings with Russia stay closed and Latvia continues scanning vehicles arriving from Russia.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-18|rhetoric",
+  "date": "2026-12-18",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Official Russian rhetoric",
+  "status": "Elevated",
+  "trend": "Rising",
+  "note": "At the 17 December board meeting Putin justified more troops near NATO's newest members and called talk of a Russian attack on NATO nonsense, while Belousov said NATO is preparing for a large-scale war around 2030 and an invasion of Kaliningrad. Kremlin spokesman Peskov accused European countries of hostile activity around Kaliningrad but said Russia is not escalating.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-18|mobilization",
+  "date": "2026-12-18",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilization and reservist call-ups",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No Russian mobilization decree and no decree yet on reservist training in 2027; last year's was signed on 8 December 2025, so one soon would be routine. Lukashenko's figure of 700,000 is a claim about potential, not a call-up.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-18|hospitals",
+  "date": "2026-12-18",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Field hospitals and hospital beds",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new information. The September report of 16,000–20,000 extra military beds near the Baltic states remains a single, anonymous-source claim. Absence of reporting is not proof of absence.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-12-18|blood",
+  "date": "2026-12-18",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Blood supplies",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No public reporting of blood supplies moved toward Baltic borders. Absence of reporting is not proof of absence: this sign usually surfaces late, through Western officials.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-18|rail",
+  "date": "2026-12-18",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Rail transport toward the Baltic direction",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No reports of equipment trains moving toward Baltic borders. Reported deliveries to Kaliningrad are by air; absence of reports on rail is not proof that none take place.",
+  "evidence": "Analysis"
  }
 ]
