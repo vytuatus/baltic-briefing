@@ -1998,5 +1998,45 @@
   "metric": "Official Russian threats",
   "value": 1,
   "note": "Viena: gruodžio 17 d. kolegijos posėdis, kuriame Putinas įsakė kurti bazes papildomoms pajėgoms prie naujausių NATO narių, o Belousovas tariamos NATO invazijos į Karaliaučiaus sritį sužlugdymą pavertė kariuomenės uždaviniu; abu dalykai pateikti kaip gynybiniai. Lukašenkos pastabos apie „Orešnik“ neįskaičiuojamos, nes jis nėra Rusijos pareigūnas."
+ },
+ {
+  "key": "2026-12-19|airspace",
+  "date": "2026-12-19",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "Nėra: Lenkijos kariuomenė sakė, kad per gruodžio 18 d. Rusijos smūgius Ukrainai jos oro erdvė nebuvo pažeista, o Baltijos šalių ar Suomijos incidentų nerasta."
+ },
+ {
+  "key": "2026-12-19|sabotage",
+  "date": "2026-12-19",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "Naujų nėra: Miuncheno kaltinimai paskelbti gruodžio 17 d., iki ankstesnio leidimo, o kibernetinė ataka prieš „Orlen“ vis dar oficialiai nepriskirta."
+ },
+ {
+  "key": "2026-12-19|jamming",
+  "date": "2026-12-19",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "Naujo oficialaus ar didelės žiniasklaidos pranešimo apie konkretų GNSS trikdžių incidentą nėra."
+ },
+ {
+  "key": "2026-12-19|border",
+  "date": "2026-12-19",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "Nėra: apie naują provokaciją Baltijos šalių, Lenkijos ar Suomijos pasienyje su Rusija ar Baltarusija nepranešta."
+ },
+ {
+  "key": "2026-12-19|threats",
+  "date": "2026-12-19",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 2,
+  "note": "Dvi: gruodžio 18 d. Zacharovos įspėjimas, kad tiesioginis susidūrimas būtų katastrofiškas pirmiausia provokuojantiems, ir gruodžio 19 d. Galuzino įspėjimas Lietuvai dėl tiekimo Karaliaučiaus sričiai. Gerasimovo teiginiai apie NATO yra kaltinimai ir neįskaičiuojami kaip grėsmė."
  }
 ]

@@ -1998,5 +1998,45 @@
   "metric": "Official Russian threats",
   "value": 1,
   "note": "One: the 17 December board meeting, where Putin ordered bases for more troops near NATO's newest members and Belousov made thwarting an alleged NATO invasion of Kaliningrad an army task; both were presented as defensive. Lukashenko's Oreshnik remarks are not counted, as he is not a Russian official."
+ },
+ {
+  "key": "2026-12-19|airspace",
+  "date": "2026-12-19",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "None: Poland's military said its airspace was not violated during Russia's 18 December strikes on Ukraine, and no Baltic or Finnish incident was found."
+ },
+ {
+  "key": "2026-12-19|sabotage",
+  "date": "2026-12-19",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "None new: the Munich charges were announced on 17 December, before the previous edition, and the Orlen cyberattack is still not officially attributed."
+ },
+ {
+  "key": "2026-12-19|jamming",
+  "date": "2026-12-19",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "No new official or major media report of a specific GNSS interference incident."
+ },
+ {
+  "key": "2026-12-19|border",
+  "date": "2026-12-19",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "None: no new provocation at Baltic, Polish or Finnish borders with Russia or Belarus."
+ },
+ {
+  "key": "2026-12-19|threats",
+  "date": "2026-12-19",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 2,
+  "note": "Two: Zakharova's 18 December warning that a direct clash would be disastrous mainly for those who provoke it, and Galuzin's 19 December warning to Lithuania over supplies to Kaliningrad. Gerasimov's claims about NATO are accusations, not counted as a threat."
  }
 ]

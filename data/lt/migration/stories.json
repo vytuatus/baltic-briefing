@@ -1368,5 +1368,45 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "„The New Backyard“, remdamasis Estijos pasienio pareigūno pasisakymu visuomeniniam transliuotojui ERR.",
   "analysis": "Tai teisėti kaimynių grąžinimai žmonių, kurie pirmiausia pateko per Latviją. Jie yra našta Latvijai, tačiau kitos ES valstybės neperduoda savo migrantų. Institucijos vis tiek turi išnagrinėti kiekvieną prieglobsčio prašymą."
+ },
+ {
+  "key": "2026-12-19|vilkatis-ends",
+  "date": "2026-12-19",
+  "order": 1,
+  "title": "Latvija baigia bendrą pasienio operaciją, Baltarusijos pasieniui nurimus",
+  "summary": "Gruodžio 18 d. pasieniečių vadas Guntis Pujātas Latvijos visuomeninei žiniasklaidai sakė, kad operacija „Vilkatis“ po gruodžio 31 d. nebus pratęsta. Joje nuo rugpjūčio 11 d. kartu dirbo pasieniečiai, kariai ir valstybės policija. Jis nurodė ramesnį pasienį, žiemos sąlygas ir geresnes technologijas. Mėnesio skaičiai nukrito nuo maždaug 2 400 gegužę iki mažiau nei 400 lapkritį. Daugpilio vadas ramybę pavadino sąlygine.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Viešai, viename visuomeninio transliuotojo LSM pranešime, su pasieniečių duomenimis.",
+  "analysis": "Tai sprendimas mažinti mastą, o ne nustoti saugoti sieną. Vidaus reikalų ministerija atskirai pasiūlė griežtesnį pasienio režimą išlaikyti iki 2027 m. birželio 30 d. Skaičiai taip pat buvo nukritę iki maždaug 300 rugpjūtį, o rugsėjį vėl išaugo, todėl vienas ramus mėnuo nėra tendencija."
+ },
+ {
+  "key": "2026-12-19|zero-day",
+  "date": "2026-12-19",
+  "order": 2,
+  "title": "Nė vieno bandymo kirsti sieną visose trijose šalyse",
+  "summary": "Gruodžio 18 d. Lietuvos pasieniečiai pranešė, kad per praėjusią parą pasienyje su Baltarusija niekas nebuvo apgręžtas. Latvija ir Lenkija taip pat bandymų nepranešė. Lietuvos šių metų suma – 1 996, palyginti su maždaug 1 650 2025 m. Latvijos – 13 042, palyginti su 12 046.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Pasieniečių duomenys, paskelbti Lietuvos ir Latvijos žiniasklaidoje; kiekvienai šaliai – po vieną šaltinį.",
+  "analysis": "Skaičiuojami sustabdyti bandymai, o ne žmonės, o ataskaitų dienos šalyse skiriasi. Metinis palyginimas svarbesnis už bet kurią vieną dieną: abiejų Baltijos šalių sumos viršija pernykštes."
+ },
+ {
+  "key": "2026-12-19|estonia-border-project",
+  "date": "2026-12-19",
+  "order": 3,
+  "title": "Estija baigia rytinės sienos projektą",
+  "summary": "Gruodžio 18 d. Estijos policijos ir pasienio apsaugos valdyba pranešė, kad suplanuoti darbai sausumos sienoje ir prie Narvos upės baigti: 105 km patrulių kelių, 91 km užtvarų, šeši tiltai ir 26 stebėjimo postai. Projektas nuo 2015 m. kainavo 167 mln. eurų. Kelių pasienio punktai su Rusija uždaryti nuo gruodžio 1 d.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Vienas oficialus pranešimas, apie kurį pranešė ERR, pakartojo Ukrainos žiniasklaida.",
+  "analysis": "Tai susiję su siena su Rusija, kur dabar migrantų judėjimo nepranešama. Neteisėti atvykimai į Estiją daugiausia vyksta sausuma iš Latvijos per atvirą Šengeno vidaus sieną, todėl naujos užtvaros šio maršruto neveikia."
+ },
+ {
+  "key": "2026-12-19|strasbourg-critique",
+  "date": "2026-12-19",
+  "order": 4,
+  "title": "Mokslininkas: Strasbūras sprendimuose dėl Baltarusijos sienos paliko spragą",
+  "summary": "Gruodžio 15 d. paskelbtoje analizėje teisės mokslininkas teigia, kad Europos Žmogaus Teisių Teismas lapkričio sprendimuose dėl Lietuvos, Latvijos ir Lenkijos išvengė pagrindinio klausimo: ar žmonės, grąžinti į Baltarusiją be individualios procedūros, buvo išsiųsti kolektyviai. Teismas sakė pagrindinį klausimą jau išnagrinėjęs pagal nežmoniško elgesio draudimą.",
+  "evidence": "Analizė",
+  "corroboration": "Vienas akademinis komentaras apie paskelbtus sprendimus. „Amnesty International“ panašiai kritikavo lapkritį; Lenkijos Vyriausybė sprendimus palankiai įvertino.",
+  "analysis": "Tai nuomonė, o ne naujas sprendimas. Sprendimai veikia į abi puses: juose nustatyti pažeidimai konkrečių pažeidžiamų žmonių atžvilgiu, kartu pripažįstant, kad valstybės gali neįleisti, kai migracija naudojama kaip spaudimas. Vyriausybės ir žmogaus teisių organizacijos pabrėžia kiekviena savo pusę."
  }
 ]

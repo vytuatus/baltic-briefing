@@ -3028,5 +3028,75 @@
   "evidence": "Official statement",
   "corroboration": "Official statement reported by Reuters and Yle.",
   "analysis": "This is espionage rather than sabotage and is not counted as a sabotage case. The target group, defence firms, is the same one seen in this week's plots."
+ },
+ {
+  "key": "2026-12-19|estonia-two-views",
+  "date": "2026-12-19",
+  "order": 1,
+  "title": "Estonia's minister and its military intelligence read Russia differently",
+  "summary": "In an interview with Le Figaro, Estonian defence minister Martin Herem said the Russian army has begun preparations for a possible attack on NATO. He cited about a dozen old airfields being restored less than 200 km from the border and said 200,000 troops could be brought up within one or two months. Colonel Ants Kiviselg, head of Estonian military intelligence, said on television that Russia is not planning to attack a NATO country in the near future.",
+  "evidence": "Official statement",
+  "corroboration": "Both spoke on the record. The interview was given on 4 December but published this week; many outlets repeat that one text. We read both through secondary reports.",
+  "analysis": "The minister speaks about preparation and capacity, the colonel about present intent, so both can be right. Estonia's foreign intelligence service also judged in February that Russia did not intend to attack in 2026 and probably not in 2027. Headlines about an attack being prepared leave out that time frame."
+ },
+ {
+  "key": "2026-12-19|kaliningrad-routine",
+  "date": "2026-12-19",
+  "order": 2,
+  "title": "Kaliningrad: more flights, but troop arrivals look routine, Estonia says",
+  "summary": "Estonian military intelligence said on 18 December that arrivals in Kaliningrad broadly match earlier years: mainly conscripts, plus units returning from Ukraine. It sees the louder part as an information campaign meant to frighten the Baltic Sea countries and weaken support for Ukraine. Flight trackers reported more Il-76 and An-124 landings on 17–18 December. A Polish general told The War Zone the cargo is probably drones, missiles or urgent supplies, not a force for a large ground operation.",
+  "evidence": "Official statement",
+  "corroboration": "Estonian, Lithuanian and NATO officials agree on the main point. Flight data come from open-source trackers; nobody has published a cargo list.",
+  "analysis": "This contradicts Kyiv's claim of a planned army of more than 40,000. One detail needs watching: returning units would be forces freed from Ukraine, even if the numbers are ordinary. Lithuania's foreign minister says Russia cannot spare many soldiers now."
+ },
+ {
+  "key": "2026-12-19|gerasimov-blockade",
+  "date": "2026-12-19",
+  "order": 3,
+  "title": "Russia's top general repeats the Kaliningrad blockade claim",
+  "summary": "Valery Gerasimov told foreign military attachés on 18 December that Britain and other NATO countries are working on measures to blockade the Kaliningrad region. He also said NATO could gather 300,000 troops near Russia within a month and 800,000 within six months, and described border fortifications in the Baltic states as anti-Russian activity.",
+  "evidence": "Official statement",
+  "corroboration": "On the record, from one briefing; carried by TASS, Sputnik, Meduza and many others. Meduza notes that he offered no evidence.",
+  "analysis": "This is the defence minister's claim of the day before, now with numbers. The figures concern how quickly NATO could reinforce if attacked, not troops on the way. Some outlets wrongly reported that Russia itself would deploy 800,000 soldiers. Fortifications are fixed defences and cannot be used to blockade a region."
+ },
+ {
+  "key": "2026-12-19|galuzin-lithuania",
+  "date": "2026-12-19",
+  "order": 4,
+  "title": "Moscow warns Lithuania over Kaliningrad transit",
+  "summary": "Russian deputy foreign minister Mikhail Galuzin told TASS on 19 December that Moscow will not allow games over supplies to the Kaliningrad region, is watching Lithuania's actions closely and will coordinate its decisions with Belarus. Lithuania's interior ministry has drafted rules that would oblige Russian drivers in transit to use two fixed routes.",
+  "evidence": "Official statement",
+  "corroboration": "One interview with a state news agency. Lithuanian media describe the draft; we found no confirmation that it has been signed.",
+  "analysis": "The warning names no measure, so it is political pressure rather than a plan. The draft concerns the route taken by private cars, not freight or trains. Lithuania's presidential adviser said on 14 December that transit will not be restricted. Saying that Lithuania is cutting off supplies is misleading."
+ },
+ {
+  "key": "2026-12-19|orlen-followup",
+  "date": "2026-12-19",
+  "order": 5,
+  "title": "Orlen recovers; suspicion of Russia grows but is not confirmed",
+  "summary": "Poland's digital affairs minister said on 18 December that ransomware was used in the attack on Orlen. Fuel depots and card payments are working again, and 25 of 30 stations in Lithuania had reopened by midday. The energy minister said Orlen considers Russia the most likely source. Radio ZET, citing security services, reported that the ransomware may have been a cover for destroying data. The power company Tauron reported a separate incident on the same day.",
+  "evidence": "Official statement",
+  "corroboration": "Orlen and Polish ministers on the record; the report about destroying data rests on unnamed sources. The government says it has no evidence of a link with the Tauron case.",
+  "analysis": "Two ministers sound different notes: one passes on the company's suspicion of Russia, the other says the perpetrators are not established. Ransomware is normally used by criminals, so the motive matters. Until a formal attribution we do not count this as a Russian sabotage case."
+ },
+ {
+  "key": "2026-12-19|army-size",
+  "date": "2026-12-19",
+  "order": 6,
+  "title": "Putin enlarges the armed forces for the fifth time this year",
+  "summary": "A decree signed on 18 December raises the authorised size of Russia's armed forces by 2,200 to 2,443,830 people, of whom 1,552,700 are military personnel. A day earlier Putin explained the growth by the appearance of new NATO members. The authorised total has grown by more than 54,000 since January.",
+  "evidence": "Official statement",
+  "corroboration": "An official decree, reported by Meduza and others.",
+  "analysis": "The step is small, and authorised posts are not the same as soldiers. ISW says this year's recruitment figures do not keep pace with losses in Ukraine. It fits the baseline picture of a slow, long-term build-up."
+ },
+ {
+  "key": "2026-12-19|tallinn-ministers",
+  "date": "2026-12-19",
+  "order": 7,
+  "title": "Baltic Sea ministers want faster warning of Russian sabotage",
+  "summary": "Interior ministers from the Nordic and Baltic countries, Germany and Poland met in Tallinn on 17 December. They called for faster intelligence sharing and for every country to record the damage caused by hostile Russian activity. A Latvian interior ministry official said Russia recruits foreigners for attacks and uses free movement in the Schengen area. ERR reports that more than half of Russia's hybrid attacks in Europe this year took place in the Baltic Sea region, most of them in Poland and Germany.",
+  "evidence": "Official statement",
+  "corroboration": "Official statements, reported by ERR and repeated by Ukrainian outlets. The source of the figure on the share of attacks is not given.",
+  "analysis": "The meeting produced intentions, not decisions. Recording damage in the same way everywhere would help, because counts of sabotage now differ from one study to another."
  }
 ]

@@ -1736,5 +1736,49 @@
   "conflict": "The yearly totals support it: 13,042 attempts in Latvia against nearly 2,000 in Lithuania and about 500 in Poland. This week, though, Lithuania recorded a few attempts and Latvia none. Minsk and Moscow deny organising crossings.",
   "verdict": "Likely",
   "verdict_note": "Well supported over the year; a few quiet days do not change the pattern."
+ },
+ {
+  "key": "2026-12-19|forced-relocation",
+  "date": "2026-12-19",
+  "order": 1,
+  "claim": "The EU Migration Pact forces the Baltic states to accept migrants from other EU countries",
+  "claimed_by": "Social media posts and some politicians in the region",
+  "evidence": "Unverified claim",
+  "conflict": "Each state chooses relocation, payment or other support. Lithuania will pay for 2027, Estonia is exempt, and Latvia voted against the pool. The 58 people from Cyprus for 2026 were Lithuania's own pledge.",
+  "verdict": "False",
+  "verdict_note": "Solidarity is an obligation, but taking people is only one way to meet it."
+ },
+ {
+  "key": "2026-12-19|latvia-border-calm",
+  "date": "2026-12-19",
+  "order": 2,
+  "claim": "Latvia's border with Belarus has calmed enough to end the joint operation Vilkatis",
+  "claimed_by": "Latvia's border guard chief Guntis Pujāts",
+  "evidence": "Official statement",
+  "conflict": "The Daugavpils commander calls the calm conditional and notes attempts in neighbouring Lithuania. The interior ministry proposed extending the stricter border regime to mid-2027, citing tunnels, damaged cameras and aggression.",
+  "verdict": "Likely",
+  "verdict_note": "Recent numbers support it, but numbers also fell in August and then rose."
+ },
+ {
+  "key": "2026-12-19|eastern-border-halved",
+  "date": "2026-12-19",
+  "order": 3,
+  "claim": "Illegal crossings on the EU's eastern land border have roughly halved this year",
+  "claimed_by": "Frontex: down 51% in January–September",
+  "evidence": "Official statement",
+  "conflict": "Latvia and Lithuania both report more prevented attempts than in 2025. Poland, the largest target last year with more than 29,000 attempts, counted only 482 by late November. Frontex counts detected crossings, national guards count prevented attempts.",
+  "verdict": "Likely",
+  "verdict_note": "True for the route as a whole, but not a sign of relief for the Baltic states."
+ },
+ {
+  "key": "2026-12-19|latvia-main-target",
+  "date": "2026-12-19",
+  "order": 4,
+  "claim": "Russia and Belarus are now directing their migration pressure mainly at Latvia",
+  "claimed_by": "Lithuania's State Security Department director",
+  "evidence": "Official statement",
+  "conflict": "Yearly totals support it: 13,042 attempts in Latvia, 1,996 in Lithuania and about 500 in Poland. At the moment none of the three reports attempts. Minsk and Moscow deny organising crossings.",
+  "verdict": "Likely",
+  "verdict_note": "Well supported over the year; the current lull does not change the pattern."
  }
 ]

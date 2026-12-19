@@ -3430,5 +3430,82 @@
   "conflict": "Sumos skiriasi: žiniasklaidoje – 114 atvejų, pačios CSIS santraukoje – apie 120. Kai kuriuose pranešimuose teigiama, kad 2025 m. tokių atakų nebuvo, o CSIS sako tik tai, kad jų dalis išaugo.",
   "verdict": "Likely",
   "verdict_note": "Tendenciją patvirtina žinomi atvejai Estijoje, Vokietijoje ir Rumunijoje; tiksli dalis priklauso nuo to, kaip atvejai priskiriami."
+ },
+ {
+  "key": "2026-12-19|attack-prep",
+  "date": "2026-12-19",
+  "order": 1,
+  "claim": "Rusijos kariuomenė pradėjo ruoštis galimam puolimui prieš NATO",
+  "claimed_by": "Estijos gynybos ministras Martinas Heremas, „Le Figaro“",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Estijos karinės žvalgybos vadovas sako, kad artimiausiu metu puolimas neplanuojamas, o aukšto rango NATO pareigūnas jokių jo ženklų nemato. Putinas tokius planus neigia.",
+  "verdict": "Contested",
+  "verdict_note": "Aerodromai ir bazės atkuriami, tačiau jie rodo augančius pajėgumus, o ne sprendimą pulti."
+ },
+ {
+  "key": "2026-12-19|c28",
+  "date": "2026-12-19",
+  "order": 2,
+  "claim": "Rusija perkelia dalinius iš karo Ukrainoje į Karaliaučiaus sritį",
+  "claimed_by": "Rusijos karinis tinklaraštininkas; Estijos karinė žvalgyba patvirtina, kad kai kurie daliniai grįžta",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Estija sako, kad grįžimai atitinka ankstesnius metus. Lietuvos užsienio reikalų ministras sako, kad Rusija negali atlaisvinti karių eksklavui. ISW negalėjo patvirtinti tinklaraštininko pranešimo.",
+  "verdict": "Contested",
+  "verdict_note": "Patobulinta iš „Nepatvirtinta“: kai kurie grįžimai dabar oficialiai patvirtinti, tačiau niekas nerodo didelio perdislokavimo."
+ },
+ {
+  "key": "2026-12-19|c1",
+  "date": "2026-12-19",
+  "order": 3,
+  "claim": "Didžioji Britanija ir kitos NATO šalys rengia Karaliaučiaus srities blokadą",
+  "claimed_by": "Generolas Valerijus Gerasimovas, gruodžio 18 d.; gynybos ministras Belousovas dieną anksčiau",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Įrodymų nepateikta. Istorija išaugo iš pokalbio stenogramos, kurią Londonas ir Paryžius vadina netikra. „The War Zone“ nerado jokių viešų tokio plano ženklų.",
+  "verdict": "Unsupported",
+  "verdict_note": "Teiginio kartojimas aukštesniu lygiu įrodymų nepridėjo."
+ },
+ {
+  "key": "2026-12-19|c19",
+  "date": "2026-12-19",
+  "order": 4,
+  "claim": "Lietuva trukdo būtiniausiam tiekimui Karaliaučiaus sričiai",
+  "claimed_by": "Rusijos užsienio reikalų viceministras Michailas Galuzinas, gruodžio 19 d.",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Lietuvos taisyklių projektas nustato maršrutus lengviesiems automobiliams; jis neapima krovinių ar geležinkelio. Prezidento patarėjas sako, kad tranzitas nebus ribojamas, o esami įsipareigojimai lieka.",
+  "verdict": "Misleading",
+  "verdict_note": "Projektas dėl važiavimo maršrutų pateikiamas kaip tiekimo nutraukimas."
+ },
+ {
+  "key": "2026-12-19|c14",
+  "date": "2026-12-19",
+  "order": 5,
+  "claim": "Rusija planuoja Karaliaučiaus srityje daugiau nei 40 000 karių armiją",
+  "claimed_by": "Prezidentas Zelenskis, remdamasis Ukrainos žvalgyba",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Estijos žvalgyba aprašo įprastus atvykimus; Lietuva sako, kad Rusija rengia infrastruktūrą, bet neturi laisvų karių; ISW abejoja, kad 40 000 laisvų karių išvis yra.",
+  "verdict": "Disputed",
+  "verdict_note": "Infrastruktūra ateičiai tikėtina; skaičius neturi viešo patvirtinimo."
+ },
+ {
+  "key": "2026-12-19|orlen-russia",
+  "date": "2026-12-19",
+  "order": 6,
+  "claim": "Kibernetinę ataką prieš „Orlen“ įvykdė Rusijos įsilaužėliai",
+  "claimed_by": "Pačios „Orlen“ vertinimas, perduotas Lenkijos energetikos ministro",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Skaitmeninių reikalų ministras sako, kad kaltininkai nenustatyti. Išpirkos reikalaujančios programos naudojimas gali rodyti nusikaltėlius arba, kaip praneša „Radio ZET“, priedangą duomenims sunaikinti. Rusija dalyvavimą neigia.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Įtarimas stipresnis nei vakar, bet oficialaus priskyrimo ar paskelbtų įrodymų vis dar nėra."
+ },
+ {
+  "key": "2026-12-19|nato-800k",
+  "date": "2026-12-19",
+  "order": 7,
+  "claim": "NATO rengiasi dislokuoti iki 800 000 karių prie Rusijos sienų",
+  "claimed_by": "Generolas Valerijus Gerasimovas",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Jis apibūdino, kokio dydžio pajėgas NATO galėtų sutelkti per šešis mėnesius, o ne sprendimą jas dislokuoti. NATO save vadina gynybiniu aljansu.",
+  "verdict": "Misleading",
+  "verdict_note": "Gynybai skirtas pajėgų stiprinimo pajėgumas pateikiamas kaip grėsmė; jis nepaskelbė jokių skaičius patvirtinančių įrodymų."
  }
 ]

@@ -1278,5 +1278,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "Nuo vakar naujai plintančių nėra; klaidingas teiginys apie priverstinį perkėlimą jau stebimas ir iš naujo neskaičiuojamas."
+ },
+ {
+  "key": "2026-12-19|organised",
+  "date": "2026-12-19",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie lydimą grupę, kontrabandos transporto priemonę, tunelį ar pasienio įrangos pažeidimą naujai nepranešta; du Latvijos tuneliai – ankstesni atvejai."
+ },
+ {
+  "key": "2026-12-19|measures",
+  "date": "2026-12-19",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "Naujų nėra: Latvija priemonę baigia, o ne prideda, o Estijos sienos projektas – ankstesnių darbų užbaigimas."
+ },
+ {
+  "key": "2026-12-19|eu",
+  "date": "2026-12-19",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "Nėra: naujo ES sprendimo nerasta, o 2027 m. fondo oficialus priėmimas paskelbtame šaltinyje nepatvirtintas."
+ },
+ {
+  "key": "2026-12-19|transfers",
+  "date": "2026-12-19",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie atvejį, planą ar susitarimą siųsti migrantus į Baltijos šalį naujai nepranešta."
+ },
+ {
+  "key": "2026-12-19|claims",
+  "date": "2026-12-19",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "Nuo vakar naujai plintančių nėra; klaidingas teiginys apie priverstinį perkėlimą jau stebimas ir iš naujo neskaičiuojamas."
  }
 ]

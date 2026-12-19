@@ -1736,5 +1736,49 @@
   "conflict": "Tai patvirtina metinės sumos: 13 042 bandymai Latvijoje, palyginti su beveik 2 000 Lietuvoje ir apie 500 Lenkijoje. Vis dėlto šią savaitę Lietuva užfiksavo kelis bandymus, o Latvija – nė vieno. Minskas ir Maskva neigia organizuojantys sienos kirtimus.",
   "verdict": "Likely",
   "verdict_note": "Gerai pagrįsta per metus; kelios ramios dienos modelio nekeičia."
+ },
+ {
+  "key": "2026-12-19|forced-relocation",
+  "date": "2026-12-19",
+  "order": 1,
+  "claim": "ES migracijos paktas verčia Baltijos šalis priimti migrantus iš kitų ES šalių",
+  "claimed_by": "Socialinių tinklų įrašai ir kai kurie regiono politikai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Kiekviena valstybė renkasi perkėlimą, mokėjimą ar kitokią paramą. Lietuva 2027 m. mokės, Estija atleista, o Latvija balsavo prieš fondą. 58 žmonės iš Kipro 2026 m. buvo pačios Lietuvos įsipareigojimas.",
+  "verdict": "False",
+  "verdict_note": "Solidarumas yra prievolė, tačiau žmonių priėmimas – tik vienas iš būdų ją įvykdyti."
+ },
+ {
+  "key": "2026-12-19|latvia-border-calm",
+  "date": "2026-12-19",
+  "order": 2,
+  "claim": "Latvijos siena su Baltarusija nurimo tiek, kad galima baigti bendrą operaciją „Vilkatis“",
+  "claimed_by": "Latvijos pasieniečių vadas Guntis Pujātas",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Daugpilio vadas ramybę vadina sąlygine ir pažymi bandymus kaimyninėje Lietuvoje. Vidaus reikalų ministerija pasiūlė griežtesnį pasienio režimą pratęsti iki 2027 m. vidurio, nurodydama tunelius, sugadintas kameras ir agresiją.",
+  "verdict": "Likely",
+  "verdict_note": "Naujausi skaičiai tai patvirtina, tačiau skaičiai buvo nukritę ir rugpjūtį, o paskui išaugo."
+ },
+ {
+  "key": "2026-12-19|eastern-border-halved",
+  "date": "2026-12-19",
+  "order": 3,
+  "claim": "Neteisėtų sienos kirtimų ES rytinėje sausumos sienoje šiais metais sumažėjo maždaug perpus",
+  "claimed_by": "„Frontex“: sausio–rugsėjo mėn. – 51 % mažiau",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Latvija ir Lietuva abi praneša apie daugiau sustabdytų bandymų nei 2025 m. Lenkija, pernai didžiausias taikinys su daugiau nei 29 000 bandymų, iki lapkričio pabaigos suskaičiavo tik 482. „Frontex“ skaičiuoja nustatytus kirtimus, nacionaliniai pasieniečiai – sustabdytus bandymus.",
+  "verdict": "Likely",
+  "verdict_note": "Tiesa viso maršruto mastu, bet tai nėra palengvėjimo ženklas Baltijos šalims."
+ },
+ {
+  "key": "2026-12-19|latvia-main-target",
+  "date": "2026-12-19",
+  "order": 4,
+  "claim": "Rusija ir Baltarusija dabar daugiausia nukreipia migracijos spaudimą į Latviją",
+  "claimed_by": "Lietuvos Valstybės saugumo departamento direktorius",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Tai patvirtina metinės sumos: 13 042 bandymai Latvijoje, 1 996 Lietuvoje ir apie 500 Lenkijoje. Šiuo metu nė viena iš trijų bandymų nepraneša. Minskas ir Maskva neigia organizuojantys sienos kirtimus.",
+  "verdict": "Likely",
+  "verdict_note": "Gerai pagrįsta per metus; dabartinis atoslūgis modelio nekeičia."
  }
 ]

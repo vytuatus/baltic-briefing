@@ -1368,5 +1368,45 @@
   "evidence": "Official statement",
   "corroboration": "The New Backyard, citing an Estonian border official speaking to the public broadcaster ERR.",
   "analysis": "These are lawful returns between neighbours of people who first entered through Latvia. They put a burden on Latvia, but other EU states are not passing on their own migrants. Authorities must still examine each asylum claim."
+ },
+ {
+  "key": "2026-12-19|vilkatis-ends",
+  "date": "2026-12-19",
+  "order": 1,
+  "title": "Latvia ends its joint border operation as the Belarus border calms",
+  "summary": "Border guard chief Guntis Pujāts told Latvian public media on 18 December that operation Vilkatis will not be extended beyond 31 December. Border guards, soldiers and state police have worked together in it since 11 August. He cited a calmer border, winter conditions and better technology. Monthly figures fell from about 2,400 in May to under 400 in November. A commander in Daugavpils called the calm conditional.",
+  "evidence": "Official statement",
+  "corroboration": "On the record in one report by the public broadcaster LSM, with border guard figures.",
+  "analysis": "This is a decision to scale down, not to stop guarding the border. The interior ministry has separately proposed keeping the stricter border regime until 30 June 2027. Figures also dropped to about 300 in August before rising again in September, so a quiet month is not a trend."
+ },
+ {
+  "key": "2026-12-19|zero-day",
+  "date": "2026-12-19",
+  "order": 2,
+  "title": "No crossing attempts in all three countries",
+  "summary": "Lithuania's border guard said on 18 December that nobody had been turned back at the Belarus border in the previous day. Latvia and Poland also reported none. Lithuania's total this year is 1,996, compared with about 1,650 in 2025. Latvia's is 13,042, compared with 12,046.",
+  "evidence": "Official statement",
+  "corroboration": "Border guard figures carried by Lithuanian and Latvian media; one source per country.",
+  "analysis": "The figures count prevented attempts, not people, and reporting days differ by country. The yearly comparison matters more than any single day: both Baltic totals are above last year's."
+ },
+ {
+  "key": "2026-12-19|estonia-border-project",
+  "date": "2026-12-19",
+  "order": 3,
+  "title": "Estonia completes its eastern border project",
+  "summary": "Estonia's Police and Border Guard Board said on 18 December that planned work on the land border and the Narva River is finished: 105 km of patrol roads, 91 km of barriers, six bridges and 26 observation posts. The project has cost €167 million since 2015. Road crossings with Russia have been closed since 1 December.",
+  "evidence": "Official statement",
+  "corroboration": "One official announcement, reported by ERR and repeated by Ukrainian media.",
+  "analysis": "This concerns the border with Russia, where no migrant movement is reported now. Estonia's irregular arrivals come mainly overland from Latvia, through an open border inside Schengen, so the new barriers do not affect that route."
+ },
+ {
+  "key": "2026-12-19|strasbourg-critique",
+  "date": "2026-12-19",
+  "order": 4,
+  "title": "Scholar: Strasbourg left a gap in its Belarus border judgments",
+  "summary": "In an analysis published on 15 December, a legal scholar argues that the European Court of Human Rights avoided a central question in its November judgments on Lithuania, Latvia and Poland: whether people sent back to Belarus without an individual procedure were expelled collectively. The court said it had already dealt with the main issue under the ban on inhuman treatment.",
+  "evidence": "Analysis",
+  "corroboration": "One academic commentary on published judgments. Amnesty International made similar criticism in November; Poland's government welcomed the rulings.",
+  "analysis": "This is an opinion, not a new ruling. The judgments cut both ways: they found violations against particular vulnerable people, while accepting that states may refuse entry when migration is used as pressure. Governments and rights groups each stress their half."
  }
 ]

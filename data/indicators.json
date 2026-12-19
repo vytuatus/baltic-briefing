@@ -7148,5 +7148,148 @@
   "trend": "Unchanged",
   "note": "No reports of equipment trains moving toward Baltic borders. Reported deliveries to Kaliningrad are by air; absence of reports on rail is not proof that none take place.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-19|troops",
+  "date": "2026-12-19",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Troop movements toward Baltic borders",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of Russian ground forces massing near the Baltic states, Poland or Finland. A senior NATO official says there are no signs of an imminent attack from Kaliningrad or elsewhere. Estonia's defence minister says about a dozen old airfields less than 200 km from the border are being restored and that Russia could bring up 200,000 troops within one or two months of a decision; that describes capacity, not a movement.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-19|kaliningrad",
+  "date": "2026-12-19",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Kaliningrad activity",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Estonian military intelligence says the region is mainly receiving conscripts and that units sent earlier to Ukraine are being brought back, broadly as in previous years. Flight trackers report more heavy transport aircraft on 17–18 December, including an An-124 on its fourth visit this month; the cargo is unknown. Lithuania's foreign minister says Russia is preparing infrastructure for many soldiers but cannot free them up now.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-19|belarus",
+  "date": "2026-12-19",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Belarus activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new military movement near Lithuania or Poland reported. Russia's deputy foreign minister said decisions on Kaliningrad would be taken in close coordination with Belarus. Lukashenko's 17 December remarks on the Oreshnik missile were widely repeated but nothing new was added.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-19|exercises",
+  "date": "2026-12-19",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Announced exercises",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new exercise announced and none under way near Baltic borders. The joint Russian-Belarusian exercise Union Shield 2027 still has no published dates or locations.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-19|gps",
+  "date": "2026-12-19",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS jamming and spoofing",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new single incident reported. Monitoring published this month still shows constant jamming over the Gulf of Finland, Kaliningrad and the Baltic states, from transmitters in Russia and Belarus.",
+  "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-19|airspace",
+  "date": "2026-12-19",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Airspace violations and drones",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No violation reported. Poland's military activated its air defences during Russian strikes on Ukraine on 18 December and said Polish airspace was not breached; the nearest drone hit about 15 km from the border, near Bełżec.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-19|sabotage",
+  "date": "2026-12-19",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotage incidents",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new case first reported since yesterday. Poland confirmed that ransomware was used against Orlen; its perpetrators have not been established. Munich prosecutors announced on 17 December, before our last edition but not included in it, charges against a 34-year-old man accused of photographing a defence firm to help prepare sabotage. Danish military intelligence said on 16 December that Russia plans to kill senior figures in Europe's arms industry.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-19|border",
+  "date": "2026-12-19",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Border pressure from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new provocation at the borders with Russia or Belarus. Estonia said on 18 December that its eastern border project is complete: 105 km of patrol roads, 91 km of barriers and 26 observation posts. Its road crossings with Russia have been closed since 1 December.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-19|rhetoric",
+  "date": "2026-12-19",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Official Russian rhetoric",
+  "status": "Elevated",
+  "trend": "Rising",
+  "note": "General Gerasimov claimed on 18 December that NATO could place 300,000 troops near Russia within a month and 800,000 within six, and that Britain and others are working on a blockade of Kaliningrad; he gave no evidence. Foreign Ministry spokeswoman Zakharova warned of disastrous consequences of a direct clash. Deputy foreign minister Galuzin said on 19 December that Russia will not tolerate games over supplies to Kaliningrad, naming Lithuania.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-19|mobilization",
+  "date": "2026-12-19",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilization and reservist call-ups",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No mobilization decree, and no decree found yet on reservist training in 2027. On 18 December Putin raised the authorised size of the armed forces by 2,200 to 2,443,830 people, including 1,552,700 military personnel, the fifth increase this year. ISW says Russian recruitment is not keeping up with losses.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-19|hospitals",
+  "date": "2026-12-19",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Field hospitals and hospital beds",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new information about Russia. The September report of 16,000–20,000 extra military beds near the Baltic states remains a single, anonymous-source claim. Absence of reporting is not proof of absence.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-12-19|blood",
+  "date": "2026-12-19",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Blood supplies",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No public reporting of blood supplies moved toward Baltic borders. Absence of reporting is not proof of absence: this sign usually surfaces late, through Western officials.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-19|rail",
+  "date": "2026-12-19",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Rail transport toward the Baltic direction",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No reports of equipment trains moving toward Baltic borders. Reported deliveries to Kaliningrad are by air; absence of reports on rail is not proof that none take place.",
+  "evidence": "Analysis"
  }
 ]

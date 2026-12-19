@@ -3518,5 +3518,115 @@
   "trend": "Unchanged",
   "note": "Nuo vakar naujo plintančio klaidinančio teiginio apie migraciją nerasta. Naujasis Lietuvos įstatymas gali atgaivinti klaidingą teiginį, kad ES verčia Baltijos šalis priimti migrantus, nes jo solidarumo nuostata dažnai aprašoma nepaminint galimybės mokėti.",
   "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-19|belarus-crossings",
+  "date": "2026-12-19",
+  "order": 1,
+  "group": "Belarus and Russia",
+  "indicator": "Bandymai kirsti sieną iš Baltarusijos",
+  "status": "Elevated",
+  "trend": "Easing",
+  "note": "Gruodžio 18 d. paskelbtuose duomenyse Lietuva, Latvija ir Lenkija bandymų nepranešė. Šių metų sumos: 13 042 Latvijoje ir 1 996 Lietuvoje; Lenkija iki lapkričio pabaigos buvo suskaičiavusi 482. Latvijos mėnesio skaičius nukrito nuo beveik 1 900 spalį iki mažiau nei 400 lapkritį. Skaičiuojami sustabdyti bandymai, o duomenys skelbiami nevienodai.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-19|smuggling",
+  "date": "2026-12-19",
+  "order": 2,
+  "group": "Belarus and Russia",
+  "indicator": "Kontrabandininkų tinklai ir organizuotas sienos kirtimas",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Nuo vakar apie naują organizuotą atvejį nepranešta. Latvijos pasieniečiai sako šiais metais sulaikę 126 žmones už migrantų judėjimo organizavimą ir radę du tunelius po siena su Baltarusija. Tyrimai dėl vilkiko su 120 prieglobsčio prašytojų ir mikroautobuso prie Budzisko tęsiasi; nė vienoje byloje niekas nenuteistas.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-19|russia-border",
+  "date": "2026-12-19",
+  "order": 3,
+  "group": "Belarus and Russia",
+  "indicator": "Siena su Rusija: Estija, Latvija, Suomija",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Apie migrantų judėjimą nepranešta. Gruodžio 18 d. Estija pranešė, kad jos rytinės sienos projektas baigtas: 105 km patrulių kelių, 91 km užtvarų ir 26 stebėjimo postai. Jos kelių pasienio punktai su Rusija uždaryti. Suomijos sausumos siena uždaryta iki atskiro pranešimo, o jos įstatymas, leidžiantis nepaprastosios padėties atveju apgręžti prieglobsčio prašytojus ir iki šiol nė karto nepanaudotas, dabar galioja iki 2028 m. pabaigos.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-19|eu-solidarity",
+  "date": "2026-12-19",
+  "order": 4,
+  "group": "EU and Schengen",
+  "indicator": "ES solidarumo ir perkėlimo sprendimai",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujo ES sprendimo nėra. Gruodžio 16 d. ES vadovų išvadose smerkiami Rusijos hibridiniai veiksmai, tačiau apie migraciją nieko nėra. Paskelbto patvirtinimo, kad Taryba gruodžio 15 d. oficialiai priėmė 2027 m. fondą, vis dar nerasta; Lietuva mokės, o ne perkels žmones, o Estija atleista.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-19|transfers",
+  "date": "2026-12-19",
+  "order": 5,
+  "group": "EU and Schengen",
+  "indicator": "Perdavimai atgal į Baltijos šalis",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Jokios kitos ES valstybės plano siųsti savo migrantus į Baltijos šalis nerasta, ir apie naują grąžinimą Latvijai nepranešta. Grąžinimai iš Estijos, Lietuvos ir Lenkijos susiję su žmonėmis, kurie pateko per Latviją arba ten paprašė prieglobsčio; Latvija sako šiais metais priėmusi atgal 1 388 žmones.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-19|schengen-checks",
+  "date": "2026-12-19",
+  "order": 6,
+  "group": "EU and Schengen",
+  "indicator": "Patikros Šengeno erdvės viduje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Lenkijos patikros pasienyje su Lietuva ir Vokietija tęsiasi iki 2027 m. kovo 30 d., o Vokietijos patikros jos sausumos sienose – iki 2027 m. kovo vidurio. Naujos Baltijos šalis liečiančios vidaus patikros nepaskelbta.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-19|onward-routes",
+  "date": "2026-12-19",
+  "order": 7,
+  "group": "EU and Schengen",
+  "indicator": "Tranzito maršrutai per Baltijos šalis",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Naujų duomenų nėra. Nuo liepos pabaigos Estijoje nustatyta beveik 460 neteisėtų atvykimų, o Lietuva iki gruodžio vidurio šiais metais suskaičiavo 2 375 iš Latvijos toliau keliaujančius žmones. Latvija sako šiais metais užregistravusi daugiau nei 1 700 išvykimų iš jos prieglobsčio centrų be leidimo.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-19|asylum-capacity",
+  "date": "2026-12-19",
+  "order": 8,
+  "group": "Domestic",
+  "indicator": "Prieglobsčio prašymai ir priėmimo pajėgumai",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Vyriausybės sprendimas dėl dviejų Latvijos prieglobsčio centrų uždarymo nepaskelbtas, todėl Mucenieki ir Liepna lieka atviri. Vidaus reikalų ministerija nori skelbti nepaprastąją padėtį; teisingumo ministerija sako, kad pakanka įprastos teisės.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-19|law-rights",
+  "date": "2026-12-19",
+  "order": 9,
+  "group": "Domestic",
+  "indicator": "Apgręžimo įstatymas, teismai ir teisės",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujo teismo sprendimo nėra. Gruodžio 15 d. teisės mokslininkas kritikavo Strasbūro teismą už tai, kad jis nenagrinėjo, ar į Baltarusiją apgręžti žmonės buvo išsiųsti kolektyviai. Latvijos vidaus reikalų ministerija pasiūlė sustiprintą pasienio režimą, dabar galiojantį iki gruodžio 31 d., pratęsti iki 2027 m. birželio 30 d.; sprendimo neradome.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-19|narratives",
+  "date": "2026-12-19",
+  "order": 10,
+  "group": "Information",
+  "indicator": "Dezinformacija ir retorika apie migraciją",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nuo vakar naujo plintančio klaidinančio teiginio apie migraciją nerasta. Du skaičius lengva panaudoti klaidinamai: „Frontex“ nurodytą sumažėjimą perpus rytinėje sausumos sienoje, kuris slepia Latvijos augimą, ir Lietuvos pranešimus apie naująjį įstatymą, kuriuose minima prievolė dalytis migrantais, nepaminint, kad galima mokėti.",
+  "evidence": "Analizė"
  }
 ]

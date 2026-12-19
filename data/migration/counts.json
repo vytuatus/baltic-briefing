@@ -1278,5 +1278,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None newly spreading since yesterday; the false claim about forced relocation is already in the tracker and is not recounted."
+ },
+ {
+  "key": "2026-12-19|organised",
+  "date": "2026-12-19",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "None new: no escorted group, smuggling vehicle, tunnel or damage to border equipment was first reported since yesterday; the two Latvian tunnels are earlier cases."
+ },
+ {
+  "key": "2026-12-19|measures",
+  "date": "2026-12-19",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "None new: Latvia is ending a measure, not adding one, and Estonia's border project is the completion of earlier work."
+ },
+ {
+  "key": "2026-12-19|eu",
+  "date": "2026-12-19",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None: no new EU decision found, and formal adoption of the 2027 pool has not been confirmed in a published source."
+ },
+ {
+  "key": "2026-12-19|transfers",
+  "date": "2026-12-19",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "None new: no case, plan or agreement to send migrants to a Baltic state was first reported since yesterday."
+ },
+ {
+  "key": "2026-12-19|claims",
+  "date": "2026-12-19",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None newly spreading since yesterday; the false claim about forced relocation is already in the tracker and is not recounted."
  }
 ]

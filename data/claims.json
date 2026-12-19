@@ -3430,5 +3430,82 @@
   "conflict": "Totals differ: 114 cases in media reports, roughly 120 in CSIS's own summary. Some reports say no such attacks occurred in 2025, while CSIS says only that the share rose.",
   "verdict": "Likely",
   "verdict_note": "The trend is backed by known cases in Estonia, Germany and Romania; the exact share depends on how cases are attributed."
+ },
+ {
+  "key": "2026-12-19|attack-prep",
+  "date": "2026-12-19",
+  "order": 1,
+  "claim": "The Russian army has begun preparing for a possible attack on NATO",
+  "claimed_by": "Estonia's defence minister Martin Herem, in Le Figaro",
+  "evidence": "Official statement",
+  "conflict": "Estonia's military intelligence chief says no attack is planned in the near future, and a senior NATO official sees no signs of one. Putin denies any such plans.",
+  "verdict": "Contested",
+  "verdict_note": "Airfields and bases are being restored, but they show growing capacity, not a decision to attack."
+ },
+ {
+  "key": "2026-12-19|c28",
+  "date": "2026-12-19",
+  "order": 2,
+  "claim": "Russia is moving units from the war in Ukraine to Kaliningrad",
+  "claimed_by": "A Russian military blogger; Estonian military intelligence confirms that some units are returning",
+  "evidence": "Official statement",
+  "conflict": "Estonia says the returns match earlier years. Lithuania's foreign minister says Russia cannot free up soldiers for the exclave. ISW could not confirm the blogger's report.",
+  "verdict": "Contested",
+  "verdict_note": "Upgraded from Unconfirmed: some returns are now officially reported, but nothing shows a large redeployment."
+ },
+ {
+  "key": "2026-12-19|c1",
+  "date": "2026-12-19",
+  "order": 3,
+  "claim": "Britain and other NATO countries are working on a blockade of Kaliningrad",
+  "claimed_by": "General Valery Gerasimov, 18 December; defence minister Belousov the day before",
+  "evidence": "Unverified claim",
+  "conflict": "No evidence was given. The story grew from a call transcript that London and Paris say is fake. The War Zone found no public sign of such a plan.",
+  "verdict": "Unsupported",
+  "verdict_note": "Repeating the claim at a higher level has not added proof."
+ },
+ {
+  "key": "2026-12-19|c19",
+  "date": "2026-12-19",
+  "order": 4,
+  "claim": "Lithuania is obstructing essential supplies to the Kaliningrad region",
+  "claimed_by": "Russian deputy foreign minister Mikhail Galuzin, 19 December",
+  "evidence": "Official statement",
+  "conflict": "Lithuania's draft rules set routes for private cars; they do not cover freight or rail. The president's adviser says transit will not be restricted and existing commitments stay.",
+  "verdict": "Misleading",
+  "verdict_note": "A draft on driving routes is presented as a cut in supplies."
+ },
+ {
+  "key": "2026-12-19|c14",
+  "date": "2026-12-19",
+  "order": 5,
+  "claim": "Russia plans an army of more than 40,000 troops in Kaliningrad",
+  "claimed_by": "President Zelensky, citing Ukrainian intelligence",
+  "evidence": "Unverified claim",
+  "conflict": "Estonian intelligence describes routine arrivals; Lithuania says Russia is preparing infrastructure but has no soldiers to spare; ISW doubts that 40,000 free troops exist.",
+  "verdict": "Disputed",
+  "verdict_note": "Infrastructure for later use is plausible; the number has no public support."
+ },
+ {
+  "key": "2026-12-19|orlen-russia",
+  "date": "2026-12-19",
+  "order": 6,
+  "claim": "Russian hackers carried out the cyberattack on Orlen",
+  "claimed_by": "Orlen's own assessment, passed on by Poland's energy minister",
+  "evidence": "Anonymous sources",
+  "conflict": "The digital affairs minister says the perpetrators are not established. The use of ransomware could point to criminals, or to a cover for destroying data, as Radio ZET reports. Russia denies involvement.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "The suspicion is stronger than yesterday, but there is still no formal attribution or published evidence."
+ },
+ {
+  "key": "2026-12-19|nato-800k",
+  "date": "2026-12-19",
+  "order": 7,
+  "claim": "NATO is getting ready to place up to 800,000 troops on Russia's borders",
+  "claimed_by": "General Valery Gerasimov",
+  "evidence": "Official statement",
+  "conflict": "He described how large a force NATO could assemble within six months, not a decision to deploy it. NATO calls itself a defensive alliance.",
+  "verdict": "Misleading",
+  "verdict_note": "A reinforcement capacity meant for defence is presented as a threat; he published no evidence for the figures."
  }
 ]
