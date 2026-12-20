@@ -1318,5 +1318,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None newly spreading since yesterday; the false claim about forced relocation is already in the tracker and is not recounted."
+ },
+ {
+  "key": "2026-12-20|organised",
+  "date": "2026-12-20",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "None new: no escorted group, smuggling vehicle, tunnel or damage to border equipment was first reported since yesterday."
+ },
+ {
+  "key": "2026-12-20|measures",
+  "date": "2026-12-20",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "None new: Latvia's proposed extension of the reinforced border regime has not been decided."
+ },
+ {
+  "key": "2026-12-20|eu",
+  "date": "2026-12-20",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None: no new EU decision or vote found, and formal adoption of the 2027 pool is still unconfirmed."
+ },
+ {
+  "key": "2026-12-20|transfers",
+  "date": "2026-12-20",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "None new: no case, plan or agreement to send migrants to a Baltic state was first reported since yesterday."
+ },
+ {
+  "key": "2026-12-20|claims",
+  "date": "2026-12-20",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None newly spreading: the claims rated False or Misleading today are long-running and were counted before."
  }
 ]

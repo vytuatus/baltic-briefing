@@ -2038,5 +2038,45 @@
   "metric": "Official Russian threats",
   "value": 2,
   "note": "Dvi: gruodžio 18 d. Zacharovos įspėjimas, kad tiesioginis susidūrimas būtų katastrofiškas pirmiausia provokuojantiems, ir gruodžio 19 d. Galuzino įspėjimas Lietuvai dėl tiekimo Karaliaučiaus sričiai. Gerasimovo teiginiai apie NATO yra kaltinimai ir neįskaičiuojami kaip grėsmė."
+ },
+ {
+  "key": "2026-12-20|airspace",
+  "date": "2026-12-20",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "Baltijos šalyse, Lenkijoje ar Suomijoje nėra: Lenkija sakė, kad gruodžio 19 d. jos oro erdvė nebuvo pažeista. Virš Rumunijos numuštas dronas į šį skaičių neįeina."
+ },
+ {
+  "key": "2026-12-20|sabotage",
+  "date": "2026-12-20",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "Naujų nėra: penki sulaikymai dėl užrašų ant memorialų Lenkijoje paskelbti lapkričio 30 d., o „Orlen“ ataka vis dar oficialiai nepriskirta."
+ },
+ {
+  "key": "2026-12-20|jamming",
+  "date": "2026-12-20",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "Naujo oficialaus ar didelės žiniasklaidos pranešimo apie konkretų GNSS trikdžių incidentą nerasta."
+ },
+ {
+  "key": "2026-12-20|border",
+  "date": "2026-12-20",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "Nėra: naujos provokacijos Baltijos šalių, Lenkijos ar Suomijos pasienyje su Rusija ar Baltarusija nerasta."
+ },
+ {
+  "key": "2026-12-20|threats",
+  "date": "2026-12-20",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 0,
+  "note": "Naujų nėra: Galuzino žodžiai apie nedelsiamą atsaką į sienos uždarymą kyla iš gruodžio 19 d. interviu, jau įskaičiuoto vakar."
  }
 ]

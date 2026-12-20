@@ -3507,5 +3507,82 @@
   "conflict": "He described how large a force NATO could assemble within six months, not a decision to deploy it. NATO calls itself a defensive alliance.",
   "verdict": "Misleading",
   "verdict_note": "A reinforcement capacity meant for defence is presented as a threat; he published no evidence for the figures."
+ },
+ {
+  "key": "2026-12-20|romania-ships",
+  "date": "2026-12-20",
+  "order": 1,
+  "claim": "Russian drones launched from Crimea hit three merchant ships off Romania",
+  "claimed_by": "Romania's president Nicușor Dan; backed by EU leaders",
+  "evidence": "Official statement",
+  "conflict": "Russia's foreign ministry says Kyiv is responsible. Reports differ on whether two or all three ships were in Romanian waters.",
+  "verdict": "Likely",
+  "verdict_note": "Officials cite flight paths and debris from earlier attacks, and it fits a long series of attacks; the data have not been published."
+ },
+ {
+  "key": "2026-12-20|c19",
+  "date": "2026-12-20",
+  "order": 2,
+  "claim": "Lithuania is about to close its border and cut off Kaliningrad",
+  "claimed_by": "Implied by Russian officials and headlines on the Galuzin interview",
+  "evidence": "Official statement",
+  "conflict": "Lithuania's foreign minister says the border will not be closed as Estonia's was; he names transit limits only as an answer to provocations. A presidential adviser rules limits out.",
+  "verdict": "Unsupported",
+  "verdict_note": "No such decision or draft exists; the only draft sets routes for Russian drivers."
+ },
+ {
+  "key": "2026-12-20|orlen-russia",
+  "date": "2026-12-20",
+  "order": 3,
+  "claim": "Russian hackers carried out the cyberattack on Orlen",
+  "claimed_by": "Rzeczpospolita, citing unnamed services: the group Akira acting for Russia; also Orlen's own suspicion",
+  "evidence": "Anonymous sources",
+  "conflict": "Officials have named no perpetrator on the record. Ransomware groups normally act for money.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "More detailed than yesterday, but still anonymous and without published evidence."
+ },
+ {
+  "key": "2026-12-20|c28",
+  "date": "2026-12-20",
+  "order": 4,
+  "claim": "Russia is moving units from the war in Ukraine to Kaliningrad",
+  "claimed_by": "A Russian military blogger; Estonian military intelligence says some units are returning",
+  "evidence": "Official statement",
+  "conflict": "Lithuania's foreign minister says the region's main forces went to Ukraine and are being destroyed there, and that Russia has no troops to spare.",
+  "verdict": "Contested",
+  "verdict_note": "The two allied accounts differ in emphasis; neither describes a large redeployment."
+ },
+ {
+  "key": "2026-12-20|c1",
+  "date": "2026-12-20",
+  "order": 5,
+  "claim": "NATO countries plan to blockade or seize Kaliningrad",
+  "claimed_by": "Putin, defence minister Belousov and General Gerasimov",
+  "evidence": "Unverified claim",
+  "conflict": "EUvsDisinfo notes that Putin treated a forged call transcript as real, although London and Paris had called it fake. ISW says Gerasimov misrepresented NATO decisions.",
+  "verdict": "Unsupported",
+  "verdict_note": "Still no evidence, only more repetition at a high level."
+ },
+ {
+  "key": "2026-12-20|graffiti-gru",
+  "date": "2026-12-20",
+  "order": 6,
+  "claim": "Russian military intelligence paid for nationalist graffiti on Polish war memorials",
+  "claimed_by": "Poland's intelligence minister Tomasz Siemoniak",
+  "evidence": "Official statement",
+  "conflict": "Russia denies it. The evidence has been described, not published, and no court has ruled.",
+  "verdict": "Likely",
+  "verdict_note": "Seized messages and matching slogans in several cities support it."
+ },
+ {
+  "key": "2026-12-20|baltic-2031",
+  "date": "2026-12-20",
+  "order": 7,
+  "claim": "The Baltic states will cease to exist in their current form by 2031, according to ISW and LRT",
+  "claimed_by": "Two fake videos with LRT and ISW logos, posted on X on 7 December",
+  "evidence": "Imagery or documents",
+  "conflict": "Debunk.org and Detector Media found no such publication by either organisation. The two fakes cite each other.",
+  "verdict": "False",
+  "verdict_note": "Debunk.org links them to the pro-Kremlin operation Matryoshka; the posting accounts were suspended."
  }
 ]

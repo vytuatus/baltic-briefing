@@ -3628,5 +3628,115 @@
   "trend": "Unchanged",
   "note": "Nuo vakar naujo plintančio klaidinančio teiginio apie migraciją nerasta. Du skaičius lengva panaudoti klaidinamai: „Frontex“ nurodytą sumažėjimą perpus rytinėje sausumos sienoje, kuris slepia Latvijos augimą, ir Lietuvos pranešimus apie naująjį įstatymą, kuriuose minima prievolė dalytis migrantais, nepaminint, kad galima mokėti.",
   "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-20|belarus-crossings",
+  "date": "2026-12-20",
+  "order": 1,
+  "group": "Belarus and Russia",
+  "indicator": "Bandymai kirsti sieną iš Baltarusijos",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Gruodžio 19 d. paskelbtuose duomenyse bandymų Lietuvoje, Latvijoje ar Lenkijoje nėra – tai antra tokia ataskaita iš eilės. Šių metų sumos: 1 996 Lietuvoje (apie 1 650 2025 m.) ir 13 042 Latvijoje (12 046 2025 m.); Lenkija iki lapkričio 24 d. buvo suskaičiavusi 482, palyginti su maždaug 29 400 prieš metus. Skaičiuojami sustabdyti bandymai, o ne žmonės.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-20|smuggling",
+  "date": "2026-12-20",
+  "order": 2,
+  "group": "Belarus and Russia",
+  "indicator": "Kontrabandininkų tinklai ir organizuotas sienos kirtimas",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Nuo vakar naujo organizuoto atvejo nerasta. Naujausias tebėra gruodžio 11 d. prie Budzisko pasivytas mikroautobusas su 24 žmonėmis. Gruodžio 15 d. Lenkijos pasieniečiai sakė nuo metų pradžios pasienyje su Lietuva sulaikę 93 įtariamus padėjėjus; įtarimas nėra nuosprendis.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-20|russia-border",
+  "date": "2026-12-20",
+  "order": 3,
+  "group": "Belarus and Russia",
+  "indicator": "Siena su Rusija: Estija, Latvija, Suomija",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Apie migrantų judėjimą nepranešta. Estijos kelių pasienio punktai su Rusija ir Suomijos sausumos siena lieka uždaryti.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-20|eu-solidarity",
+  "date": "2026-12-20",
+  "order": 4,
+  "group": "EU and Schengen",
+  "indicator": "ES solidarumo ir perkėlimo sprendimai",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujo ES sprendimo nerasta. Gruodžio 3 d. politiškai sutartas 2027 m. fondas su 30 000 perkėlimų arba 600 mln. eurų orientaciniu dydžiu; faktiniai įsipareigojimai gerokai mažesni – „Euronews“ skaičiavimu, 10 732 perkėlimai. Tarybos dokumentuose užfiksuotas Latvijos balsavimas prieš. Paskelbto oficialaus priėmimo patvirtinimo vis dar nematėme.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-20|transfers",
+  "date": "2026-12-20",
+  "order": 5,
+  "group": "EU and Schengen",
+  "indicator": "Perdavimai atgal į Baltijos šalis",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nuo vakar apie naują grąžinimą į Baltijos šalį nepranešta, kaip ir apie kitos ES valstybės planą siųsti savo migrantus. Naujausi žinomi grąžinimai – 14 žmonių iš Estijos Latvijai gruodžio 14 d. ir 24 žmonės iš Lenkijos per Lietuvą Latvijai. Visi susiję su žmonėmis, kurie pateko arba prašė prieglobsčio Latvijoje.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-20|schengen-checks",
+  "date": "2026-12-20",
+  "order": 6,
+  "group": "EU and Schengen",
+  "indicator": "Patikros Šengeno erdvės viduje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Naujų patikrų nepaskelbta. Lenkijos patikros pasienyje su Lietuva ir Vokietija galioja iki 2027 m. kovo 30 d., o Vokietijos sausumos sienų patikros – iki 2027 m. kovo vidurio. Gruodžio 9 d. Lietuvos prezidentas sakė nenorintis griežtesnės kontrolės pasienyje su Latvija.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-20|onward-routes",
+  "date": "2026-12-20",
+  "order": 7,
+  "group": "EU and Schengen",
+  "indicator": "Tranzito maršrutai per Baltijos šalis",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Naujų duomenų nėra. Lietuva iki gruodžio vidurio šiais metais suskaičiavo 2 375 iš Latvijos toliau keliaujančius žmones, palyginti su 1 288 per visus 2025 m., o Estija nuo liepos pabaigos sustabdė apie 460. Estijos pareigūnai sako, kad nuo rudens atvykimų sumažėjo.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-20|asylum-capacity",
+  "date": "2026-12-20",
+  "order": 8,
+  "group": "Domestic",
+  "indicator": "Prieglobsčio prašymai ir priėmimo pajėgumai",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Latvijos planas uždaryti du atvirus prieglobsčio centrus pereina į antrą tarpinstitucinių derinimų etapą, o vidaus reikalų ministras tikisi jį pateikti gruodžio 22 d. Vyriausybės posėdyje. Mucenieki galėtų būti pertvarkyti iš karto, o Liepna – maždaug po mėnesio, ir šalyje būtų keturi uždari centrai.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-20|law-rights",
+  "date": "2026-12-20",
+  "order": 9,
+  "group": "Domestic",
+  "indicator": "Apgręžimo įstatymas, teismai ir teisės",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujo teismo sprendimo ar įstatymo nėra. Latvijos teisingumo ministerija sako, kad nepaprastosios padėties būtinybė nepagrįsta, ir nurodo gyvenimo sąlygas bei žmogaus teises. Sustiprintas pasienio režimas baigsis gruodžio 31 d., nebent Vyriausybė jį pratęs, kaip pasiūlė vidaus reikalų ministerija; sprendimo neradome.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-20|narratives",
+  "date": "2026-12-20",
+  "order": 10,
+  "group": "Information",
+  "indicator": "Dezinformacija ir retorika apie migraciją",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nuo vakar naujo plintančio klaidinančio teiginio apie migraciją nerasta. Atkakliausias tebėra teiginys, kad ES verčia Baltijos šalis priimti migrantus. Antraštės, nurodančios 30 000 perkėlimų 2027 m., gali klaidinti, nes tai orientacinis dydis, o ne pažadėtas skaičius.",
+  "evidence": "Analizė"
  }
 ]

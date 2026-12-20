@@ -3507,5 +3507,82 @@
   "conflict": "Jis apibūdino, kokio dydžio pajėgas NATO galėtų sutelkti per šešis mėnesius, o ne sprendimą jas dislokuoti. NATO save vadina gynybiniu aljansu.",
   "verdict": "Misleading",
   "verdict_note": "Gynybai skirtas pajėgų stiprinimo pajėgumas pateikiamas kaip grėsmė; jis nepaskelbė jokių skaičius patvirtinančių įrodymų."
+ },
+ {
+  "key": "2026-12-20|romania-ships",
+  "date": "2026-12-20",
+  "order": 1,
+  "claim": "Iš Krymo paleisti Rusijos dronai pataikė į tris prekybos laivus prie Rumunijos",
+  "claimed_by": "Rumunijos prezidentas Nicușoras Danas; parėmė ES vadovai",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Rusijos užsienio reikalų ministerija sako, kad atsakingas Kyjivas. Pranešimai skiriasi dėl to, ar Rumunijos vandenyse buvo du, ar visi trys laivai.",
+  "verdict": "Likely",
+  "verdict_note": "Pareigūnai nurodo skrydžio trajektorijas ir ankstesnių atakų nuolaužas, ir tai dera su ilga atakų serija; duomenys nepaskelbti."
+ },
+ {
+  "key": "2026-12-20|c19",
+  "date": "2026-12-20",
+  "order": 2,
+  "claim": "Lietuva ruošiasi uždaryti sieną ir atkirsti Karaliaučiaus sritį",
+  "claimed_by": "Numanoma Rusijos pareigūnų ir antraščių apie Galuzino interviu",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Lietuvos užsienio reikalų ministras sako, kad siena nebus uždaryta, kaip Estijos; tranzito ribojimus jis įvardija tik kaip atsaką į provokacijas. Prezidento patarėjas ribojimus atmeta.",
+  "verdict": "Unsupported",
+  "verdict_note": "Jokio tokio sprendimo ar projekto nėra; vienintelis projektas nustato maršrutus Rusijos vairuotojams."
+ },
+ {
+  "key": "2026-12-20|orlen-russia",
+  "date": "2026-12-20",
+  "order": 3,
+  "claim": "Kibernetinę ataką prieš „Orlen“ įvykdė Rusijos įsilaužėliai",
+  "claimed_by": "„Rzeczpospolita“, remdamasi neįvardytomis tarnybomis: Rusijos naudai veikusi grupė „Akira“; taip pat pačios „Orlen“ įtarimas",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Pareigūnai viešai neįvardijo jokio vykdytojo. Išpirkos reikalaujančių programų grupės paprastai veikia dėl pinigų.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Išsamiau nei vakar, bet vis dar anonimiška ir be paskelbtų įrodymų."
+ },
+ {
+  "key": "2026-12-20|c28",
+  "date": "2026-12-20",
+  "order": 4,
+  "claim": "Rusija perkelia dalinius iš karo Ukrainoje į Karaliaučiaus sritį",
+  "claimed_by": "Rusijos karinis tinklaraštininkas; Estijos karinė žvalgyba sako, kad kai kurie daliniai grįžta",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Lietuvos užsienio reikalų ministras sako, kad pagrindinės srities pajėgos išvyko į Ukrainą ir ten naikinamos, o Rusija neturi laisvų karių.",
+  "verdict": "Contested",
+  "verdict_note": "Dviejų sąjungininkių pasakojimai skiriasi akcentais; nė vienas neaprašo didelio perdislokavimo."
+ },
+ {
+  "key": "2026-12-20|c1",
+  "date": "2026-12-20",
+  "order": 5,
+  "claim": "NATO šalys planuoja blokuoti arba užimti Karaliaučiaus sritį",
+  "claimed_by": "Putinas, gynybos ministras Belousovas ir generolas Gerasimovas",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "„EUvsDisinfo“ pažymi, kad Putinas suklastotą pokalbio stenogramą traktavo kaip tikrą, nors Londonas ir Paryžius ją pavadino netikra. ISW teigia, kad Gerasimovas iškraipė NATO sprendimus.",
+  "verdict": "Unsupported",
+  "verdict_note": "Vis dar jokių įrodymų, tik daugiau kartojimo aukštu lygiu."
+ },
+ {
+  "key": "2026-12-20|graffiti-gru",
+  "date": "2026-12-20",
+  "order": 6,
+  "claim": "Rusijos karinė žvalgyba mokėjo už nacionalistinius užrašus ant Lenkijos karo memorialų",
+  "claimed_by": "Lenkijos specialiųjų tarnybų koordinatorius ministras Tomaszas Siemoniakas",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Rusija tai neigia. Įrodymai aprašyti, bet nepaskelbti, ir teismas nesprendė.",
+  "verdict": "Likely",
+  "verdict_note": "Tai paremia paimtos žinutės ir sutampantys šūkiai keliuose miestuose."
+ },
+ {
+  "key": "2026-12-20|baltic-2031",
+  "date": "2026-12-20",
+  "order": 7,
+  "claim": "Pasak ISW ir LRT, iki 2031 m. Baltijos šalys nustos egzistuoti dabartiniu pavidalu",
+  "claimed_by": "Du netikri vaizdo įrašai su LRT ir ISW logotipais, paskelbti X gruodžio 7 d.",
+  "evidence": "Vaizdai ar dokumentai",
+  "conflict": "„Debunk.org“ ir „Detector Media“ nerado jokios tokios nė vienos organizacijos publikacijos. Abu klastotės cituoja viena kitą.",
+  "verdict": "False",
+  "verdict_note": "„Debunk.org“ juos sieja su prokremliška operacija „Matrioška“; juos paskelbusios paskyros sustabdytos."
  }
 ]

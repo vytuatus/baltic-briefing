@@ -3098,5 +3098,65 @@
   "evidence": "Official statement",
   "corroboration": "Official statements, reported by ERR and repeated by Ukrainian outlets. The source of the figure on the share of attacks is not given.",
   "analysis": "The meeting produced intentions, not decisions. Recording damage in the same way everywhere would help, because counts of sabotage now differ from one study to another."
+ },
+ {
+  "key": "2026-12-20|romania-ships",
+  "date": "2026-12-20",
+  "order": 1,
+  "title": "Romania: Russian drones hit three merchant ships off its coast",
+  "summary": "Three merchant ships bound for Danube ports were hit by drones near the Sulina Canal on 18 December; a tanker caught fire. President Nicușor Dan said there was no doubt that Russia launched the drones from occupied Crimea, citing their flight paths. On 19 December Romanian F-16 jets shot down a drone that had entered the country's airspace over the Black Sea. About 18 ships have been hit in the area since October.",
+  "evidence": "Official statement",
+  "corroboration": "Romania's president and defence ministry on the record, reported by AP, AFP, the BBC and others; EU leaders backed the attribution. Russia's foreign ministry says the responsibility lies with Kyiv. Reports disagree on whether all three ships or only two were inside Romanian waters, and on whether the tanker's captain has been found.",
+  "analysis": "This is a serious step inside a NATO country's waters, but the pattern points at trade with Ukraine rather than at Romania. No request for formal NATO consultations had been reported by Saturday morning. For the Baltic states it is a reminder that shipping can be attacked near allied coasts without a clear military reply."
+ },
+ {
+  "key": "2026-12-20|transit-response",
+  "date": "2026-12-20",
+  "order": 2,
+  "title": "Moscow promises an immediate response if Lithuania closes its border",
+  "summary": "In a TASS interview published on 19 December, deputy foreign minister Mikhail Galuzin said Russia would react immediately if Lithuania closed the border and cut traffic with Kaliningrad, and that counter-measures were ready. Two days earlier Lithuania's foreign minister Kęstutis Budrys had said that limiting transit was among the possible answers to Russian provocations or damage to critical infrastructure.",
+  "evidence": "Official statement",
+  "corroboration": "Both statements are on the record. Dozens of Russian outlets repeat the one TASS interview, which counts as a single source.",
+  "analysis": "Neither side announced a step. Vilnius has said it cannot copy Estonia's closure because transit rests on agreements with the EU and Russia. But its message is not uniform: the minister keeps restrictions open, while a presidential adviser said on 14 December that transit would not be limited."
+ },
+ {
+  "key": "2026-12-20|estonia-mobilise",
+  "date": "2026-12-20",
+  "order": 3,
+  "title": "Estonian intelligence: Russia faces a choice by spring",
+  "summary": "Colonel Ants Kiviselg, head of Estonian military intelligence, said Russia would have to announce a new mobilization or begin real peace talks as early as spring. He put average Russian losses in the last quarter at about 10,000 killed or wounded a week, more than it recruits. New barracks near Estonia are, in his view, for units that will need bases after the war.",
+  "evidence": "Official statement",
+  "corroboration": "On the record, first reported by Estonia's public broadcaster ERR; we read it through Ukrainian outlets. ISW has also said that Russian recruitment is not keeping up with losses.",
+  "analysis": "This is the key point of our baseline: as long as Russia lacks soldiers for Ukraine, it can hardly free up many for the Baltic direction. A mobilization would change that calculation, so the spring deserves attention. The casualty figure is an estimate that cannot be checked independently."
+ },
+ {
+  "key": "2026-12-20|kaliningrad-empty",
+  "date": "2026-12-20",
+  "order": 4,
+  "title": "Russia's giant transport plane probably left Kaliningrad empty",
+  "summary": "An open-source flight researcher compared recent An-124 flights with 111 earlier ones whose load was known, and concluded that the aircraft most likely left Kaliningrad empty at least three times in December. With dozens of Il-76 flights, the possible total brought in is put at nearly 1,300 tonnes.",
+  "evidence": "Analysis",
+  "corroboration": "One researcher, relayed by the Ukrainian state-backed outlet UNITED24. The method is an inference from climb performance, not direct evidence.",
+  "analysis": "It supports the idea that equipment is being delivered, not rotated out. But 1,300 tonnes is the aircraft's capacity, not a weighed load, and even that is little for a large ground force. Lithuania's defence minister has tied December's flights to a routine troop rotation."
+ },
+ {
+  "key": "2026-12-20|poland-graffiti",
+  "date": "2026-12-20",
+  "order": 5,
+  "title": "Poland details how memorial graffiti was ordered and paid for",
+  "summary": "Poland's intelligence minister Tomasz Siemoniak told The New York Times that phones taken from five detained Ukrainians, aged 17 to 21, contained offers of 200–500 US dollars in cryptocurrency for each nationalist slogan painted on a memorial. Sites in Poznań, the Gdańsk area and Warsaw were defaced, including a memorial to Jewish victims. He said the orders came from Russian military intelligence.",
+  "evidence": "Official statement",
+  "corroboration": "A minister on the record, in one interview repeated by many outlets. The messages themselves have not been published and no court has ruled. Russia's foreign ministry calls the accusation hysteria.",
+  "analysis": "The detentions date from November; what is new is the description of the evidence. The apparent aim, turning Poles against Ukrainians, matters for Lithuania too, where a similar provocation would be cheap to stage."
+ },
+ {
+  "key": "2026-12-20|orlen-akira",
+  "date": "2026-12-20",
+  "order": 6,
+  "title": "Newspaper names a ransomware group in the Orlen attack",
+  "summary": "Rzeczpospolita reports that Polish and allied services are 99% certain Russia was behind the 17 December attack on Orlen, and that the ransomware group Akira carried it out after being recruited by Russian intelligence. According to the paper the aim was to destroy systems and cut fuel supplies before Christmas, and no sensitive data was lost.",
+  "evidence": "Anonymous sources",
+  "corroboration": "One newspaper citing unnamed people; other outlets repeat it. Radio ZET has separately reported, also without names, that destructive software was hidden behind the ransom demand. On the record, the energy minister passes on Orlen's suspicion of Russia, and the digital affairs minister has named nobody.",
+  "analysis": "Two separate reports now describe an attempt to destroy rather than to earn money, which would fit a state interest. Until the government confirms it, the certainty in the headlines is borrowed from sources we cannot judge."
  }
 ]
