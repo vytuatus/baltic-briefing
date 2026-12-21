@@ -1358,5 +1358,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "Naujai plintančių nėra: šiandien kaip „Melaginga“ ar „Klaidinanti“ įvertinti teiginiai sklando seniai ir buvo įskaičiuoti anksčiau."
+ },
+ {
+  "key": "2026-12-21|organised",
+  "date": "2026-12-21",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie lydimą grupę, migrantų kontrabandos transporto priemonę, tunelį ar pasienio įrangos pažeidimą naujai nepranešta. Cigarečių balionai čia neįskaičiuojami."
+ },
+ {
+  "key": "2026-12-21|measures",
+  "date": "2026-12-21",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "Naujų nėra: dėl Latvijos pasiūlyto sustiprinto pasienio režimo pratęsimo nenuspręsta."
+ },
+ {
+  "key": "2026-12-21|eu",
+  "date": "2026-12-21",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "Nėra: naujo ES sprendimo ar balsavimo nerasta, o 2027 m. fondo oficialus priėmimas vis dar nepatvirtintas."
+ },
+ {
+  "key": "2026-12-21|transfers",
+  "date": "2026-12-21",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie atvejį, planą ar susitarimą siųsti migrantus į Baltijos šalį naujai nepranešta."
+ },
+ {
+  "key": "2026-12-21|claims",
+  "date": "2026-12-21",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "Naujai plintančių nėra: šiandien kaip „Melaginga“ įvertintas teiginys sklando seniai ir buvo įskaičiuotas anksčiau."
  }
 ]

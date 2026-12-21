@@ -3158,5 +3158,45 @@
   "evidence": "Anoniminiai šaltiniai",
   "corroboration": "Vienas laikraštis, remdamasis neįvardytais asmenimis; kiti leidiniai tai kartoja. „Radio ZET“ atskirai, taip pat be pavardžių, pranešė, kad už išpirkos reikalavimo buvo paslėpta naikinanti programinė įranga. Viešai energetikos ministras perduoda „Orlen“ įtarimą Rusijai, o skaitmeninių reikalų ministras nieko neįvardijo.",
   "analysis": "Du atskiri pranešimai dabar aprašo bandymą naikinti, o ne užsidirbti, – tai derėtų su valstybės interesu. Kol Vyriausybė to nepatvirtins, antraščių tikrumas pasiskolintas iš šaltinių, kurių negalime įvertinti."
+ },
+ {
+  "key": "2026-12-21|serbia-gru",
+  "date": "2026-12-21",
+  "order": 1,
+  "title": "Pranešama, kad JAV žvalgyba dėl Serbijos gamyklos sprogimų kaltina Rusijos GRU",
+  "summary": "Gruodžio 19 d. „The New York Times“ pranešė, kad JAV žvalgyba įvertino, jog sprogimus, gruodžio 12 d. sunaikinusius sprogmenų gamyklą „Prva Iskra“ Bariče netoli Belgrado, sukėlė Rusijos karinė žvalgyba. Žuvo mažiausiai 16 žmonių, apie 1 700 sužeista. Gamykla – viena didžiausių TNT gamintojų Europoje. Serbijos karinės saugumo agentūros vadovas parlamentarams sakė, kad jo agentūra neturi žvalgybos duomenų, rodančių sabotažą, o Rusijos ambasadorius teiginį pavadino melu.",
+  "evidence": "Anoniminiai šaltiniai",
+  "corroboration": "Vienas pirminis pranešimas („The New York Times“, remiantis JAV pareigūnais ir sąjungininkų žvalgybos pareigūnu), pakartotas su AP susijusių leidinių, „Kyiv Independent“, „Ukrainska Pravda“, ABC ir kitų. Jokia vyriausybė to viešai nepatvirtino.",
+  "analysis": "Jei tai pasitvirtintų, tai būtų mirtingiausias Rusijos sabotažo kampanijos Europoje veiksmas ir ženklas, kad Maskva smogs ginklų gamybai net draugiškoje šalyje. Vertinimas apibūdinamas kaip preliminarus, o Serbijos kategoriškas įrodymų neigimas svarbus: kol pareigūnai nekalbės viešai ar nebus parodyti įrodymai, tai lieka nepatvirtintas kaltinimas. Tiesiogiai tai vaizdo Baltijos šalyse nekeičia."
+ },
+ {
+  "key": "2026-12-21|kaunas-balloon",
+  "date": "2026-12-21",
+  "order": 2,
+  "title": "Kontrabandinis balionas iš Baltarusijos atsitrenkė į Kauno oro uoste stovėjusį lėktuvą",
+  "summary": "Gruodžio 19 d. anksti ryte balionas su maždaug 3 000 pakelių baltarusiškų cigarečių atsitrenkė į stovėjusį „Ryanair“ lėktuvą Kauno oro uoste, LRT sakė Lietuvos policija. Žalos nebuvo, skrydžiai nesutriko. Kaune, maždaug 107 km nuo sienos, skirtingai nei Vilniuje, nėra balionus aptinkančio radaro. Tą dieną Lietuvos pasieniečiai sulaikė šešias balionų siuntas, iš viso 16 500 pakelių.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Lietuvos policija per LRT, pranešė „Kyiv Independent“ ir „TVP World“; pasienio apsaugos tarnyba paskelbė dienos balionų duomenis.",
+  "analysis": "Lietuvos pareigūnai balionus vadina Minsko toleruojamos hibridinės atakos dalimi, o stovintį lėktuvą pasiekęs balionas rodo riziką oro uostams. Tačiau mastas smarkiai sumažėjo: šiais metais sulaikytos 213 siuntų, palyginti su 635 2025 m. Tai nusikalstama kontrabanda, kurios Baltarusija nestabdo, o ne karinis veiksmas."
+ },
+ {
+  "key": "2026-12-21|romania-baltic",
+  "date": "2026-12-21",
+  "order": 3,
+  "title": "Baltijos šalių ministrai remia Rumuniją; priskyrimas vis dar remiasi Bukarešto duomenimis",
+  "summary": "Estijos, Latvijos ir Lietuvos užsienio reikalų ministrai pasmerkė gruodžio 18 d. dronų smūgius trims prekybos laivams prie Rumunijos, išreiškė solidarumą su Bukareštu ir paragino didinti spaudimą Maskvai. Rumunijos prezidentas sako, kad dronų trajektorijos rodo, jog jie atskrido iš okupuoto Krymo. „The Insider“ skaičiuoja, kad nuo spalio pradžios prie Rumunijos ir Bulgarijos pataikyta į mažiausiai 18 civilinių laivų.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Viešai – Rumunija ir trys Baltijos šalių ministrai; pranešė AP, „Ukrinform“ ir „Euromaidan Press“. NATO atstovas priskyrimą palieka Rumunijai.",
+  "analysis": "Baltijos šalių atsakas – politinis solidarumas, o ne nauji įrodymai. Priskyrimas tikėtinas ir oficialus, tačiau skrydžių duomenys vis dar nepaskelbti, o atakos dera su Rusijos kampanija prieš laivybą į Ukrainą, o ne su veiksmu prieš pačią NATO teritoriją."
+ },
+ {
+  "key": "2026-12-21|forces-tied",
+  "date": "2026-12-21",
+  "order": 4,
+  "title": "Rusijos pajėgos lieka įklimpusios Ukrainoje",
+  "summary": "Gruodžio 20 d. Ukraina antrą kartą per tris dienas smogė Kerčės sąsiaurio tiltui ir sustabdė eismą, praneša ISW. Per naktį Rusija paleido į Ukrainą 311 dronų. Rusijos derybininkas admirolas Kostiukovas leido suprasti, kad Maskva nesutiks su niekuo mažesniu nei Ukrainos kapituliacija.",
+  "evidence": "Analizė",
+  "corroboration": "ISW dienos vertinimas, paremtas Ukrainos ir Rusijos oficialiais pareiškimais bei pranešimais.",
+  "analysis": "Baltijos šalims pagrindinis grėsmių vertinimo testas – ar Rusijos pajėgos atlaisvinamos iš Ukrainos. Šiandienos įrodymai rodo priešingai: intensyvios kovos ir smūgiai tęsiasi, o Maskva nerodo susidomėjimo susitarimu, kuris atlaisvintų karius."
  }
 ]

@@ -3158,5 +3158,45 @@
   "evidence": "Anonymous sources",
   "corroboration": "One newspaper citing unnamed people; other outlets repeat it. Radio ZET has separately reported, also without names, that destructive software was hidden behind the ransom demand. On the record, the energy minister passes on Orlen's suspicion of Russia, and the digital affairs minister has named nobody.",
   "analysis": "Two separate reports now describe an attempt to destroy rather than to earn money, which would fit a state interest. Until the government confirms it, the certainty in the headlines is borrowed from sources we cannot judge."
+ },
+ {
+  "key": "2026-12-21|serbia-gru",
+  "date": "2026-12-21",
+  "order": 1,
+  "title": "US intelligence reportedly blames Russia's GRU for Serbian plant blasts",
+  "summary": "The New York Times reported on 19 December that US intelligence has assessed that Russia's military intelligence service caused the explosions that destroyed the Prva Iskra explosives plant at Barič, near Belgrade, on 12 December. At least 16 people were killed and about 1,700 injured. The plant is one of Europe's largest makers of TNT. The head of Serbia's Military Security Agency told MPs his agency has no intelligence pointing to sabotage, and Russia's ambassador called the claim a lie.",
+  "evidence": "Anonymous sources",
+  "corroboration": "One original report (The New York Times, citing US officials and an allied intelligence official), repeated by AP-linked outlets, Kyiv Independent, Ukrainska Pravda, ABC and others. No government has confirmed it on the record.",
+  "analysis": "If confirmed, this would be the deadliest act in Russia's sabotage campaign in Europe and a sign that Moscow will strike arms production even in a friendly country. The assessment is described as preliminary, and Serbia's flat denial of evidence matters: until officials go on the record or evidence is shown, it remains an unconfirmed allegation. It does not change the picture in the Baltic states directly."
+ },
+ {
+  "key": "2026-12-21|kaunas-balloon",
+  "date": "2026-12-21",
+  "order": 2,
+  "title": "Smuggling balloon from Belarus hits parked airliner at Kaunas airport",
+  "summary": "Early on 19 December a balloon carrying about 3,000 packs of Belarusian cigarettes struck a parked Ryanair plane at Kaunas airport, Lithuanian police told LRT. There was no damage and no flights were affected. Kaunas, about 107 km from the border, has no balloon-detecting radar, unlike Vilnius. Lithuanian border guards caught six balloon shipments that day, with 16,500 packs in total.",
+  "evidence": "Official statement",
+  "corroboration": "Lithuanian police via LRT, reported by Kyiv Independent and TVP World; the border guard service published the day's balloon figures.",
+  "analysis": "Lithuanian officials have called the balloons part of a hybrid attack tolerated by Minsk, and a balloon reaching a parked airliner shows the risk to airports. But the scale has fallen sharply: 213 shipments caught this year against 635 in 2025. This is criminal smuggling that Belarus does not stop, not a military act."
+ },
+ {
+  "key": "2026-12-21|romania-baltic",
+  "date": "2026-12-21",
+  "order": 3,
+  "title": "Baltic ministers back Romania; attribution still rests on Bucharest's data",
+  "summary": "The foreign ministers of Estonia, Latvia and Lithuania condemned the 18 December drone strikes on three merchant ships off Romania, voiced solidarity with Bucharest and called for more pressure on Moscow. Romania's president says the drones' flight paths show they came from occupied Crimea. The Insider counts at least 18 civilian ships hit off Romania and Bulgaria since early October.",
+  "evidence": "Official statement",
+  "corroboration": "On the record from Romania and the three Baltic ministers; reported by AP, Ukrinform and Euromaidan Press. NATO's spokesperson leaves the attribution to Romania.",
+  "analysis": "The Baltic response is political solidarity, not new evidence. The attribution is plausible and official, but the flight data have still not been published, and the attacks fit Russia's campaign against shipping to Ukraine rather than a move against NATO territory itself."
+ },
+ {
+  "key": "2026-12-21|forces-tied",
+  "date": "2026-12-21",
+  "order": 4,
+  "title": "Russia's forces stay tied down in Ukraine",
+  "summary": "Ukraine struck the Kerch Strait bridge for the second time in three days on 20 December, halting traffic, ISW reports. Russia launched 311 drones at Ukraine overnight. Russia's negotiator Admiral Kostyukov signalled that Moscow will accept nothing short of Ukraine's capitulation.",
+  "evidence": "Analysis",
+  "corroboration": "ISW's daily assessment, based on Ukrainian and Russian official statements and reporting.",
+  "analysis": "For the Baltic states, the key test in the threat assessment is whether Russian forces are being freed from Ukraine. Today's evidence points the other way: heavy fighting and strikes continue and Moscow shows no interest in a settlement that would release troops."
  }
 ]

@@ -7434,5 +7434,148 @@
   "trend": "Unchanged",
   "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link. Pranešami pristatymai į Karaliaučiaus sritį vyksta oru; pranešimų apie geležinkelį nebuvimas nėra įrodymas, kad jų nevyksta.",
   "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-21|troops",
+  "date": "2026-12-21",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Karių judėjimas Baltijos šalių pasienio link",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Pranešimų apie Rusijos sausumos pajėgų telkimą prie Baltijos šalių, Lenkijos ar Suomijos nėra. Estijos karinė žvalgyba sako, kad šią žiemą šauktinių ir dalinių perkėlimai į Karaliaučiaus sritį atitinka ankstesnius metus.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-21|kaliningrad",
+  "date": "2026-12-21",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Veikla Karaliaučiaus srityje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Nuo vakar naujos informacijos nėra. ISW praneša, kad Estijos karinės žvalgybos vadovas dabartinius perdislokavimus į sritį vertina kaip atitinkančius ankstesnius metus, o Kremliaus žinias apie Karaliaučiaus sritį apibūdina kaip kampaniją jėgai demonstruoti. Gruodžio pradžios sunkieji transporto skrydžiai lieka nepaaiškinti; jų krovinys nežinomas.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-21|belarus",
+  "date": "2026-12-21",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Veikla Baltarusijoje",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Apie naują karinį judėjimą prie Lietuvos ar Lenkijos nepranešta; ISW gruodžio 20 d. vėl nerado nieko reikšmingo apie Baltarusiją. Kontrabandiniai balionai iš Baltarusijos toliau atskrenda (žr. spaudimą pasienyje).",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-21|exercises",
+  "date": "2026-12-21",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Paskelbtos pratybos",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujų pratybų prie Baltijos šalių sienų nerasta. Bendrų Rusijos ir Baltarusijos pratybų „Sąjungos skydas 2027“ datos ir vietos vis dar nepaskelbtos.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-21|gps",
+  "date": "2026-12-21",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS trikdymas ir klastojimas",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Apie naują pavienį incidentą nepranešta. Lapkričio 7 d.–gruodžio 6 d. stebėsena rodo nuolatinius trikdžius virš Suomijos įlankos, Karaliaučiaus srities ir Baltijos šalių iš siųstuvų Rusijoje ir Baltarusijoje.",
+  "evidence": "Vaizdai ar dokumentai"
+ },
+ {
+  "key": "2026-12-21|airspace",
+  "date": "2026-12-21",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Oro erdvės pažeidimai ir dronai",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Nuo vakar Baltijos šalyse, Lenkijoje ar Suomijoje apie pažeidimą nepranešta. Už šio rodiklio regiono ribų gruodžio 19 d. Rumunijos F-16 virš Juodosios jūros perėmė droną; jo tipas ir kilmė nenurodyti.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-21|sabotage",
+  "date": "2026-12-21",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotažo incidentai",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Baltijos šalyse, Lenkijoje ar Suomijoje naujo atvejo nėra. „The New York Times“, remdamasis JAV ir sąjungininkų pareigūnais, praneša, kad JAV žvalgyba dėl gruodžio 12 d. sprogimų Serbijos sprogmenų gamykloje „Prva Iskra“ laiko atsakinga GRU; Serbijos karinė saugumo agentūra sako neturinti žvalgybos duomenų, rodančių sabotažą, o Rusija tai neigia. „Orlen“ ataka vis dar oficialiai nepriskirta.",
+  "evidence": "Anoniminiai šaltiniai"
+ },
+ {
+  "key": "2026-12-21|border",
+  "date": "2026-12-21",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Spaudimas Baltarusijos pasienyje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Gruodžio 19 d. anksti ryte balionas su maždaug 3 000 pakelių kontrabandinių baltarusiškų cigarečių atsitrenkė į stovėjusį „Ryanair“ lėktuvą Kauno oro uoste, maždaug 107 km nuo sienos, žalos nepadarė ir skrydžių nesutrikdė. Tą dieną Lietuvos pasieniečiai sulaikė šešias balionų siuntas; šių metų suma – 213 – yra maždaug trečdalis 2025 m. Gruodžio 19 d. Lietuva pasienyje su Baltarusija apgręžė keturis žmones.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-21|rhetoric",
+  "date": "2026-12-21",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Oficiali Rusijos retorika",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Naujos aiškios grėsmės NATO ar Baltijos šalims nerasta. Gruodžio 18 d. Užsienio reikalų ministerijos atstovė Zacharova sakė, kad NATO veikla kuria sąlygas pavojingam eskalavimui Arktyje. Gruodžio 20 d. derybininkas admirolas Kostiukovas Ukrainos narystę NATO ir NATO karius Ukrainoje pavadino visiškai nepriimtinais. Rusijos ambasadorius Belgrade kaltinimą GRU pavadino melu.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-21|mobilization",
+  "date": "2026-12-21",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilizacija ir rezervistų šaukimas",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Mobilizacijos dekreto nėra, ir dekreto dėl rezervistų mokymų 2027 m. nerasta; pernai jis buvo pasirašytas 2025 m. gruodžio 8 d. Estijos žvalgyba tikisi, kad iki pavasario Rusija turės rinktis tarp naujos mobilizacijos ir tikrų derybų; tai prognozė, o ne sprendimo ženklas.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-21|hospitals",
+  "date": "2026-12-21",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Lauko ligoninės ir lovos ligoninėse",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujos informacijos apie Rusiją nėra. Rugsėjo pranešimas apie 16 000–20 000 papildomų karinių lovų prie Baltijos šalių lieka vienintelis, anoniminiais šaltiniais grįstas teiginys. Pranešimų nebuvimas nėra įrodymas, kad to nevyksta.",
+  "evidence": "Anoniminiai šaltiniai"
+ },
+ {
+  "key": "2026-12-21|blood",
+  "date": "2026-12-21",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Kraujo atsargos",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Viešų pranešimų apie kraujo atsargų gabenimą Baltijos šalių pasienio link nėra. Pranešimų nebuvimas nėra įrodymas, kad to nevyksta: šis ženklas paprastai išryškėja vėlai, per Vakarų pareigūnus.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-21|rail",
+  "date": "2026-12-21",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Technikos gabenimas geležinkeliu Baltijos kryptimi",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link. Pranešami pristatymai į Karaliaučiaus sritį vyksta oru; pranešimų apie geležinkelį nebuvimas nėra įrodymas, kad jų nevyksta.",
+  "evidence": "Analizė"
  }
 ]

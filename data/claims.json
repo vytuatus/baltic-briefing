@@ -3584,5 +3584,49 @@
   "conflict": "Debunk.org and Detector Media found no such publication by either organisation. The two fakes cite each other.",
   "verdict": "False",
   "verdict_note": "Debunk.org links them to the pro-Kremlin operation Matryoshka; the posting accounts were suspended."
+ },
+ {
+  "key": "2026-12-21|serbia-gru",
+  "date": "2026-12-21",
+  "order": 1,
+  "claim": "Russia's GRU caused the explosions that destroyed Serbia's Prva Iskra explosives plant",
+  "claimed_by": "US officials and an allied intelligence official, cited by The New York Times",
+  "evidence": "Anonymous sources",
+  "conflict": "The head of Serbia's Military Security Agency says his agency has no intelligence pointing to sabotage. Russia's ambassador calls it a lie. No evidence has been published.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A serious, specific assessment, but preliminary, anonymous and contradicted by the host country."
+ },
+ {
+  "key": "2026-12-21|romania-ships",
+  "date": "2026-12-21",
+  "order": 2,
+  "claim": "Russian drones launched from Crimea hit three merchant ships off Romania",
+  "claimed_by": "Romania's president Nicușor Dan; backed by the Baltic foreign ministers and other EU leaders",
+  "evidence": "Official statement",
+  "conflict": "Russia's foreign ministry blames Kyiv. NATO's spokesperson leaves the attribution to Romania. Reports still differ on whether all three ships were in Romanian waters.",
+  "verdict": "Likely",
+  "verdict_note": "Officials cite flight paths, and it fits a series of at least 18 similar strikes; the data have not been published."
+ },
+ {
+  "key": "2026-12-21|c28",
+  "date": "2026-12-21",
+  "order": 3,
+  "claim": "Russia is moving units from the war in Ukraine to Kaliningrad",
+  "claimed_by": "A Russian military blogger; ISW cited unverified reports of small transfers",
+  "evidence": "Unverified claim",
+  "conflict": "Estonian military intelligence, as reported by ISW on 20 December, says redeployments of conscripts and units to the region match earlier years. Lithuania's foreign minister says Russia has no troops to spare.",
+  "verdict": "Contested",
+  "verdict_note": "Small movements are possible, but two allied intelligence views now describe nothing beyond the usual pattern."
+ },
+ {
+  "key": "2026-12-21|c1",
+  "date": "2026-12-21",
+  "order": 4,
+  "claim": "NATO countries plan to blockade or seize Kaliningrad",
+  "claimed_by": "Putin, defence minister Belousov and General Gerasimov",
+  "evidence": "Unverified claim",
+  "conflict": "Disinformation monitors trace the story to a forged call transcript that London and Paris called fake. Estonian intelligence describes the Kremlin's Kaliningrad messaging as a campaign to project strength and raise threat perceptions.",
+  "verdict": "Unsupported",
+  "verdict_note": "Still no evidence of any such plan."
  }
 ]

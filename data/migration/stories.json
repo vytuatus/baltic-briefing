@@ -1448,5 +1448,45 @@
   "evidence": "Official statement",
   "corroboration": "The Council's press release and documents; the pledge totals are a media calculation we read second-hand.",
   "analysis": "This is background rather than news. It matters because the larger number is often quoted as if it were the number of people who will be moved, and because no Baltic state has promised to take anyone from this pool."
+ },
+ {
+  "key": "2026-12-21|lt-four",
+  "date": "2026-12-21",
+  "order": 1,
+  "title": "Lithuania turns back four after two quiet days",
+  "summary": "Lithuanian border guards turned back four people at the Belarus border on 19 December, BNS reported on 20 December. Latvia reported no attempts that day and Poland none the day before. Lithuania's total for the year is close to 2,000, higher than in 2025.",
+  "evidence": "Official statement",
+  "corroboration": "One border guard report, carried by BNS (15min), ELTA (Respublika) and TV3; counted once.",
+  "analysis": "The numbers are small and fit the winter pattern. Two empty days followed by a few attempts is normal at this time of year, so it is too early to call the pressure over; but nothing suggests a new push either."
+ },
+ {
+  "key": "2026-12-21|latvia-tuesday",
+  "date": "2026-12-21",
+  "order": 2,
+  "title": "Latvia's closed-centre decision is due on Tuesday",
+  "summary": "Latvia's government is expected on 22 December to consider the interior ministry's draft to turn the Mucenieki and Liepna asylum centres into closed State Border Guard facilities under an emergency. The justice ministry supports closed centres but says the Asylum Law already allows the change; the finance ministry questions skipping public tenders.",
+  "evidence": "Official statement",
+  "corroboration": "Ministry positions reported by LETA, TVNET and S Ziņas; no new statement over the weekend.",
+  "analysis": "The dispute is about method, not aim: all sides accept closed centres for people who tried to leave. The decision matters for rights groups' concerns and for whether Latvia can stop onward movement without new emergency powers."
+ },
+ {
+  "key": "2026-12-21|balloons-not-migration",
+  "date": "2026-12-21",
+  "order": 3,
+  "title": "Smuggling balloons: a Belarus problem, but not a migration one",
+  "summary": "Lithuanian border guards caught six balloon shipments of Belarusian cigarettes on 19 December, and one balloon hit a parked plane at Kaunas airport. This year 213 shipments have been caught, against 635 in 2025 and 226 in 2024.",
+  "evidence": "Official statement",
+  "corroboration": "Border guard figures reported by Reform.news; the Kaunas incident from Lithuanian police via LRT.",
+  "analysis": "Both balloons and migrant crossings come from Belarus, and Lithuanian officials see both as pressure that Minsk tolerates. But balloons carry goods, not people, and are falling. We keep them out of the migration counts so the two trends are not confused."
+ },
+ {
+  "key": "2026-12-21|pool-adoption",
+  "date": "2026-12-21",
+  "order": 4,
+  "title": "The 2027 solidarity pool still awaits formal adoption",
+  "summary": "EU ministers agreed the 2027 pool politically on 3 December, and the Council said it would formally adopt it later in December once all language versions were ready. We have found no confirmation of adoption yet; last year's pool was adopted by written procedure on 22 December.",
+  "evidence": "Official statement",
+  "corroboration": "Council press release and Council documents; specialist sites note adoption is still pending.",
+  "analysis": "Formal adoption will not change the Baltic position: Lithuania pays, Estonia is exempt, and Latvia, which voted against, can choose money or other support instead of taking people. No Baltic state is obliged to accept relocated migrants."
  }
 ]

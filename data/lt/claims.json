@@ -3584,5 +3584,49 @@
   "conflict": "„Debunk.org“ ir „Detector Media“ nerado jokios tokios nė vienos organizacijos publikacijos. Abu klastotės cituoja viena kitą.",
   "verdict": "False",
   "verdict_note": "„Debunk.org“ juos sieja su prokremliška operacija „Matrioška“; juos paskelbusios paskyros sustabdytos."
+ },
+ {
+  "key": "2026-12-21|serbia-gru",
+  "date": "2026-12-21",
+  "order": 1,
+  "claim": "Sprogimus, sunaikinusius Serbijos sprogmenų gamyklą „Prva Iskra“, sukėlė Rusijos GRU",
+  "claimed_by": "JAV pareigūnai ir sąjungininkų žvalgybos pareigūnas, cituojami „The New York Times“",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Serbijos karinės saugumo agentūros vadovas sako, kad jo agentūra neturi žvalgybos duomenų, rodančių sabotažą. Rusijos ambasadorius tai vadina melu. Jokių įrodymų nepaskelbta.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Rimtas, konkretus vertinimas, bet preliminarus, anoniminis ir prieštaraujantis priimančiosios šalies pozicijai."
+ },
+ {
+  "key": "2026-12-21|romania-ships",
+  "date": "2026-12-21",
+  "order": 2,
+  "claim": "Iš Krymo paleisti Rusijos dronai pataikė į tris prekybos laivus prie Rumunijos",
+  "claimed_by": "Rumunijos prezidentas Nicușoras Danas; parėmė Baltijos šalių užsienio reikalų ministrai ir kiti ES vadovai",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Rusijos užsienio reikalų ministerija kaltina Kyjivą. NATO atstovas priskyrimą palieka Rumunijai. Pranešimai vis dar skiriasi dėl to, ar visi trys laivai buvo Rumunijos vandenyse.",
+  "verdict": "Likely",
+  "verdict_note": "Pareigūnai nurodo skrydžio trajektorijas, ir tai dera su mažiausiai 18 panašių smūgių serija; duomenys nepaskelbti."
+ },
+ {
+  "key": "2026-12-21|c28",
+  "date": "2026-12-21",
+  "order": 3,
+  "claim": "Rusija perkelia dalinius iš karo Ukrainoje į Karaliaučiaus sritį",
+  "claimed_by": "Rusijos karinis tinklaraštininkas; ISW cituoja nepatikrintus pranešimus apie nedidelius perkėlimus",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Estijos karinė žvalgyba, kaip gruodžio 20 d. pranešė ISW, sako, kad šauktinių ir dalinių perdislokavimai į sritį atitinka ankstesnius metus. Lietuvos užsienio reikalų ministras sako, kad Rusija neturi laisvų karių.",
+  "verdict": "Contested",
+  "verdict_note": "Nedideli judėjimai galimi, tačiau du sąjungininkių žvalgybos vertinimai dabar neaprašo nieko daugiau nei įprastas modelis."
+ },
+ {
+  "key": "2026-12-21|c1",
+  "date": "2026-12-21",
+  "order": 4,
+  "claim": "NATO šalys planuoja blokuoti arba užimti Karaliaučiaus sritį",
+  "claimed_by": "Putinas, gynybos ministras Belousovas ir generolas Gerasimovas",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Dezinformacijos stebėtojai istoriją atseka iki suklastotos pokalbio stenogramos, kurią Londonas ir Paryžius pavadino netikra. Estijos žvalgyba Kremliaus žinias apie Karaliaučiaus sritį apibūdina kaip kampaniją jėgai demonstruoti ir grėsmės suvokimui didinti.",
+  "verdict": "Unsupported",
+  "verdict_note": "Vis dar jokių tokio plano įrodymų."
  }
 ]

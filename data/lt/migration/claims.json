@@ -1824,5 +1824,49 @@
   "conflict": "Antra paros ataskaita be bandymų tai patvirtina. Vidaus reikalų ministerija vis tiek nori griežtesnį pasienio režimą pratęsti iki 2027 m. vidurio.",
   "verdict": "Likely",
   "verdict_note": "Skaičiai atitinka, tačiau ankstesni šių metų atoslūgiai baigėsi staiga."
+ },
+ {
+  "key": "2026-12-21|forced-relocation",
+  "date": "2026-12-21",
+  "order": 1,
+  "claim": "ES migracijos paktas verčia Baltijos šalis priimti migrantus iš kitų ES šalių",
+  "claimed_by": "Socialinių tinklų įrašai ir kai kurie regiono politikai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Taryba sako, kad kiekviena valstybė sprendžia, kokią paramą teikia. Lietuva 2027 m. mokės, Estija atleista, o Latvija balsavo prieš fondą.",
+  "verdict": "False",
+  "verdict_note": "Prisidėti privalo išimties neturinčios valstybės, tačiau žmonių priėmimas – tik vienas iš būdų tai padaryti."
+ },
+ {
+  "key": "2026-12-21|eu-shifting",
+  "date": "2026-12-21",
+  "order": 2,
+  "claim": "Kitos ES šalys perkelia savo migrantus į Baltijos šalis",
+  "claimed_by": "Viešose diskusijose regione dažnai keliamas nuogąstavimas",
+  "evidence": "Analizė",
+  "conflict": "Žinomi grąžinimai susiję su žmonėmis, kurie pateko per Baltijos šalį arba ten prašė prieglobsčio. Latvija sako, kad dėl to atsirandanti našta tikra ir ES ją nepakankamai įvertina.",
+  "verdict": "Unsupported",
+  "verdict_note": "Tokio plano ar atvejo nerasta; toliau tikriname, nes išsamūs perdavimų į Baltijos šalis duomenys reguliariai neskelbiami."
+ },
+ {
+  "key": "2026-12-21|emergency-needed",
+  "date": "2026-12-21",
+  "order": 3,
+  "claim": "Latvija turi paskelbti nepaprastąją padėtį, kad greitai paverstų prieglobsčio centrus uždarais objektais",
+  "claimed_by": "Vidaus reikalų ministras Jānis Dombrava",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Teisingumo ministerija sako, kad įprasta teisė leidžia tokį pakeitimą ir kad nepaprastosios padėties būtinybė neįrodyta. Finansų ministerija abejoja viešųjų konkursų apėjimu.",
+  "verdict": "Disputed",
+  "verdict_note": "Tikimasi, kad Vyriausybė nuspręs gruodžio 22 d.; iki tol galioja abi pozicijos."
+ },
+ {
+  "key": "2026-12-21|latvia-border-calm",
+  "date": "2026-12-21",
+  "order": 4,
+  "claim": "Latvijos siena su Baltarusija nurimo tiek, kad galima baigti bendrą operaciją „Vilkatis“",
+  "claimed_by": "Latvijos pasieniečių vadas Guntis Pujātas",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Latvija gruodžio 19 d. vėl bandymų nepranešė, tačiau Lietuva tą dieną apgręžė keturis žmones. Vidaus reikalų ministerija vis dar nori pratęsti griežtesnį pasienio režimą.",
+  "verdict": "Likely",
+  "verdict_note": "Latvijos skaičiai atitinka, tačiau ankstesni šių metų atoslūgiai baigėsi staiga."
  }
 ]

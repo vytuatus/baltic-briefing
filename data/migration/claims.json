@@ -1824,5 +1824,49 @@
   "conflict": "A second daily report without attempts supports it. The interior ministry still wants the stricter border regime extended to mid-2027.",
   "verdict": "Likely",
   "verdict_note": "The numbers fit, but earlier lulls this year ended suddenly."
+ },
+ {
+  "key": "2026-12-21|forced-relocation",
+  "date": "2026-12-21",
+  "order": 1,
+  "claim": "The EU Migration Pact forces the Baltic states to accept migrants from other EU countries",
+  "claimed_by": "Social media posts and some politicians in the region",
+  "evidence": "Unverified claim",
+  "conflict": "Each state decides which kind of support it gives, the Council says. Lithuania will pay for 2027, Estonia is exempt, and Latvia voted against the pool.",
+  "verdict": "False",
+  "verdict_note": "Contributing is an obligation for states without an exemption, but taking people is only one way to do it."
+ },
+ {
+  "key": "2026-12-21|eu-shifting",
+  "date": "2026-12-21",
+  "order": 2,
+  "claim": "Other EU countries are shifting their own migrants onto the Baltic states",
+  "claimed_by": "A concern often raised in public debate in the region",
+  "evidence": "Analysis",
+  "conflict": "Known returns concern people who entered through a Baltic state or sought asylum there. Latvia says the resulting burden is real and that the EU underrates it.",
+  "verdict": "Unsupported",
+  "verdict_note": "No plan or case of this kind was found; we keep checking because full transfer figures for the Baltic states are not published regularly."
+ },
+ {
+  "key": "2026-12-21|emergency-needed",
+  "date": "2026-12-21",
+  "order": 3,
+  "claim": "Latvia must declare an emergency to turn its asylum centres into closed facilities quickly",
+  "claimed_by": "Interior minister Jānis Dombrava",
+  "evidence": "Official statement",
+  "conflict": "The justice ministry says ordinary law allows the change and that the need for an emergency has not been shown. The finance ministry questions skipping public tenders.",
+  "verdict": "Disputed",
+  "verdict_note": "The government is expected to decide on 22 December; until then both positions stand."
+ },
+ {
+  "key": "2026-12-21|latvia-border-calm",
+  "date": "2026-12-21",
+  "order": 4,
+  "claim": "Latvia's border with Belarus has calmed enough to end the joint operation Vilkatis",
+  "claimed_by": "Latvia's border guard chief Guntis Pujāts",
+  "evidence": "Official statement",
+  "conflict": "Latvia again reported no attempts on 19 December, but Lithuania turned back four people that day. The interior ministry still wants the stricter border regime extended.",
+  "verdict": "Likely",
+  "verdict_note": "The Latvian figures fit, but earlier lulls this year ended suddenly."
  }
 ]

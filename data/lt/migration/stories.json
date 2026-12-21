@@ -1448,5 +1448,45 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "Tarybos pranešimas spaudai ir dokumentai; įsipareigojimų sumos – žiniasklaidos skaičiavimas, kurį skaitėme iš antrų rankų.",
   "analysis": "Tai fonas, o ne naujiena. Jis svarbus, nes didesnis skaičius dažnai cituojamas taip, lyg tiek žmonių būtų perkelta, ir nes nė viena Baltijos šalis neįsipareigojo nieko priimti iš šio fondo."
+ },
+ {
+  "key": "2026-12-21|lt-four",
+  "date": "2026-12-21",
+  "order": 1,
+  "title": "Po dviejų ramių dienų Lietuva apgręžia keturis",
+  "summary": "Gruodžio 19 d. Lietuvos pasieniečiai pasienyje su Baltarusija apgręžė keturis žmones, gruodžio 20 d. pranešė BNS. Latvija tą dieną bandymų nepranešė, Lenkija – dieną prieš. Lietuvos metų suma artėja prie 2 000 ir viršija 2025 m.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Viena pasieniečių ataskaita, kurią paskelbė BNS (15min), ELTA („Respublika“) ir TV3; skaičiuojama vieną kartą.",
+  "analysis": "Skaičiai nedideli ir atitinka žiemos modelį. Dvi tuščios dienos, po kurių – keli bandymai, šiuo metų laiku įprasta, todėl skelbti, kad spaudimas baigėsi, per anksti; tačiau niekas nerodo ir naujo šuolio."
+ },
+ {
+  "key": "2026-12-21|latvia-tuesday",
+  "date": "2026-12-21",
+  "order": 2,
+  "title": "Latvijos sprendimas dėl uždarų centrų – antradienį",
+  "summary": "Tikimasi, kad gruodžio 22 d. Latvijos Vyriausybė svarstys vidaus reikalų ministerijos projektą, pagal kurį, paskelbus nepaprastąją padėtį, Muceniekų ir Liepnos prieglobsčio centrai taptų uždarais Valstybės sienos apsaugos tarnybos objektais. Teisingumo ministerija pritaria uždariems centrams, bet sako, kad Prieglobsčio įstatymas jau leidžia tokį pakeitimą; finansų ministerija abejoja viešųjų konkursų apėjimu.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Ministerijų pozicijos, apie kurias pranešė LETA, TVNET ir „S Ziņas“; per savaitgalį naujų pareiškimų nebuvo.",
+  "analysis": "Ginčas apie būdą, o ne tikslą: visos pusės pritaria uždariems centrams žmonėms, kurie bandė išvykti. Sprendimas svarbus žmogaus teisių organizacijų nuogąstavimams ir tam, ar Latvija gali sustabdyti tolesnį judėjimą be naujų nepaprastųjų įgaliojimų."
+ },
+ {
+  "key": "2026-12-21|balloons-not-migration",
+  "date": "2026-12-21",
+  "order": 3,
+  "title": "Kontrabandiniai balionai: Baltarusijos problema, bet ne migracijos",
+  "summary": "Gruodžio 19 d. Lietuvos pasieniečiai sulaikė šešias balionų siuntas su baltarusiškomis cigaretėmis, o vienas balionas atsitrenkė į Kauno oro uoste stovėjusį lėktuvą. Šiais metais sulaikytos 213 siuntų, palyginti su 635 2025 m. ir 226 2024 m.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Pasieniečių duomenys, apie kuriuos pranešė „Reform.news“; Kauno incidentas – iš Lietuvos policijos per LRT.",
+  "analysis": "Ir balionai, ir migrantų sienos kirtimai ateina iš Baltarusijos, o Lietuvos pareigūnai abu reiškinius laiko Minsko toleruojamu spaudimu. Tačiau balionai gabena prekes, o ne žmones, ir jų mažėja. Neįtraukiame jų į migracijos skaičius, kad abi tendencijos nesusipainiotų."
+ },
+ {
+  "key": "2026-12-21|pool-adoption",
+  "date": "2026-12-21",
+  "order": 4,
+  "title": "2027 m. solidarumo fondas vis dar laukia oficialaus priėmimo",
+  "summary": "Gruodžio 3 d. ES ministrai politiškai sutarė dėl 2027 m. fondo, o Taryba sakė jį oficialiai priimsianti vėliau gruodį, kai bus parengtos visų kalbų versijos. Priėmimo patvirtinimo kol kas neradome; pernykštis fondas buvo priimtas rašytine procedūra gruodžio 22 d.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Tarybos pranešimas spaudai ir dokumentai; specializuotos svetainės pažymi, kad priėmimas dar laukia.",
+  "analysis": "Oficialus priėmimas Baltijos šalių padėties nepakeis: Lietuva moka, Estija atleista, o prieš balsavusi Latvija gali vietoj žmonių priėmimo rinktis pinigus ar kitokią paramą. Nė viena Baltijos šalis neprivalo priimti perkeliamų migrantų."
  }
 ]
