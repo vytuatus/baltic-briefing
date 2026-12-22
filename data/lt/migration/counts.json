@@ -1398,5 +1398,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "Naujai plintančių nėra: šiandien kaip „Melaginga“ įvertintas teiginys sklando seniai ir buvo įskaičiuotas anksčiau."
+ },
+ {
+  "key": "2026-12-22|organised",
+  "date": "2026-12-22",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie lydimą grupę, migrantų kontrabandos transporto priemonę, tunelį ar pasienio įrangos pažeidimą naujai nepranešta."
+ },
+ {
+  "key": "2026-12-22|measures",
+  "date": "2026-12-22",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "Priimtų nėra: dėl Latvijos planuojamo sustiprinto pasienio režimo pratęsimo dar nenuspręsta, o Lenkijos sprendimas atverti Kuźnicą palengvina, o ne griežtina."
+ },
+ {
+  "key": "2026-12-22|eu",
+  "date": "2026-12-22",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "Nėra: pranešamas nepaprastosios padėties mechanizmas dar nėra pasiūlymas, o 2027 m. fondo oficialus priėmimas vis dar nepatvirtintas."
+ },
+ {
+  "key": "2026-12-22|transfers",
+  "date": "2026-12-22",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie atvejį, planą ar susitarimą siųsti migrantus į Baltijos šalį naujai nepranešta."
+ },
+ {
+  "key": "2026-12-22|claims",
+  "date": "2026-12-22",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "Naujai plintančių nėra: šiandien kaip „Melaginga“ įvertintas teiginys sklando seniai ir buvo įskaičiuotas anksčiau."
  }
 ]

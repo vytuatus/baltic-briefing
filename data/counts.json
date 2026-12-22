@@ -2118,5 +2118,45 @@
   "metric": "Official Russian threats",
   "value": 0,
   "note": "None new: Zakharova's Arctic remarks and Kostyukov's statement on Ukraine's NATO membership are warnings and positions, not explicit threats against NATO or the Baltic states."
+ },
+ {
+  "key": "2026-12-22|airspace",
+  "date": "2026-12-22",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "None in the Baltic states, Poland or Finland since yesterday."
+ },
+ {
+  "key": "2026-12-22|sabotage",
+  "date": "2026-12-22",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 2,
+  "note": "Two linked cases first reported on 21 December: the July arson at a Ukraine aid charity in Riga, now attributed to the GRU with arrests, and the foiled arson plot at a Gdańsk warehouse."
+ },
+ {
+  "key": "2026-12-22|jamming",
+  "date": "2026-12-22",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "No new official or major media report of a specific GNSS interference incident was found."
+ },
+ {
+  "key": "2026-12-22|border",
+  "date": "2026-12-22",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "None new: the weekend's smuggling balloons are routine smuggling, and the Kaunas airport strike was counted yesterday."
+ },
+ {
+  "key": "2026-12-22|threats",
+  "date": "2026-12-22",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 0,
+  "note": "None new found since yesterday."
  }
 ]

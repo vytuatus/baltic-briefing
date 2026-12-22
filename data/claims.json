@@ -3628,5 +3628,71 @@
   "conflict": "Disinformation monitors trace the story to a forged call transcript that London and Paris called fake. Estonian intelligence describes the Kremlin's Kaliningrad messaging as a campaign to project strength and raise threat perceptions.",
   "verdict": "Unsupported",
   "verdict_note": "Still no evidence of any such plan."
+ },
+ {
+  "key": "2026-12-22|riga-gdansk-gru",
+  "date": "2026-12-22",
+  "order": 1,
+  "claim": "Russia's GRU ordered the Riga charity arson and the foiled Gdańsk warehouse plot",
+  "claimed_by": "Poland's ABW, minister Tomasz Siemoniak and Latvia's VDD",
+  "evidence": "Official statement",
+  "conflict": "No Russian response found. The suspects have not been tried and the evidence has not been made public.",
+  "verdict": "Likely",
+  "verdict_note": "Two security services agree, arrests and charges back it, and it fits earlier GRU cases."
+ },
+ {
+  "key": "2026-12-22|c21",
+  "date": "2026-12-22",
+  "order": 2,
+  "claim": "Russia sharply increased military transport flights into Kaliningrad from 9 December",
+  "claimed_by": "OSINT flight trackers cited by ISW; now AFP's own count",
+  "evidence": "Imagery or documents",
+  "conflict": "AFP finds the rise began in October, before Putin's pledge. What the aircraft carried is unknown.",
+  "verdict": "Confirmed",
+  "verdict_note": "Two independent counts agree on the rise; its purpose and cargo remain open."
+ },
+ {
+  "key": "2026-12-22|c14",
+  "date": "2026-12-22",
+  "order": 3,
+  "claim": "Russia plans an army of more than 40,000 troops in Kaliningrad",
+  "claimed_by": "President Zelensky, citing Ukrainian military intelligence",
+  "evidence": "Unverified claim",
+  "conflict": "Estonian intelligence sees routine movements; a Kaliningrad analyst at the Baltic International Security Centre says the flights may be staged to suggest a large build-up. AFP's data cannot show troop numbers.",
+  "verdict": "Disputed",
+  "verdict_note": "A plan may exist on paper, but nothing shows such forces arriving."
+ },
+ {
+  "key": "2026-12-22|c28",
+  "date": "2026-12-22",
+  "order": 4,
+  "claim": "Russia is moving units from the war in Ukraine to Kaliningrad",
+  "claimed_by": "A Russian military blogger; ISW cited unverified reports of small transfers",
+  "evidence": "Unverified claim",
+  "conflict": "More flights are confirmed, but not their cargo. Estonian military intelligence says redeployments match earlier years; Lithuania says Russia has no troops to spare.",
+  "verdict": "Contested",
+  "verdict_note": "Small movements are possible; large transfers are not supported."
+ },
+ {
+  "key": "2026-12-22|cia-warning",
+  "date": "2026-12-22",
+  "order": 5,
+  "claim": "The CIA director warned European intelligence chiefs that Russia was preparing a limited operation against NATO's eastern flank",
+  "claimed_by": "Polish portal wnp.pl, as summarised by the Warsaw Business Journal",
+  "evidence": "Anonymous sources",
+  "conflict": "No US official has confirmed it. A senior NATO military official told AP the alliance sees no signs of attack preparations.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Single-source report with no named official."
+ },
+ {
+  "key": "2026-12-22|balloons-minsk",
+  "date": "2026-12-22",
+  "order": 6,
+  "claim": "Belarusian authorities are at least complicit in the balloon smuggling into Lithuania",
+  "claimed_by": "The Lithuanian government",
+  "evidence": "Official statement",
+  "conflict": "Minsk denies involvement. Lithuania's prime minister stresses that the balloons are collected by organised crime inside Lithuania.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Toleration by Minsk is plausible given the scale, but no public evidence shows state direction."
  }
 ]

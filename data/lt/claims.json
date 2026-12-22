@@ -3628,5 +3628,71 @@
   "conflict": "Dezinformacijos stebėtojai istoriją atseka iki suklastotos pokalbio stenogramos, kurią Londonas ir Paryžius pavadino netikra. Estijos žvalgyba Kremliaus žinias apie Karaliaučiaus sritį apibūdina kaip kampaniją jėgai demonstruoti ir grėsmės suvokimui didinti.",
   "verdict": "Unsupported",
   "verdict_note": "Vis dar jokių tokio plano įrodymų."
+ },
+ {
+  "key": "2026-12-22|riga-gdansk-gru",
+  "date": "2026-12-22",
+  "order": 1,
+  "claim": "Rygos labdaros organizacijos padegimą ir sužlugdytą Gdansko sandėlio planą užsakė Rusijos GRU",
+  "claimed_by": "Lenkijos ABW, ministras Tomaszas Siemoniakas ir Latvijos VDD",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Rusijos atsako nerasta. Įtariamieji neteisti, o įrodymai neviešinti.",
+  "verdict": "Likely",
+  "verdict_note": "Sutaria dvi saugumo tarnybos, tai paremia suėmimai ir kaltinimai, ir tai dera su ankstesnėmis GRU bylomis."
+ },
+ {
+  "key": "2026-12-22|c21",
+  "date": "2026-12-22",
+  "order": 2,
+  "claim": "Nuo gruodžio 9 d. Rusija smarkiai padidino karinių transporto skrydžių į Karaliaučiaus sritį skaičių",
+  "claimed_by": "ISW cituojami atvirųjų šaltinių skrydžių stebėtojai; dabar ir paties AFP skaičiavimas",
+  "evidence": "Vaizdai ar dokumentai",
+  "conflict": "AFP nustato, kad augimas prasidėjo spalį, prieš Putino pažadą. Ką orlaiviai gabeno, nežinoma.",
+  "verdict": "Confirmed",
+  "verdict_note": "Du nepriklausomi skaičiavimai sutaria dėl augimo; jo tikslas ir krovinys lieka neaiškūs."
+ },
+ {
+  "key": "2026-12-22|c14",
+  "date": "2026-12-22",
+  "order": 3,
+  "claim": "Rusija planuoja Karaliaučiaus srityje daugiau nei 40 000 karių armiją",
+  "claimed_by": "Prezidentas Zelenskis, remdamasis Ukrainos karine žvalgyba",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Estijos žvalgyba mato įprastus judėjimus; Baltijos tarptautinio saugumo centro Karaliaučiaus srities analitikas sako, kad skrydžiai gali būti surežisuoti, siekiant sudaryti didelio telkimo įspūdį. AFP duomenys negali parodyti karių skaičiaus.",
+  "verdict": "Disputed",
+  "verdict_note": "Planas popieriuje gali egzistuoti, tačiau niekas nerodo, kad tokios pajėgos atvyksta."
+ },
+ {
+  "key": "2026-12-22|c28",
+  "date": "2026-12-22",
+  "order": 4,
+  "claim": "Rusija perkelia dalinius iš karo Ukrainoje į Karaliaučiaus sritį",
+  "claimed_by": "Rusijos karinis tinklaraštininkas; ISW cituoja nepatikrintus pranešimus apie nedidelius perkėlimus",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Daugiau skrydžių patvirtinta, bet ne jų krovinys. Estijos karinė žvalgyba sako, kad perdislokavimai atitinka ankstesnius metus; Lietuva sako, kad Rusija neturi laisvų karių.",
+  "verdict": "Contested",
+  "verdict_note": "Nedideli judėjimai galimi; dideli perkėlimai nepatvirtinti."
+ },
+ {
+  "key": "2026-12-22|cia-warning",
+  "date": "2026-12-22",
+  "order": 5,
+  "claim": "CŽV direktorius perspėjo Europos žvalgybos vadovus, kad Rusija rengia ribotą operaciją prieš NATO rytinį flangą",
+  "claimed_by": "Lenkijos portalas wnp.pl, kaip apibendrino „Warsaw Business Journal“",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Joks JAV pareigūnas to nepatvirtino. Aukšto rango NATO karinis pareigūnas AP sakė, kad aljansas nemato jokių pasirengimo puolimui ženklų.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Vieno šaltinio pranešimas be įvardyto pareigūno."
+ },
+ {
+  "key": "2026-12-22|balloons-minsk",
+  "date": "2026-12-22",
+  "order": 6,
+  "claim": "Baltarusijos valdžia yra bent jau bendrininkė balionų kontrabandoje į Lietuvą",
+  "claimed_by": "Lietuvos Vyriausybė",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Minskas dalyvavimą neigia. Lietuvos premjeras pabrėžia, kad balionus surenka organizuoti nusikaltėliai Lietuvos viduje.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Atsižvelgiant į mastą, Minsko toleravimas tikėtinas, tačiau jokie vieši įrodymai nerodo valstybės vadovavimo."
  }
 ]

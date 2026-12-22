@@ -2118,5 +2118,45 @@
   "metric": "Official Russian threats",
   "value": 0,
   "note": "Naujų nėra: Zacharovos pastabos apie Arktį ir Kostiukovo pareiškimas dėl Ukrainos narystės NATO yra įspėjimai ir pozicijos, o ne aiškios grėsmės NATO ar Baltijos šalims."
+ },
+ {
+  "key": "2026-12-22|airspace",
+  "date": "2026-12-22",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "Nuo vakar Baltijos šalyse, Lenkijoje ar Suomijoje nėra."
+ },
+ {
+  "key": "2026-12-22|sabotage",
+  "date": "2026-12-22",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 2,
+  "note": "Du susiję atvejai, apie kuriuos pirmą kartą pranešta gruodžio 21 d.: liepos padegimas Ukrainai padedančios labdaros organizacijos patalpose Rygoje, dabar priskirtas GRU, su suėmimais, ir sužlugdytas Gdansko sandėlio padegimo planas."
+ },
+ {
+  "key": "2026-12-22|jamming",
+  "date": "2026-12-22",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "Naujo oficialaus ar didelės žiniasklaidos pranešimo apie konkretų GNSS trikdžių incidentą nerasta."
+ },
+ {
+  "key": "2026-12-22|border",
+  "date": "2026-12-22",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "Naujų nėra: savaitgalio kontrabandiniai balionai yra įprasta kontrabanda, o smūgis Kauno oro uoste įskaičiuotas vakar."
+ },
+ {
+  "key": "2026-12-22|threats",
+  "date": "2026-12-22",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 0,
+  "note": "Nuo vakar naujų nerasta."
  }
 ]

@@ -7577,5 +7577,148 @@
   "trend": "Unchanged",
   "note": "No reports of equipment trains moving toward Baltic borders. Reported deliveries to Kaliningrad are by air; absence of reports on rail is not proof that none take place.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-22|troops",
+  "date": "2026-12-22",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Troop movements toward Baltic borders",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of Russian ground forces massing near the Baltic states, Poland or Finland. Estonian military intelligence said last week that this winter's transfers into the Kaliningrad region match earlier years.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-22|kaliningrad",
+  "date": "2026-12-22",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Kaliningrad activity",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "AFP's analysis of AirNav Radar and Flightradar24 data, published on 21 December, counts at least 24 Russian military flights between mainland Russia and Kaliningrad in December, against six to nine a month earlier in the year; the rise began in October, with 13 flights. The data do not show what the aircraft carried, and some flights may be invisible. A Kaliningrad specialist at the Baltic International Security Centre says the flights may be meant to be seen.",
+  "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-22|belarus",
+  "date": "2026-12-22",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Belarus activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new military movement near Lithuania or Poland reported. Lukashenko flew to St Petersburg for the informal CIS summit on 21 December; no military announcement came from it. Smuggling balloons from Belarus keep arriving (see border pressure).",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-22|exercises",
+  "date": "2026-12-22",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Announced exercises",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new exercise announced near Baltic borders. A Polish business outlet reports Russian naval drills off Kaliningrad on 20 December simulating attacks on ships; we could not confirm details, and such drills are routine. Union Shield 2027 still has no published dates or locations.",
+  "evidence": "Unverified claim"
+ },
+ {
+  "key": "2026-12-22|gps",
+  "date": "2026-12-22",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS jamming and spoofing",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new single incident reported. Monitoring covering 7 November to 6 December shows constant jamming over the Gulf of Finland, Kaliningrad and the Baltic states, from transmitters in Russia and Belarus.",
+  "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-22|airspace",
+  "date": "2026-12-22",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Airspace violations and drones",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No violation reported in the Baltic states, Poland or Finland since yesterday.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-22|sabotage",
+  "date": "2026-12-22",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotage incidents",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "On 21 December Poland's ABW and Latvia's VDD said the GRU ordered the 19 July arson at the Riga premises of Tavi draugi, a group helping Ukraine and its refugees, and a planned arson at a Gdańsk warehouse of tyres for Ukraine's army. An Italian citizen was detained in Latvia on 10 November and four Polish men aged 30 to 42 in Poland on 19 November; they face espionage charges. Payments were in cryptocurrency.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-22|border",
+  "date": "2026-12-22",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Border pressure from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Lithuania's prime minister demanded tougher action on 21 December after more than a dozen balloon cases over the weekend, one of which hit a parked plane at Kaunas airport. Latvia stopped 46 crossing attempts on 20 December (see the migration tab). Poland reopens the Kuźnica crossing to EU-registered lorries and to buses from 23 December, a sign Warsaw judges the border stable.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-22|rhetoric",
+  "date": "2026-12-22",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Official Russian rhetoric",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new explicit threat against NATO or the Baltic states found since yesterday. The pre-New Year CIS summit in St Petersburg on 21 December produced no new statement on the Baltic region that we could find. Last week's claims by Belousov and Gerasimov that NATO is preparing for war remain the Kremlin line.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-22|mobilization",
+  "date": "2026-12-22",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilization and reservist call-ups",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No mobilization decree, and no decree found yet on reservist training in 2027; the one for 2026 was signed on 8 December 2025 and is routine. Absence of reports is not proof that no decision has been made.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-22|hospitals",
+  "date": "2026-12-22",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Field hospitals and hospital beds",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new information about Russia. The September report of 16,000–20,000 extra military beds near the Baltic states remains a single, anonymous-source claim. Absence of reporting is not proof of absence.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-12-22|blood",
+  "date": "2026-12-22",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Blood supplies",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No public reporting of blood supplies moved toward Baltic borders. Absence of reporting is not proof of absence: this sign usually surfaces late, through Western officials.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-22|rail",
+  "date": "2026-12-22",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Rail transport toward the Baltic direction",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No reports of equipment trains moving toward Baltic borders. Reported deliveries to Kaliningrad are by air; absence of reports on rail is not proof that none take place.",
+  "evidence": "Analysis"
  }
 ]

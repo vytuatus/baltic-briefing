@@ -3198,5 +3198,55 @@
   "evidence": "Analysis",
   "corroboration": "ISW's daily assessment, based on Ukrainian and Russian official statements and reporting.",
   "analysis": "For the Baltic states, the key test in the threat assessment is whether Russian forces are being freed from Ukraine. Today's evidence points the other way: heavy fighting and strikes continue and Moscow shows no interest in a settlement that would release troops."
+ },
+ {
+  "key": "2026-12-22|gru-arson-network",
+  "date": "2026-12-22",
+  "order": 1,
+  "title": "Poland and Latvia expose a GRU arson network",
+  "summary": "Poland's Internal Security Agency announced on 21 December that it had caught two men in an ambush before they could set fire to a Gdańsk warehouse holding tyres for Ukraine's army. Latvia's State Security Service said the same network carried out the 19 July arson at the Riga premises of Tavi draugi, a group helping Ukraine. Both services say the GRU gave orders through an Italian citizen, detained in Latvia on 10 November; four Polish men were detained on 19 November and face espionage charges. The minister for the special services, Tomasz Siemoniak, said Russian sabotage against Poland is ongoing.",
+  "evidence": "Official statement",
+  "corroboration": "On the record from Poland's ABW and minister Siemoniak and from Latvia's VDD; reported by Reuters, Al Jazeera, Notes from Poland, BNN, Euromaidan Press and The Moscow Times.",
+  "analysis": "This is well-sourced: two governments, named services, arrests and charges. It fits the pattern described in Lithuania's threat assessment of Russian services hiring foreigners online for cash. The suspects have not been tried and the evidence is not public, and we found no Russian response."
+ },
+ {
+  "key": "2026-12-22|kaliningrad-flights",
+  "date": "2026-12-22",
+  "order": 2,
+  "title": "AFP confirms a surge of military flights to Kaliningrad, not what they carry",
+  "summary": "AFP's analysis of flight-tracking data counts at least 24 military flights between mainland Russia and Kaliningrad in December, mainly An-124 and Il-76 transport aircraft and Tu-154 passenger planes. Earlier this year there were six to nine such flights a month, and 13 in October, so the rise began before Putin's 10 December pledge to reinforce the region.",
+  "evidence": "Imagery or documents",
+  "corroboration": "AFP's own count from AirNav Radar and Flightradar24, consistent with earlier OSINT tallies reported by ISW. Explainer pieces by ABC and others cite a Baltic International Security Centre analyst who suspects the flights are partly for show.",
+  "analysis": "The flights are real, but they are not evidence of a 40,000-strong army: the data cannot show cargo, and analysts doubt Russia can spare such forces from Ukraine. A steady build-up of equipment and staff is possible and worth watching; a sudden large troop transfer is not supported by today's evidence."
+ },
+ {
+  "key": "2026-12-22|balloons-pm",
+  "date": "2026-12-22",
+  "order": 3,
+  "title": "Lithuania's prime minister demands a tougher answer to smuggling balloons",
+  "summary": "After police recorded more than a dozen balloon cases over the weekend, including one that hit a parked airliner at Kaunas airport, Prime Minister Mindaugas Sinkevičius called the situation absurd and said someone must be collecting the balloons on the Lithuanian side, which means organised crime is not being stopped. He demanded accountability from the agencies involved.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by BNS, dpa, European Pravda and Charter 97.",
+  "analysis": "The prime minister's own point is that the smuggling depends on networks inside Lithuania, not only on Belarus. Vilnius holds Minsk at least partly responsible, and Minsk denies involvement; the balloons carry cigarettes and this year's numbers are far below 2025's."
+ },
+ {
+  "key": "2026-12-22|weeks-warnings",
+  "date": "2026-12-22",
+  "order": 4,
+  "title": "Talk of an imminent attack still runs ahead of the evidence",
+  "summary": "A Polish business site, citing the Polish portal wnp.pl, repeats a report that the CIA director warned European intelligence chiefs in the autumn that Russia was preparing a limited operation against NATO's eastern flank. Meduza's round-up of the past week sets alarming press reports beside a senior NATO military official's statement to AP that the alliance sees no signs of attack preparations from Kaliningrad or elsewhere.",
+  "evidence": "Anonymous sources",
+  "corroboration": "The CIA warning rests on one Polish report that we could not trace to a named source; no US official has confirmed it. The NATO statement was given to AP by an unnamed official.",
+  "analysis": "Warnings of an attack within weeks keep circulating, but the services that would see preparations first, including Estonia's and Lithuania's, describe the risk as hybrid and longer-term. Until a named official or evidence backs it, the CIA story is unconfirmed."
+ },
+ {
+  "key": "2026-12-22|kuznica",
+  "date": "2026-12-22",
+  "order": 5,
+  "title": "Poland reopens a Belarus crossing to lorries and buses",
+  "summary": "From 23 December the Kuźnica–Bruzgi road crossing will take lorries registered in the EU, the EEA or Switzerland, and buses, according to the Belarusian customs committee, which was notified by Poland. The crossing reopened to cars only in November 2025 after four years of closure.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by Reform.news citing Belarusian customs; Poland's interior ministry had published a draft regulation in early December.",
+  "analysis": "The step is economic, but it also shows Warsaw judges the Belarus border stable enough to widen traffic, even as it keeps its buffer zone until late February. It contrasts with Lithuania's harder line on Belarus crossings."
  }
 ]

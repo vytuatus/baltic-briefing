@@ -1398,5 +1398,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None newly spreading: the claim rated False today is long-running and was counted before."
+ },
+ {
+  "key": "2026-12-22|organised",
+  "date": "2026-12-22",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "None new: no escorted group, migrant-smuggling vehicle, tunnel or damage to border equipment was first reported since yesterday."
+ },
+ {
+  "key": "2026-12-22|measures",
+  "date": "2026-12-22",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "None adopted: Latvia's planned extension of the reinforced border regime is not yet decided, and Poland's Kuźnica reopening eases rather than tightens."
+ },
+ {
+  "key": "2026-12-22|eu",
+  "date": "2026-12-22",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None: the reported emergency mechanism is not yet a proposal, and formal adoption of the 2027 pool is still unconfirmed."
+ },
+ {
+  "key": "2026-12-22|transfers",
+  "date": "2026-12-22",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "None new: no case, plan or agreement to send migrants to a Baltic state was first reported since yesterday."
+ },
+ {
+  "key": "2026-12-22|claims",
+  "date": "2026-12-22",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None newly spreading: the claim rated False today is long-running and was counted before."
  }
 ]
