@@ -3694,5 +3694,71 @@
   "conflict": "Minskas dalyvavimą neigia. Lietuvos premjeras pabrėžia, kad balionus surenka organizuoti nusikaltėliai Lietuvos viduje.",
   "verdict": "Unconfirmed",
   "verdict_note": "Atsižvelgiant į mastą, Minsko toleravimas tikėtinas, tačiau jokie vieši įrodymai nerodo valstybės vadovavimo."
+ },
+ {
+  "key": "2026-12-23|c21",
+  "date": "2026-12-23",
+  "order": 1,
+  "claim": "Nuo gruodžio 9 d. Rusija smarkiai padidino karinių transporto skrydžių į Karaliaučiaus sritį skaičių",
+  "claimed_by": "ISW cituojami atvirųjų šaltinių skrydžių stebėtojai; paties AFP skaičiavimas",
+  "evidence": "Vaizdai ar dokumentai",
+  "conflict": "AFP nustato, kad augimas prasidėjo spalį, prieš Putino pažadą. Ką orlaiviai gabeno, nežinoma, o analitikas įtaria, kad jie turėjo būti pastebėti.",
+  "verdict": "Confirmed",
+  "verdict_note": "Du nepriklausomi skaičiavimai sutaria dėl augimo; jo tikslas ir krovinys lieka neaiškūs."
+ },
+ {
+  "key": "2026-12-23|c14",
+  "date": "2026-12-23",
+  "order": 2,
+  "claim": "Rusija planuoja Karaliaučiaus srityje daugiau nei 40 000 karių armiją",
+  "claimed_by": "Prezidentas Zelenskis, remdamasis Ukrainos karine žvalgyba",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Estijos žvalgyba mato įprastus judėjimus; ISW vertina, kad Rusijai labai tikėtina trūksta 40 000 laisvų kovinių karių; skrydžių duomenys negali parodyti karių skaičiaus.",
+  "verdict": "Disputed",
+  "verdict_note": "Planas popieriuje gali egzistuoti, tačiau niekas nerodo, kad tokios pajėgos atvyksta."
+ },
+ {
+  "key": "2026-12-23|c28",
+  "date": "2026-12-23",
+  "order": 3,
+  "claim": "Rusija perkelia dalinius iš karo Ukrainoje į Karaliaučiaus sritį",
+  "claimed_by": "Rusijos karinis tinklaraštininkas; ISW cituoja nepatikrintus pranešimus apie nedidelius perkėlimus",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Estijos karinė žvalgyba sako, kad perdislokavimai atitinka ankstesnius metus; gruodžio 22 d. ISW apžvalga apie tai nieko naujo nepranešė.",
+  "verdict": "Contested",
+  "verdict_note": "Nedideli judėjimai galimi; dideli perkėlimai nepatvirtinti."
+ },
+ {
+  "key": "2026-12-23|cia-warning",
+  "date": "2026-12-23",
+  "order": 4,
+  "claim": "CŽV direktorius perspėjo Europos žvalgybos vadovus, kad Rusija rengia ribotą operaciją prieš NATO rytinį flangą",
+  "claimed_by": "Lenkijos portalas wnp.pl, kaip apibendrino „Warsaw Business Journal“",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Joks JAV pareigūnas to nepatvirtino. Aukšto rango NATO karinis pareigūnas AP sakė, kad aljansas nemato jokių pasirengimo puolimui ženklų.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Vieno šaltinio pranešimas be įvardyto pareigūno; nuo vakar nieko naujo."
+ },
+ {
+  "key": "2026-12-23|stubb-estonia",
+  "date": "2026-12-23",
+  "order": 5,
+  "claim": "Suomijos prezidentas priekaištavo Estijai dėl jos užsienio politikos, o tai rodo, kad Estija – problemiška, izoliuota sąjungininkė",
+  "claimed_by": "RIA „Novosti“, „Izvestija“, „Lenta.ru“ ir kiti Rusijos leidiniai, pasekę „Baltnews“",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "„Propastop“ sako, kad tariama pastaba kilo iš Estijos spaudos diskusijos ir niekada nebuvo patvirtinta; Rusijos žiniasklaida ją pateikė kaip faktą ir susiejo su nesusijusiais įvykiais.",
+  "verdict": "Misleading",
+  "verdict_note": "Nepatikrintas kaltinimas paverstas pasakojimu apie Estijos izoliaciją."
+ },
+ {
+  "key": "2026-12-23|balloons-minsk",
+  "date": "2026-12-23",
+  "order": 6,
+  "claim": "Baltarusijos valdžia yra bent jau bendrininkė balionų kontrabandoje į Lietuvą",
+  "claimed_by": "Lietuvos Vyriausybė",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Minskas dalyvavimą neigia. Naujausi Lietuvos suėmimai nukreipti prieš surinkėjus Lietuvos viduje, kurie, pasak premjero, palaiko šią prekybą.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Atsižvelgiant į mastą, Minsko toleravimas tikėtinas, tačiau jokie vieši įrodymai nerodo valstybės vadovavimo."
  }
 ]

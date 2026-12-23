@@ -1923,5 +1923,60 @@
   "conflict": "Komisija nieko nepaskelbė. Pagal galiojantį krizių reglamentą su instrumentalizavimu susiduriančios valstybės jau gali taikyti kai kurias nukrypti leidžiančias nuostatas.",
   "verdict": "Unconfirmed",
   "verdict_note": "Tikėtina atsižvelgiant į ankstesnius Komisijos pareiškimus, tačiau tekstas ir jo apsaugos priemonės nežinomi."
+ },
+ {
+  "key": "2026-12-23|forced-relocation",
+  "date": "2026-12-23",
+  "order": 1,
+  "claim": "ES migracijos paktas verčia Baltijos šalis priimti migrantus iš kitų ES šalių",
+  "claimed_by": "Socialinių tinklų įrašai ir kai kurie regiono politikai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Taryba sako, kad kiekviena valstybė sprendžia, kokią paramą teikia. Lietuva 2027 m. mokės, Estija atleista, o Latvija balsavo prieš fondą.",
+  "verdict": "False",
+  "verdict_note": "Prisidėti privalo išimties neturinčios valstybės, tačiau žmonių priėmimas – tik vienas iš būdų tai padaryti."
+ },
+ {
+  "key": "2026-12-23|eu-shifting",
+  "date": "2026-12-23",
+  "order": 2,
+  "claim": "Kitos ES šalys perkelia savo migrantus į Baltijos šalis",
+  "claimed_by": "Viešose diskusijose regione dažnai keliamas nuogąstavimas",
+  "evidence": "Analizė",
+  "conflict": "Žinomi grąžinimai susiję su žmonėmis, kurie pateko per Baltijos šalį arba ten prašė prieglobsčio. Latvija sako, kad dėl to atsirandanti našta tikra ir ES ją nepakankamai įvertina.",
+  "verdict": "Unsupported",
+  "verdict_note": "Tokio plano ar atvejo nerasta; išsamūs perdavimų į Baltijos šalis duomenys reguliariai neskelbiami."
+ },
+ {
+  "key": "2026-12-23|emergency-needed",
+  "date": "2026-12-23",
+  "order": 3,
+  "claim": "Latvija turi paskelbti nepaprastąją padėtį, kad greitai paverstų prieglobsčio centrus uždarais objektais",
+  "claimed_by": "Vidaus reikalų ministras Jānis Dombrava",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Teisingumo ministerija sako, kad nepaprastoji padėtis nepagrįsta, ir kelia žmogaus teisių klausimų; finansų ministerija perspėja dėl ES lėšų grąžinimo. Gruodžio 22 d. Vyriausybė sprendimą atidėjo.",
+  "verdict": "Disputed",
+  "verdict_note": "Vyriausybė planą persvarstys iki sausio 12 d.; abi pozicijos galioja."
+ },
+ {
+  "key": "2026-12-23|latvia-border-calm",
+  "date": "2026-12-23",
+  "order": 4,
+  "claim": "Latvijos siena su Baltarusija nurimo tiek, kad galima baigti bendrą operaciją „Vilkatis“",
+  "claimed_by": "Latvijos pasieniečių vadas Guntis Pujātas; vidaus reikalų ministras Jānis Dombrava",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Vidaus reikalų ministerija sako, kad spaudimas išlieka didelis, ir pratęsė griežtesnį pasienio režimą iki 2027 m. vidurio. Gruodžio 20 d. bandymai trumpam sugrįžo.",
+  "verdict": "Contested",
+  "verdict_note": "Skaičiai gerokai mažesni nei vasarą, o Vyriausybė teisinį režimą išlaiko kaip draudimą."
+ },
+ {
+  "key": "2026-12-23|eu-suspend-asylum",
+  "date": "2026-12-23",
+  "order": 5,
+  "claim": "ES leis valstybėms narėms sustabdyti prieglobsčio prašymų priėmimą, kai migracija instrumentalizuojama",
+  "claimed_by": "ANSA, remdamasi neįvardytu ES šaltiniu",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Komisija nieko nepaskelbė. Pagal galiojantį krizių reglamentą su instrumentalizavimu susiduriančios valstybės jau gali taikyti kai kurias nukrypti leidžiančias nuostatas.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Tikėtina atsižvelgiant į ankstesnius Komisijos pareiškimus, tačiau tekstas ir jo apsaugos priemonės nežinomi."
  }
 ]

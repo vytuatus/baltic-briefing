@@ -1438,5 +1438,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None newly spreading: the claim rated False today is long-running and was counted before."
+ },
+ {
+  "key": "2026-12-23|organised",
+  "date": "2026-12-23",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "None new: no escorted group, migrant-smuggling vehicle, tunnel or damage to border equipment was first reported since yesterday."
+ },
+ {
+  "key": "2026-12-23|measures",
+  "date": "2026-12-23",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 1,
+  "note": "One: on 22 December Latvia extended the reinforced border regime in its Belarus border areas to 30 June 2027."
+ },
+ {
+  "key": "2026-12-23|eu",
+  "date": "2026-12-23",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None: formal adoption of the 2027 solidarity pool is still unconfirmed, and the reported emergency mechanism has not been proposed."
+ },
+ {
+  "key": "2026-12-23|transfers",
+  "date": "2026-12-23",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "None new: no case, plan or agreement to send migrants to a Baltic state was first reported since yesterday."
+ },
+ {
+  "key": "2026-12-23|claims",
+  "date": "2026-12-23",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None newly spreading: the claim rated False today is long-running and was counted before."
  }
 ]

@@ -3694,5 +3694,71 @@
   "conflict": "Minsk denies involvement. Lithuania's prime minister stresses that the balloons are collected by organised crime inside Lithuania.",
   "verdict": "Unconfirmed",
   "verdict_note": "Toleration by Minsk is plausible given the scale, but no public evidence shows state direction."
+ },
+ {
+  "key": "2026-12-23|c21",
+  "date": "2026-12-23",
+  "order": 1,
+  "claim": "Russia sharply increased military transport flights into Kaliningrad from 9 December",
+  "claimed_by": "OSINT flight trackers cited by ISW; AFP's own count",
+  "evidence": "Imagery or documents",
+  "conflict": "AFP finds the rise began in October, before Putin's pledge. What the aircraft carried is unknown, and an analyst suspects they were meant to be seen.",
+  "verdict": "Confirmed",
+  "verdict_note": "Two independent counts agree on the rise; its purpose and cargo remain open."
+ },
+ {
+  "key": "2026-12-23|c14",
+  "date": "2026-12-23",
+  "order": 2,
+  "claim": "Russia plans an army of more than 40,000 troops in Kaliningrad",
+  "claimed_by": "President Zelensky, citing Ukrainian military intelligence",
+  "evidence": "Unverified claim",
+  "conflict": "Estonian intelligence sees routine movements; ISW judges Russia very likely lacks 40,000 spare combat troops; flight data cannot show troop numbers.",
+  "verdict": "Disputed",
+  "verdict_note": "A plan may exist on paper, but nothing shows such forces arriving."
+ },
+ {
+  "key": "2026-12-23|c28",
+  "date": "2026-12-23",
+  "order": 3,
+  "claim": "Russia is moving units from the war in Ukraine to Kaliningrad",
+  "claimed_by": "A Russian military blogger; ISW cited unverified reports of small transfers",
+  "evidence": "Unverified claim",
+  "conflict": "Estonian military intelligence says redeployments match earlier years; ISW's 22 December update reported nothing new on it.",
+  "verdict": "Contested",
+  "verdict_note": "Small movements are possible; large transfers are not supported."
+ },
+ {
+  "key": "2026-12-23|cia-warning",
+  "date": "2026-12-23",
+  "order": 4,
+  "claim": "The CIA director warned European intelligence chiefs that Russia was preparing a limited operation against NATO's eastern flank",
+  "claimed_by": "Polish portal wnp.pl, as summarised by the Warsaw Business Journal",
+  "evidence": "Anonymous sources",
+  "conflict": "No US official has confirmed it. A senior NATO military official told AP the alliance sees no signs of attack preparations.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Single-source report with no named official; nothing new since yesterday."
+ },
+ {
+  "key": "2026-12-23|stubb-estonia",
+  "date": "2026-12-23",
+  "order": 5,
+  "claim": "Finland's president rebuked Estonia over its foreign policy, showing Estonia is a troublesome, isolated ally",
+  "claimed_by": "RIA Novosti, Izvestia, Lenta.ru and other Russian outlets, after Baltnews",
+  "evidence": "Unverified claim",
+  "conflict": "Propastop says the alleged remark came from an Estonian press debate and was never confirmed; Russian media presented it as fact and linked it to unrelated events.",
+  "verdict": "Misleading",
+  "verdict_note": "An unverified allegation turned into a story of Estonian isolation."
+ },
+ {
+  "key": "2026-12-23|balloons-minsk",
+  "date": "2026-12-23",
+  "order": 6,
+  "claim": "Belarusian authorities are at least complicit in the balloon smuggling into Lithuania",
+  "claimed_by": "The Lithuanian government",
+  "evidence": "Official statement",
+  "conflict": "Minsk denies involvement. Lithuania's latest arrests target collectors inside Lithuania, which the prime minister says keep the trade going.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Toleration by Minsk is plausible given the scale, but no public evidence shows state direction."
  }
 ]

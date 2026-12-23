@@ -3958,5 +3958,115 @@
   "trend": "Unchanged",
   "note": "Nuo vakar naujo plintančio klaidinančio teiginio apie migraciją nerasta. Atkakliausias tebėra teiginys, kad ES verčia Baltijos šalis priimti migrantus.",
   "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-23|belarus-crossings",
+  "date": "2026-12-23",
+  "order": 1,
+  "group": "Belarus and Russia",
+  "indicator": "Bandymai kirsti sieną iš Baltarusijos",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Gruodžio 22 d. pranešimuose Latvijos metų suma vis dar buvo 13 088 (12 046 per visus 2025 m.), o tai rodo, kad po 46 bandymų gruodžio 20 d. gruodžio 21 d. bandymų nebuvo. Naujų Lietuvos ar Lenkijos paros duomenų nerasta; Lenkija iki lapkričio 24 d. buvo suskaičiavusi 482, o Lietuva šiais metais – apie 2 000. Skaičiuojami sustabdyti bandymai, o ne žmonės.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-23|smuggling",
+  "date": "2026-12-23",
+  "order": 2,
+  "group": "Belarus and Russia",
+  "indicator": "Kontrabandininkų tinklai ir organizuotas sienos kirtimas",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Nuo vakar naujo organizuoto migrantų kontrabandos atvejo nerasta. Gruodžio 22 d. Latvijos vidaus reikalų ministerija perspėjo apie besikeičiančią taktiką, kuria siekiama pakenkti sienos apsaugai, detalių nenurodė. Cigarečių balionai iš Baltarusijos yra prekių kontrabanda ir čia neįskaičiuojami.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-23|russia-border",
+  "date": "2026-12-23",
+  "order": 3,
+  "group": "Belarus and Russia",
+  "indicator": "Siena su Rusija: Estija, Latvija, Suomija",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Apie migrantų judėjimą nepranešta. Estijos kelių pasienio punktai su Rusija ir Suomijos sausumos siena lieka uždaryti, Suomijos – iki atskiro pranešimo pagal įstatymą, pratęstą iki 2028 m. pabaigos.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-23|eu-solidarity",
+  "date": "2026-12-23",
+  "order": 4,
+  "group": "EU and Schengen",
+  "indicator": "ES solidarumo ir perkėlimo sprendimai",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Oficialus 2027 m. fondo priėmimas, žadėtas vėliau gruodį, vis dar nepatvirtintas. Įsipareigojimai siekia apie 10 732 perkėlimus arba 156,6 mln. eurų – gerokai mažiau nei orientacinis dydis. ANSA praneštas sausio nepaprastųjų priemonių paketas nepaskelbtas.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-23|transfers",
+  "date": "2026-12-23",
+  "order": 5,
+  "group": "EU and Schengen",
+  "indicator": "Perdavimai atgal į Baltijos šalis",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nuo vakar apie naują grąžinimą į Baltijos šalį nepranešta, kaip ir apie kitos ES valstybės planą siųsti savo migrantus. Naujausi žinomi grąžinimai, įskaitant 120 žmonių, kuriuos Lietuva gruodžio 9 d. parvežė į Latviją, susiję su žmonėmis, kurie buvo paprašę prieglobsčio Latvijoje.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-23|schengen-checks",
+  "date": "2026-12-23",
+  "order": 6,
+  "group": "EU and Schengen",
+  "indicator": "Patikros Šengeno erdvės viduje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Naujų patikrų nepaskelbta. Lenkijos patikros pasienyje su Lietuva ir Vokietija galioja iki 2027 m. kovo 30 d., o Vokietijos sausumos sienų patikros – iki 2027 m. kovo 15 d.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-23|onward-routes",
+  "date": "2026-12-23",
+  "order": 7,
+  "group": "EU and Schengen",
+  "indicator": "Tranzito maršrutai per Baltijos šalis",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Naujų duomenų nėra. Lietuva iki gruodžio pradžios šiais metais sulaikė daugiau nei 2 200 iš Latvijos toliau keliaujančių žmonių, palyginti su 1 288 per visus 2025 m. Latvijos ministerija šį judėjimą nurodo kaip uždarų centrų priežastį.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-23|asylum-capacity",
+  "date": "2026-12-23",
+  "order": 8,
+  "group": "Domestic",
+  "indicator": "Prieglobsčio prašymai ir priėmimo pajėgumai",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Gruodžio 22 d. Latvijos Vyriausybė atidėjo planą paskelbti nepaprastąją padėtį ir paversti atvirus Muceniekų ir Liepnos prieglobsčio centrus uždarais, sutarusi jį persvarstyti iki sausio 12 d. Finansų ministerija perspėja, kad gali tekti grąžinti ES lėšas; ministerija dabar kalba apie uždaras zonas atvirų centrų viduje.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-23|law-rights",
+  "date": "2026-12-23",
+  "order": 9,
+  "group": "Domestic",
+  "indicator": "Apgręžimo įstatymas, teismai ir teisės",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Latvija pratęsė sustiprintą pasienio režimą, pagal kurį policija ir kariai padeda pasieniečiams, o žmonės gali būti apgręžiami, iki 2027 m. birželio 30 d. Teisingumo ministerija vis dar abejoja nepaprastosios padėties keliu uždariems centrams ir kelia sąlygų bei žmogaus teisių klausimų; vidaus reikalų ministerija svarsto trumpesnį buvimą prieglobsčio metu ir apeliacijų ribojimą.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-23|narratives",
+  "date": "2026-12-23",
+  "order": 10,
+  "group": "Information",
+  "indicator": "Dezinformacija ir retorika apie migraciją",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nuo vakar naujo plintančio klaidinančio teiginio apie migraciją nerasta. Atkakliausias tebėra teiginys, kad ES verčia Baltijos šalis priimti migrantus.",
+  "evidence": "Analizė"
  }
 ]

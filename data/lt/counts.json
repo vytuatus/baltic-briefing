@@ -2158,5 +2158,45 @@
   "metric": "Official Russian threats",
   "value": 0,
   "note": "Nuo vakar naujų nerasta."
+ },
+ {
+  "key": "2026-12-23|airspace",
+  "date": "2026-12-23",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 0,
+  "note": "Nuo vakar Baltijos šalyse, Lenkijoje ar Suomijoje nėra."
+ },
+ {
+  "key": "2026-12-23|sabotage",
+  "date": "2026-12-23",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "Nuo vakar apie naują su Rusija siejamą sabotažo atvejį, sulaikymą ar kaltinimą Europoje pirmą kartą nepranešta."
+ },
+ {
+  "key": "2026-12-23|jamming",
+  "date": "2026-12-23",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "Naujo oficialaus ar didelės žiniasklaidos pranešimo apie konkretų GNSS trikdžių incidentą nerasta."
+ },
+ {
+  "key": "2026-12-23|border",
+  "date": "2026-12-23",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 1,
+  "note": "Vienas: Rusijos pusėje prie sienos su Lietuva ties Vištyčiu iškelta sovietinė vėliava, apie kurią LRT pranešė gruodžio 22 d.; ji simbolinė, o vietos pareigūnai ją vadina propaganda. Balionų kontrabanda laikoma įprasta kontrabanda."
+ },
+ {
+  "key": "2026-12-23|threats",
+  "date": "2026-12-23",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 0,
+  "note": "Nuo vakar naujų nerasta."
  }
 ]

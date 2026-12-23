@@ -3248,5 +3248,55 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "Pranešė „Reform.news“, remdamasis Baltarusijos muitine; Lenkijos vidaus reikalų ministerija gruodžio pradžioje paskelbė reglamento projektą.",
   "analysis": "Žingsnis ekonominis, tačiau jis taip pat rodo, kad Varšuva Baltarusijos sieną laiko pakankamai stabilia eismui plėsti, nors buferinę zoną išlaiko iki vasario pabaigos. Tai kontrastuoja su griežtesne Lietuvos linija dėl Baltarusijos pasienio punktų."
+ },
+ {
+  "key": "2026-12-23|property-ban",
+  "date": "2026-12-23",
+  "order": 1,
+  "title": "Lietuva draudžia rusams ir baltarusiams įsigyti turtą prie strateginių objektų",
+  "summary": "Gruodžio 22 d. Lietuvos Seimas 88 balsais prieš 0, 4 susilaikius, uždraudė Rusijos ir Baltarusijos piliečiams įsigyti nekilnojamąjį turtą prie strateginių ar karinių objektų – dabar ir turintiems leidimą nuolat gyventi bei jų valdomoms bendrovėms. Savininkams ir paveldėtojams daroma išimtis. Įstatymas taip pat riboja su represijomis ar invazija į Ukrainą susijusių asmenų kultūrinę ir švietėjišką veiklą. Jis įsigalios 2027 m. sausio 1 d., kai jį pasirašys prezidentas.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Pranešė AFP (per „Arab News“); užsienio reikalų ministras Kęstutis Budrys komentavo X. Projektas svarstytas nuo vasaros.",
+  "analysis": "Tai gynybinis žingsnis prieš Lietuvos grėsmių vertinime aprašytą šnipinėjimo riziką, o ne atsakas į naują incidentą. Jo poveikis priklausys nuo to, kaip bus nubrėžtos strateginės zonos; ankstesni duomenys rodė, kad beveik 3 000 Rusijos ir Baltarusijos piliečių, gyvenančių Lietuvoje, įsigijo turto 10 km spinduliu nuo ypatingos svarbos objektų."
+ },
+ {
+  "key": "2026-12-23|soviet-flag",
+  "date": "2026-12-23",
+  "order": 2,
+  "title": "Sovietinė vėliava prie Karaliaučiaus srities sienos ir Ukrainos vėliavos atsakui",
+  "summary": "Gruodžio 22 d. LRT pranešė, kad Rusijos pusėje priešais Lietuvos miestelį Vištytį iškelta sovietinė vėliava, matoma iš didžiosios miestelio dalies. Gyventojai atsakė iškabindami Ukrainos vėliavas. Vietos seniūnas tai pavadino propaganda ir hibridinio karo forma, bet sakė, kad gyventojams daugiausia juokinga. Vėliava ten retkarčiais iškeliama nuo tada, kai maždaug prieš dvejus metus buvo pastatytas stiebas.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "LRT pranešimas su viešai kalbėjusiu vietos pareigūnu; pakartojo „Chartija 97“. Rusijos komentaro nerasta.",
+  "analysis": "Simbolinė provokacija, panaši į „Wagner“ vėliavą, kurią Rusijos pasieniečiai kadaise iškėlė prie Narvos. Ji rodo informacinį spaudimą pasienyje, o ne karinę veiklą, ir neturėtų būti laikoma eskalavimo ženklu."
+ },
+ {
+  "key": "2026-12-23|kaliningrad-evidence",
+  "date": "2026-12-23",
+  "order": 3,
+  "title": "Karaliaučiaus sritis: skrydžiai tikri, armijos dar nematyti",
+  "summary": "Gruodžio 22 d. naujų duomenų apie Rusijos karinius skrydžius į Karaliaučiaus sritį nepasirodė. ABC ir kitų aiškinamieji straipsniai kartoja AFP skaičiavimą – mažiausiai 24 skrydžiai gruodį – ir cituoja Baltijos saugumo analitiką, manantį, kad Rusija tyčia leido pamatyti savo transporto orlaivius. ISW nerado nieko reikšmingo Baltarusijoje, o anksčiau cituodavo Estijos žvalgybą, kad perdislokavimai į Karaliaučiaus sritį atitinka ankstesnius metus.",
+  "evidence": "Analizė",
+  "corroboration": "AFP skrydžių duomenys; gruodžio 20 ir 22 d. ISW apžvalgos; ABC aiškinamasis straipsnis. Ukrainos teiginys apie planuojamą 40 000 karių armiją remiasi jos karine žvalgyba ir nepriklausomai nepatvirtintas.",
+  "analysis": "Atotrūkis tarp patvirtintų skrydžių ir teigiamo karių telkimo išlieka didelis. Laipsniškas stiprinimas tikėtinas ir vertas stebėti, tačiau šiandienos įrodymai nerodo, kad Rusijos pajėgos būtų atlaisvinamos iš Ukrainos Baltijos krypčiai."
+ },
+ {
+  "key": "2026-12-23|finland-wedge",
+  "date": "2026-12-23",
+  "order": 4,
+  "title": "Rusijos žiniasklaida naudoja Suomiją, kad pavaizduotų Estiją kaip neatsakingą sąjungininkę",
+  "summary": "Estijos stebėsenos svetainė „Propastop“ praneša, kad Rusijos leidiniai – pradedant „Baltnews“ gruodžio 18 d., o gruodžio 20 d. ir RIA „Novosti“, „Izvestija“ bei kiti – skleidė teiginį, kad Suomijos prezidentas paprašė Estijos prezidento sutramdyti užsienio politikos atstovus. Teiginys kilo iš Estijos spaudos diskusijos ir nepatvirtintas; Rusijos žiniasklaida jį pateikė kaip faktą ir susiejo su sienos uždarymu.",
+  "evidence": "Analizė",
+  "corroboration": "„Propastop“ analizė, cituojanti Rusijos straipsnius; joks Suomijos ar Estijos pareigūnas tariamo priekaišto nepatvirtino.",
+  "analysis": "Šis modelis – Suomiją vaizduoti kaip protingą, o Baltijos šalis kaip radikalias – atitinka ilgalaikes Rusijos pastangas suskaldyti regioną, kurias aprašo Lietuvos grėsmių vertinimas. Pats teiginys nepatikrintas; klaidinanti dalis – jo pavertimas įrodymu, kad Estija izoliuota."
+ },
+ {
+  "key": "2026-12-23|balloons-arrests",
+  "date": "2026-12-23",
+  "order": 5,
+  "title": "Balionų kontrabanda: suėmimai Vilniuje ir siekis pratęsti sankcijas Baltarusijai ilgesniam laikui",
+  "summary": "Gruodžio 21 d. Lietuvos pasieniečiai Vilniuje sustabdė automobilį su 1 500 pakelių baltarusiškų cigarečių ir suėmė tris Lietuvos piliečius, įtariamus balionų siuntų surinkimu; perimti dar du balionų kroviniai. Tą pačią dieną užsienio reikalų ministras Kęstutis Budrys sakė, kad Lietuva per pirmininkavimą ES sieks pratęsti sankcijas Baltarusijai, įskaitant kalio trąšoms, galbūt iš karto iki 36 mėnesių.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Pasieniečių pranešimas, apie kurį pranešė „Reform.news“; Budrio pastabos – per LRT ir LB.ua.",
+  "analysis": "Suėmimai atsako į premjero skundą, kad surinkėjai Lietuvos viduje palaiko šią prekybą. Balionų skaičius – maždaug trečdalis 2025 m., todėl problema nuolatinė, o ne auganti; ar jai vadovauja Minskas, lieka neįrodyta."
  }
 ]

@@ -1923,5 +1923,60 @@
   "conflict": "The Commission has published nothing. Under the existing crisis regulation, states facing instrumentalisation can already apply some derogations.",
   "verdict": "Unconfirmed",
   "verdict_note": "Plausible given earlier Commission statements, but the text and its safeguards are unknown."
+ },
+ {
+  "key": "2026-12-23|forced-relocation",
+  "date": "2026-12-23",
+  "order": 1,
+  "claim": "The EU Migration Pact forces the Baltic states to accept migrants from other EU countries",
+  "claimed_by": "Social media posts and some politicians in the region",
+  "evidence": "Unverified claim",
+  "conflict": "Each state decides which kind of support it gives, the Council says. Lithuania will pay for 2027, Estonia is exempt, and Latvia voted against the pool.",
+  "verdict": "False",
+  "verdict_note": "Contributing is an obligation for states without an exemption, but taking people is only one way to do it."
+ },
+ {
+  "key": "2026-12-23|eu-shifting",
+  "date": "2026-12-23",
+  "order": 2,
+  "claim": "Other EU countries are shifting their own migrants onto the Baltic states",
+  "claimed_by": "A concern often raised in public debate in the region",
+  "evidence": "Analysis",
+  "conflict": "Known returns concern people who entered through a Baltic state or sought asylum there. Latvia says the resulting burden is real and that the EU underrates it.",
+  "verdict": "Unsupported",
+  "verdict_note": "No plan or case of this kind was found; full transfer figures for the Baltic states are not published regularly."
+ },
+ {
+  "key": "2026-12-23|emergency-needed",
+  "date": "2026-12-23",
+  "order": 3,
+  "claim": "Latvia must declare an emergency to turn its asylum centres into closed facilities quickly",
+  "claimed_by": "Interior minister Jānis Dombrava",
+  "evidence": "Official statement",
+  "conflict": "The justice ministry says the emergency is not justified and raises rights concerns; the finance ministry warns of repaying EU funds. The government postponed the decision on 22 December.",
+  "verdict": "Disputed",
+  "verdict_note": "The government will review the plan by 12 January; both positions stand."
+ },
+ {
+  "key": "2026-12-23|latvia-border-calm",
+  "date": "2026-12-23",
+  "order": 4,
+  "claim": "Latvia's border with Belarus has calmed enough to end the joint operation Vilkatis",
+  "claimed_by": "Latvia's border guard chief Guntis Pujāts; interior minister Jānis Dombrava",
+  "evidence": "Official statement",
+  "conflict": "The interior ministry says pressure remains high and has extended the stricter border regime to mid-2027. Attempts returned briefly on 20 December.",
+  "verdict": "Contested",
+  "verdict_note": "Numbers are far lower than in summer, and the government keeps the legal regime as insurance."
+ },
+ {
+  "key": "2026-12-23|eu-suspend-asylum",
+  "date": "2026-12-23",
+  "order": 5,
+  "claim": "The EU will let member states suspend asylum applications when migration is instrumentalised",
+  "claimed_by": "ANSA, citing an unnamed EU source",
+  "evidence": "Anonymous sources",
+  "conflict": "The Commission has published nothing. Under the existing crisis regulation, states facing instrumentalisation can already apply some derogations.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Plausible given earlier Commission statements, but the text and its safeguards are unknown."
  }
 ]

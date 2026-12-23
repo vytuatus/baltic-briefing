@@ -3248,5 +3248,55 @@
   "evidence": "Official statement",
   "corroboration": "Reported by Reform.news citing Belarusian customs; Poland's interior ministry had published a draft regulation in early December.",
   "analysis": "The step is economic, but it also shows Warsaw judges the Belarus border stable enough to widen traffic, even as it keeps its buffer zone until late February. It contrasts with Lithuania's harder line on Belarus crossings."
+ },
+ {
+  "key": "2026-12-23|property-ban",
+  "date": "2026-12-23",
+  "order": 1,
+  "title": "Lithuania bans Russians and Belarusians from buying property near strategic sites",
+  "summary": "Lithuania's parliament voted 88 to 0, with four abstentions, on 22 December to bar Russian and Belarusian nationals from buying property near strategic or military sites, now including those with permanent residence and companies they control. Owners and heirs are exempt. The law also limits cultural and educational activities of people linked to repression or the invasion of Ukraine. It takes effect on 1 January 2027 once the president signs it.",
+  "evidence": "Official statement",
+  "corroboration": "Reported by AFP (via Arab News); Foreign Minister Kęstutis Budrys commented on X. The bill had been debated since the summer.",
+  "analysis": "This is a defensive step against the espionage risk that Lithuania's threat assessment describes, not a response to a new incident. Its effect depends on how the strategic zones are drawn; earlier figures showed nearly 3,000 Russian and Belarusian residents had bought property within 10 km of critical sites."
+ },
+ {
+  "key": "2026-12-23|soviet-flag",
+  "date": "2026-12-23",
+  "order": 2,
+  "title": "A Soviet flag at the Kaliningrad border, and Ukrainian flags in reply",
+  "summary": "LRT reported on 22 December that a Soviet flag had been raised on the Russian side of the border opposite the Lithuanian town of Vištytis, visible from most of the town. Residents answered by hanging Ukrainian flags. The head of the local administration called it propaganda and a form of hybrid warfare, but said locals mostly find it funny. A flag has been flown there from time to time since a flagpole went up about two years ago.",
+  "evidence": "Official statement",
+  "corroboration": "LRT report with an on-the-record local official; repeated by Charter 97. No Russian comment found.",
+  "analysis": "A symbolic provocation, similar to the Wagner flag Russian border guards once raised near Narva. It shows information pressure along the border, not military activity, and should not be read as a sign of escalation."
+ },
+ {
+  "key": "2026-12-23|kaliningrad-evidence",
+  "date": "2026-12-23",
+  "order": 3,
+  "title": "Kaliningrad: the flights are real, the army is not yet in sight",
+  "summary": "No new data on Russian military flights to Kaliningrad appeared on 22 December. Explainers by ABC and others repeat AFP's count of at least 24 flights in December and quote a Baltic security analyst who believes Russia let its transport aircraft be seen on purpose. ISW found nothing significant in Belarus, and earlier cited Estonian intelligence that redeployments into Kaliningrad match earlier years.",
+  "evidence": "Analysis",
+  "corroboration": "AFP flight data; ISW updates of 20 and 22 December; ABC explainer. Ukraine's claim of a planned 40,000-strong army rests on its military intelligence and has not been independently confirmed.",
+  "analysis": "The gap between confirmed flights and the claimed troop build-up remains wide. A gradual reinforcement is plausible and worth watching, but today's evidence does not show Russian forces being freed from Ukraine for the Baltic direction."
+ },
+ {
+  "key": "2026-12-23|finland-wedge",
+  "date": "2026-12-23",
+  "order": 4,
+  "title": "Russian media use Finland to cast Estonia as a reckless ally",
+  "summary": "The Estonian monitoring site Propastop reports that Russian outlets, starting with Baltnews on 18 December and followed by RIA Novosti, Izvestia and others on 20 December, spread a claim that Finland's president had asked Estonia's to rein in its foreign-policy spokespeople. The claim came out of an Estonian press debate and has not been confirmed; Russian coverage presented it as fact and tied it to the border closure.",
+  "evidence": "Analysis",
+  "corroboration": "Propastop analysis citing the Russian articles; no Finnish or Estonian official has confirmed the alleged rebuke.",
+  "analysis": "The pattern, presenting Finland as reasonable and the Baltic states as radical, fits Russia's long effort to split the region that Lithuania's threat assessment describes. The underlying claim is unverified; the misleading part is turning it into proof that Estonia is isolated."
+ },
+ {
+  "key": "2026-12-23|balloons-arrests",
+  "date": "2026-12-23",
+  "order": 5,
+  "title": "Balloon smuggling: arrests in Vilnius and a push for longer Belarus sanctions",
+  "summary": "Lithuanian border guards stopped a car in Vilnius on 21 December with 1,500 packs of Belarusian cigarettes and arrested three Lithuanian citizens on suspicion of collecting balloon shipments; two more balloon loads were intercepted. The same day, Foreign Minister Kęstutis Budrys said Lithuania will use its EU presidency to seek an extension of sanctions on Belarus, including on potash, possibly for up to 36 months at once.",
+  "evidence": "Official statement",
+  "corroboration": "Border guard statement reported by Reform.news; Budrys' remarks reported by LRT and LB.ua.",
+  "analysis": "The arrests address the prime minister's complaint that collectors inside Lithuania keep the trade alive. Balloon numbers are about a third of 2025's, so the issue is persistent rather than growing; whether Minsk directs it remains unproven."
  }
 ]

@@ -1438,5 +1438,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "Naujai plintančių nėra: šiandien kaip „Melaginga“ įvertintas teiginys sklando seniai ir buvo įskaičiuotas anksčiau."
+ },
+ {
+  "key": "2026-12-23|organised",
+  "date": "2026-12-23",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie lydimą grupę, migrantų kontrabandos transporto priemonę, tunelį ar pasienio įrangos pažeidimą pirmą kartą nepranešta."
+ },
+ {
+  "key": "2026-12-23|measures",
+  "date": "2026-12-23",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 1,
+  "note": "Viena: gruodžio 22 d. Latvija pratęsė sustiprintą pasienio režimą savo pasienio su Baltarusija teritorijose iki 2027 m. birželio 30 d."
+ },
+ {
+  "key": "2026-12-23|eu",
+  "date": "2026-12-23",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "Nėra: 2027 m. solidarumo fondo oficialus priėmimas vis dar nepatvirtintas, o pranešamas nepaprastosios padėties mechanizmas nepasiūlytas."
+ },
+ {
+  "key": "2026-12-23|transfers",
+  "date": "2026-12-23",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie atvejį, planą ar susitarimą siųsti migrantus į Baltijos šalį pirmą kartą nepranešta."
+ },
+ {
+  "key": "2026-12-23|claims",
+  "date": "2026-12-23",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "Naujai plintančių nėra: šiandien kaip „Melaginga“ įvertintas teiginys sklando seniai ir buvo įskaičiuotas anksčiau."
  }
 ]

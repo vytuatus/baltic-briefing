@@ -7720,5 +7720,148 @@
   "trend": "Unchanged",
   "note": "No reports of equipment trains moving toward Baltic borders. Reported deliveries to Kaliningrad are by air; absence of reports on rail is not proof that none take place.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-23|troops",
+  "date": "2026-12-23",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Troop movements toward Baltic borders",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of Russian ground forces massing near the Baltic states, Poland or Finland. Estonian military intelligence says this winter's transfers into Kaliningrad match earlier years.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-23|kaliningrad",
+  "date": "2026-12-23",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Kaliningrad activity",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new data since AFP's count of at least 24 Russian military flights to and from Kaliningrad in December, against six to nine a month earlier in the year. A Baltic security analyst quoted by ABC says Russia let its large transport aircraft be seen on purpose. What the flights carry is still unknown.",
+  "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-23|belarus",
+  "date": "2026-12-23",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Belarus activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "ISW's 22 December update reports nothing significant on Russian military presence in Belarus. Smuggling balloons from Belarus continue (see border pressure).",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-23|exercises",
+  "date": "2026-12-23",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Announced exercises",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new exercise announced near Baltic borders. Union Shield 2027 still has no published dates or locations.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-23|gps",
+  "date": "2026-12-23",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS jamming and spoofing",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new single incident reported. Monitoring for November and early December shows a constant core of jamming over the Gulf of Finland, Kaliningrad and the Baltic states, from transmitters in Russia and Belarus.",
+  "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-23|airspace",
+  "date": "2026-12-23",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Airspace violations and drones",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No violation reported in the Baltic states, Poland or Finland since yesterday.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-23|sabotage",
+  "date": "2026-12-23",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotage incidents",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new case first reported since yesterday. The Polish-Latvian case announced on 21 December, in which the GRU allegedly ordered an arson in Riga and a planned arson in Gdańsk, remains the latest; the suspects have not been tried.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-23|border",
+  "date": "2026-12-23",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Border pressure from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Lithuanian border guards arrested three Lithuanian citizens in Vilnius on 21 December with 1,500 packs of Belarusian cigarettes and intercepted two more balloon loads; 213 balloon shipments have been caught this year, against 635 in 2025. On the Russian side of the Kaliningrad border at Vištytis, a Soviet flag was raised; locals answered with Ukrainian flags. Latvia extended its reinforced Belarus border regime to 30 June 2027.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-23|rhetoric",
+  "date": "2026-12-23",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Official Russian rhetoric",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new explicit threat against NATO or the Baltic states found since yesterday. The foreign ministry's line of 18 December, that Britain and others want to make the Baltic Sea a NATO zone of dominance, and Putin's dismissal of attack warnings as nonsense remain the Kremlin's message.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-23|mobilization",
+  "date": "2026-12-23",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilization and reservist call-ups",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No mobilization decree and no decree yet found on reservist training in 2027; the 2026 one was signed on 8 December 2025 and the special reservist decree on 30 December 2025. Absence of reports is not proof that no decision has been made.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-23|hospitals",
+  "date": "2026-12-23",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Field hospitals and hospital beds",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new information about Russia. The September report of 16,000–20,000 extra military beds near the Baltic states remains a single, anonymous-source claim. Absence of reporting is not proof of absence.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-12-23|blood",
+  "date": "2026-12-23",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Blood supplies",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No public reporting of blood supplies moved toward Baltic borders. Absence of reporting is not proof of absence: this sign usually surfaces late, through Western officials.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-23|rail",
+  "date": "2026-12-23",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Rail transport toward the Baltic direction",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No reports of equipment trains moving toward Baltic borders. Reported deliveries to Kaliningrad are by air; absence of reports on rail is not proof that none take place.",
+  "evidence": "Analysis"
  }
 ]
