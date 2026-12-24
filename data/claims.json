@@ -3760,5 +3760,60 @@
   "conflict": "Minsk denies involvement. Lithuania's latest arrests target collectors inside Lithuania, which the prime minister says keep the trade going.",
   "verdict": "Unconfirmed",
   "verdict_note": "Toleration by Minsk is plausible given the scale, but no public evidence shows state direction."
+ },
+ {
+  "key": "2026-12-24|finland-origin",
+  "date": "2026-12-24",
+  "order": 1,
+  "claim": "The object shot down over Finland was a Ukrainian drone or missile that strayed off course",
+  "claimed_by": "An unnamed official source quoted by Helsingin Sanomat; former Finnish defence minister Antti Kaikkonen; military analyst Emil Kastehelmi",
+  "evidence": "Anonymous sources",
+  "conflict": "Officials on the record refuse to say whose it was and rule nothing out. Analyst Charly Salonius-Pasternak believes it was Russian and doubts a lone stray Ukrainian drone. The timing matches Russia's report of a Ukrainian missile over Lake Ladoga.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Plausible given the Ladoga report and the March–April precedents, but unproven until the wreckage is examined."
+ },
+ {
+  "key": "2026-12-24|ladoga-missile",
+  "date": "2026-12-24",
+  "order": 2,
+  "claim": "Russian air defences destroyed a Ukrainian missile over Lake Ladoga on 23 December",
+  "claimed_by": "Leningrad region governor Alexander Drozdenko and his information committee",
+  "evidence": "Official statement",
+  "conflict": "Ukraine has not commented and the missile type is unknown. If the object later shot down over Finland was the same weapon, it was not destroyed over Ladoga.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A single-side claim with no imagery; the link to the Finnish incident is open."
+ },
+ {
+  "key": "2026-12-24|freiburg-russia",
+  "date": "2026-12-24",
+  "order": 3,
+  "claim": "The two men arrested near Freiburg were acting for Russian intelligence",
+  "claimed_by": "Bild",
+  "evidence": "Anonymous sources",
+  "conflict": "Police say the motive is under investigation and only that Russian involvement cannot be ruled out. No charge of acting for a foreign power has been announced.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Fits earlier GRU proxy cases, but no official attribution yet."
+ },
+ {
+  "key": "2026-12-24|sabotage-2027",
+  "date": "2026-12-24",
+  "order": 4,
+  "claim": "Russian sabotage, cyberattacks and hybrid operations in Europe will grow in 2027",
+  "claimed_by": "British and Danish intelligence assessments, as reported by LB.ua",
+  "evidence": "Official statement",
+  "conflict": "No contradiction among Western services; Russia denies running sabotage. The Danish report's mention of planned targeted killings has no public detail.",
+  "verdict": "Likely",
+  "verdict_note": "Consistent with the 2026 trend recorded by Lithuanian, Latvian and Polish services; the killings element is unverified."
+ },
+ {
+  "key": "2026-12-24|c14",
+  "date": "2026-12-24",
+  "order": 5,
+  "claim": "Russia plans an army of more than 40,000 troops in Kaliningrad",
+  "claimed_by": "President Zelensky, citing Ukrainian military intelligence",
+  "evidence": "Unverified claim",
+  "conflict": "Estonian intelligence sees routine movements; ISW judges Russia very likely lacks 40,000 spare combat troops; Russia kept its forces engaged in Ukraine up to the Christmas truce.",
+  "verdict": "Disputed",
+  "verdict_note": "No new evidence today; a plan may exist on paper, but nothing shows such forces arriving."
  }
 ]

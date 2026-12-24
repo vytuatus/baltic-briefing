@@ -3760,5 +3760,60 @@
   "conflict": "Minskas dalyvavimą neigia. Naujausi Lietuvos suėmimai nukreipti prieš surinkėjus Lietuvos viduje, kurie, pasak premjero, palaiko šią prekybą.",
   "verdict": "Unconfirmed",
   "verdict_note": "Atsižvelgiant į mastą, Minsko toleravimas tikėtinas, tačiau jokie vieši įrodymai nerodo valstybės vadovavimo."
+ },
+ {
+  "key": "2026-12-24|finland-origin",
+  "date": "2026-12-24",
+  "order": 1,
+  "claim": "Virš Suomijos numuštas objektas buvo nuo kurso nuklydęs Ukrainos dronas ar raketa",
+  "claimed_by": "Neįvardytas pareigūnas, cituojamas „Helsingin Sanomat“; buvęs Suomijos gynybos ministras Antti Kaikkonenas; karinis analitikas Emilis Kastehelmi",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Viešai kalbantys pareigūnai atsisako pasakyti, kam jis priklausė, ir nieko neatmeta. Analitikas Charly Salonius-Pasternakas mano, kad jis buvo rusiškas, ir abejoja dėl pavienio nuklydusio Ukrainos drono. Laikas sutampa su Rusijos pranešimu apie Ukrainos raketą virš Ladogos ežero.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Tikėtina atsižvelgiant į Ladogos pranešimą ir kovo–balandžio precedentus, tačiau neįrodyta, kol neištirtos nuolaužos."
+ },
+ {
+  "key": "2026-12-24|ladoga-missile",
+  "date": "2026-12-24",
+  "order": 2,
+  "claim": "Gruodžio 23 d. Rusijos oro gynyba sunaikino Ukrainos raketą virš Ladogos ežero",
+  "claimed_by": "Leningrado srities gubernatorius Aleksandras Drozdenka ir jo informacijos komitetas",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Ukraina nekomentavo, raketos tipas nežinomas. Jei vėliau virš Suomijos numuštas objektas buvo tas pats ginklas, virš Ladogos jis nebuvo sunaikintas.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Vienos pusės teiginys be vaizdų; ryšys su Suomijos incidentu neaiškus."
+ },
+ {
+  "key": "2026-12-24|freiburg-russia",
+  "date": "2026-12-24",
+  "order": 3,
+  "claim": "Du netoli Freiburgo suimti vyrai veikė Rusijos žvalgybos naudai",
+  "claimed_by": "„Bild“",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Policija sako, kad motyvas tiriamas, ir tik tai, kad Rusijos dalyvavimo atmesti negalima. Kaltinimas dėl veikimo užsienio valstybės naudai nepaskelbtas.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Atitinka ankstesnes GRU tarpininkų bylas, tačiau oficialaus priskyrimo kol kas nėra."
+ },
+ {
+  "key": "2026-12-24|sabotage-2027",
+  "date": "2026-12-24",
+  "order": 4,
+  "claim": "2027 m. Rusijos sabotažo, kibernetinių atakų ir hibridinių operacijų Europoje daugės",
+  "claimed_by": "Didžiosios Britanijos ir Danijos žvalgybų vertinimai, kaip pranešė LB.ua",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Vakarų tarnybos viena kitai neprieštarauja; Rusija neigia vykdanti sabotažą. Danijos ataskaitoje minimų planuojamų tikslinių nužudymų viešų detalių nėra.",
+  "verdict": "Likely",
+  "verdict_note": "Atitinka Lietuvos, Latvijos ir Lenkijos tarnybų užfiksuotą 2026 m. tendenciją; nužudymų dalis nepatikrinta."
+ },
+ {
+  "key": "2026-12-24|c14",
+  "date": "2026-12-24",
+  "order": 5,
+  "claim": "Rusija planuoja Karaliaučiaus srityje daugiau nei 40 000 karių armiją",
+  "claimed_by": "Prezidentas Zelenskis, remdamasis Ukrainos karine žvalgyba",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Estijos žvalgyba mato įprastus judėjimus; ISW vertina, kad Rusijai labai tikėtina trūksta 40 000 laisvų kovinių karių; Rusija savo pajėgas laikė įsipareigojusias Ukrainoje iki pat Kalėdų paliaubų.",
+  "verdict": "Disputed",
+  "verdict_note": "Šiandien naujų įrodymų nėra; planas popieriuje gali egzistuoti, tačiau niekas nerodo, kad tokios pajėgos atvyksta."
  }
 ]

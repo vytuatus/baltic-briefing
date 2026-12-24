@@ -2198,5 +2198,45 @@
   "metric": "Official Russian threats",
   "value": 0,
   "note": "Nuo vakar naujų nerasta."
+ },
+ {
+  "key": "2026-12-24|airspace",
+  "date": "2026-12-24",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 1,
+  "note": "Vienas: nepilotuojamas objektas, kirtęs Suomijos rytinę sieną ir gruodžio 23 d. numuštas virš centrinės Suomijos; jo savininkas nepatvirtintas. Prie Lenkijos perimtas Su-24MR į Lenkijos oro erdvę neįskrido ir neįskaičiuojamas."
+ },
+ {
+  "key": "2026-12-24|sabotage",
+  "date": "2026-12-24",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "Oficialiai su Rusija susietų nėra: apie suėmimus Freiburge dėl padegimo plano pirmą kartą pranešta gruodžio 22 d., jie neįskaičiuojami, nes Vokietijos institucijos jų nepriskyrė; tik „Bild“ įtariamuosius vadina Rusijos šnipais."
+ },
+ {
+  "key": "2026-12-24|jamming",
+  "date": "2026-12-24",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 0,
+  "note": "Naujo oficialaus ar didelės žiniasklaidos pranešimo apie konkretų GNSS trikdžių incidentą nerasta."
+ },
+ {
+  "key": "2026-12-24|border",
+  "date": "2026-12-24",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "Nuo vakar prie Baltijos šalių, Lenkijos ar Suomijos sienų su Rusija ar Baltarusija naujų nėra; Suomijos objektas įskaičiuotas kaip oro erdvės incidentas."
+ },
+ {
+  "key": "2026-12-24|threats",
+  "date": "2026-12-24",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 0,
+  "note": "Nuo vakar naujų nerasta."
  }
 ]

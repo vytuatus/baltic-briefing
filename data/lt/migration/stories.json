@@ -1578,5 +1578,45 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "Pranešė LRT ir LB.ua.",
   "analysis": "Tai sieja migracijos klausimą su platesniu spaudimu Minskui. Ar kitos valstybės narės sutiks su ilgesniu pratęsimu, neaišku, o kai kurios svarstė švelninti kalio taisykles; dabartinės sankcijos galioja iki 2027 m. vasario pabaigos."
+ },
+ {
+  "key": "2026-12-24|tusk-control",
+  "date": "2026-12-24",
+  "order": 1,
+  "title": "Tuskas: Lenkija suvaldė Baltarusijos sieną",
+  "summary": "Gruodžio 23 d. lankydamasis pasieniečių poste Mielnike, premjeras Donaldas Tuskas sakė, kad Lenkija suvaldė Minsko 2021 m. pradėtą migracijos krizę. Lenkijos duomenimis, nuo sausio 1 d. iki lapkričio 24 d. užfiksuoti 482 bandymai kirsti sieną, palyginti su beveik 29 400 per tą patį 2025 m. laikotarpį; jis tai siejo su plieniniu barjeru, dronais, kameromis ir pareigūnais. Lenkijos prieglobsčio ribojimas pasienyje, atnaujintas lapkritį, lieka.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Premjero pareiškimas ir vidaus reikalų ministerijos duomenys, apie kuriuos pranešė „Brussels Signal“ ir „Ukrainska pravda“.",
+  "analysis": "Sumažėjimas tikras ir didelis, tačiau jis rodo tiek pat perkėlimą, kiek sėkmę: per tuos pačius metus Latvija sustabdė daugiau nei 13 000 bandymų. Lenkijos teiginys susijęs su jos pačios siena, o ne su visu maršrutu, o žmogaus teisių organizacijos ginčija prieglobsčio ribojimą, lėmusį dalį rezultato."
+ },
+ {
+  "key": "2026-12-24|pool-adopted",
+  "date": "2026-12-24",
+  "order": 2,
+  "title": "Pataisa: ES 2027 m. solidarumo fondas priimtas gruodžio 15 d.",
+  "summary": "Tarybos dokumentai rodo, kad įgyvendinimo sprendimas, kuriuo sukuriamas 2027 m. solidarumo fondas, ir sprendimas, leidžiantis reikšmingą migracijos spaudimą patiriančioms valstybėms sumažinti savo įnašus, gruodžio 15 d. Bendrųjų reikalų taryboje priimti be diskusijų kaip „A“ punktai. Ministrai politinį susitarimą pasiekė gruodžio 3 d. Slovakija balsavo prieš ir pridėjo pareiškimą, prieštaraujantį tam, kaip įskaitomos ankstesnės pastangos.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Tarybos darbotvarkės ir rezultatų dokumentai, Tarybos darbą stebinti svetainė ir Ispanijos migracijos portalas.",
+  "analysis": "Ši apžvalga nuo gruodžio 15 d. rašė, kad fondas laukia oficialaus priėmimo, ir tai buvo klaida. Sprendime Baltijos šalims niekas nesikeičia: Lietuva 2027 m. moka, Estija atleista, o Latvija fondui prieštaravo."
+ },
+ {
+  "key": "2026-12-24|lt-presidency",
+  "date": "2026-12-24",
+  "order": 3,
+  "title": "Lietuvos pirmininkavimas ES pirmiausia akcentuos sienas ir grąžinimus",
+  "summary": "„Agence Europe“ duomenimis, 2027 m. sausio 1 d. ES Tarybai pradėsianti pirmininkauti Lietuva planuoja pirmenybę teikti stipresnėms išorės sienoms, Šengeno erdvės atsparumui neteisėtai migracijai ir hibridinėms grėsmėms, griežtesnėms vizų taisyklėms ir daugiau grąžinimų, taip pat stebėti, kaip migracijos ir prieglobsčio paktas veikia praktiškai.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Pirmininkavimo programa, kaip apibendrino „Agence Europe“.",
+  "analysis": "Pirmininkavimas šešis mėnesius suteikia Vilniui daugiau įtakos ES darbotvarkei, įskaitant tai, kaip tvarkoma instrumentalizuota migracija iš Baltarusijos. Jis nesuteikia Lietuvai galios keisti savo solidarumo įsipareigojimų, kurie 2027 m. nustatyti gruodį."
+ },
+ {
+  "key": "2026-12-24|latvia-reasons",
+  "date": "2026-12-24",
+  "order": 4,
+  "title": "Latvija paaiškina, kodėl išlaiko griežtesnį pasienio režimą",
+  "summary": "Pratęsdama sustiprintą režimą pasienyje su Baltarusija iki 2027 m. birželio 30 d., Latvijos Vyriausybė sakė, kad metų pabaigoje neteisėtos migracijos spaudimas sumažėjo, tačiau nurodė sienos kirtimui naudojamus tunelius ir agresyvų elgesį su pasieniečiais kaip ženklus, kad Baltarusijos hibridinė kampanija tęsiasi. Bandymų sumažėjo nuo maždaug 2 400 gegužę iki mažiau nei 1 000 spalį.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Vyriausybės ir vidaus reikalų ministerijos pareiškimai, apie kuriuos pranešė „Jauns.lv“ ir „Brussels Signal“.",
+  "analysis": "Pačios Vyriausybės argumentai atitinka duomenis: bandymų mažiau, bet režimas išlaikomas kaip draudimas. Žiniasklaida, rašanti apie rekordinius metus Latvijai, tiksli dėl metų sumos, bet ne dėl tendencijos nuo rugpjūčio."
  }
 ]

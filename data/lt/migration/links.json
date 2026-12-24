@@ -4255,5 +4255,122 @@
   "perspective": "Russian independent",
   "title": "Finland Extends Russian Border Closure for Another 2 Years",
   "url": "https://www.themoscowtimes.com/2026/11/26/finland-extends-russian-border-closure-for-another-2-years-a812386"
+ },
+ {
+  "key": "2026-12-24|l1",
+  "date": "2026-12-24",
+  "topic": "Lenkijos siena su Baltarusija",
+  "outlet": "Brussels Signal",
+  "perspective": "US and international",
+  "title": "Poland all but halts illegal crossings from Belarus as pressure shifts to Latvia",
+  "url": "https://brusselssignal.eu/2026/12/poland-all-but-halts-illegal-crossings-from-belarus-as-pressure-shifts-to-latvia/"
+ },
+ {
+  "key": "2026-12-24|l2",
+  "date": "2026-12-24",
+  "topic": "Lenkijos siena su Baltarusija",
+  "outlet": "News Minimalist (Ukrainska Pravda)",
+  "perspective": "Ukrainian",
+  "title": "Poland regains control of Belarus border migration crisis, says Tusk",
+  "url": "https://www.newsminimalist.com/articles/poland-regains-control-of-belarus-border-migration-crisis-says-tusk-4698e95b"
+ },
+ {
+  "key": "2026-12-24|l3",
+  "date": "2026-12-24",
+  "topic": "ES solidarumo fondas",
+  "outlet": "Council of the EU",
+  "perspective": "EU institutions",
+  "title": "Council Implementing Decision on the establishment of the Annual Solidarity Pool for 2027 (document 16894/26)",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16894-2026-INIT/en/pdf"
+ },
+ {
+  "key": "2026-12-24|l4",
+  "date": "2026-12-24",
+  "topic": "ES solidarumo fondas",
+  "outlet": "Council of the EU",
+  "perspective": "EU institutions",
+  "title": "Statements on the Annual Solidarity Pool for 2027 (document 16857/26 ADD 2)",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16857-2026-ADD-2/en/pdf"
+ },
+ {
+  "key": "2026-12-24|l5",
+  "date": "2026-12-24",
+  "topic": "ES solidarumo fondas",
+  "outlet": "EuropeScope",
+  "perspective": "EU institutions",
+  "title": "General Affairs Council, 15 December 2026: Agenda and Votes",
+  "url": "https://www.europescope.eu/council/meetings/2026-12-15-gac"
+ },
+ {
+  "key": "2026-12-24|l6",
+  "date": "2026-12-24",
+  "topic": "ES solidarumo fondas",
+  "outlet": "InfoMigrants",
+  "perspective": "US and international",
+  "title": "EU agrees 2027 'solidarity pool,' as paying is preferred to accepting asylum seekers",
+  "url": "https://www.infomigrants.net/en/post/75119/eu-agrees-2027-solidarity-pool-as-paying-is-preferred-to-accepting-asylum-seekers"
+ },
+ {
+  "key": "2026-12-24|l7",
+  "date": "2026-12-24",
+  "topic": "Lietuvos pirmininkavimas ES",
+  "outlet": "Agence Europe",
+  "perspective": "US and international",
+  "title": "Lithuania seeks to prioritise EU external border security and returning irregular migrants",
+  "url": "https://agenceurope.eu/en/bulletin/article/14008/4/lithuania-seeks-to-prioritise-eu-external-border-security-and-returning-irregular-migrants"
+ },
+ {
+  "key": "2026-12-24|l8",
+  "date": "2026-12-24",
+  "topic": "Latvijos pasienio režimas",
+  "outlet": "Jauns.lv",
+  "perspective": "Baltic",
+  "title": "Draudi uz Latvijas-Baltkrievijas robežas saglabājas - robežu pastiprināti apsargās līdz jūnija beigām",
+  "url": "https://jauns.lv/raksts/zinas/743715-draudi-uz-latvijas-baltkrievijas-robezas-saglabajas-robezu-pastiprinati-apsargas-lidz-junija-beigam"
+ },
+ {
+  "key": "2026-12-24|l9",
+  "date": "2026-12-24",
+  "topic": "Bandymai kirsti sieną iš Baltarusijos",
+  "outlet": "TVNET",
+  "perspective": "Baltic",
+  "title": "Novērsti 46 migrantu mēģinājumi iekļūt Latvijā no Baltkrievijas",
+  "url": "https://www.tvnet.lv/8605200/noversti-46-migrantu-meginajumi-ieklut-latvija-no-baltkrievijas"
+ },
+ {
+  "key": "2026-12-24|l10",
+  "date": "2026-12-24",
+  "topic": "Tolesni maršrutai ir grąžinimai",
+  "outlet": "LRT (BNS)",
+  "perspective": "Baltic",
+  "title": "Lithuanian authorities stop 120 migrants packed into truck from Latvia",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3139276/lithuanian-authorities-stop-120-migrants-packed-into-truck-from-latvia"
+ },
+ {
+  "key": "2026-12-24|l11",
+  "date": "2026-12-24",
+  "topic": "Tolesni maršrutai ir grąžinimai",
+  "outlet": "Euronews",
+  "perspective": "US and international",
+  "title": "Lithuania intercepts truck carrying 120 migrants from Latvia further into Europe",
+  "url": "https://www.euronews.com/2026/12/09/lithuania-intercepts-truck-carrying-120-migrants-from-latvia-further-into-europe"
+ },
+ {
+  "key": "2026-12-24|l12",
+  "date": "2026-12-24",
+  "topic": "Teisės ir teisinė pagalba",
+  "outlet": "UNHCR",
+  "perspective": "Rights groups",
+  "title": "Asylum lawyers met in Vilnius to discuss recent legal developments",
+  "url": "https://www.unhcr.org/nordic-and-baltic/news/stories/asylum-lawyers-met-vilnius-discuss-recent-legal-developments"
+ },
+ {
+  "key": "2026-12-24|l13",
+  "date": "2026-12-24",
+  "topic": "Lietuvos grėsmių nacionaliniam saugumui vertinimas (bazinė linija)",
+  "outlet": "VSD / AOTD",
+  "perspective": "Baltic",
+  "title": "National Threat Assessment 2026",
+  "url": "https://www.vsd.lt/en/reports/national-threat-assessment-2026/"
  }
 ]

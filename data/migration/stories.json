@@ -1578,5 +1578,45 @@
   "evidence": "Official statement",
   "corroboration": "Reported by LRT and LB.ua.",
   "analysis": "This links the migration file to wider pressure on Minsk. Whether other member states agree to a longer extension is uncertain, and some have looked at easing potash rules; the current sanctions run until the end of February 2027."
+ },
+ {
+  "key": "2026-12-24|tusk-control",
+  "date": "2026-12-24",
+  "order": 1,
+  "title": "Tusk: Poland has the Belarus border under control",
+  "summary": "Visiting a border guard post in Mielnik on 23 December, Prime Minister Donald Tusk said Poland had taken control of the migration crisis that Minsk began in 2021. Polish figures show 482 attempted crossings from 1 January to 24 November, against nearly 29,400 in the same period of 2025; he credited the steel barrier, drones, cameras and officers. Poland's asylum restriction at the border, renewed in November, remains in place.",
+  "evidence": "Official statement",
+  "corroboration": "Prime minister's statement and interior ministry figures, reported by Brussels Signal and Ukrainska Pravda.",
+  "analysis": "The fall is real and large, but it shows displacement as much as success: over the same year Latvia stopped more than 13,000 attempts. Poland's claim concerns its own border, not the route as a whole, and rights groups dispute the asylum restriction behind part of the result."
+ },
+ {
+  "key": "2026-12-24|pool-adopted",
+  "date": "2026-12-24",
+  "order": 2,
+  "title": "Correction: the EU's 2027 solidarity pool was adopted on 15 December",
+  "summary": "Council records show that the implementing decision establishing the 2027 solidarity pool, and the decision allowing states facing significant migratory pressure to reduce their contributions, were adopted without debate as 'A' items at the General Affairs Council on 15 December. Ministers had reached political agreement on 3 December. Slovakia voted against and attached a statement objecting to how past efforts were offset.",
+  "evidence": "Official statement",
+  "corroboration": "Council agenda and outcome documents, a Council-tracking site and a Spanish migration portal.",
+  "analysis": "This briefing had described the pool as awaiting formal adoption since 15 December, which was wrong. Nothing in the decision changes for the Baltic states: Lithuania pays for 2027, Estonia is exempt and Latvia opposed the pool."
+ },
+ {
+  "key": "2026-12-24|lt-presidency",
+  "date": "2026-12-24",
+  "order": 3,
+  "title": "Lithuania's EU presidency will put borders and returns first",
+  "summary": "Lithuania, which takes over the EU Council presidency on 1 January 2027, plans to prioritise stronger external borders, Schengen's resilience to irregular migration and hybrid threats, tighter visa rules and more returns, and to monitor how the Migration and Asylum Pact is working in practice, according to Agence Europe.",
+  "evidence": "Official statement",
+  "corroboration": "Presidency programme as summarised by Agence Europe.",
+  "analysis": "The presidency gives Vilnius more say over the EU agenda for six months, including on how instrumentalised migration from Belarus is handled. It does not give Lithuania power to change its own solidarity obligations, which were set for 2027 in December."
+ },
+ {
+  "key": "2026-12-24|latvia-reasons",
+  "date": "2026-12-24",
+  "order": 4,
+  "title": "Latvia explains why it keeps its stricter border regime",
+  "summary": "In extending the reinforced regime on the Belarus border to 30 June 2027, Latvia's government said illegal migration pressure has eased at year-end, but cited tunnels used for crossings and aggressive behaviour toward border officers as signs that Belarus's hybrid campaign continues. Attempts fell from about 2,400 in May to under 1,000 in October.",
+  "evidence": "Official statement",
+  "corroboration": "Government and interior ministry statements reported by Jauns.lv and Brussels Signal.",
+  "analysis": "The government's own reasoning matches the data: fewer attempts, but a regime kept as insurance. Coverage that describes a record year for Latvia is accurate for the total but not for the trend since August."
  }
 ]

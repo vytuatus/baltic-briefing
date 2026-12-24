@@ -7863,5 +7863,148 @@
   "trend": "Unchanged",
   "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link. Pranešami pristatymai į Karaliaučiaus sritį vyksta oru; pranešimų apie geležinkelį nebuvimas nėra įrodymas, kad jų nevyksta.",
   "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-24|troops",
+  "date": "2026-12-24",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Karių judėjimas Baltijos šalių pasienio link",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Pranešimų apie Rusijos sausumos pajėgų telkimą prie Baltijos šalių, Lenkijos ar Suomijos nėra. Estijos gynybos ministras ERR sakė, kad tiesioginės karinės grėsmės rytinėje sienoje nėra, nors ilgesniu laikotarpiu Rusija tampa agresyvesnė.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-24|kaliningrad",
+  "date": "2026-12-24",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Veikla Karaliaučiaus srityje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Naujų duomenų nėra nuo AFP skaičiavimo, kad gruodį buvo mažiausiai 24 Rusijos kariniai skrydžiai į Karaliaučiaus sritį ir iš jos, palyginti su šešiais–devyniais per mėnesį anksčiau šiais metais. Ką skrydžiai gabena, vis dar nežinoma.",
+  "evidence": "Vaizdai ar dokumentai"
+ },
+ {
+  "key": "2026-12-24|belarus",
+  "date": "2026-12-24",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Veikla Baltarusijoje",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Apie naują Rusijos dislokavimą nepranešta. Baltarusijos ir Rusijos susitarimo dėl abipusės logistinės ir medicininės paramos kariams projektas, kurį gruodžio 11 d. Lukašenka patvirtino kaip derybų pagrindą, nepaskelbtas ir nepasirašytas.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-24|exercises",
+  "date": "2026-12-24",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Paskelbtos pratybos",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujų pratybų prie Baltijos šalių sienų nepaskelbta. „Sąjungos skydo 2027“ datos ir vietos vis dar nepaskelbtos.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-24|gps",
+  "date": "2026-12-24",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS trikdymas ir klastojimas",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Apie naują pavienį incidentą nepranešta. Lapkričio ir gruodžio pradžios stebėsena rodo nuolatinį trikdžių branduolį virš Suomijos įlankos, Karaliaučiaus srities ir Baltijos šalių iš siųstuvų Rusijoje ir Baltarusijoje.",
+  "evidence": "Vaizdai ar dokumentai"
+ },
+ {
+  "key": "2026-12-24|airspace",
+  "date": "2026-12-24",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Oro erdvės pažeidimai ir dronai",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Gruodžio 23 d. 11.18 val. nepilotuojamas objektas kirto Suomijos rytinę sieną ir apie 11.55 val. buvo numuštas F/A-18 netoli Pihtipudo; jo tipas ir savininkas nepatvirtinti. Lenkijos naikintuvai perėmė Rusijos Su-24MR virš tarptautinių vandenų į šiaurę nuo Koszalino, pažeidimo nebuvo. Vertinimas lieka „Aukšta“; ar Suomijos objektas buvo rusiškas, nulems, ar tai naujas žingsnis.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-24|sabotage",
+  "date": "2026-12-24",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotažo incidentai",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "Naujo oficialiai su Rusija susieto atvejo nėra. Badeno-Viurtembergo policija suėmė du 26 ir 34 metų Latvijos vyrus dėl įtariamo plano padegti su ginklais susijusią bendrovę netoli Freiburgo; „Bild“ juos vadina Rusijos šnipais, bet policija tik sakė, kad Rusijos dalyvavimo atmesti negalima. Didžiosios Britanijos ir Danijos žvalgybos perspėja, kad Rusijos sabotažo Europoje 2027 m. daugės.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-24|border",
+  "date": "2026-12-24",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Spaudimas Baltarusijos pasienyje",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Nuo vakar apie naują provokaciją prie Baltijos šalių, Lenkijos ar Suomijos sienų nepranešta. Kontrabandiniai balionai iš Baltarusijos toliau skrenda, bet rečiau nei 2025 m. (šiais metais Lietuvoje sulaikytos 213 siuntų, palyginti su 635).",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-24|rhetoric",
+  "date": "2026-12-24",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Oficiali Rusijos retorika",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "Nuo vakar naujos aiškios grėsmės NATO ar Baltijos šalims nerasta, o Kremlius numušimo Suomijoje dar nekomentavo. Gruodžio Užsienio reikalų ministerijos linija, kad NATO nori Baltijos jūrą paversti savo zona ir kad priešiški veiksmai įtraukiami į Rusijos karinį planavimą, lieka žinia.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-24|mobilization",
+  "date": "2026-12-24",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilizacija ir rezervistų šaukimas",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Mobilizacijos dekreto nėra, ir dekreto dėl rezervistų mokymų 2027 m. dar nerasta; 2026 m. dekretas pasirašytas 2025 m. gruodžio 8 d. Pranešimų nebuvimas nėra įrodymas, kad sprendimas nepriimtas.",
+  "evidence": "Oficialus pareiškimas"
+ },
+ {
+  "key": "2026-12-24|hospitals",
+  "date": "2026-12-24",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Lauko ligoninės ir lovos ligoninėse",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Naujos informacijos apie Rusiją nėra. Rugsėjo pranešimas apie 16 000–20 000 papildomų karinių lovų prie Baltijos šalių lieka vienintelis, anoniminiais šaltiniais grįstas teiginys. Planuojamas Baltarusijos ir Rusijos medicininės paramos susitarimas leistų Rusijos karius gydyti Baltarusijos ligoninėse, tačiau jo tekstas neviešas. Pranešimų nebuvimas nėra įrodymas, kad to nevyksta.",
+  "evidence": "Anoniminiai šaltiniai"
+ },
+ {
+  "key": "2026-12-24|blood",
+  "date": "2026-12-24",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Kraujo atsargos",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "Viešų pranešimų apie kraujo atsargų gabenimą Baltijos šalių pasienio link nėra. Pranešimų nebuvimas nėra įrodymas, kad to nevyksta: šis ženklas paprastai išryškėja vėlai, per Vakarų pareigūnus.",
+  "evidence": "Analizė"
+ },
+ {
+  "key": "2026-12-24|rail",
+  "date": "2026-12-24",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Technikos gabenimas geležinkeliu Baltijos kryptimi",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "Nepranešta apie technikos traukinius Baltijos šalių pasienio link. Pranešami pristatymai į Karaliaučiaus sritį vyksta oru; pranešimų apie geležinkelį nebuvimas nėra įrodymas, kad jų nevyksta.",
+  "evidence": "Analizė"
  }
 ]

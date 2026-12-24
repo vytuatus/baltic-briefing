@@ -3298,5 +3298,75 @@
   "evidence": "Official statement",
   "corroboration": "Border guard statement reported by Reform.news; Budrys' remarks reported by LRT and LB.ua.",
   "analysis": "The arrests address the prime minister's complaint that collectors inside Lithuania keep the trade alive. Balloon numbers are about a third of 2025's, so the issue is persistent rather than growing; whether Minsk directs it remains unproven."
+ },
+ {
+  "key": "2026-12-24|finland-shootdown",
+  "date": "2026-12-24",
+  "order": 1,
+  "title": "Finland shoots down an unmanned object that crossed from Russia",
+  "summary": "On 23 December radar showed a single object crossing Finland's eastern border at 11:18. Two F/A-18 Hornets followed it for about 35 minutes, and with the defence minister's approval it was shot down at about 11:55 over a sparsely populated area some 20 km north-east of Pihtipudas. The air force commander said he could not confirm whether it was a drone or a missile. No one was hurt, police were still searching for wreckage in fog and darkness, and the Border Guard opened an investigation and contacted its Russian counterpart, promising an update on 24 December.",
+  "evidence": "Official statement",
+  "corroboration": "Air force press conference reported by AFP, Reuters, AP and Yle; details on timing and speed from Yle as summarised by other outlets.",
+  "analysis": "This is the first time Finland has fired on an aerial target over its own territory since 1944, and Finland's military says there is no military threat to the country. The key unknown is ownership. The object's estimated speed, roughly 380 to 630 km/h, fits a jet-powered drone or cruise missile, not a slow propeller drone."
+ },
+ {
+  "key": "2026-12-24|ladoga-missile",
+  "date": "2026-12-24",
+  "order": 2,
+  "title": "Russia reports a Ukrainian missile over Lake Ladoga the same morning",
+  "summary": "Leningrad region authorities issued their first missile alert of the war on the morning of 23 December and later said air defences had destroyed a single missile over Lake Ladoga, near the Finnish border and far from Ukraine. The governor lifted the alert; the type of missile was not given, and Ukraine did not comment. Flights at St Petersburg's Pulkovo airport were rescheduled.",
+  "evidence": "Official statement",
+  "corroboration": "Regional officials quoted by Fontanka, TASS and Meduza; Kyiv Post and Ukrainian outlets relayed the Russian account.",
+  "analysis": "Finnish media note that the Leningrad alert was lifted at about the time the object entered Finland, but no official has linked the two. If the same weapon reached Finland, Russia's claim to have destroyed it would be wrong; if not, two separate objects flew in the area. Either way, Ukraine's long-range strikes on north-west Russia make stray weapons near Finland more likely."
+ },
+ {
+  "key": "2026-12-24|holiday-truce",
+  "date": "2026-12-24",
+  "order": 3,
+  "title": "First holiday ceasefire begins after a heavy Russian strike",
+  "summary": "The first of three 48-hour holiday ceasefires agreed through US mediation began at 23:01 Kyiv time on 23 December and is due to end at 23:01 on 25 December; the others cover New Year and Orthodox Christmas. In the 20 hours before it, Russia launched dozens of ballistic and cruise missiles and over 200 drones at Ukraine, and a battalion-sized assault hit the Orikhiv area, according to Ukrainian sources cited by ISW.",
+  "evidence": "Official statement",
+  "corroboration": "Truce dates confirmed by Russia's defence ministry and Ukraine; strike figures from Ukraine's air force and president, relayed by ISW.",
+  "analysis": "A short truce does not release Russian forces from Ukraine, and the intensity of fighting up to the deadline points the other way. For the Baltic states the truce changes nothing yet; a lasting ceasefire would be the moment to watch whether units are moved north, as Lithuania's threat assessment warns."
+ },
+ {
+  "key": "2026-12-24|su24-intercept",
+  "date": "2026-12-24",
+  "order": 4,
+  "title": "Polish jets intercept a Russian reconnaissance plane over the Baltic",
+  "summary": "Two Polish fighters from Malbork intercepted a Russian Su-24MR reconnaissance aircraft about 70 km north of Koszalin on the afternoon of 23 December. Poland's defence minister said it flew without a transponder and endangered civilian traffic but stayed over international waters, and accused Moscow of trying to gather information on NATO's eastern flank.",
+  "evidence": "Official statement",
+  "corroboration": "Defence minister's statement, reported by Defence Blog and LB.ua.",
+  "analysis": "Such intercepts are routine and not a violation. They show steady Russian reconnaissance over the southern Baltic, consistent with the long-standing pattern rather than a new escalation."
+ },
+ {
+  "key": "2026-12-24|freiburg-arrests",
+  "date": "2026-12-24",
+  "order": 5,
+  "title": "Arson plot arrests in Germany and warnings of more sabotage in 2027",
+  "summary": "Police in Baden-Württemberg said two men had been detained near Freiburg on suspicion of planning an arson attack on an arms-related firm; reports describe them as Latvian citizens aged 26 and 34, held on suspicion of preparing a serious act of violence. Bild called them Russian spies, which authorities have not confirmed. Separately, British and Danish intelligence assessments reported on 23 December say Russian sabotage, cyberattacks and other hybrid operations in Europe will grow in 2027.",
+  "evidence": "Official statement",
+  "corroboration": "Police statement reported by dpa, DW and Reuters; the Russian-spy description is Bild's alone; the intelligence warnings come via LB.ua and h.ua.",
+  "analysis": "The pattern of recruited proxies attacking defence firms that supply Ukraine fits earlier GRU cases, but a pattern is not proof in this case. The suspects have not been charged with acting for Russia and must be presumed innocent."
+ },
+ {
+  "key": "2026-12-24|lithuania-cyber",
+  "date": "2026-12-24",
+  "order": 6,
+  "title": "Cyber incidents hit Lithuania's defence ministry servers",
+  "summary": "Defence Minister Robertas Kaunas confirmed that ministry and military servers, including ones handling e-mail, were affected by incidents linked to a global Microsoft vulnerability last week. He said the e-mails were routine and held no classified information. The National Cyber Security Centre said 16 Lithuanian organisations were affected, 11 of them public, and prosecutors are investigating a leak of patient data from a Vilnius clinic.",
+  "evidence": "Official statement",
+  "corroboration": "Minister and cyber centre statements reported by BNS and LRT.",
+  "analysis": "No attacker has been named, and the flaw was exploited worldwide, so this should not be counted as a Russian operation without evidence. It does fit the threat assessment's warning about cyber espionage and preparation for disruption."
+ },
+ {
+  "key": "2026-12-24|baltic-officials",
+  "date": "2026-12-24",
+  "order": 7,
+  "title": "Baltic officials: no imminent threat, but stay away from Russia and Belarus",
+  "summary": "Estonia's defence minister told ERR there is no direct military threat on the eastern border, but that Russia has become more aggressive and has adopted technical means that raise the threat to NATO over time. Latvia's State Security Service urged residents not to travel to Russia or Belarus over the holidays because of recruitment and provocation risks.",
+  "evidence": "Official statement",
+  "corroboration": "ERR interview, also reported by LRT; VDD press release reported by European Pravda and LV portāls.",
+  "analysis": "Both statements match Lithuania's 2026 threat assessment almost point by point: low near-term military risk, a growing longer-term one, and recruitment of citizens travelling to Russia or Belarus. No equivalent new warning from VSD or AOTD was found today."
  }
 ]
