@@ -1618,5 +1618,45 @@
   "evidence": "Official statement",
   "corroboration": "Government and interior ministry statements reported by Jauns.lv and Brussels Signal.",
   "analysis": "The government's own reasoning matches the data: fewer attempts, but a regime kept as insurance. Coverage that describes a record year for Latvia is accurate for the total but not for the trend since August."
+ },
+ {
+  "key": "2026-12-25|poland-sg-data",
+  "date": "2026-12-25",
+  "order": 1,
+  "title": "Polish Border Guard: just over 480 attempts from Belarus this year",
+  "summary": "Border Guard headquarters data published by InfoSecurity24 on 24 December show that its Podlasie and Bug river units recorded just over 480 attempts to cross illegally from Belarus between 1 January and 15 December, against more than 29,000 a year earlier, and detained nearly 50 helpers and organisers. The service reported no attempts on 22 December.",
+  "evidence": "Official statement",
+  "corroboration": "Border Guard data via InfoSecurity24 and its daily summary reported by Tysol; consistent with Prime Minister Tusk's figures of 23 December.",
+  "analysis": "These figures confirm, rather than add to, yesterday's picture. Poland's fall in attempts coincides with Latvia's rise, which Polish officials attribute to Belarus redirecting the route."
+ },
+ {
+  "key": "2026-12-25|internal-checks",
+  "date": "2026-12-25",
+  "order": 2,
+  "title": "Poland's checks on its Lithuanian and German borders continue",
+  "summary": "On 22 December Polish border guards checked about 8,800 people at the internal borders with Germany and Lithuania and refused entry to nine. The checks have been extended to the end of March 2027.",
+  "evidence": "Official statement",
+  "corroboration": "Polish Border Guard daily summary reported by Tysol.",
+  "analysis": "The checks target onward movement and smuggling along the Baltic route; they do not send migrants to Lithuania beyond refusing entry at the border. Refusals are a tiny share of those checked."
+ },
+ {
+  "key": "2026-12-25|holiday-gap",
+  "date": "2026-12-25",
+  "order": 3,
+  "title": "Few figures from Latvia and Lithuania over the holidays",
+  "summary": "Daily reports from Latvia's State Border Guard for 22–24 December and new Lithuanian figures were not found. Latvia's year total stands at 13,088 stopped attempts, with few attempts since late November, which officials link to colder weather and possible tactical shifts by Belarus.",
+  "evidence": "Official statement",
+  "corroboration": "Latvian interior ministry figures reported by Militarnyi and Brussels Signal; earlier statements by the State Border Guard.",
+  "analysis": "Missing figures are not proof that attempts stopped. Estonia's police said this month that migration pressure could rise again in spring."
+ },
+ {
+  "key": "2026-12-25|no-new-transfers",
+  "date": "2026-12-25",
+  "order": 4,
+  "title": "No new transfers or EU decisions affecting the Baltic states",
+  "summary": "No new case, plan or agreement to send migrants to a Baltic state from another EU country was found, and no EU decision has followed the adoption of the 2027 solidarity pool on 15 December. December's returns — 120 people from Lithuania to Latvia, 24 handed by Poland to Lithuania and then to Latvia, and groups returned by Estonia to Latvia — involved people who had applied for asylum in Latvia.",
+  "evidence": "Official statement",
+  "corroboration": "Lithuanian State Border Guard Service and Estonian police statements reported by The New Backyard and Reflect; Council of the EU press release.",
+  "analysis": "These are lawful returns between neighbouring states under EU responsibility rules, not other countries offloading their own caseloads. They do place the burden on Latvia as the country where the claims were made, which is how the rules are designed."
  }
 ]

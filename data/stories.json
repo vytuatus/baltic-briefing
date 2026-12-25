@@ -3368,5 +3368,65 @@
   "evidence": "Official statement",
   "corroboration": "ERR interview, also reported by LRT; VDD press release reported by European Pravda and LV portāls.",
   "analysis": "Both statements match Lithuania's 2026 threat assessment almost point by point: low near-term military risk, a growing longer-term one, and recruitment of citizens travelling to Russia or Belarus. No equivalent new warning from VSD or AOTD was found today."
+ },
+ {
+  "key": "2026-12-25|finland-wreckage",
+  "date": "2026-12-25",
+  "order": 1,
+  "title": "Wreckage of the object shot down over Finland is found",
+  "summary": "Police found the wreckage at 03:43 on 24 December in forest near Pyhäjärvi, close to where an F/A-18 brought the object down the day before, and cordoned off the site with the Defence Forces. The Border Guard is examining the debris under a preliminary investigation into a suspected territorial violation and has been in contact with its Russian counterpart. Defence Minister Antti Häkkänen said no one yet knows who was behind it and no party can be ruled out.",
+  "evidence": "Official statement",
+  "corroboration": "Police and Border Guard statements reported by Yle, AFP, Al Jazeera and others; details of the missile used and timing from specialist outlets summarising Finnish briefings.",
+  "analysis": "Finding the wreckage means ownership can now be settled with physical evidence, but Finland has given no date for its findings. Helsingin Sanomat's single unnamed source says investigators are working on the assumption that it was Ukrainian; that is an early working hypothesis, not a conclusion, and it was echoed widely, including by TASS and RT."
+ },
+ {
+  "key": "2026-12-25|kremlin-finland",
+  "date": "2026-12-25",
+  "order": 2,
+  "title": "Kremlin holds off on the Finnish shootdown, pointing to Ukrainian drones",
+  "summary": "Asked about the incident on 24 December, Kremlin spokesman Dmitry Peskov said he would not comment until an investigation presents specific information on the object's origin. He added that it could have come from anywhere and that it is hard to say where Ukrainian drones flying over Russia end up.",
+  "evidence": "Official statement",
+  "corroboration": "TASS and Interfax, reported by Yle and others.",
+  "analysis": "Moscow's restraint suits a Ukrainian-origin story it can use against Kyiv, while committing to nothing. Ukraine has not commented publicly; in March it apologised to Finland for stray drones that crashed there and blamed Russian electronic warfare."
+ },
+ {
+  "key": "2026-12-25|zakharova-kaliningrad",
+  "date": "2026-12-25",
+  "order": 3,
+  "title": "Russia threatens Lithuania over Kaliningrad transit rules",
+  "summary": "At her briefing on 24 December, foreign ministry spokeswoman Maria Zakharova said any restriction of links between mainland Russia and Kaliningrad would be treated as a deliberately hostile act and would meet a 'decisive, comprehensive' response, including political, diplomatic and military-technical measures; she cited the 2002 and 2004 Russia–EU transit documents. In early December Lithuania's interior minister, Martynas Katelynas, drafted an order limiting Russian drivers to two fixed routes while keeping the 24-hour transit window; the latest reports found say it has not been signed.",
+  "evidence": "Official statement",
+  "corroboration": "Russian foreign ministry briefing as reported by regional and international outlets; the Lithuanian draft order reported by LRT, Meduza and Kyiv Post.",
+  "analysis": "It is counted today as an official Russian threat. 'Military-technical measures' is a vague formula Moscow also used in 2022, when Lithuania restricted sanctioned freight, without military follow-up. The draft regulates routes rather than blocking transit, so Moscow's framing overstates it."
+ },
+ {
+  "key": "2026-12-25|entry-ban",
+  "date": "2026-12-25",
+  "order": 4,
+  "title": "Russia bans 146 more Europeans from entering",
+  "summary": "Zakharova also announced that Russia had expanded its entry ban by 146 people from EU institutions, member states and other European countries, in response to the EU's 22nd sanctions package. The reports found do not name those added.",
+  "evidence": "Official statement",
+  "corroboration": "Izvestia, Xinhua and other outlets reporting the foreign ministry briefing.",
+  "analysis": "A routine retaliatory step with symbolic rather than security weight, so it is not counted as a threat. Whether Baltic officials are on the list is not yet known."
+ },
+ {
+  "key": "2026-12-25|truce-holds",
+  "date": "2026-12-25",
+  "order": 5,
+  "title": "Christmas truce largely holds despite front-line violations",
+  "summary": "The first 48-hour truce, from 23:01 Kyiv time on 23 December to the end of 25 December, has so far brought no missile or long-range drone strikes, President Zelensky said, but Ukraine's military reported more than 100 Russian violations on 24 December with drones, artillery and small arms, and Russia's defence ministry accused Ukraine of attacking its positions. Ukrainian officials said US European Command had set up a mechanism with Ukrainian and Russian representatives to monitor compliance, and Kyiv proposed extending the truce.",
+  "evidence": "Official statement",
+  "corroboration": "AP, Al Jazeera, NPR and ISW.",
+  "analysis": "Relevant to the Baltic picture mainly as a sign that Russian forces remain committed in Ukraine. Two more truces are planned for New Year and Orthodox Christmas; a lasting ceasefire is the scenario in which the baseline warns forces could eventually be freed up, so it is worth watching."
+ },
+ {
+  "key": "2026-12-25|isw-2027",
+  "date": "2026-12-25",
+  "order": 6,
+  "title": "ISW: Russia's forces constrained going into 2027",
+  "summary": "ISW wrote that Putin's 24 December remarks showed no willingness to compromise on his demands in Ukraine and a view of Russian gains detached from the battlefield, while its Russia analysts expect Moscow to keep concentrating on Donetsk in 2027 and to struggle with recruitment shortfalls.",
+  "evidence": "Analysis",
+  "corroboration": "ISW daily assessment of 24 December and an ISW analyst interview with RBC-Ukraine.",
+  "analysis": "ISW is a US think tank with a pro-Ukrainian outlook, but its judgement that Russian forces remain tied down matches Lithuania's 2026 threat assessment. It does not rule out Russia rebuilding forces in parallel, which the baseline also warns about."
  }
 ]

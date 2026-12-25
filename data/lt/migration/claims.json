@@ -2022,5 +2022,49 @@
   "conflict": "Latvijos 2026 m. suma kelis kartus viršija Lenkijos, tačiau po rugpjūčio pačios Latvijos skaičiai smarkiai sumažėjo, o Lietuvos liko nedideli. Minskas neigia organizuojantis sienos kirtimus.",
   "verdict": "Likely",
   "verdict_note": "Skaičių poslinkis užfiksuotas; Baltarusijos valstybės vadovavimą paremia ankstesni Latvijos įrodymai, bet iš naujo jis neparodytas."
+ },
+ {
+  "key": "2026-12-25|forced-relocation",
+  "date": "2026-12-25",
+  "order": 1,
+  "claim": "ES migracijos paktas verčia Baltijos šalis priimti migrantus iš kitų ES šalių",
+  "claimed_by": "Socialinių tinklų įrašai ir kai kurie regiono politikai",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Gruodžio 15 d. oficialiai priimtas 2027 m. fondas leidžia kiekvienai valstybei pasirinkti, kaip prisidėti. Lietuva mokės, Estija atleista, o Latvija balsavo prieš fondą.",
+  "verdict": "False",
+  "verdict_note": "Prisidėti privalo išimties neturinčios valstybės, tačiau žmonių priėmimas – tik vienas iš būdų tai padaryti."
+ },
+ {
+  "key": "2026-12-25|eu-shifting",
+  "date": "2026-12-25",
+  "order": 2,
+  "claim": "Kitos ES šalys perkelia savo migrantus į Baltijos šalis",
+  "claimed_by": "Viešose diskusijose regione dažnai keliamas nuogąstavimas",
+  "evidence": "Analizė",
+  "conflict": "Žinomi grąžinimai susiję su žmonėmis, kurie pateko per Baltijos šalį arba ten prašė prieglobsčio. Latvija sako, kad dėl to atsirandanti našta tikra ir ES ją nepakankamai įvertina.",
+  "verdict": "Unsupported",
+  "verdict_note": "Tokio plano ar atvejo nerasta; išsamūs perdavimų į Baltijos šalis duomenys reguliariai neskelbiami."
+ },
+ {
+  "key": "2026-12-25|poland-control",
+  "date": "2026-12-25",
+  "order": 3,
+  "claim": "Lenkija suvaldė migracijos krizę savo pasienyje su Baltarusija",
+  "claimed_by": "Premjeras Donaldas Tuskas; Lenkijos pasieniečių duomenys",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Pasieniečių duomenys iki gruodžio 15 d. rodo šiek tiek daugiau nei 480 bandymų – mažą ankstesnių metų dalį, tačiau sulaikyta beveik 50 kontrabandininkų padėjėjų ir organizatorių, Latvijos bandymų skaičius išaugo jau antrus metus, o žmogaus teisių organizacijos ginčija prieglobsčio ribojimą, kuris yra Lenkijos požiūrio dalis.",
+  "verdict": "Likely",
+  "verdict_note": "Tikslu dėl pačios Lenkijos sienos; tai nereiškia, kad Baltarusijos maršrutas uždarytas."
+ },
+ {
+  "key": "2026-12-25|belarus-redirect",
+  "date": "2026-12-25",
+  "order": 4,
+  "claim": "Baltarusija dabar nukreipia migrantus į Latviją ir Lietuvą, o ne į Lenkiją",
+  "claimed_by": "Lenkijos institucijos; Latvijos pasieniečių vadas Guntis Pujātas",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Latvijos 2026 m. suma kelis kartus viršija Lenkijos, tačiau po rugpjūčio pačios Latvijos skaičiai smarkiai sumažėjo, o Lietuvos liko nedideli. Minskas neigia organizuojantis sienos kirtimus.",
+  "verdict": "Likely",
+  "verdict_note": "Skaičių poslinkis užfiksuotas; Baltarusijos valstybės vadovavimą paremia ankstesni Latvijos įrodymai, bet iš naujo jis neparodytas."
  }
 ]

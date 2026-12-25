@@ -3368,5 +3368,65 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "ERR interviu, apie kurį pranešė ir LRT; VDD pranešimas spaudai, apie kurį pranešė „Evropeiska pravda“ ir „LV portāls“.",
   "analysis": "Abu pareiškimai beveik punktas po punkto atitinka Lietuvos 2026 m. grėsmių vertinimą: artimiausiu metu karinė rizika maža, ilgalaikė auga, o į Rusiją ar Baltarusiją keliaujantys piliečiai verbuojami. Šiandien panašaus naujo VSD ar AOTD įspėjimo nerasta."
+ },
+ {
+  "key": "2026-12-25|finland-wreckage",
+  "date": "2026-12-25",
+  "order": 1,
+  "title": "Rastos virš Suomijos numušto objekto nuolaužos",
+  "summary": "Gruodžio 24 d. 3.43 val. policija rado nuolaužas miške netoli Pyhäjärvio, šalia vietos, kur dieną anksčiau F/A-18 numušė objektą, ir kartu su gynybos pajėgomis aptvėrė vietą. Pasienio apsaugos tarnyba tiria nuolaužas atlikdama ikiteisminį tyrimą dėl įtariamo teritorijos pažeidimo ir palaiko ryšį su Rusijos kolegomis. Gynybos ministras Antti Häkkänenas sakė, kad kol kas niekas nežino, kas už to stovi, ir negalima atmesti nė vienos šalies.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Policijos ir Pasienio apsaugos tarnybos pareiškimai, apie kuriuos pranešė „Yle“, AFP, „Al Jazeera“ ir kiti; panaudotos raketos ir laiko detalės – iš specializuotų leidinių, apibendrinusių Suomijos brifingus.",
+  "analysis": "Radus nuolaužas, savininką dabar galima nustatyti fiziniais įrodymais, tačiau Suomija nenurodė, kada paskelbs išvadas. Vienas neįvardytas „Helsingin Sanomat“ šaltinis sako, kad tyrėjai remiasi prielaida, jog jis buvo ukrainietiškas; tai ankstyva darbinė hipotezė, o ne išvada, ir ją plačiai pakartojo, įskaitant TASS ir RT."
+ },
+ {
+  "key": "2026-12-25|kremlin-finland",
+  "date": "2026-12-25",
+  "order": 2,
+  "title": "Kremlius susilaiko nuo komentarų dėl numušimo Suomijoje, užsimindamas apie Ukrainos dronus",
+  "summary": "Gruodžio 24 d. paklaustas apie incidentą, Kremliaus atstovas Dmitrijus Peskovas sakė nekomentuosiantis, kol tyrimas nepateiks konkrečios informacijos apie objekto kilmę. Jis pridūrė, kad šis galėjo atskristi iš bet kur ir kad sunku pasakyti, kur atsiduria virš Rusijos skrendantys Ukrainos dronai.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "TASS ir „Interfax“, apie tai pranešė „Yle“ ir kiti.",
+  "analysis": "Maskvos santūrumas tinka ukrainietiškos kilmės versijai, kurią ji gali panaudoti prieš Kyjivą, nieko neįsipareigodama. Ukraina viešai nekomentavo; kovą ji atsiprašė Suomijos dėl ten nukritusių nuklydusių dronų ir kaltino Rusijos radioelektroninę kovą."
+ },
+ {
+  "key": "2026-12-25|zakharova-kaliningrad",
+  "date": "2026-12-25",
+  "order": 3,
+  "title": "Rusija grasina Lietuvai dėl tranzito į Karaliaučiaus sritį taisyklių",
+  "summary": "Gruodžio 24 d. brifinge Užsienio reikalų ministerijos atstovė Marija Zacharova sakė, kad bet koks žemyninės Rusijos ir Karaliaučiaus srities ryšių ribojimas būtų laikomas sąmoningai priešišku veiksmu ir sulauktų „ryžtingo, visapusiško“ atsako, įskaitant politines, diplomatines ir karines technines priemones; ji rėmėsi 2002 ir 2004 m. Rusijos ir ES tranzito dokumentais. Gruodžio pradžioje Lietuvos vidaus reikalų ministras Martynas Katelynas parengė įsakymo projektą, ribojantį Rusijos vairuotojus dviem nustatytais maršrutais ir išlaikantį 24 valandų tranzito laiką; naujausiais rastais pranešimais, jis nepasirašytas.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Rusijos užsienio reikalų ministerijos brifingas, apie kurį pranešė regioniniai ir tarptautiniai leidiniai; Lietuvos įsakymo projektas – per LRT, „Meduza“ ir „Kyiv Post“.",
+  "analysis": "Šiandien tai įskaičiuojama kaip oficiali Rusijos grėsmė. „Karinės techninės priemonės“ – miglota formulė, kurią Maskva vartojo ir 2022 m., kai Lietuva apribojo sankcionuotus krovinius, be karinio tęsinio. Projektas reguliuoja maršrutus, o ne blokuoja tranzitą, todėl Maskvos pateikimas jį perdeda."
+ },
+ {
+  "key": "2026-12-25|entry-ban",
+  "date": "2026-12-25",
+  "order": 4,
+  "title": "Rusija uždraudžia atvykti dar 146 europiečiams",
+  "summary": "Zacharova taip pat paskelbė, kad Rusija atsakydama į ES 22-ąjį sankcijų paketą išplėtė atvykimo draudimą dar 146 asmenims iš ES institucijų, valstybių narių ir kitų Europos šalių. Rastuose pranešimuose įtrauktieji neįvardyti.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "„Izvestija“, „Xinhua“ ir kiti leidiniai, pranešę apie Užsienio reikalų ministerijos brifingą.",
+  "analysis": "Įprastas atsakomasis žingsnis, turintis daugiau simbolinės nei saugumo reikšmės, todėl neįskaičiuojamas kaip grėsmė. Ar sąraše yra Baltijos šalių pareigūnų, kol kas nežinoma."
+ },
+ {
+  "key": "2026-12-25|truce-holds",
+  "date": "2026-12-25",
+  "order": 5,
+  "title": "Kalėdų paliaubos iš esmės laikosi, nepaisant pažeidimų fronte",
+  "summary": "Pirmosios 48 valandų paliaubos – nuo gruodžio 23 d. 23.01 val. Kyjivo laiku iki gruodžio 25 d. pabaigos – kol kas, pasak prezidento Zelenskio, apsiėjo be raketų ir tolimojo nuotolio dronų smūgių, tačiau Ukrainos kariuomenė gruodžio 24 d. pranešė apie daugiau nei 100 Rusijos pažeidimų dronais, artilerija ir šaulių ginklais, o Rusijos gynybos ministerija apkaltino Ukrainą puolant jos pozicijas. Ukrainos pareigūnai sakė, kad JAV Europos vadavietė sukūrė mechanizmą su Ukrainos ir Rusijos atstovais laikymuisi stebėti, o Kyjivas pasiūlė paliaubas pratęsti.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "AP, „Al Jazeera“, NPR ir ISW.",
+  "analysis": "Baltijos šalių vaizdui tai svarbu daugiausia kaip ženklas, kad Rusijos pajėgos lieka įsipareigojusios Ukrainoje. Dar dvejos paliaubos planuojamos Naujiesiems metams ir stačiatikių Kalėdoms; ilgalaikės paliaubos – scenarijus, kuriame, kaip perspėja bazinė linija, pajėgos ilgainiui galėtų būti atlaisvintos, todėl verta stebėti."
+ },
+ {
+  "key": "2026-12-25|isw-2027",
+  "date": "2026-12-25",
+  "order": 6,
+  "title": "ISW: į 2027 m. Rusijos pajėgos įžengia ribotos",
+  "summary": "ISW rašė, kad gruodžio 24 d. Putino pastabos neparodė jokio noro daryti nuolaidų dėl reikalavimų Ukrainoje ir nuo mūšio lauko atitrūkusį požiūrį į Rusijos laimėjimus, o jo Rusijos analitikai tikisi, kad 2027 m. Maskva ir toliau telks pajėgas Donecko srityje ir kovos su verbavimo trūkumais.",
+  "evidence": "Analizė",
+  "corroboration": "Gruodžio 24 d. ISW dienos vertinimas ir ISW analitiko interviu RBC-Ukraina.",
+  "analysis": "ISW yra proukrainietiškų pažiūrų JAV analitinis centras, tačiau jo vertinimas, kad Rusijos pajėgos lieka įklimpusios, atitinka Lietuvos 2026 m. grėsmių vertinimą. Jis neatmeta, kad Rusija lygiagrečiai atkurs pajėgas, apie ką perspėja ir bazinė linija."
  }
 ]

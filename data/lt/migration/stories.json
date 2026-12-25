@@ -1618,5 +1618,45 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "Vyriausybės ir vidaus reikalų ministerijos pareiškimai, apie kuriuos pranešė „Jauns.lv“ ir „Brussels Signal“.",
   "analysis": "Pačios Vyriausybės argumentai atitinka duomenis: bandymų mažiau, bet režimas išlaikomas kaip draudimas. Žiniasklaida, rašanti apie rekordinius metus Latvijai, tiksli dėl metų sumos, bet ne dėl tendencijos nuo rugpjūčio."
+ },
+ {
+  "key": "2026-12-25|poland-sg-data",
+  "date": "2026-12-25",
+  "order": 1,
+  "title": "Lenkijos pasieniečiai: šiais metais šiek tiek daugiau nei 480 bandymų iš Baltarusijos",
+  "summary": "Gruodžio 24 d. „InfoSecurity24“ paskelbti Pasienio apsaugos tarnybos būstinės duomenys rodo, kad jos Palenkės ir Bugo upės padaliniai nuo sausio 1 d. iki gruodžio 15 d. užfiksavo šiek tiek daugiau nei 480 bandymų neteisėtai kirsti sieną iš Baltarusijos, palyginti su daugiau nei 29 000 prieš metus, ir sulaikė beveik 50 padėjėjų ir organizatorių. Tarnyba gruodžio 22 d. bandymų nepranešė.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Pasieniečių duomenys per „InfoSecurity24“ ir jų dienos suvestinė, apie kurią pranešė „Tysol“; dera su gruodžio 23 d. premjero Tusko skaičiais.",
+  "analysis": "Šie skaičiai patvirtina, o ne papildo vakarykštį vaizdą. Bandymų sumažėjimas Lenkijoje sutampa su jų augimu Latvijoje, kurį Lenkijos pareigūnai sieja su Baltarusijos maršruto nukreipimu."
+ },
+ {
+  "key": "2026-12-25|internal-checks",
+  "date": "2026-12-25",
+  "order": 2,
+  "title": "Lenkijos patikros pasienyje su Lietuva ir Vokietija tęsiasi",
+  "summary": "Gruodžio 22 d. Lenkijos pasieniečiai prie vidaus sienų su Vokietija ir Lietuva patikrino apie 8 800 žmonių ir devyniems atsisakė leisti atvykti. Patikros pratęstos iki 2027 m. kovo pabaigos.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Lenkijos pasieniečių dienos suvestinė, apie kurią pranešė „Tysol“.",
+  "analysis": "Patikros nukreiptos prieš tolesnį judėjimą ir kontrabandą Baltijos maršrute; jos nesiunčia migrantų į Lietuvą, išskyrus atsisakymą leisti atvykti pasienyje. Atsisakymai sudaro mažytę patikrintųjų dalį."
+ },
+ {
+  "key": "2026-12-25|holiday-gap",
+  "date": "2026-12-25",
+  "order": 3,
+  "title": "Per šventes iš Latvijos ir Lietuvos mažai duomenų",
+  "summary": "Latvijos valstybės sienos apsaugos tarnybos gruodžio 22–24 d. dienos ataskaitų ir naujų Lietuvos duomenų nerasta. Latvijos metų suma – 13 088 sustabdyti bandymai, o nuo lapkričio pabaigos bandymų nedaug; pareigūnai tai sieja su šaltesniais orais ir galimais Baltarusijos taktikos pokyčiais.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Latvijos vidaus reikalų ministerijos duomenys, apie kuriuos pranešė „Militarnyi“ ir „Brussels Signal“; ankstesni Valstybės sienos apsaugos tarnybos pareiškimai.",
+  "analysis": "Trūkstami duomenys nėra įrodymas, kad bandymai liovėsi. Estijos policija šį mėnesį sakė, kad pavasarį migracijos spaudimas gali vėl išaugti."
+ },
+ {
+  "key": "2026-12-25|no-new-transfers",
+  "date": "2026-12-25",
+  "order": 4,
+  "title": "Naujų perdavimų ar ES sprendimų, susijusių su Baltijos šalimis, nėra",
+  "summary": "Nerasta jokio naujo atvejo, plano ar susitarimo siųsti migrantus į Baltijos šalį iš kitos ES šalies, o po gruodžio 15 d. 2027 m. solidarumo fondo priėmimo jokio ES sprendimo nebuvo. Gruodžio grąžinimai – 120 žmonių iš Lietuvos Latvijai, 24, Lenkijos perduoti Lietuvai, o vėliau Latvijai, ir Estijos Latvijai grąžintos grupės – susiję su žmonėmis, kurie buvo paprašę prieglobsčio Latvijoje.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Lietuvos valstybės sienos apsaugos tarnybos ir Estijos policijos pareiškimai, apie kuriuos pranešė „The New Backyard“ ir „Reflect“; ES Tarybos pranešimas spaudai.",
+  "analysis": "Tai teisėti kaimyninių valstybių grąžinimai pagal ES atsakomybės taisykles, o ne kitų šalių bandymas atsikratyti savo bylų. Jie užkrauna naštą Latvijai kaip šaliai, kurioje pateikti prašymai, – taip taisyklės ir sukurtos."
  }
 ]

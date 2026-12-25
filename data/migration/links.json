@@ -4372,5 +4372,104 @@
   "perspective": "Baltic",
   "title": "National Threat Assessment 2026",
   "url": "https://www.vsd.lt/en/reports/national-threat-assessment-2026/"
+ },
+ {
+  "key": "2026-12-25|m1",
+  "date": "2026-12-25",
+  "topic": "Polish border figures",
+  "outlet": "InfoSecurity24",
+  "perspective": "Central Europe",
+  "title": "Migracyjny zwrot na wschodniej granicy. Nowe dane SG pokazują skalę zmian",
+  "url": "https://infosecurity24.pl/sluzby-mundurowe/straz-graniczna/migracyjny-zwrot-na-wschodniej-granicy-nowe-dane-sg-pokazuja-skale-zmian"
+ },
+ {
+  "key": "2026-12-25|m2",
+  "date": "2026-12-25",
+  "topic": "Polish border figures",
+  "outlet": "Tysol",
+  "perspective": "Central Europe",
+  "title": "Pilne doniesienia z polskiej granicy. Straż Graniczna wydała komunikat",
+  "url": "https://tysol.pl/wiadomosci/pilne-doniesienia-z-polskiej-granicy-straz-graniczna-wydala-komunikat,234516"
+ },
+ {
+  "key": "2026-12-25|m3",
+  "date": "2026-12-25",
+  "topic": "Latvia–Belarus border",
+  "outlet": "Militarnyi",
+  "perspective": "Ukrainian",
+  "title": "Latvia Extends Enhanced Border Security Measures Along Belarusian Border for Six Months",
+  "url": "https://militarnyi.com/en/news/latvia-extends-enhanced-border-security-measures-along-belarusian-border-for-six-months/"
+ },
+ {
+  "key": "2026-12-25|m4",
+  "date": "2026-12-25",
+  "topic": "Latvia–Belarus border",
+  "outlet": "Brussels Signal",
+  "perspective": "US and international",
+  "title": "Poland all but halts illegal crossings from Belarus as pressure shifts to Latvia",
+  "url": "https://brusselssignal.eu/2026/12/poland-all-but-halts-illegal-crossings-from-belarus-as-pressure-shifts-to-latvia/"
+ },
+ {
+  "key": "2026-12-25|m5",
+  "date": "2026-12-25",
+  "topic": "Latvia–Belarus border",
+  "outlet": "State Border Guard of Latvia",
+  "perspective": "Baltic",
+  "title": "December 13, 2026 at the State border and within the country",
+  "url": "https://www.rs.gov.lv/en/article/december-13-2026-state-border-and-within-country"
+ },
+ {
+  "key": "2026-12-25|m6",
+  "date": "2026-12-25",
+  "topic": "Returns to Latvia",
+  "outlet": "The New Backyard",
+  "perspective": "US and international",
+  "title": "Lithuania Returns Asylum Seekers to Latvia",
+  "url": "https://www.thenewbackyard.eu/p/lithuania-returns-asylum-seekers"
+ },
+ {
+  "key": "2026-12-25|m7",
+  "date": "2026-12-25",
+  "topic": "Returns to Latvia",
+  "outlet": "The New Backyard",
+  "perspective": "US and international",
+  "title": "Four Arrested in Baltic People-Smuggling Case",
+  "url": "https://www.thenewbackyard.eu/p/four-arrested-in-baltic-people-smuggling"
+ },
+ {
+  "key": "2026-12-25|m8",
+  "date": "2026-12-25",
+  "topic": "Onward routes",
+  "outlet": "Reflect",
+  "perspective": "Baltic",
+  "title": "Migration pressure on Latvia border has eased, but illegal migrants still reach Estonia",
+  "url": "https://en.reflect.ee/article/migration-pressure-on-latvia-border-has-eased-but-illegal-migrants-still-reach-e-a42aa3"
+ },
+ {
+  "key": "2026-12-25|m9",
+  "date": "2026-12-25",
+  "topic": "EU solidarity pool",
+  "outlet": "Council of the EU",
+  "perspective": "EU institutions",
+  "title": "Pact on migration and asylum: Council agrees on solidarity contributions for 2027",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/03/pact-on-migration-and-asylum-council-agrees-on-solidarity-contributions-for-2027/"
+ },
+ {
+  "key": "2026-12-25|m10",
+  "date": "2026-12-25",
+  "topic": "EU solidarity pool",
+  "outlet": "Euronews",
+  "perspective": "US and international",
+  "title": "No migrant relocations or payments for Poland under EU deal for 2027",
+  "url": "https://www.euronews.com/2026/12/04/poland-spared-from-taking-in-migrants-under-eu-migration-pact-for-second-year"
+ },
+ {
+  "key": "2026-12-25|m11",
+  "date": "2026-12-25",
+  "topic": "Lithuanian national threat assessment (baseline)",
+  "outlet": "VSD and AOTD",
+  "perspective": "Baltic",
+  "title": "National Threat Assessment 2026",
+  "url": "https://www.vsd.lt/en/reports/national-threat-assessment-2026/"
  }
 ]

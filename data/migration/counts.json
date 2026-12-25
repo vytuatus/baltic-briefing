@@ -1518,5 +1518,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None newly spreading: the claim rated False today is long-running and was counted before."
+ },
+ {
+  "key": "2026-12-25|organised",
+  "date": "2026-12-25",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "None new: no escorted group, migrant-smuggling vehicle, tunnel or damage to border equipment was first reported since yesterday; Poland's figure of nearly 50 detained helpers is a year total."
+ },
+ {
+  "key": "2026-12-25|measures",
+  "date": "2026-12-25",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "None new: no closure, regime extension or internal border check was announced since yesterday."
+ },
+ {
+  "key": "2026-12-25|eu",
+  "date": "2026-12-25",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None new since the 2027 solidarity pool decisions of 15 December."
+ },
+ {
+  "key": "2026-12-25|transfers",
+  "date": "2026-12-25",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "None new: no case, plan or agreement to send migrants to a Baltic state was first reported since yesterday."
+ },
+ {
+  "key": "2026-12-25|claims",
+  "date": "2026-12-25",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None newly spreading: the claim rated False today is long-running and was counted before."
  }
 ]

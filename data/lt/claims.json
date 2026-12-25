@@ -3815,5 +3815,60 @@
   "conflict": "Estijos žvalgyba mato įprastus judėjimus; ISW vertina, kad Rusijai labai tikėtina trūksta 40 000 laisvų kovinių karių; Rusija savo pajėgas laikė įsipareigojusias Ukrainoje iki pat Kalėdų paliaubų.",
   "verdict": "Disputed",
   "verdict_note": "Šiandien naujų įrodymų nėra; planas popieriuje gali egzistuoti, tačiau niekas nerodo, kad tokios pajėgos atvyksta."
+ },
+ {
+  "key": "2026-12-25|finland-origin",
+  "date": "2026-12-25",
+  "order": 1,
+  "claim": "Virš Suomijos numuštas objektas buvo nuo kurso nuklydęs Ukrainos dronas ar raketa",
+  "claimed_by": "Neįvardytas pareigūnas, cituojamas „Helsingin Sanomat“, pakartotas TASS, RT ir daugelio kitų",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Gynybos ministras Häkkänenas sako, kad negalima atmesti nė vienos šalies, ir joks pareigūnas neįvardijo savininko. Kremliaus atstovas Peskovas užsimena apie Ukrainą be įrodymų. Ukraina nekomentavo.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Gruodžio 24 d. rastos nuolaužos turėtų tai išspręsti; kol Suomija nepaskelbs išvadų, tai lieka vieno šaltinio darbinė prielaida."
+ },
+ {
+  "key": "2026-12-25|kaliningrad-blockade",
+  "date": "2026-12-25",
+  "order": 2,
+  "claim": "Lietuva ruošiasi apriboti ar nutraukti Rusijos tranzitą į Karaliaučiaus sritį",
+  "claimed_by": "Rusijos užsienio reikalų ministerijos atstovė Marija Zacharova",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Lietuvos įsakymo projektas, naujausiais rastais pranešimais nepasirašytas, nustatytų du kelių maršrutus Rusijos vairuotojams ir išlaikytų 24 valandų tranzito laiką. Krovinių ribojimai kyla iš nuo 2022 m. galiojančių ES sankcijų, o ne iš naujo Lietuvos sprendimo.",
+  "verdict": "Misleading",
+  "verdict_note": "Lietuva planuoja griežtesnę tranzito kontrolę, o ne draudimą; maršrutų taisyklių pateikimas kaip bandymo atkirsti regioną jas perdeda."
+ },
+ {
+  "key": "2026-12-25|no-attack-plans",
+  "date": "2026-12-25",
+  "order": 3,
+  "claim": "Rusija niekada neplanavo pulti NATO ir neturi jai priešiškų ketinimų",
+  "claimed_by": "Marija Zacharova gruodžio 24 d.; prezidentas Putinas anksčiau gruodį",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Lietuvos 2026 m. grėsmių nacionaliniam saugumui vertinimas ir kitos sąjungininkių žvalgybos tarnybos vertina, kad Rusija atkuria pajėgas ir ilgesniu laikotarpiu galėtų vykdyti ribotas operacijas prieš NATO valstybes, o Maskva tokius patikinimus derina su grasinimais, kaip šiandienos įspėjimas Lietuvai.",
+  "verdict": "Contested",
+  "verdict_note": "Ketinimų patikrinti neįmanoma; pareiškimas prieštarauja pačios Rusijos grasinimams ir sąjungininkų žvalgybos vertinimams."
+ },
+ {
+  "key": "2026-12-25|truce-violations",
+  "date": "2026-12-25",
+  "order": 4,
+  "claim": "Abi pusės pažeidė Kalėdų paliaubas fronte",
+  "claimed_by": "Ukrainos kariuomenė ir prezidentas Zelenskis; Rusijos gynybos ministerija",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Kiekviena pusė kaltina kitą ir pateikia savo skaičius; Zelenskis sako, kad Rusija susilaikė nuo raketų ir tolimojo nuotolio dronų smūgių.",
+  "verdict": "Likely",
+  "verdict_note": "Abipusiai pranešimai apie nedidelio masto kovas nuoseklūs, tačiau nepriklausomo skaičiavimo kol kas nėra; jį gali pateikti JAV vadovaujamas stebėsenos mechanizmas."
+ },
+ {
+  "key": "2026-12-25|ladoga-missile",
+  "date": "2026-12-25",
+  "order": 5,
+  "claim": "Gruodžio 23 d. Rusijos oro gynyba sunaikino Ukrainos raketą virš Ladogos ežero",
+  "claimed_by": "Leningrado srities gubernatorius Aleksandras Drozdenka ir jo informacijos komitetas",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Ukraina nekomentavo, raketos tipas nežinomas. Suomija nepasakė, ar tą patį rytą jos numuštas objektas susijęs.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Šiandien naujos informacijos nėra; vienos pusės teiginys be vaizdų, svarbus daugiausia kaip galimas Suomijos incidento paaiškinimas."
  }
 ]

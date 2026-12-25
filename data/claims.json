@@ -3815,5 +3815,60 @@
   "conflict": "Estonian intelligence sees routine movements; ISW judges Russia very likely lacks 40,000 spare combat troops; Russia kept its forces engaged in Ukraine up to the Christmas truce.",
   "verdict": "Disputed",
   "verdict_note": "No new evidence today; a plan may exist on paper, but nothing shows such forces arriving."
+ },
+ {
+  "key": "2026-12-25|finland-origin",
+  "date": "2026-12-25",
+  "order": 1,
+  "claim": "The object shot down over Finland was a Ukrainian drone or missile that strayed off course",
+  "claimed_by": "An unnamed official source quoted by Helsingin Sanomat, repeated by TASS, RT and many others",
+  "evidence": "Anonymous sources",
+  "conflict": "Defence Minister Häkkänen says no party can be ruled out, and no official has named an owner. Kremlin spokesman Peskov hints at Ukraine without evidence. Ukraine has not commented.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "The wreckage found on 24 December should settle it; until Finland publishes findings, this remains one source's working assumption."
+ },
+ {
+  "key": "2026-12-25|kaliningrad-blockade",
+  "date": "2026-12-25",
+  "order": 2,
+  "claim": "Lithuania is moving to restrict or cut Russia's transit to Kaliningrad",
+  "claimed_by": "Russian foreign ministry spokeswoman Maria Zakharova",
+  "evidence": "Official statement",
+  "conflict": "Lithuania's draft order, unsigned according to the latest reports found, would fix two road routes for Russian drivers and keep the 24-hour transit time. Limits on freight stem from EU sanctions in force since 2022, not a new Lithuanian decision.",
+  "verdict": "Misleading",
+  "verdict_note": "Lithuania plans tighter control of transit, not a ban; presenting route rules as an attempt to cut off the region overstates them."
+ },
+ {
+  "key": "2026-12-25|no-attack-plans",
+  "date": "2026-12-25",
+  "order": 3,
+  "claim": "Russia has never planned to attack NATO and has no hostile intentions toward it",
+  "claimed_by": "Maria Zakharova on 24 December; President Putin earlier in December",
+  "evidence": "Official statement",
+  "conflict": "Lithuania's 2026 National Threat Assessment and other allied intelligence services judge that Russia is rebuilding forces and could carry out limited operations against NATO states in the longer term, and Moscow pairs such reassurances with threats like today's warning to Lithuania.",
+  "verdict": "Contested",
+  "verdict_note": "Intentions cannot be verified; the statement conflicts with Russia's own threats and with allied intelligence assessments."
+ },
+ {
+  "key": "2026-12-25|truce-violations",
+  "date": "2026-12-25",
+  "order": 4,
+  "claim": "Both sides have broken the Christmas truce on the front line",
+  "claimed_by": "Ukraine's military and President Zelensky; Russia's defence ministry",
+  "evidence": "Official statement",
+  "conflict": "Each side blames the other and gives its own figures; Zelensky says Russia has held off on missile and long-range drone strikes.",
+  "verdict": "Likely",
+  "verdict_note": "Mutual reports of small-scale fighting are consistent, but no independent count exists yet; the US-led monitoring mechanism may provide one."
+ },
+ {
+  "key": "2026-12-25|ladoga-missile",
+  "date": "2026-12-25",
+  "order": 5,
+  "claim": "Russian air defences destroyed a Ukrainian missile over Lake Ladoga on 23 December",
+  "claimed_by": "Leningrad region governor Alexander Drozdenko and his information committee",
+  "evidence": "Official statement",
+  "conflict": "Ukraine has not commented and the missile type is unknown. Finland has not said whether the object it shot down the same morning is linked.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "No new information today; a single-side claim with no imagery, relevant mainly as a possible explanation for the Finnish incident."
  }
 ]
