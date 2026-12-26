@@ -1558,5 +1558,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "Naujai plintančių nėra: šiandien kaip „Melaginga“ įvertintas teiginys sklando seniai ir buvo įskaičiuotas anksčiau."
+ },
+ {
+  "key": "2026-12-26|organised",
+  "date": "2026-12-26",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie lydimą grupę, migrantų kontrabandos transporto priemonę, tunelį ar pasienio įrangos pažeidimą pirmą kartą nepranešta."
+ },
+ {
+  "key": "2026-12-26|measures",
+  "date": "2026-12-26",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar nepaskelbta jokio uždarymo, režimo pratęsimo ar vidaus sienos patikros."
+ },
+ {
+  "key": "2026-12-26|eu",
+  "date": "2026-12-26",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "Naujų nėra nuo gruodžio 15 d. 2027 m. solidarumo fondo sprendimų."
+ },
+ {
+  "key": "2026-12-26|transfers",
+  "date": "2026-12-26",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie atvejį, planą ar susitarimą siųsti migrantus į Baltijos šalį pirmą kartą nepranešta."
+ },
+ {
+  "key": "2026-12-26|claims",
+  "date": "2026-12-26",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "Naujai plintančių nėra: šiandien kaip „Klaidinantis“ įvertintas teiginys pirmą kartą paskelbtas gruodžio 23 d., o kaip „Melaginga“ įvertintas sklando seniai."
  }
 ]

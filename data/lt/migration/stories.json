@@ -1658,5 +1658,45 @@
   "evidence": "Oficialus pareiškimas",
   "corroboration": "Lietuvos valstybės sienos apsaugos tarnybos ir Estijos policijos pareiškimai, apie kuriuos pranešė „The New Backyard“ ir „Reflect“; ES Tarybos pranešimas spaudai.",
   "analysis": "Tai teisėti kaimyninių valstybių grąžinimai pagal ES atsakomybės taisykles, o ne kitų šalių bandymas atsikratyti savo bylų. Jie užkrauna naštą Latvijai kaip šaliai, kurioje pateikti prašymai, – taip taisyklės ir sukurtos."
+ },
+ {
+  "key": "2026-12-26|poland-zero",
+  "date": "2026-12-26",
+  "order": 1,
+  "title": "Lenkijos ministras teigia, kad šiais metais iš Baltarusijos buvo „nulis“ sienos kirtimų",
+  "summary": "Lankydamasis Terespolio pasienio punkte, vidaus reikalų ministras Marcinas Kierwińskis sakė, kad neteisėta migracija Baltarusijos pasienyje sustabdyta: šiais metais neteisėtų sienos kirtimų nebuvo, o visi, kas prasprūdo pro barjerą, sulaikyti. Bugo upės pasienio apsaugos skyriaus vadas brigados generolas Jacekas Szcząchoras sakė, kad jo ruože, visiškai padengtame kameromis, šiais metais užfiksuoti 23 bandymai, palyginti su daugiau nei 1 200 pernai.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Lenkijos naujienų agentūros pranešimas, gruodžio 23 d. paskelbtas „Opoka“; nacionaliniai skaičiai – iš pasieniečių duomenų per „InfoSecurity24“ ir gruodžio 23 d. premjero Tusko pareiškimo.",
+  "analysis": "Bandymų sumažėjimas gerai dokumentuotas, tačiau „nulis kirtimų“ sumaišo prie barjero sustabdytus bandymus su po kirtimo sulaikytais žmonėmis, ir tam prieštarauja Pasienio apsaugos tarnybos nacionalinis skaičius – daugiau nei 480 bandymų ir beveik 50 sulaikytų padėjėjų. Taip pat nieko nesakoma apie maršruto poslinkį Latvijos ir Lietuvos link."
+ },
+ {
+  "key": "2026-12-26|holiday-gap",
+  "date": "2026-12-26",
+  "order": 2,
+  "title": "Per Kalėdas iš Latvijos ir Lietuvos mažai duomenų",
+  "summary": "Latvijos valstybės sienos apsaugos tarnybos gruodžio 22–25 d. dienos ataskaitų ir naujų Lietuvos duomenų nerasta. Latvijos metų suma – 13 088 sustabdyti bandymai, o nuo lapkričio pabaigos bandymų nedaug; pareigūnai tai sieja su šaltesniais orais ir galimais Baltarusijos taktikos pokyčiais.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Latvijos vidaus reikalų ministerijos duomenys, apie kuriuos pranešė LETA ir „Brussels Signal“; ankstesni Valstybės sienos apsaugos tarnybos pareiškimai.",
+  "analysis": "Trūkstami duomenys nėra įrodymas, kad bandymai liovėsi. Estijos policija tikisi, kad pavasarį spaudimas gali vėl išaugti, o po ramios savaitės gali būti viena intensyvi diena, kaip 46 bandymai Latvijoje gruodžio 20 d."
+ },
+ {
+  "key": "2026-12-26|pool-january",
+  "date": "2026-12-26",
+  "order": 3,
+  "title": "ES solidarumo fondas įsigalioja sausį",
+  "summary": "Gruodžio 15 d. priimtas 2027 m. solidarumo fondas įsigalioja sausio pradžioje, o Komisija sako, kad finansiniai įnašai spaudimą patiriančioms valstybėms bus išmokėti metų pradžioje. Lietuva pasirinko mokėti, o ne priimti perkeliamus žmones, Estija visiškai atleista, o Latvija balsavo prieš fondą ir prašė visiško savo įsipareigojimų sumažinimo.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "ES Tarybos pranešimas spaudai ir Latvijos pareiškimas Tarybos dokumente 16857/26; Komisijos komunikatas dėl pakto; LRT apie Lietuvos pasirinkimą.",
+  "analysis": "Fondas sukuria prievolę prisidėti, tačiau kiekviena valstybė renkasi, kaip; jis neleidžia kitoms ES valstybėms siųsti savo migrantų į Baltijos šalis. Lietuvos sutikimas 2026 m. priimti 58 perkeliamus žmones, daugiausia iš Kipro, buvo jos pačios pasirinktas įnašo būdas."
+ },
+ {
+  "key": "2026-12-26|no-new-transfers",
+  "date": "2026-12-26",
+  "order": 4,
+  "title": "Naujų perdavimų Baltijos šalims nėra",
+  "summary": "Nerasta jokio naujo atvejo, plano ar susitarimo siųsti migrantus į Baltijos šalį iš kitos ES šalies. Gruodžio grąžinimai – 120 žmonių iš Lietuvos Latvijai, 24, Lenkijos perduoti Lietuvai, o vėliau Latvijai, ir Estijos Latvijai grąžintos grupės – susiję su žmonėmis, kurie buvo paprašę prieglobsčio Latvijoje.",
+  "evidence": "Oficialus pareiškimas",
+  "corroboration": "Lietuvos valstybės sienos apsaugos tarnybos ir Estijos policijos pareiškimai, apie kuriuos pranešė „The New Backyard“ ir „Reflect“.",
+  "analysis": "Tai teisėti grąžinimai pagal ES atsakomybės taisykles ir Baltijos šalių grąžinimo susitarimą, o ne iš Baltarusijos organizuojamas spaudimas, nors jie sutelkia naštą Latvijai kaip atvykimo šaliai."
  }
 ]

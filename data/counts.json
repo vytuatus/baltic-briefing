@@ -2278,5 +2278,45 @@
   "metric": "Official Russian threats",
   "value": 1,
   "note": "One: Zakharova's 24 December warning that any Lithuanian restriction of transit to Kaliningrad would meet a decisive response, including military-technical measures."
+ },
+ {
+  "key": "2026-12-26|airspace",
+  "date": "2026-12-26",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 1,
+  "note": "One: a suspected violation of Finnish airspace by a Russian military aircraft over the Gulf of Finland off Porvoo late on 25 December; the 23 December missile was counted when it was first reported."
+ },
+ {
+  "key": "2026-12-26|sabotage",
+  "date": "2026-12-26",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "None new: no Russia-linked sabotage incident, arrest or charge in Europe was first reported since yesterday; the Serbia blast attribution dates from 19 December."
+ },
+ {
+  "key": "2026-12-26|jamming",
+  "date": "2026-12-26",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 1,
+  "note": "One: an AeroWiki study, reported by Militarnyi on 25 December, of GPS problems affecting most aircraft over Lithuania and Estonia from 18 to 23 December."
+ },
+ {
+  "key": "2026-12-26|border",
+  "date": "2026-12-26",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "None new at the Baltic, Polish or Finnish land borders with Russia or Belarus."
+ },
+ {
+  "key": "2026-12-26|threats",
+  "date": "2026-12-26",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 0,
+  "note": "None new: no senior Russian official made a fresh explicit threat against NATO or the Baltic states since yesterday."
  }
 ]

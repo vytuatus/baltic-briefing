@@ -1658,5 +1658,45 @@
   "evidence": "Official statement",
   "corroboration": "Lithuanian State Border Guard Service and Estonian police statements reported by The New Backyard and Reflect; Council of the EU press release.",
   "analysis": "These are lawful returns between neighbouring states under EU responsibility rules, not other countries offloading their own caseloads. They do place the burden on Latvia as the country where the claims were made, which is how the rules are designed."
+ },
+ {
+  "key": "2026-12-26|poland-zero",
+  "date": "2026-12-26",
+  "order": 1,
+  "title": "Polish minister claims 'zero' crossings from Belarus this year",
+  "summary": "Visiting the Terespol crossing, Interior Minister Marcin Kierwiński said illegal migration on the Belarus border had been stopped, with no illegal crossings this year and everyone who got through the barrier detained. The commander of the Bug river Border Guard division, Brigadier General Jacek Szcząchor, said his section, fully covered by cameras, recorded 23 attempts this year, against more than 1,200 last year.",
+  "evidence": "Official statement",
+  "corroboration": "Polish Press Agency report published by Opoka on 23 December; national figures from Border Guard data via InfoSecurity24 and Prime Minister Tusk's statement of 23 December.",
+  "analysis": "The fall in attempts is well documented, but 'zero crossings' conflates attempts stopped at the barrier with people detained after crossing, and it is contradicted by the Border Guard's national count of more than 480 attempts and nearly 50 detained helpers. It also says nothing about the route's shift toward Latvia and Lithuania."
+ },
+ {
+  "key": "2026-12-26|holiday-gap",
+  "date": "2026-12-26",
+  "order": 2,
+  "title": "Few figures from Latvia and Lithuania over Christmas",
+  "summary": "Daily reports from Latvia's State Border Guard for 22–25 December and new Lithuanian figures were not found. Latvia's year total stands at 13,088 stopped attempts, with few attempts since late November, which officials link to colder weather and possible tactical shifts by Belarus.",
+  "evidence": "Official statement",
+  "corroboration": "Latvian interior ministry figures reported by LETA and Brussels Signal; earlier statements by the State Border Guard.",
+  "analysis": "Missing figures are not proof that attempts stopped. Estonian police expect pressure may rise again in spring, and a single busy day, like Latvia's 46 attempts on 20 December, can follow a quiet week."
+ },
+ {
+  "key": "2026-12-26|pool-january",
+  "date": "2026-12-26",
+  "order": 3,
+  "title": "EU solidarity pool takes effect in January",
+  "summary": "The 2027 solidarity pool adopted on 15 December takes effect in early January, and the Commission says financial contributions will be paid out to states under pressure at the start of the year. Lithuania chose to pay rather than accept relocations, Estonia is fully exempt, and Latvia voted against the pool and asked for a full deduction of its pledges.",
+  "evidence": "Official statement",
+  "corroboration": "Council of the EU press release and Latvia's statement in Council document 16857/26; Commission communication on the Pact; LRT on Lithuania's choice.",
+  "analysis": "The pool creates an obligation to contribute, but each state chooses how; it does not let other EU states send their migrants to the Baltic states. Lithuania's acceptance of 58 relocations, mostly from Cyprus, in 2026 was its own choice of contribution."
+ },
+ {
+  "key": "2026-12-26|no-new-transfers",
+  "date": "2026-12-26",
+  "order": 4,
+  "title": "No new transfers to the Baltic states",
+  "summary": "No new case, plan or agreement to send migrants to a Baltic state from another EU country was found. December's returns, 120 people from Lithuania to Latvia, 24 handed by Poland to Lithuania and then to Latvia, and groups returned by Estonia to Latvia, involved people who had applied for asylum in Latvia.",
+  "evidence": "Official statement",
+  "corroboration": "Lithuanian State Border Guard Service and Estonian police statements reported by The New Backyard and Reflect.",
+  "analysis": "These are lawful returns under EU responsibility rules and the Baltic return arrangement, not pressure organised from Belarus, though they do concentrate the burden on Latvia as the country of entry."
  }
 ]

@@ -2066,5 +2066,60 @@
   "conflict": "Latvia's 2026 total exceeds Poland's many times over, but Latvia's own numbers fell sharply after August and Lithuania's stayed modest. Minsk denies organising crossings.",
   "verdict": "Likely",
   "verdict_note": "The shift in numbers is documented; Belarusian state direction is supported by earlier Latvian evidence but not newly shown."
+ },
+ {
+  "key": "2026-12-26|forced-relocation",
+  "date": "2026-12-26",
+  "order": 1,
+  "claim": "The EU Migration Pact forces the Baltic states to accept migrants from other EU countries",
+  "claimed_by": "Social media posts and some politicians in the region",
+  "evidence": "Unverified claim",
+  "conflict": "The 2027 pool, which takes effect in January, lets each state choose how it contributes. Lithuania will pay, Estonia is exempt, and Latvia voted against the pool.",
+  "verdict": "False",
+  "verdict_note": "Contributing is an obligation for states without an exemption, but taking people is only one way to do it."
+ },
+ {
+  "key": "2026-12-26|eu-shifting",
+  "date": "2026-12-26",
+  "order": 2,
+  "claim": "Other EU countries are shifting their own migrants onto the Baltic states",
+  "claimed_by": "A concern often raised in public debate in the region",
+  "evidence": "Analysis",
+  "conflict": "Known returns concern people who entered through a Baltic state or sought asylum there. Latvia says the resulting burden is real and that the EU underrates it.",
+  "verdict": "Unsupported",
+  "verdict_note": "No plan or case of this kind was found; full transfer figures for the Baltic states are not published regularly."
+ },
+ {
+  "key": "2026-12-26|poland-zero",
+  "date": "2026-12-26",
+  "order": 3,
+  "claim": "Poland recorded no illegal crossings from Belarus in 2026",
+  "claimed_by": "Polish Interior Minister Marcin Kierwiński",
+  "evidence": "Official statement",
+  "conflict": "The Border Guard counted more than 480 attempts nationally to 15 December and nearly 50 detained helpers; its regional commander spoke of people detained after getting through.",
+  "verdict": "Misleading",
+  "verdict_note": "Attempts fell by about 98%, but 'zero' blurs the difference between stopped attempts, detentions and crossings."
+ },
+ {
+  "key": "2026-12-26|poland-control",
+  "date": "2026-12-26",
+  "order": 4,
+  "claim": "Poland has brought the migration crisis on its Belarus border under control",
+  "claimed_by": "Prime Minister Donald Tusk; Polish Border Guard data",
+  "evidence": "Official statement",
+  "conflict": "Attempts are a small fraction of earlier years, but smuggling networks remain active, Latvia's attempts rose for a second year, and rights groups dispute the asylum restriction that is part of Poland's approach.",
+  "verdict": "Likely",
+  "verdict_note": "Accurate for Poland's own border; it does not mean the Belarus route has closed."
+ },
+ {
+  "key": "2026-12-26|belarus-redirect",
+  "date": "2026-12-26",
+  "order": 5,
+  "claim": "Belarus is now steering migrants toward Latvia and Lithuania instead of Poland",
+  "claimed_by": "Polish authorities; Latvia's border guard chief Guntis Pujāts",
+  "evidence": "Official statement",
+  "conflict": "Latvia's 2026 total exceeds Poland's many times over, but Latvia's own numbers fell sharply after August and Lithuania's stayed modest. Minsk denies organising crossings.",
+  "verdict": "Likely",
+  "verdict_note": "The shift in numbers is documented; Belarusian state direction is supported by earlier Latvian evidence but not newly shown."
  }
 ]

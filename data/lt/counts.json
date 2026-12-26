@@ -2278,5 +2278,45 @@
   "metric": "Official Russian threats",
   "value": 1,
   "note": "Viena: gruodžio 24 d. Zacharovos įspėjimas, kad bet koks Lietuvos tranzito į Karaliaučiaus sritį ribojimas sulauks ryžtingo atsako, įskaitant karines technines priemones."
+ },
+ {
+  "key": "2026-12-26|airspace",
+  "date": "2026-12-26",
+  "order": 1,
+  "metric": "Airspace incidents",
+  "value": 1,
+  "note": "Vienas: įtariamas Rusijos karinio orlaivio Suomijos oro erdvės pažeidimas virš Suomijos įlankos prie Porvo gruodžio 25 d. vėlai vakare; gruodžio 23 d. raketa įskaičiuota, kai apie ją pirmą kartą pranešta."
+ },
+ {
+  "key": "2026-12-26|sabotage",
+  "date": "2026-12-26",
+  "order": 2,
+  "metric": "Sabotage cases",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar apie su Rusija siejamą sabotažo incidentą, sulaikymą ar kaltinimą Europoje pirmą kartą nepranešta; priskyrimas dėl sprogimo Serbijoje datuojamas gruodžio 19 d."
+ },
+ {
+  "key": "2026-12-26|jamming",
+  "date": "2026-12-26",
+  "order": 3,
+  "metric": "GPS jamming reports",
+  "value": 1,
+  "note": "Vienas: AeroWiki tyrimas, apie kurį „Militarnyi“ pranešė gruodžio 25 d., apie GPS problemas, gruodžio 18–23 d. paveikusias daugumą orlaivių virš Lietuvos ir Estijos."
+ },
+ {
+  "key": "2026-12-26|border",
+  "date": "2026-12-26",
+  "order": 4,
+  "metric": "Border incidents",
+  "value": 0,
+  "note": "Naujų prie Baltijos šalių, Lenkijos ar Suomijos sausumos sienų su Rusija ar Baltarusija nėra."
+ },
+ {
+  "key": "2026-12-26|threats",
+  "date": "2026-12-26",
+  "order": 5,
+  "metric": "Official Russian threats",
+  "value": 0,
+  "note": "Naujų nėra: nuo vakar joks aukšto rango Rusijos pareigūnas neišsakė naujos aiškios grėsmės NATO ar Baltijos šalims."
  }
 ]

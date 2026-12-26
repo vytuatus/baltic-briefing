@@ -3870,5 +3870,71 @@
   "conflict": "Ukraine has not commented and the missile type is unknown. Finland has not said whether the object it shot down the same morning is linked.",
   "verdict": "Unconfirmed",
   "verdict_note": "No new information today; a single-side claim with no imagery, relevant mainly as a possible explanation for the Finnish incident."
+ },
+ {
+  "key": "2026-12-26|kh101-russian",
+  "date": "2026-12-26",
+  "order": 1,
+  "claim": "The object shot down over Finland on 23 December was a Russian Kh-101 cruise missile carrying explosives",
+  "claimed_by": "President Stubb; Finnish Air Force and Border Guard",
+  "evidence": "Official statement",
+  "conflict": "Russia has neither confirmed nor denied it; a Leningrad region official claimed a 'Ukrainian' missile was downed over Lake Ladoga that morning.",
+  "verdict": "Likely",
+  "verdict_note": "Based on examined wreckage and radar tracks; Finland says 'highly likely' while its investigation continues."
+ },
+ {
+  "key": "2026-12-26|finland-origin",
+  "date": "2026-12-26",
+  "order": 2,
+  "claim": "The object shot down over Finland was a Ukrainian drone or missile that strayed off course",
+  "claimed_by": "An unnamed source quoted by Helsingin Sanomat on 24 December; repeated by Russian state media",
+  "evidence": "Anonymous sources",
+  "conflict": "Finnish officials now say it was highly likely a Russian air-launched Kh-101; Ukraine does not use that missile.",
+  "verdict": "Disputed",
+  "verdict_note": "Contradicted by Finland's official findings; no evidence has been shown for a Ukrainian origin."
+ },
+ {
+  "key": "2026-12-26|deliberate",
+  "date": "2026-12-26",
+  "order": 3,
+  "claim": "Russia deliberately aimed the missile at Finland's Haapajärvi ammunition depot",
+  "claimed_by": "Ukrainian analysts (Defense Express, via UNN) and some commentators",
+  "evidence": "Analysis",
+  "conflict": "Stubb and Prime Minister Petteri Orpo say there are no grounds to think it was deliberate and that its target is unknown; Russia warned Finland through air traffic control.",
+  "verdict": "Unsupported",
+  "verdict_note": "The flight path toward the depot area is official, but intent has not been shown."
+ },
+ {
+  "key": "2026-12-26|ladoga-missile",
+  "date": "2026-12-26",
+  "order": 4,
+  "claim": "Russian air defences destroyed a Ukrainian missile over Lake Ladoga on 23 December",
+  "claimed_by": "Leningrad region official, via Fontanka and Russian media",
+  "evidence": "Unverified claim",
+  "conflict": "No evidence was shown that the missile was Ukrainian; Militarnyi suggests a second Russian Kh-101 may have strayed there.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "The location matches the Finnish missile's route; the claimed origin rests on one official's word."
+ },
+ {
+  "key": "2026-12-26|truce-violations",
+  "date": "2026-12-26",
+  "order": 5,
+  "claim": "Both sides broke the Christmas truce on the front line",
+  "claimed_by": "Ukrainian and Russian officials",
+  "evidence": "Official statement",
+  "conflict": "Each side reports thousands of violations by the other and minimises its own; long-range strikes paused.",
+  "verdict": "Likely",
+  "verdict_note": "Civilian casualties on both sides were reported by officials and AP; the scale claimed by each side cannot be checked."
+ },
+ {
+  "key": "2026-12-26|serbia-gru",
+  "date": "2026-12-26",
+  "order": 6,
+  "claim": "Russia's GRU was behind the 12 December blasts at Serbia's Prva Iskra plant",
+  "claimed_by": "US and allied officials, as reported by The New York Times and AP",
+  "evidence": "Anonymous sources",
+  "conflict": "President Trump questioned the assessment; Serbia has not announced a cause.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "A preliminary intelligence view reported by unnamed officials, not a public attribution."
  }
 ]

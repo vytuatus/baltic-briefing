@@ -8149,5 +8149,148 @@
   "trend": "Unchanged",
   "note": "No reports of equipment trains moving toward Baltic borders. Reported deliveries to Kaliningrad are by air; absence of reports on rail is not proof that none take place.",
   "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-26|troops",
+  "date": "2026-12-26",
+  "order": 1,
+  "group": "Military",
+  "indicator": "Troop movements toward Baltic borders",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No reports of Russian ground forces massing near the Baltic states, Poland or Finland. President Stubb said Finland faces no military threat. ISW reports that Putin is still pushing his forces to advance along the entire front in Ukraine.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-26|kaliningrad",
+  "date": "2026-12-26",
+  "order": 2,
+  "group": "Military",
+  "indicator": "Kaliningrad activity",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new data since AFP's count of at least 24 Russian military flights to and from Kaliningrad in December. Russia's 24 December warning to Lithuania over transit to the region has not been followed by any reported military step; Lithuania's draft transit rules remain unsigned.",
+  "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-26|belarus",
+  "date": "2026-12-26",
+  "order": 3,
+  "group": "Military",
+  "indicator": "Belarus activity",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new Russian deployment reported. The draft Belarus–Russia agreement on logistical and medical support for each other's troops has still not been published or signed.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-26|exercises",
+  "date": "2026-12-26",
+  "order": 4,
+  "group": "Military",
+  "indicator": "Announced exercises",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new exercise announced near Baltic borders. Union Shield 2027 still has no published dates or locations.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-26|gps",
+  "date": "2026-12-26",
+  "order": 5,
+  "group": "Hybrid",
+  "indicator": "GPS jamming and spoofing",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "An AeroWiki study reported on 25 December found that from 18 to 23 December about 77% of aircraft over Lithuania and 73% over Estonia had GPS problems, the highest shares it recorded. Earlier monitoring places the transmitters in Russia and Belarus.",
+  "evidence": "Imagery or documents"
+ },
+ {
+  "key": "2026-12-26|airspace",
+  "date": "2026-12-26",
+  "order": 6,
+  "group": "Hybrid",
+  "indicator": "Airspace violations and drones",
+  "status": "High",
+  "trend": "Rising",
+  "note": "Finland said on 25 December the object downed over Pyhäjärvi on 23 December was highly likely a Russian air-launched Kh-101 cruise missile carrying explosives, which flew about 35 minutes over Finland toward an ammunition depot area. Late on 25 December the defence ministry reported a suspected violation by a Russian military aircraft over the Gulf of Finland off Porvoo.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-26|sabotage",
+  "date": "2026-12-26",
+  "order": 7,
+  "group": "Hybrid",
+  "indicator": "Sabotage incidents",
+  "status": "High",
+  "trend": "Unchanged",
+  "note": "No new Russia-linked case in Europe first reported since yesterday. President Trump publicly questioned on 24 December the reported US intelligence assessment that Russia's GRU was behind the 12 December blasts at Serbia's Prva Iskra plant. The GRU-linked arson in Riga and the foiled Gdańsk plot keep the rating High.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-26|border",
+  "date": "2026-12-26",
+  "order": 8,
+  "group": "Hybrid",
+  "indicator": "Border pressure from Belarus",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new provocation reported at the Baltic, Polish or Finnish land borders with Russia or Belarus since yesterday. Estonia's road crossings with Russia and Finland's land border remain closed.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-26|rhetoric",
+  "date": "2026-12-26",
+  "order": 9,
+  "group": "Political",
+  "indicator": "Official Russian rhetoric",
+  "status": "Elevated",
+  "trend": "Unchanged",
+  "note": "No new explicit threat by a senior Russian official. Moscow has given no public explanation for the missile over Finland; Kremlin spokesman Peskov had said before the identification that it could have come from anywhere. Zakharova's 24 December warning to Lithuania over Kaliningrad transit stands.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-26|mobilization",
+  "date": "2026-12-26",
+  "order": 10,
+  "group": "Logistics and medical",
+  "indicator": "Mobilization and reservist call-ups",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No mobilization decree and no decree yet found on reservist training in 2027; the 2026 one was signed on 8 December 2025. Absence of reports is not proof that no decision has been made.",
+  "evidence": "Official statement"
+ },
+ {
+  "key": "2026-12-26|hospitals",
+  "date": "2026-12-26",
+  "order": 11,
+  "group": "Logistics and medical",
+  "indicator": "Field hospitals and hospital beds",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No new information about Russia. The September report of 16,000–20,000 extra military beds near the Baltic states remains a single, anonymous-source claim, and the planned Belarus–Russia medical support agreement is not public. Absence of reporting is not proof of absence.",
+  "evidence": "Anonymous sources"
+ },
+ {
+  "key": "2026-12-26|blood",
+  "date": "2026-12-26",
+  "order": 12,
+  "group": "Logistics and medical",
+  "indicator": "Blood supplies",
+  "status": "Quiet",
+  "trend": "Unchanged",
+  "note": "No public reporting of blood supplies moved toward Baltic borders. Absence of reporting is not proof of absence: this sign usually surfaces late, through Western officials.",
+  "evidence": "Analysis"
+ },
+ {
+  "key": "2026-12-26|rail",
+  "date": "2026-12-26",
+  "order": 13,
+  "group": "Logistics and medical",
+  "indicator": "Rail transport toward the Baltic direction",
+  "status": "Watch",
+  "trend": "Unchanged",
+  "note": "No reports of equipment trains moving toward Baltic borders. Reported deliveries to Kaliningrad are by air; absence of reports on rail is not proof that none take place.",
+  "evidence": "Analysis"
  }
 ]

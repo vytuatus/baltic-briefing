@@ -3870,5 +3870,71 @@
   "conflict": "Ukraina nekomentavo, raketos tipas nežinomas. Suomija nepasakė, ar tą patį rytą jos numuštas objektas susijęs.",
   "verdict": "Unconfirmed",
   "verdict_note": "Šiandien naujos informacijos nėra; vienos pusės teiginys be vaizdų, svarbus daugiausia kaip galimas Suomijos incidento paaiškinimas."
+ },
+ {
+  "key": "2026-12-26|kh101-russian",
+  "date": "2026-12-26",
+  "order": 1,
+  "claim": "Gruodžio 23 d. virš Suomijos numuštas objektas buvo sprogmenis gabenusi Rusijos sparnuotoji raketa Ch-101",
+  "claimed_by": "Prezidentas Stubbas; Suomijos karinės oro pajėgos ir Pasienio apsaugos tarnyba",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Rusija to nei patvirtino, nei paneigė; Leningrado srities pareigūnas teigė, kad tą rytą virš Ladogos ežero numušta „ukrainietiška“ raketa.",
+  "verdict": "Likely",
+  "verdict_note": "Remiasi ištirtomis nuolaužomis ir radaro trajektorijomis; Suomija sako „labai tikėtina“, kol tyrimas tęsiasi."
+ },
+ {
+  "key": "2026-12-26|finland-origin",
+  "date": "2026-12-26",
+  "order": 2,
+  "claim": "Virš Suomijos numuštas objektas buvo nuo kurso nuklydęs Ukrainos dronas ar raketa",
+  "claimed_by": "Gruodžio 24 d. „Helsingin Sanomat“ cituotas neįvardytas šaltinis; pakartojo Rusijos valstybinė žiniasklaida",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Suomijos pareigūnai dabar sako, kad tai labai tikėtina buvo iš orlaivio paleista Rusijos Ch-101; Ukraina tokios raketos nenaudoja.",
+  "verdict": "Disputed",
+  "verdict_note": "Prieštarauja oficialioms Suomijos išvadoms; ukrainietiškos kilmės įrodymų nepateikta."
+ },
+ {
+  "key": "2026-12-26|deliberate",
+  "date": "2026-12-26",
+  "order": 3,
+  "claim": "Rusija sąmoningai nukreipė raketą į Suomijos Haapajärvio šaudmenų sandėlį",
+  "claimed_by": "Ukrainos analitikai („Defense Express“, per UNN) ir kai kurie komentatoriai",
+  "evidence": "Analizė",
+  "conflict": "Stubbas ir premjeras Petteri Orpo sako, kad nėra pagrindo manyti, jog tai buvo sąmoninga, ir kad jos taikinys nežinomas; Rusija perspėjo Suomiją per skrydžių valdymą.",
+  "verdict": "Unsupported",
+  "verdict_note": "Skrydžio trajektorija sandėlio rajono link oficiali, bet ketinimas neparodytas."
+ },
+ {
+  "key": "2026-12-26|ladoga-missile",
+  "date": "2026-12-26",
+  "order": 4,
+  "claim": "Gruodžio 23 d. Rusijos oro gynyba sunaikino Ukrainos raketą virš Ladogos ežero",
+  "claimed_by": "Leningrado srities pareigūnas, per „Fontanka“ ir Rusijos žiniasklaidą",
+  "evidence": "Nepatikrintas teiginys",
+  "conflict": "Nepateikta jokių įrodymų, kad raketa buvo ukrainietiška; „Militarnyi“ mano, kad ten galėjo nuklysti antra Rusijos Ch-101.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Vieta sutampa su Suomijos raketos maršrutu; teigiama kilmė remiasi vieno pareigūno žodžiu."
+ },
+ {
+  "key": "2026-12-26|truce-violations",
+  "date": "2026-12-26",
+  "order": 5,
+  "claim": "Abi pusės pažeidė Kalėdų paliaubas fronte",
+  "claimed_by": "Ukrainos ir Rusijos pareigūnai",
+  "evidence": "Oficialus pareiškimas",
+  "conflict": "Kiekviena pusė praneša apie tūkstančius kitos pusės pažeidimų ir sumenkina savo; tolimojo nuotolio smūgiai buvo sustabdyti.",
+  "verdict": "Likely",
+  "verdict_note": "Pareigūnai ir AP pranešė apie civilių aukas abiejose pusėse; kiekvienos pusės teigiamo masto patikrinti neįmanoma."
+ },
+ {
+  "key": "2026-12-26|serbia-gru",
+  "date": "2026-12-26",
+  "order": 6,
+  "claim": "Gruodžio 12 d. sprogimus Serbijos „Prva Iskra“ gamykloje sukėlė Rusijos GRU",
+  "claimed_by": "JAV ir sąjungininkų pareigūnai, kaip pranešė „The New York Times“ ir AP",
+  "evidence": "Anoniminiai šaltiniai",
+  "conflict": "Prezidentas Trumpas suabejojo vertinimu; Serbija priežasties nepaskelbė.",
+  "verdict": "Unconfirmed",
+  "verdict_note": "Preliminarus žvalgybos požiūris, apie kurį pranešė neįvardyti pareigūnai, o ne viešas priskyrimas."
  }
 ]

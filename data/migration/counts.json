@@ -1558,5 +1558,45 @@
   "metric": "Misleading migration claims",
   "value": 0,
   "note": "None newly spreading: the claim rated False today is long-running and was counted before."
+ },
+ {
+  "key": "2026-12-26|organised",
+  "date": "2026-12-26",
+  "order": 1,
+  "metric": "Organised crossing incidents",
+  "value": 0,
+  "note": "None new: no escorted group, migrant-smuggling vehicle, tunnel or damage to border equipment was first reported since yesterday."
+ },
+ {
+  "key": "2026-12-26|measures",
+  "date": "2026-12-26",
+  "order": 2,
+  "metric": "New border measures",
+  "value": 0,
+  "note": "None new: no closure, regime extension or internal border check was announced since yesterday."
+ },
+ {
+  "key": "2026-12-26|eu",
+  "date": "2026-12-26",
+  "order": 3,
+  "metric": "EU decisions affecting the Baltic states",
+  "value": 0,
+  "note": "None new since the 2027 solidarity pool decisions of 15 December."
+ },
+ {
+  "key": "2026-12-26|transfers",
+  "date": "2026-12-26",
+  "order": 4,
+  "metric": "Transfers to the Baltic states",
+  "value": 0,
+  "note": "None new: no case, plan or agreement to send migrants to a Baltic state was first reported since yesterday."
+ },
+ {
+  "key": "2026-12-26|claims",
+  "date": "2026-12-26",
+  "order": 5,
+  "metric": "Misleading migration claims",
+  "value": 0,
+  "note": "None newly spreading: the claim rated Misleading today was first reported on 23 December and the one rated False is long-running."
  }
 ]
